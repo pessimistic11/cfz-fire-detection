@@ -1,0 +1,6 @@
+{
+  "attempt": "detector_eval_01",
+  "outcome": "wrapper argument mismatch before any detector forward",
+  "correction": "Unpack the manifest binding before calling the detector batch",
+  "next_attempt": "detector_eval_02"
+}

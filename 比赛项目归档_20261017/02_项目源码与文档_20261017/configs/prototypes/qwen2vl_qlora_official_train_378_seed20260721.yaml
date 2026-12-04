@@ -1,0 +1,45 @@
+name: qwen2vl_qlora_official_train_378_seed20260721
+status: ready_for_cloud_preflight
+purpose: Train the largest balanced subset available from the official train split.
+scope: engineering_development_only
+
+base_model:
+  cloud_path: /root/hf_cache/qwen2vl_2b
+  cache_dir: /root/hf_cache
+  use_4bit: true
+  max_pixels: 51200
+  active_processor_size_field: longest_edge
+  cuda_allocator_conf: expandable_segments:True
+
+train_data:
+  local_manifest: data/training/qwen_pilot_378_official_train_seed20260721/manifest.jsonl
+  cloud_manifest: /root/data/qwen_pilot_378_official_train_seed20260721/manifest.jsonl
+  cloud_images_dir: /root/data/images
+  samples: 378
+  positives: 189
+  negatives: 189
+  manifest_sha256: 31d2ca63ceb1d31008bdbf02f5603dccc192818fcdbb8b7462b6e4787ce66682
+  excludes_official_val: true
+
+evaluation:
+  cloud_manifest: /root/data/fire_yolo_val/manifest.csv
+  cloud_images_dir: /root/data/images
+  expected_samples: 220
+  blind_or_lockbox_allowed: false
+
+training:
+  epochs: 2
+  batch_size: 1
+  gradient_accumulation_steps: 4
+  learning_rate: 0.00002
+  seed: 20260721
+  lora_rank: 16
+  lora_alpha: 32
+  neftune_noise_alpha: 0.0
+  eval_every_epochs: 1
+  early_stop_patience: 1
+  early_stop_min_delta: 0.003
+
+output:
+  cloud_dir: /root/runs/qwen2vl_official_train_378_seed20260721
+  overwrite: false

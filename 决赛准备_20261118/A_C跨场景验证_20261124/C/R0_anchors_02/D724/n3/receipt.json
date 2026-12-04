@@ -1,0 +1,134 @@
+{
+  "status": "ok",
+  "stage": "n3",
+  "adapter": {
+    "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\c_cross_scene.py",
+    "sha256": "9b67b7bb44b3db7258608689bc0fe83cfa3ae47d02ee27b770bb23d5b6a41325"
+  },
+  "members": 1,
+  "eligible": 1,
+  "anchor": true,
+  "light_receipt": {
+    "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\R0_anchors_02\\D724\\light\\receipt.json",
+    "sha256": "3026c62df4af8d18036542e9088611882b4414ffc8caf400493393a4ca402520"
+  },
+  "coverage_receipt": null,
+  "manifest": {
+    "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\R0_anchors_02\\D724\\n3\\n3_manifest.jsonl",
+    "sha256": "4b97d467e48f01e34b28a8f5c4f0d534604ff248e808550bf20e3811b4ef9077"
+  },
+  "frozen_rule": {
+    "conf_min_inclusive": 0.25,
+    "iou_min_inclusive": 0.3,
+    "distinct_seeds_required": 2,
+    "seed_order": [
+      20260721,
+      20260722,
+      20260723
+    ],
+    "centre_test": "centre inside the highest-scoring view box, original half-open coordinates, inclusive lower boundary",
+    "fire_class": 0,
+    "boxes_may_overlap_bright_areas": true,
+    "only_direction": "0->1 restoration of a pure-0.55 alarm withdrawn by the light branch",
+    "predict": {
+      "imgsz": 640,
+      "rect": false,
+      "half": false,
+      "conf": 0.001,
+      "iou": 0.7,
+      "max_det": 300,
+      "augment": false,
+      "agnostic_nms": false,
+      "classes": [
+        0
+      ],
+      "tf32_matmul": false,
+      "tf32_cudnn": false
+    }
+  },
+  "reference": {
+    "path": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\out\\C_N3规则冻结_20261124.json",
+    "sha256": "21bf71e45c304b110356b92301f44200cf75b99c01246dd46828197dd0c46ccd"
+  },
+  "frozen_paths": {
+    "extract_code": {
+      "path": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\scripts\\c_n3_extract.py",
+      "sha256": "1a9fd3ebd8fbbbdf265f522125baa3f040ed3a2bd8904c08cbbdbdc644d9b9ce"
+    },
+    "protect_code": {
+      "path": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\scripts\\c_n3_protect.py",
+      "sha256": "7cb34d737413a317940dd55fceb5ee239cc2dc74c10c6ce0006921d211e82df6"
+    },
+    "n3_protocol": {
+      "path": "F:\\AI\\比赛项目归档_20261017\\02_项目源码与文档_20261017\\configs\\n3_threshold_portfolio_rev2_20261016\\protocol_rev2_20261016.json",
+      "sha256": "444c0d82ab7e424405342e9ddb841c9e439b74321dca2dd5ca2c3cad0eef3da1"
+    },
+    "environment_lock": {
+      "path": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\logs\\C_N3环境锁_20261124.txt",
+      "sha256": "04590d6f09acff6249f3d62f1b220c84c65657a8c310c09f76ee59854b0f50d5"
+    },
+    "weight_seed20260721": {
+      "path": "F:\\AI\\比赛项目归档_20261017\\02_项目源码与文档_20261017\\models\\n3_final\\seed20260721.pt",
+      "sha256": "b055b0b008f2331f376061adc10f8c65594787d085ab93bf6a3ebc2372c3745b"
+    },
+    "weight_seed20260722": {
+      "path": "F:\\AI\\比赛项目归档_20261017\\02_项目源码与文档_20261017\\models\\n3_final\\seed20260722.pt",
+      "sha256": "842b084d6a443e437df45c304eed903327a59001af84426c426de6a104ef8b59"
+    },
+    "weight_seed20260723": {
+      "path": "F:\\AI\\比赛项目归档_20261017\\02_项目源码与文档_20261017\\models\\n3_final\\seed20260723.pt",
+      "sha256": "957b9c5a4c4584029ee6f0b0ba0f9b50f12490e0c802a63ae494743b4aff14d9"
+    }
+  },
+  "environment": {
+    "python": "3.11.0",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "ultralytics": "8.4.78",
+    "cv2": "4.13.0",
+    "numpy": "2.4.4",
+    "pillow": "12.2.0",
+    "tf32_matmul": false,
+    "tf32_cudnn": false,
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "cudnn": 91900
+  },
+  "forwards": 3,
+  "forward_seconds": 1.057,
+  "peak_cuda_allocated_mib": 69.1,
+  "labels_read": false,
+  "outputs": {
+    "C_predictions.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\R0_anchors_02\\D724\\n3\\C_predictions.jsonl",
+      "sha256": "42afe2c77bf388b1b2cdf658708f2e09ef048d8a8a1883258aae777c8da7071f"
+    },
+    "n3_boxes.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\R0_anchors_02\\D724\\n3\\n3_boxes.jsonl",
+      "sha256": "6895d6601c897ff4a6dc0a4997a47d3aae4e8abdcd0b1db1bc228b3dfe825665"
+    },
+    "n3_errors.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\R0_anchors_02\\D724\\n3\\n3_errors.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "n3_manifest.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\R0_anchors_02\\D724\\n3\\n3_manifest.jsonl",
+      "sha256": "4b97d467e48f01e34b28a8f5c4f0d534604ff248e808550bf20e3811b4ef9077"
+    },
+    "overlays\\001.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\R0_anchors_02\\D724\\n3\\overlays\\001.png",
+      "sha256": "593d91a0a0eda0059c2b0f4471bf086f6916f6c5c466fb5655a1663dabd9f25e"
+    },
+    "seed_20260721.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\R0_anchors_02\\D724\\n3\\seed_20260721.jsonl",
+      "sha256": "d6eb0f44b4bb6225221e155bac7e3542d2f3f3bc2e6f3c83f5813ca5ca7f48a5"
+    },
+    "seed_20260722.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\R0_anchors_02\\D724\\n3\\seed_20260722.jsonl",
+      "sha256": "e039d8489547c4958d441688fa77797b413a0683c988e49248c8904b161fe721"
+    },
+    "seed_20260723.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\R0_anchors_02\\D724\\n3\\seed_20260723.jsonl",
+      "sha256": "396f27bf2b5dbebc11031ed20c2b4e8b305c0bc71850cbf7469ef2c0c4f64630"
+    }
+  }
+}

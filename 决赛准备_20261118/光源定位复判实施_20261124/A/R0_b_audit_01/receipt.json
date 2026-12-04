@@ -1,0 +1,24 @@
+{
+  "scope": "official training images; engineering smoke only",
+  "protocol_sha256": "1a3648f92e60cb57f8ae2d862400c635c1b46703419ca7f1f95cf4ac44600fde",
+  "script_sha256": "5c355c143387e723e2c7ddc78bebf28b6c050963807a614b99804c488cd7de36",
+  "b_receipt_sha256": "5721d501caa7cc5a37bc027b50e3ce917c93a0fb96e3fe13d773b8ff150c9700",
+  "b_journal_sha256": "55c0ef3eef5ad400109a9cd2051fa1103746208529cc594cf34524163e30a1bf",
+  "a_receipt_sha256": "e6e66492c3ca5939ac0ca04e1506534b74b7b4013173e20be07584277576a5b3",
+  "reported_images": 12,
+  "context_views": {
+    "expected": 9,
+    "observed": 0
+  },
+  "images_with_errors": 12,
+  "error_counts": {
+    "incorrect_highest_visual_evidence": 9,
+    "incorrect_expanded_crop_or_deduplication": 9,
+    "incorrect_detector_input_views": 9,
+    "detector_failure": 12
+  },
+  "artifacts": {
+    "A_R0_real_smoke_audit.jsonl": "078ddf0035f9987070816260f8a7b1fe88fa2e610819599c1d4b5a1d00b77c36"
+  },
+  "seconds": 0.217
+}

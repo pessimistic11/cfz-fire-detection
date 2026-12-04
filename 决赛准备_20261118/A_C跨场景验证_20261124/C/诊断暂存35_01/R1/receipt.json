@@ -1,0 +1,53 @@
+{
+  "status": "ok",
+  "stage": "evaluate",
+  "adapter": {
+    "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\c_cross_scene.py",
+    "sha256": "9b67b7bb44b3db7258608689bc0fe83cfa3ae47d02ee27b770bb23d5b6a41325"
+  },
+  "members": 35,
+  "inputs": {
+    "n3_receipt": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\诊断暂存35_01\\n3\\receipt.json",
+      "sha256": "6f276800ff7488a76f70a2818be6226cc0a9f0d0ea217f3807dd86598eb4be36"
+    },
+    "labels": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\诊断暂存35_01\\adapter_labels\\labels_20261124.jsonl",
+      "sha256": "78d33a762533d8c2f42a6ed773a2e15b20eaccee150b42e5fdd50fda25048d08"
+    },
+    "A": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\A\\out\\A_压光逐图_20261124.jsonl",
+      "sha256": "68837d638d3371bd9b551cd3fa6c5adced61b38f0746b9e4b59cba030ef851e2"
+    }
+  },
+  "outputs": {
+    "metrics.json": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\诊断暂存35_01\\R1\\metrics.json",
+      "sha256": "df52d2c6740de817011df138f755c7623550392f870c73e9a18212b1a4d83f01"
+    },
+    "missed_protectable_fire.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\诊断暂存35_01\\R1\\missed_protectable_fire.jsonl",
+      "sha256": "528e2c8429b3b2435c29eed01d1a0a958596f3c9a57b74839f2d20923e31a437"
+    },
+    "other_restored_false_alarm.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\诊断暂存35_01\\R1\\other_restored_false_alarm.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "paired_predictions.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\诊断暂存35_01\\R1\\paired_predictions.jsonl",
+      "sha256": "b4ac46c3ad01de69cc0f7e94e9e02733c378d4a252c074caae7717b22a045282"
+    },
+    "putback_light.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\诊断暂存35_01\\R1\\putback_light.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "rescued_fire.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\诊断暂存35_01\\R1\\rescued_fire.jsonl",
+      "sha256": "ffbaf97b2187ed9aa99574e049711082ddffb6dcd54a3740054c88ef4a9392fa"
+    },
+    "uncertain.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\诊断暂存35_01\\R1\\uncertain.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

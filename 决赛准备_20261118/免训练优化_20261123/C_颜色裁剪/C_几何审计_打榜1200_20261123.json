@@ -1,0 +1,24 @@
+{
+ "module_sha256": "e47289e4b02ab50e3140e0652ca717ea115822c9848bb08ae4a418aa26cc5d99",
+ "images": 1200,
+ "sha_mismatch": [],
+ "label_fields_read": [],
+ "note": "geometry is label-free; fire_label is copied only for traceability, no selection uses it",
+ "candidate_counts_by_split": {
+  "留出|0": 144,
+  "留出|1": 3,
+  "留出|2": 253,
+  "调参|0": 277,
+  "调参|1": 12,
+  "调参|2": 511
+ },
+ "downscale": {
+  "crops": 1543,
+  "median_crop_side_px": 303,
+  "median_original_pixels_per_model_pixel": 0.7890625,
+  "crop_side_px_min": 58,
+  "crop_side_px_max": 605
+ },
+ "seconds": 138.1,
+ "jsonl": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\C_颜色裁剪\\C_候选裁剪_打榜1200_20261123.jsonl"
+}

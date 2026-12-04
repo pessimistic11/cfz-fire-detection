@@ -1,0 +1,175 @@
+{
+  "scope": "historical_references_no_new_forwards",
+  "original_inputs": {
+    "predictions": {
+      "path": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\out\\C_N3保护配对_20261124.jsonl",
+      "sha256": "4048696a425c4f2dc7cfae2b8c1a7f313bd28d3e1d44d4019bb62aad9818b78c"
+    },
+    "boxes": {
+      "path": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\out\\C_N3三种子火焰框_20261124.jsonl",
+      "sha256": "3c533fbec98ce4805c7daf9b2b4157b6acbd17cb042afaf6c3c630df430dbd85"
+    }
+  },
+  "images": [
+    {
+      "image_id": "M06",
+      "original_image_id": "C0017",
+      "image_sha256": "3f34bb3e471a732fa72b5bc644ad623f690883b15c61536f88f6d99a129dfd55",
+      "event_id": "FLAME-T-prescribed-burn",
+      "camera_id": "Point A/Tau",
+      "original_prediction": 1,
+      "original_pair": {
+        "chosen": {
+          "seeds": [
+            20260722,
+            20260723
+          ],
+          "first_box": [
+            136.7979278564453,
+            114.13955688476562,
+            146.7671356201172,
+            127.87870025634766
+          ],
+          "second_box": [
+            136.97853088378906,
+            113.97549438476562,
+            146.80780029296875,
+            128.07974243164062
+          ],
+          "conf": [
+            0.578862190246582,
+            0.6772657632827759
+          ],
+          "iou": 0.953026226767556
+        },
+        "qualified_pairs": 3,
+        "pair_checks": 3,
+        "max_iou_any_pair": 0.953026226767556
+      },
+      "original_overlay": {
+        "path": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_C0017.png",
+        "sha256": "58d7f5f712622a39f705d608227ed7db68ae7abed0a4cd6fd37033384ebc2f23"
+      }
+    },
+    {
+      "image_id": "M07",
+      "original_image_id": "C0019",
+      "image_sha256": "44fdcdfe2a04218d5980dc569af65c0ff566f836456fa28d2931c3b78a1c22ba",
+      "event_id": "FLAME-T-prescribed-burn",
+      "camera_id": "Point D/Tau",
+      "original_prediction": 1,
+      "original_pair": {
+        "chosen": {
+          "seeds": [
+            20260721,
+            20260722
+          ],
+          "first_box": [
+            260.06512451171875,
+            204.63223266601562,
+            273.3373107910156,
+            215.87179565429688
+          ],
+          "second_box": [
+            259.8494567871094,
+            204.72561645507812,
+            273.3843994140625,
+            215.70489501953125
+          ],
+          "conf": [
+            0.6116200089454651,
+            0.7648552656173706
+          ],
+          "iou": 0.9583093307633102
+        },
+        "qualified_pairs": 3,
+        "pair_checks": 3,
+        "max_iou_any_pair": 0.9583093307633102
+      },
+      "original_overlay": {
+        "path": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_C0019.png",
+        "sha256": "d564538f8444d908d08d9a485d876cbacddc392a23542295af94b1c4ad65d8bc"
+      }
+    },
+    {
+      "image_id": "M08",
+      "original_image_id": "C0021",
+      "image_sha256": "4a184ae7eaefcdcc75b47b74b87ccf43ecf3ea59682f804342b3308225079415",
+      "event_id": "FLAME-T-prescribed-burn",
+      "camera_id": "Point B/Tau",
+      "original_prediction": 1,
+      "original_pair": {
+        "chosen": {
+          "seeds": [
+            20260721,
+            20260722
+          ],
+          "first_box": [
+            278.3821105957031,
+            80.37894439697266,
+            283.22174072265625,
+            84.15032958984375
+          ],
+          "second_box": [
+            278.2362976074219,
+            80.20323181152344,
+            283.3443603515625,
+            84.15098571777344
+          ],
+          "conf": [
+            0.2725127339363098,
+            0.3734358847141266
+          ],
+          "iou": 0.9051212643034034
+        },
+        "qualified_pairs": 3,
+        "pair_checks": 3,
+        "max_iou_any_pair": 0.9051212643034034
+      },
+      "original_overlay": {
+        "path": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_C0021.png",
+        "sha256": "0f0cbab17aaa084595e82deccf91008cf41157a286cc498de1b4308d4ed5bd0a"
+      }
+    },
+    {
+      "image_id": "M09",
+      "original_image_id": "C0034",
+      "image_sha256": "90c02ace0803a43006aad41f9164957cbad067fd264e9c0031a61ff7ab3dae9d",
+      "event_id": "FLAME-T-prescribed-burn",
+      "camera_id": "Point C/Tau",
+      "original_prediction": 1,
+      "original_pair": {
+        "chosen": {
+          "seeds": [
+            20260721,
+            20260723
+          ],
+          "first_box": [
+            176.7296905517578,
+            79.49552154541016,
+            181.36856079101562,
+            83.4855728149414
+          ],
+          "second_box": [
+            176.7925567626953,
+            79.35846710205078,
+            181.2101287841797,
+            83.68558502197266
+          ],
+          "conf": [
+            0.29145634174346924,
+            0.3629482388496399
+          ],
+          "iou": 0.8813898207211636
+        },
+        "qualified_pairs": 3,
+        "pair_checks": 3,
+        "max_iou_any_pair": 0.8813898207211636
+      },
+      "original_overlay": {
+        "path": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_C0034.png",
+        "sha256": "1c4263d12bd0507bf3f00cbbed29b6928dc43b0f69417eabf46b8094a922d687"
+      }
+    }
+  ]
+}

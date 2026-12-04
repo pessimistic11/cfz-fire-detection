@@ -1,0 +1,35 @@
+{
+  "scope": "historical D geometry upper bound; assumes all significant components match and no detector flames, keeps visual view protection, assumes no true-fire loss for the theoretical maximum F1; uses no detector predictions",
+  "protocol_sha256": "1a3648f92e60cb57f8ae2d862400c635c1b46703419ca7f1f95cf4ac44600fde",
+  "input_sha256": {
+    "a_evidence": "f7f80e4652eb400e0da5b7fc8dcbba4b738b11c41c4bb8feeee2df0ba579bcba",
+    "a_receipt": "e6e66492c3ca5939ac0ca04e1506534b74b7b4013173e20be07584277576a5b3",
+    "c_manifest": "908197f2a5db8916465df49b3739798d1ec8e392494f0b1d7ced5c20643213e6",
+    "c_controls": "c4aa48adf1581cc091ce31b975ec064e4e61fe481bea0111a48d6ba423d721f9",
+    "existing_labels": "837a6be7e7816b8bfaac825b1a7f20af306ffce8d1f81200ebf8a36e022025b8",
+    "script": "72057481d33c425a166555f3f23a8ed8d5a705179f823ec0b41a31cae5f39216"
+  },
+  "a_c_members_and_controls_matching": 284,
+  "groups": {
+    "old_rule_suppressed_fp": {
+      "triggered": 22,
+      "eligible_brightness": 18,
+      "eligible_brightness_and_view_protection": 16
+    },
+    "old_rule_remaining_fp": {
+      "triggered": 21,
+      "eligible_brightness": 12,
+      "eligible_brightness_and_view_protection": 10
+    },
+    "visual_true_fire": {
+      "triggered": 52,
+      "eligible_brightness": 41,
+      "eligible_brightness_and_view_protection": 26
+    }
+  },
+  "optimistic_maximum_suppressed_fp": 26,
+  "optimistic_maximum_suppressed_fp_weight": "26",
+  "optimistic_max_unweighted_f1": 0.8253968253968254,
+  "optimistic_max_weighted_f1": 0.696923545537618,
+  "seconds": 0.03
+}

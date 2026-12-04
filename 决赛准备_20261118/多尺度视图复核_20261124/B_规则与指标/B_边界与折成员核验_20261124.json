@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "checks": [
+    "integer 80% overlap, strict area and half-open center",
+    "middle/small winner and earliest tie",
+    "U=t0, inclusive top and support thresholds",
+    "gap exactly 1 and 2",
+    "global/high/unmatched pass-through",
+    "malformed views, NaN, infinity",
+    "sealed decoder missing/bad image",
+    "fold size, strata, fit gates and both decisions"
+  ],
+  "original_geometry": {
+    "frozen_original_dimensions": 1200,
+    "small_frames_by_matching_medium_count": {
+      "1": 19200
+    }
+  },
+  "pipeline": {
+    "fold_sizes": {
+      "4": 160,
+      "0": 160,
+      "2": 160,
+      "3": 160,
+      "1": 160
+    },
+    "synthetic_outcomes": [
+      "ADVANCE_TO_D_RETROSPECTIVE_R",
+      "STOP"
+    ]
+  },
+  "protocol": {
+    "path": "F:\\AI\\决赛准备_20261118\\多尺度视图复核_20261124\\B_规则与指标\\B_D组五折与协议_20261124.json",
+    "sha256": "feb90ebeba9c11d8486675cd05f689ebf96f6d9408bd796ae60df5be9658ed4f"
+  },
+  "verify_script": {
+    "path": "F:\\AI\\决赛准备_20261118\\多尺度视图复核_20261124\\B_规则与指标\\b_multiscale_verify.py",
+    "sha256": "2e0df72745bdad1328d0aa4ab972296634d9ec15d82622aa648b638366d59a70"
+  },
+  "seconds": 0.568
+}

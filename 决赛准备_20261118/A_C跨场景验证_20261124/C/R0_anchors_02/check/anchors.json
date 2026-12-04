@@ -1,0 +1,34 @@
+[
+  {
+    "image_id": "C0017",
+    "image_sha256": "3f34bb3e471a732fa72b5bc644ad623f690883b15c61536f88f6d99a129dfd55",
+    "truth": 1,
+    "p": 0.9983515170581486,
+    "gray_fraction": 1.0,
+    "pure_055": 1,
+    "highest": 0,
+    "light": 0,
+    "C": 1,
+    "detector_views": 2,
+    "n3_iou": 0.953026226767556,
+    "grounding_boxes_equal": true,
+    "n3_boxes_equal": true,
+    "single_equals_directory": true
+  },
+  {
+    "image_id": "D724",
+    "image_sha256": "d27ce3f4fe20341d082fb33f8c293e6b6e968a01f163e6f29fd70f3f68168f7d",
+    "truth": 0,
+    "p": 0.9830850867332734,
+    "gray_fraction": 1.0,
+    "pure_055": 1,
+    "highest": 0,
+    "light": 0,
+    "C": 1,
+    "detector_views": 2,
+    "n3_iou": 0.9384022772453849,
+    "grounding_boxes_equal": true,
+    "n3_boxes_equal": true,
+    "single_equals_directory": true
+  }
+]

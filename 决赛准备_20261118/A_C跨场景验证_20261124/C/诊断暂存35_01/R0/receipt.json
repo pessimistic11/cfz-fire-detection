@@ -1,0 +1,24 @@
+{
+  "status": "ok",
+  "stage": "coverage",
+  "adapter": {
+    "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\c_cross_scene.py",
+    "sha256": "9b67b7bb44b3db7258608689bc0fe83cfa3ae47d02ee27b770bb23d5b6a41325"
+  },
+  "members": 35,
+  "light_receipt": {
+    "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\诊断暂存35_01\\light\\receipt.json",
+    "sha256": "6c45b34596bdfde910028b1f22a6d02092fb480de70fc4a894393bda303c2011"
+  },
+  "labels": {
+    "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\诊断暂存35_01\\adapter_labels\\labels_20261124.jsonl",
+    "sha256": "78d33a762533d8c2f42a6ed773a2e15b20eaccee150b42e5fdd50fda25048d08"
+  },
+  "n3_outputs_read": false,
+  "outputs": {
+    "coverage.json": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\诊断暂存35_01\\R0\\coverage.json",
+      "sha256": "80499af635c0890d27096112fecccd9712470d82fd95c0e0c2c7af5338bcff86"
+    }
+  }
+}

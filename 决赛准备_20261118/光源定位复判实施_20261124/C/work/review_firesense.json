@@ -1,0 +1,132 @@
+[
+  {
+    "file": "negsVideo14.1076_000028.png",
+    "video_member": "neg/negsVideo14.1076.avi",
+    "fire_label": 0,
+    "small_fire_label": 0,
+    "light_attribution": "train_headlights",
+    "note": "列车灯与站台白光，未见火焰",
+    "fire_with_light": false,
+    "overexposed_flame_visual": false
+  },
+  {
+    "file": "negsVideo2.859_000069.png",
+    "video_member": "neg/negsVideo2.859.avi",
+    "fire_label": 0,
+    "small_fire_label": 0,
+    "light_attribution": "vehicle_headlight",
+    "note": "迎面车灯形成暖色泛光与地面高亮",
+    "fire_with_light": false,
+    "overexposed_flame_visual": false
+  },
+  {
+    "file": "negsVideo3.860_000034.png",
+    "video_member": "neg/negsVideo3.860.avi",
+    "fire_label": 0,
+    "small_fire_label": 0,
+    "light_attribution": "vehicle_headlights_and_window",
+    "note": "远处车灯、楼内窗灯及道路光束",
+    "fire_with_light": false,
+    "overexposed_flame_visual": false
+  },
+  {
+    "file": "negsVideo7.864_000351.png",
+    "video_member": "neg/negsVideo7.864.avi",
+    "fire_label": 0,
+    "small_fire_label": 0,
+    "light_attribution": "defocused_lights",
+    "note": "大量粉色离焦光斑，具体灯具单帧无法归因",
+    "fire_with_light": false,
+    "overexposed_flame_visual": false
+  },
+  {
+    "file": "negsVideo9.866_000418.png",
+    "video_member": "neg/negsVideo9.866.avi",
+    "fire_label": 0,
+    "small_fire_label": 0,
+    "light_attribution": "sunlight_and_reflection",
+    "note": "逆光及地面亮反射，无火焰结构",
+    "fire_with_light": false,
+    "overexposed_flame_visual": false
+  },
+  {
+    "file": "posVideo1.868_000131.png",
+    "video_member": "pos/posVideo1.868.avi",
+    "fire_label": 1,
+    "small_fire_label": 0,
+    "light_attribution": "structure_flame",
+    "note": "监控画面中沿建筑边缘明火",
+    "fire_with_light": false,
+    "overexposed_flame_visual": false
+  },
+  {
+    "file": "posVideo2.871_000229.png",
+    "video_member": "pos/posVideo2.871.avi",
+    "fire_label": 1,
+    "small_fire_label": 0,
+    "light_attribution": "flame_and_bright_window",
+    "note": "厨房中央明火，背景窗户有独立的窗光",
+    "fire_with_light": true,
+    "overexposed_flame_visual": false
+  },
+  {
+    "file": "posVideo3.872_000247.png",
+    "video_member": "pos/posVideo3.872.avi",
+    "fire_label": 1,
+    "small_fire_label": 0,
+    "light_attribution": "surface_flame",
+    "note": "木枝地表明火多个",
+    "fire_with_light": false,
+    "overexposed_flame_visual": false
+  },
+  {
+    "file": "posVideo4.873_000744.png",
+    "video_member": "pos/posVideo4.873.avi",
+    "fire_label": 1,
+    "small_fire_label": 0,
+    "light_attribution": "saturated_flame_core",
+    "note": "壁炉火焰成片亮白，目视呈高光截断",
+    "fire_with_light": false,
+    "overexposed_flame_visual": true
+  },
+  {
+    "file": "posVideo5.874_001563.png",
+    "video_member": "pos/posVideo5.874.avi",
+    "fire_label": 1,
+    "small_fire_label": 0,
+    "light_attribution": "saturated_flame_core",
+    "note": "壁炉火焰有大块白至浅黄色核心",
+    "fire_with_light": false,
+    "overexposed_flame_visual": true
+  },
+  {
+    "file": "posVideo6.875_000056.png",
+    "video_member": "pos/posVideo6.875.avi",
+    "fire_label": 1,
+    "small_fire_label": 1,
+    "light_attribution": "distant_small_flame",
+    "note": "固定机位画面右下有小火，左下另有一小亮点",
+    "fire_with_light": false,
+    "overexposed_flame_visual": false
+  },
+  {
+    "file": "posVideo7.876_000120.png",
+    "video_member": "pos/posVideo7.876.avi",
+    "fire_label": 1,
+    "small_fire_label": 0,
+    "light_attribution": "flame_and_bright_wall",
+    "note": "右下火焰和日照白墙分离",
+    "fire_with_light": false,
+    "overexposed_flame_visual": false
+  },
+  {
+    "file": "posVideo8.877_000230.png",
+    "video_member": "pos/posVideo8.877.avi",
+    "fire_label": 1,
+    "small_fire_label": 0,
+    "light_attribution": "saturated_flame_core",
+    "note": "近景火焰有大片亮白芯",
+    "fire_with_light": false,
+    "overexposed_flame_visual": true
+  }
+]

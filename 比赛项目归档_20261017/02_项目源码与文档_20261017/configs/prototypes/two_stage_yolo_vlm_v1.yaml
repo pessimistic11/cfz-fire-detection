@@ -1,0 +1,26 @@
+name: two_stage_yolo_vlm_v1
+status: prototype_not_promoted
+hypothesis: YOLO 低阈值提议用于找回小火，裁剪级 VLM 验证用于排除语义误报。
+proposal:
+  model: F:/AI/fire_project/runs/yolo11n_baseline_seed20260626/weights/best.pt
+  threshold: 0.03
+  max_proposals: 3
+  context_scales: [1.5, 2.25]
+  min_crop_side: 96
+  imgsz: 640
+verifier:
+  model: Qwen/Qwen2-VL-2B-Instruct
+  adapter: null
+  prompt: canonical_p0
+  max_pixels: 100352
+  aggregation: any_positive_crop
+decision:
+  direct_accept_threshold: 0.90
+  proposal_threshold: 0.03
+validation:
+  tuning_pool: source_group_development_only
+  blind_lockbox_allowed: false
+promotion_gate:
+  minimum_f1_gain: 0.015
+  hard_negative_fp_reduction: 0.30
+  small_far_fire_recall_regression_max: 0.0

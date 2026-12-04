@@ -1,0 +1,120 @@
+{
+ "seed": 20260721,
+ "weights": "F:\\AI\\比赛项目归档_20261017\\02_项目源码与文档_20261017\\models\\n3_final\\seed20260721.pt",
+ "environment": {
+  "torch": "2.11.0+cu128",
+  "ultralytics": "8.4.78",
+  "cuda": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "tf32_matmul": false,
+  "tf32_cudnn": false
+ },
+ "checks": {
+  "real_boxes": [
+   {
+    "image_id": "D070",
+    "boxes": 7,
+    "max_conf": 0.4626455307006836,
+    "seconds": 0.87,
+    "peak_mib": 65.9
+   },
+   {
+    "image_id": "D189",
+    "boxes": 4,
+    "max_conf": 0.3823859989643097,
+    "seconds": 0.011,
+    "peak_mib": 65.9
+   },
+   {
+    "image_id": "D195",
+    "boxes": 9,
+    "max_conf": 0.3467203676700592,
+    "seconds": 0.011,
+    "peak_mib": 65.9
+   },
+   {
+    "image_id": "D319",
+    "boxes": 25,
+    "max_conf": 0.3090052902698517,
+    "seconds": 0.011,
+    "peak_mib": 65.9
+   }
+  ],
+  "real_boxes_with_detection": 4,
+  "scale_2x": {
+   "image_id": "D070",
+   "base_box": [
+    895.9771728515625,
+    523.2650146484375,
+    928.666259765625,
+    553.417724609375
+   ],
+   "upscaled_box": [
+    1792.0916748046875,
+    1046.6693115234375,
+    1857.0098876953125,
+    1106.5557861328125
+   ],
+   "max_abs_deviation_px": 0.3226318359375,
+   "pass": true
+  },
+  "channel_rgb_vs_bgr": {
+   "pil_rgb_boxes": 7,
+   "bgr_boxes": 7,
+   "identical": true
+  },
+  "order_equivalence": {
+   "images": [
+    "D070",
+    "D189",
+    "D195"
+   ],
+   "singles_match_forward": true,
+   "singles_match_backward": true,
+   "box_counts": [
+    7,
+    4,
+    9
+   ]
+  },
+  "path_vs_array": {
+   "identical": true,
+   "box_counts_path": [
+    7,
+    4,
+    9
+   ]
+  },
+  "corrupt_image": {
+   "raised": true,
+   "error": "UnidentifiedImageError: cannot identify image file 'C:\\\\Users\\\\34756\\\\AppData\\\\Local\\\\Temp\\\\tmp_cb3v_96\\\\broken.jpg'"
+  },
+  "blank_image": {
+   "boxes": 0,
+   "boxes_detail": []
+  }
+ },
+ "timings": [
+  {
+   "image_id": "D070",
+   "seconds": 0.8695590999996057,
+   "peak_mib": 65.9
+  },
+  {
+   "image_id": "D189",
+   "seconds": 0.010570899990852922,
+   "peak_mib": 65.9
+  },
+  {
+   "image_id": "D195",
+   "seconds": 0.01139569999941159,
+   "peak_mib": 65.9
+  },
+  {
+   "image_id": "D319",
+   "seconds": 0.010618200001772493,
+   "peak_mib": 65.9
+  }
+ ],
+ "failures": [],
+ "pass": true
+}

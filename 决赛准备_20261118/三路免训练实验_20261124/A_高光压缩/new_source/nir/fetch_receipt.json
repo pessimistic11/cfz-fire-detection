@@ -1,0 +1,30 @@
+{
+  "source": "https://raw.githubusercontent.com/XiaobiaoDai/NIRPed/5531eb05a204537236483aae3c91772208f4b4d1/",
+  "commit": "5531eb05a204537236483aae3c91772208f4b4d1",
+  "files": [
+    {
+      "date": "20200607",
+      "file": "Data20200607194341_733215N850F12.png",
+      "bytes": 1272055,
+      "git_blob": "213c922be21ef30346d606ffec11f1c0f185e999",
+      "sha256": "f8217003ad539ae6066f67b7cf496c80d77bbef0ac18da20d794bf8d574955df",
+      "path": "data/miniNIRPed/images&pickles/train/Data20200607194341_733215N850F12.png"
+    },
+    {
+      "date": "20200607",
+      "file": "Data20200607194342_121741N850F12.png",
+      "bytes": 1278991,
+      "git_blob": "e3e2bdc82c462318eb81f2be62d76043d4f3d318",
+      "sha256": "c08be14db4cc2b936fba0a68de2cfcdec4cf9566c3ad5c5648d0f139fa7973db",
+      "path": "data/miniNIRPed/images&pickles/train/Data20200607194342_121741N850F12.png"
+    },
+    {
+      "date": "20200607",
+      "file": "Data20200607194342_496781N850F12.png",
+      "bytes": 1264019,
+      "git_blob": "96fdde4b37f946e735c6a0ea63fb23dbc4061e40",
+      "sha256": "03d88d53af7079ee0f280e55d961b55e283b36f0f5fd07120a98a85844a679e2",
+      "path": "data/miniNIRPed/images&pickles/train/Data20200607194342_496781N850F12.png"
+    }
+  ]
+}

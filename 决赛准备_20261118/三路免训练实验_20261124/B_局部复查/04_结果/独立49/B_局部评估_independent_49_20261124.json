@@ -1,0 +1,79 @@
+{
+  "script": "b_local_evaluate_20261124.py",
+  "group": "independent_49",
+  "members": 49,
+  "start_set": 4,
+  "metrics": {
+    "visual_0.55": {
+      "tp": 24,
+      "fp": 8,
+      "fn": 0,
+      "tn": 17,
+      "f1": 0.857143,
+      "weighted_f1": 0.857143,
+      "small_hits": 6,
+      "small_total": 6
+    },
+    "hsv_best": {
+      "tp": 19,
+      "fp": 7,
+      "fn": 5,
+      "tn": 18,
+      "f1": 0.76,
+      "weighted_f1": 0.76,
+      "small_hits": 1,
+      "small_total": 6
+    },
+    "light_only": {
+      "tp": 20,
+      "fp": 8,
+      "fn": 4,
+      "tn": 17,
+      "f1": 0.769231,
+      "weighted_f1": 0.769231,
+      "small_hits": 2,
+      "small_total": 6
+    },
+    "local_recheck": {
+      "tp": 21,
+      "fp": 8,
+      "fn": 3,
+      "tn": 17,
+      "f1": 0.792453,
+      "weighted_f1": 0.792453,
+      "small_hits": 3,
+      "small_total": 6
+    }
+  },
+  "rescue": {
+    "true_fire_rescued": 1,
+    "false_alarm_readded": 0,
+    "true_fire_still_retracted": 3,
+    "local_insufficient": 0,
+    "local_insufficient_ids": []
+  },
+  "flips": [
+    {
+      "image_id": "C0021",
+      "truth": 1,
+      "small": 1,
+      "stage_status": "rescued_by_local",
+      "reason": "local_view_ge_0.55:left",
+      "max_local_p": 0.8289388083214156,
+      "triggering_side": "left",
+      "triggering_box": [
+        83,
+        0,
+        279,
+        193
+      ],
+      "rect": [
+        279,
+        80,
+        283,
+        84
+      ],
+      "rect_workspace_area_ratio": 0.000328
+    }
+  ]
+}

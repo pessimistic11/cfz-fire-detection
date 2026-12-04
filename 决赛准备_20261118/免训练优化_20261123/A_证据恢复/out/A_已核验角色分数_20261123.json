@@ -1,0 +1,101 @@
+{
+  "script": "a06_evidence_inventory_20261123.py",
+  "status": "NOT_FOUND_PERMANENT",
+  "restore_path": null,
+  "permanent_loss_evidence": {
+    "confirmation": "captain confirmed on 2026-11-24 that every netdisk artifact was already downloaded locally and that anything absent from the F: tree no longer exists",
+    "full_depth_scan_f_ai": "0 hits for role_scores_20261007.json, eval_20261007.json, predictions_20261007.csv, acceptance_eval_20261007.json",
+    "adapted_dirs": "0 directories named '*_adapted' anywhere on F:/AI",
+    "last_pt": "only the two production V_official copies (H0 submission pack and the archive copy) exist; none of the 30 fold weights",
+    "other_drives": "D:/, C:/Users/34756 and F:/ outside F:/AI scanned by filename; D:/DiskQuarantine-20261017 and F:/BaiduNetdiskDownload are empty; recycle bins hold no project payload"
+  },
+  "requested_role_files": [
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/eval_full/role_scores_20261007.json",
+      "required_branch": "visual.adapted (for role_scores_20261007.json)",
+      "purpose": "protocol evidence"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/eval_full/eval_20261007.json",
+      "required_branch": "visual.adapted (for role_scores_20261007.json)",
+      "purpose": "protocol evidence"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/eval_full/predictions_20261007.csv",
+      "required_branch": "visual.adapted (for role_scores_20261007.json)",
+      "purpose": "protocol evidence"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/eval_full/acceptance_eval_20261007.json",
+      "required_branch": "visual.adapted (for role_scores_20261007.json)",
+      "purpose": "protocol evidence"
+    }
+  ],
+  "why_not_found": "the local copy of 比赛项目归档_20261017 is a partial download: the archive receipt records 321,259 files / 130.97 GB logical, while the local tree holds 4,814 files and `03_历史` (268,119 files) is absent. `F:/AI/fire_project` was deleted after archiving. The captain confirmed on 2026-11-24 that the netdisk holds nothing beyond what is already on disk, so this gap is permanent.",
+  "search_scope": [
+    "F:/AI/比赛项目归档_20261017/03_历史 (absent)",
+    "F:/AI/比赛项目归档_20261017/02_项目源码与文档_20261017/runs",
+    "F:/AI/比赛项目补充归档_20261018",
+    "D:/DiskQuarantine-20261017 (empty)",
+    "D:/ (maxdepth 7 filename scan)",
+    "C:/Users/34756 (maxdepth 6 filename scan)",
+    "F:/ (maxdepth 5 filename scan, outside F:/AI)",
+    "F:/$RECYCLE.BIN (149 MB, no project payload)"
+  ],
+  "required_role_protocol": {
+    "outer_folds": 5,
+    "inner_folds_per_outer": 4,
+    "inner_roles_total": 20,
+    "outer_records_expected": 1100,
+    "inner_records_expected": 4400,
+    "inner_record_layout": "each outer's 4 inner roles (Dij, i != o) score that outer's held-out images: 4 x 1100 = 4400 records",
+    "rule": "row for outer o comes from Eo_adapted; row for outer o / inner i comes from Dij_adapted which excludes both o and i; each inner role trains on 1100 - |outer o| images",
+    "local_fold_cross_check": {
+      "fold_sizes_from_official1100_grouped_folds_csv": {
+        "0": 8,
+        "1": 82,
+        "2": 486,
+        "3": 187,
+        "4": 337
+      },
+      "derived_outer_pool_sizes": [
+        1092,
+        1018,
+        614,
+        913,
+        763
+      ],
+      "historical_report_outer_pool_sizes": [
+        1092,
+        1018,
+        614,
+        913,
+        763
+      ],
+      "match": true
+    },
+    "fields_required": [
+      "outer_fold",
+      "held_fold",
+      "model_task",
+      "file_name",
+      "label",
+      "score",
+      "image_sha256",
+      "evidence"
+    ],
+    "score_semantics": "sigmoid-space probability, original precision preserved",
+    "historical_check_value": {
+      "f1": 0.923257,
+      "meaning": "read-back check of the original nested protocol"
+    }
+  },
+  "consequence": {
+    "unaffected": "the leaderboard study runs on the frozen production weights only, so the 1,200-image H0 baseline, the D-group parameter selection, C's production-weight clip forward and the R-group paired review all remain executable exactly as written",
+    "B": "D-group H1/BU selection is possible; the 5-fold training-side isolation check and the production delta calibration from the 5 Eo outer-fold score pools are impossible",
+    "C": "the CPU geometry audit and the production-model clip re-judging on the 1,200 study images are possible on the production weights; fold-weight re-judging and the production kappa calibration from the Eo pools are impossible",
+    "overall": "no candidate can claim official training-side holdout evidence. If H1 or H2 is ever promoted, the delta or kappa constant must come from the D-group tuning pool instead of the Eo pool, which is a documented protocol deviation requiring the captain's and D's written sign-off.",
+    "recommendation": "keep H0 as the default submission; treat any H1/H2 result as leaderboard-study evidence and let D decide whether the R-group gate plus a D-calibrated constant is enough to change the pack"
+  },
+  "next_action": "no restore action exists. The gap is recorded so D can audit exactly what was missing; A_训练折资产恢复清单_20261123.json is retained as a loss record (paths, bytes, SHA-256) rather than a work item."
+}

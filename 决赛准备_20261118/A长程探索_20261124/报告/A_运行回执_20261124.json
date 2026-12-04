@@ -1,0 +1,59 @@
+{
+  "protocol": {
+    "path": "协议/A_方案冻结_20261124.json",
+    "sha256": "518cb88740f15d5705cb3a730bf77ebd50dcede6f1a2d07015835089764204d6"
+  },
+  "schemes": {
+    "historical_1200": {
+      "summary": "0703da987afae59b6f893967bc0821a27c3ecd4f08d0c6e78b071ad3b1e4e18d",
+      "rows": "76ab258cf3941e7b22d2a1d243e118a200c34f693d0de14a642b1c3f8a3c2beb"
+    },
+    "external_49": {
+      "summary": "ac5cec672b8ce91d7f0f4f1fa785c6581964e951f13ea3c05d323ed264a267ec",
+      "rows": "4fada93a6923fe9b12946dfda1b1b15fc46a9798f9ed1099a7eb50fffd7adc01"
+    },
+    "new_35": {
+      "summary": "b41ce69e1843670df5f02e1fb047dfc4509fcafe1c7fe369c261c5eeb972ea4e",
+      "rows": "aa9e7e82803b4024e968bab59c70894e4e7c82a5970d14a1bb9515803db1f97b"
+    },
+    "batch_12": {
+      "summary": "6169c8b4dde5b2ecd645f95d12b31979d0d8dd2069ce0687e368ecde16a1bd10",
+      "rows": "03aa6dc8fe2d63c4517ec17db03919315e954401228d93f84fd4c22665622883"
+    },
+    "probe_01": {
+      "summary": "2e0e08c8fb9e61e807bdbcb4d2aff3fea502e2408c6856e53f1a0f9645f986ac",
+      "rows": "74431e0e92c37bcf43097f2095e4c7fd28ba9f8850ba81fc0f25d0e6846b49a7"
+    }
+  },
+  "reports": {
+    "A_R0覆盖报告_20261124.md": "4ebb572d7bda4d80d81e173db872846a49f74b0769302ee6249a87b3250d1625",
+    "A_R1机制与方案筛选_20261124.md": "ea2940e53c05d6164365a33ac63653c79e10d71ded743c7fea42f22951d2817b",
+    "A_误差证据表_20261124.tsv": "eded48c86d35419f209e92f7d5410e8b02b0d32731a86ea10bc879189302ef14",
+    "A_误差证据_逐视图_20261124.json": "895b6a1beb40c2cb59e5b7c1ad670682314b40b3756713c5503db1c251cb63b4",
+    "A_来源抽样去重回执_20261124.json": "4d6795662f57dd75fc12f6345545d1942cbd58c1438dbbcff41eb78fd357f79d",
+    "A_压力测试_20261124.tsv": "0d2cdee128c59abf45079c6788536bea4e2c946bfe468842ac6bf067cf35c15a",
+    "A_压力测试回执_20261124.json": "579e9785ea583f9d3da7e5d5cc6b388eb5c3d4379397005b9f1b3dad5a57745a",
+    "A_延迟与可恢复性_20261124.json": "26cf1f0aa386ee74b9f06e469de6107312e5643713dd98f9e40221a3a9e2f01b"
+  },
+  "p201": {
+    "record": "5bdee18c35c8063d22af8efc54c6ad1cb1ed1d802c784ec2402ab96bc375d055",
+    "receipt": "d255618a52c3bc8ff1dbfa3fbbad651d10ec97faf81f5646befbc5167a2c996e"
+  },
+  "bristol": {
+    "fetch_receipt": "1476fd14b3cfab8f592f6df1476e521f634c515da4f4b8e9fbd65b04499dae8c",
+    "cache": "cdd94047b21a471e8268a03ef926d73f900c930d762f38d23db87b0b84ccb3ce",
+    "csv": {
+      "sha256": "60801e0a234261be3b0f55d4a388b6d5b6bcfff0c5df263cca7cefeb74b61a8b",
+      "bytes": 99498460,
+      "rows": 588011
+    }
+  },
+  "forwards": {
+    "historical_1200": 82,
+    "small_groups": 47,
+    "bristol": 13,
+    "p201": 2,
+    "stress": 210,
+    "latency": 45
+  }
+}

@@ -1,0 +1,10 @@
+{"image_id": "M01", "image_sha256": "f3b6973309e2b117739efab46e79cd95c1f126d4133a68471ca33423a42a5eae", "fire_label": 0, "small_fire_label": 0, "fire_with_light": false, "light_attribution": null}
+{"image_id": "M02", "image_sha256": "145adc1912519f4d29cb9dc8957cd0adc9c0fadb36eb7b94442833844d043ef0", "fire_label": 0, "small_fire_label": 0, "fire_with_light": false, "light_attribution": null}
+{"image_id": "M03", "image_sha256": "a81349951ce23f989d1f3fae9ca18981e2aa114862c7d4575ab20119f3edadfc", "fire_label": 0, "small_fire_label": 0, "fire_with_light": false, "light_attribution": "vehicle_headlights_and_streetlights"}
+{"image_id": "M04", "image_sha256": "f198cc87346c0e0c0e16410129070d4fec77c553a3e1adcbc8b1367b9cf8494f", "fire_label": 0, "small_fire_label": 0, "fire_with_light": false, "light_attribution": "vehicle_headlights_and_streetlights"}
+{"image_id": "M05", "image_sha256": "37e9a18a2c6c36c36b1df466045df6eba440a5140bbdd1dafedbe737f4967497", "fire_label": 1, "small_fire_label": 1, "fire_with_light": false, "light_attribution": null}
+{"image_id": "M06", "image_sha256": "3f34bb3e471a732fa72b5bc644ad623f690883b15c61536f88f6d99a129dfd55", "fire_label": 1, "small_fire_label": 1, "fire_with_light": false, "light_attribution": null}
+{"image_id": "M07", "image_sha256": "44fdcdfe2a04218d5980dc569af65c0ff566f836456fa28d2931c3b78a1c22ba", "fire_label": 1, "small_fire_label": 1, "fire_with_light": false, "light_attribution": null}
+{"image_id": "M08", "image_sha256": "4a184ae7eaefcdcc75b47b74b87ccf43ecf3ea59682f804342b3308225079415", "fire_label": 1, "small_fire_label": 1, "fire_with_light": false, "light_attribution": null}
+{"image_id": "M09", "image_sha256": "90c02ace0803a43006aad41f9164957cbad067fd264e9c0031a61ff7ab3dae9d", "fire_label": 1, "small_fire_label": 1, "fire_with_light": false, "light_attribution": null}
+{"image_id": "M10", "image_sha256": "36e481f47e70aac00073ff7b059c31d59594133ac5ca450981dd8b0b5018edde", "fire_label": 1, "small_fire_label": 0, "fire_with_light": true, "light_attribution": "bright_window"}

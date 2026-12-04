@@ -1,0 +1,44 @@
+{"kind":"deck","id":"pr/kbtlw6","name":"Deck"}
+{"kind":"layout","id":"ly/d47yp4nq","editable":false,"name":"Master","type":"master"}
+{"kind":"layout","id":"ly/to3ehcby","editable":false,"name":"Title Slide","type":"title","placeholders":[{"name":"title","type":"title"},{"name":"subtitle","type":"subtitle"}]}
+{"kind":"layout","id":"ly/vilgjedc","editable":false,"name":"Section Header","type":"sectionHeader","placeholders":[{"name":"title","type":"title"}]}
+{"kind":"layout","id":"ly/9s3ap07e","editable":false,"name":"Title and Body","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/q1crax0j","editable":false,"name":"Title and Two Column","type":"twoColTx","placeholders":[{"name":"title","type":"title"},{"name":"Left column","type":"body"},{"name":"Right column","type":"body"}]}
+{"kind":"layout","id":"ly/l8by9svu","editable":false,"name":"Title and One Column","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/nu983ytc","editable":false,"name":"Blank","type":"blank"}
+{"kind":"slide","id":"sl/8t9xxi","slideIndex":0,"layout":{"id":"ly/nu983ytc","name":"Blank"},"title":"p ≥ 0.55","textShapes":13,"backgroundColor":"rgba(255,255,255,1)"}
+{"kind":"shape","id":"sh/4z6l4f2l","slideIndex":0,"position":{"left":64,"top":156,"width":3,"height":25},"name":"模型训练强调线","geometry":"rect","fillColor":"#AF8747","lineWidth":0}
+{"kind":"shape","id":"sh/3yxkbal0","slideIndex":0,"position":{"left":64,"top":192,"width":1152,"height":1},"name":"训练与推断轻分隔","geometry":"rect","fillColor":"rgba(159,188,194,0.75)","lineWidth":0}
+{"kind":"textbox","id":"sh/2xo325kf","slideIndex":0,"position":{"left":296,"top":298,"width":90,"height":25},"name":"p ≥ 0.55横向条件","text":"p ≥ 0.55","geometry":"rect","lineWidth":0,"style":{"fontSize":15,"typeface":"Microsoft YaHei","color":"#1C6571","bold":true,"alignment":"center"}}
+{"kind":"shape","id":"sh/hwf2903a","slideIndex":0,"position":{"left":320,"top":328,"width":42,"height":11},"name":"p ≥ 0.55短箭头","geometry":"custom","fillColor":"#1C6571","lineWidth":0}
+{"kind":"textbox","id":"sh/gv6l0v2p","slideIndex":0,"position":{"left":593,"top":298,"width":90,"height":25},"name":"通过或跳过横向条件","text":"通过或跳过","geometry":"rect","lineWidth":0,"style":{"fontSize":15,"typeface":"Microsoft YaHei","color":"#1C6571","bold":true,"alignment":"center"}}
+{"kind":"shape","id":"sh/fuxk7ql4","slideIndex":0,"position":{"left":617,"top":328,"width":42,"height":11},"name":"通过或跳过短箭头","geometry":"custom","fillColor":"#1C6571","lineWidth":0}
+{"kind":"textbox","id":"sh/ut43ylkj","slideIndex":0,"position":{"left":891,"top":298,"width":90,"height":25},"name":"光源撤回横向条件","text":"光源撤回","geometry":"rect","lineWidth":0,"style":{"fontSize":15,"typeface":"Microsoft YaHei","color":"#1C6571","bold":true,"alignment":"center"}}
+{"kind":"shape","id":"sh/1szmlk3e","slideIndex":0,"position":{"left":915,"top":328,"width":42,"height":11},"name":"光源撤回短箭头","geometry":"custom","fillColor":"#1C6571","lineWidth":0}
+{"kind":"shape","id":"sh/0rqlcz2t","slideIndex":0,"position":{"left":1091.1,"top":474,"width":1.8,"height":15},"name":"火焰框复核出线","geometry":"rect","fillColor":"#6B8894","lineWidth":0}
+{"kind":"shape","id":"sh/ehcvuhsr","slideIndex":0,"position":{"left":184.1,"top":474,"width":1.8,"height":46},"name":"p < 0.55出口短线","geometry":"rect","fillColor":"#6B8894","lineWidth":0}
+{"kind":"shape","id":"sh/zilwnm9w","slideIndex":0,"position":{"left":180.5,"top":520,"width":9,"height":6},"name":"p < 0.55箭头","geometry":"custom","fillColor":"#6B8894","lineWidth":0}
+{"kind":"textbox","id":"sh/0judwrah","slideIndex":0,"position":{"left":123,"top":537,"width":124,"height":30},"name":"p < 0.55条件说明","text":"p < 0.55","geometry":"rect","lineWidth":0,"style":{"fontSize":16,"typeface":"Microsoft YaHei","color":"#365869","alignment":"center"}}
+{"kind":"shape","id":"sh/1k3epwr2","slideIndex":0,"position":{"left":129,"top":577,"width":112,"height":37},"name":"p < 0.55结果底","geometry":"roundRect","fillColor":"#DFE8EA","lineWidth":0}
+{"kind":"textbox","id":"sh/qdcvqhsf","slideIndex":0,"position":{"left":129,"top":577,"width":112,"height":37},"name":"p < 0.55结果","text":"无告警","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#112F3D","bold":true,"alignment":"center"}}
+{"kind":"shape","id":"sh/relwjm90","slideIndex":0,"position":{"left":488.1,"top":474,"width":1.8,"height":46},"name":"复评分 < 0.55出口短线","geometry":"rect","fillColor":"#6B8894","lineWidth":0}
+{"kind":"shape","id":"sh/sfudsral","slideIndex":0,"position":{"left":484.5,"top":520,"width":9,"height":6},"name":"复评分 < 0.55箭头","geometry":"custom","fillColor":"#6B8894","lineWidth":0}
+{"kind":"textbox","id":"sh/dg3elwr6","slideIndex":0,"position":{"left":427,"top":537,"width":124,"height":30},"name":"复评分 < 0.55条件说明","text":"复评分 < 0.55","geometry":"rect","lineWidth":0,"style":{"fontSize":16,"typeface":"Microsoft YaHei","color":"#365869","alignment":"center"}}
+{"kind":"shape","id":"sh/a9wv2lsj","slideIndex":0,"position":{"left":433,"top":577,"width":112,"height":37},"name":"复评分 < 0.55结果底","geometry":"roundRect","fillColor":"#DFE8EA","lineWidth":0}
+{"kind":"textbox","id":"sh/ba5wv694","slideIndex":0,"position":{"left":433,"top":577,"width":112,"height":37},"name":"复评分 < 0.55结果","text":"撤回告警","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#112F3D","bold":true,"alignment":"center"}}
+{"kind":"shape","id":"sh/7ixk7elk","slideIndex":0,"position":{"left":785.1,"top":474,"width":1.8,"height":46},"name":"未命中光源规则出口短线","geometry":"rect","fillColor":"#1C6571","lineWidth":0}
+{"kind":"shape","id":"sh/mhojy94z","slideIndex":0,"position":{"left":781.5,"top":520,"width":9,"height":6},"name":"未命中光源规则箭头","geometry":"custom","fillColor":"#1C6571","lineWidth":0}
+{"kind":"textbox","id":"sh/9kf29o3q","slideIndex":0,"position":{"left":708.5,"top":537,"width":155,"height":30},"name":"未命中光源规则条件说明","text":"未命中光源规则","geometry":"rect","lineWidth":0,"style":{"fontSize":16,"typeface":"Microsoft YaHei","color":"#365869","alignment":"center"}}
+{"kind":"shape","id":"sh/8j610jm5","slideIndex":0,"position":{"left":730,"top":577,"width":112,"height":37},"name":"未命中光源规则结果底","geometry":"roundRect","fillColor":"#D3EAE6","lineWidth":0}
+{"kind":"textbox","id":"sh/v6xkbelg","slideIndex":0,"position":{"left":730,"top":577,"width":112,"height":37},"name":"未命中光源规则结果","text":"保留告警","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#125E69","bold":true,"alignment":"center"}}
+{"kind":"shape","id":"sh/u5oj2t4v","slideIndex":0,"position":{"left":1029,"top":489,"width":63,"height":31},"name":"配对合格圆角分支","geometry":"custom","lineColor":"#1C6571","lineWidth":1.8}
+{"kind":"shape","id":"sh/h8z2do3m","slideIndex":0,"position":{"left":1024.5,"top":520,"width":9,"height":6},"name":"配对合格箭头","geometry":"custom","fillColor":"#1C6571","lineWidth":0}
+{"kind":"textbox","id":"sh/w7614jm1","slideIndex":0,"position":{"left":967,"top":537,"width":124,"height":30},"name":"配对合格条件说明","text":"配对合格","geometry":"rect","lineWidth":0,"style":{"fontSize":16,"typeface":"Microsoft YaHei","color":"#365869","alignment":"center"}}
+{"kind":"shape","id":"sh/jahkfyls","slideIndex":0,"position":{"left":973,"top":577,"width":112,"height":37},"name":"配对合格结果底","geometry":"roundRect","fillColor":"#D3EAE6","lineWidth":0}
+{"kind":"textbox","id":"sh/i98j6t47","slideIndex":0,"position":{"left":973,"top":577,"width":112,"height":37},"name":"配对合格结果","text":"恢复告警","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#125E69","bold":true,"alignment":"center"}}
+{"kind":"shape","id":"sh/gfa1w3i5","slideIndex":0,"position":{"left":1092,"top":489,"width":63,"height":31},"name":"无合格配对圆角分支","geometry":"custom","lineColor":"#6B8894","lineWidth":1.8}
+{"kind":"shape","id":"sh/1gjip8jq","slideIndex":0,"position":{"left":1150.5,"top":520,"width":9,"height":6},"name":"无合格配对箭头","geometry":"custom","fillColor":"#6B8894","lineWidth":0}
+{"kind":"textbox","id":"sh/ed8jutkf","slideIndex":0,"position":{"left":1093,"top":537,"width":124,"height":30},"name":"无合格配对条件说明","text":"无合格配对","geometry":"rect","lineWidth":0,"style":{"fontSize":16,"typeface":"Microsoft YaHei","color":"#365869","alignment":"center"}}
+{"kind":"shape","id":"sh/feh0ny1k","slideIndex":0,"position":{"left":1099,"top":577,"width":112,"height":37},"name":"无合格配对结果底","geometry":"roundRect","fillColor":"#DFE8EA","lineWidth":0}
+{"kind":"textbox","id":"sh/sbq1sj29","slideIndex":0,"position":{"left":1099,"top":577,"width":112,"height":37},"name":"无合格配对结果","text":"无告警","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#112F3D","bold":true,"alignment":"center"}}
+{"kind":"notes","id":"nt/8t9xxi","slideIndex":0,"text":""}

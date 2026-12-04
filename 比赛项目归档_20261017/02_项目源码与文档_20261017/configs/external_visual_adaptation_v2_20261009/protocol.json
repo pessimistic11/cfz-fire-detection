@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "scope": "external_visual_adaptation_v2_20261009",
+  "date": "2026-10-09",
+  "plan": "docs/coordination/达标候选交付与F1继续提升执行计划_20261009.md",
+  "intervention": "single new intervention: initialize the visual last two blocks from one D-Fire-2000 external run (5 epochs, temporary head), then train the frozen official recipe unchanged",
+  "data": {
+    "external_dataset": "d-fire",
+    "external_namespace": "external2000",
+    "external_members": 2000,
+    "external_counts": {
+      "fire": 1000,
+      "smoke": 500,
+      "background": 500
+    },
+    "author_categories": {
+      "0": "smoke",
+      "1": "fire"
+    },
+    "roi_positive_classes": [
+      1
+    ],
+    "mixed_fire_with_smoke_boxes": 847,
+    "fire_boxes_total": 2139,
+    "smoke_boxes_total": 1566,
+    "official_namespace": "official1100",
+    "official_members": 1100,
+    "official_positives": 864,
+    "official_rois": 1445,
+    "fold_counts": {
+      "0": 8,
+      "1": 82,
+      "2": 486,
+      "3": 187,
+      "4": 337
+    },
+    "forbidden": [
+      "dfs",
+      "indoor",
+      "openfire",
+      "author_test",
+      "test"
+    ],
+    "allowlist_v2_sha256": "3190f0c89f4e1722fda716d1bff08673a6612cc197b3d202e4e3385497740249",
+    "release_receipt_sha256": "f498aceeb4d4c13b86a154f415a2a2f9448056f8ba50e34e4e2d28ad455cc2ad",
+    "data_tar_sha256": "b6a1fa2b8c30a0811ce5ec7d5c6924e482008d49187daecee461b9f279fffb3a",
+    "data_tar_bytes": 221665280
+  },
+  "training_recipe": {
+    "model": "frozen SigLIP2 base patch16 384 visual tower, L2-normalized feature, one linear head",
+    "siglip_revision": "f775b65a79762255128c981547af89addcfe0f88",
+    "base_weights_sha256": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215",
+    "base_config_sha256": "b1b2481aa448d0cd29001bcf5244e72fa8f916dd8348bd18abf9e5533105b96c",
+    "image_size": 384,
+    "views": 21,
+    "seed": 20261006,
+    "microbatch": 8,
+    "accumulation": "per-image gradient recomputation; the last short group normalises by its real size",
+    "roi_loss_weight": 0.25,
+    "head_lr": 0.001,
+    "backbone_lr": 1e-05,
+    "weight_decay": 0.01,
+    "warmup_fraction": 0.05,
+    "last_blocks": 2,
+    "autocast": "bfloat16",
+    "tf32": {
+      "matmul": false,
+      "cudnn": false
+    },
+    "attention": "eager",
+    "external_epochs": 5,
+    "external_updates": 1250,
+    "external_image_passes": 10000,
+    "official_epochs": 20,
+    "official_all_updates": 2760,
+    "official_all_image_passes": 22000,
+    "temporary_head": "discarded after the external run; every official fit loads the byte-identical reference head",
+    "search_policy": "no search over member count, ratio, epochs, learning rate, seed, model subset, fusion weight or views"
+  },
+  "tasks": {
+    "official_fits": {
+      "D01": {
+        "excluded": [
+          0,
+          1
+        ],
+        "n_train": 1010,
+        "held": 90,
+        "updates": 2540,
+        "stage": "G"
+      },
+      "D02": {
+        "excluded": [
+          0,
+          2
+        ],
+        "n_train": 606,
+        "held": 494,
+        "updates": 1520,
+        "stage": "F"
+      },
+      "D03": {
+        "excluded": [
+          0,
+          3
+        ],
+        "n_train": 905,
+        "held": 195,
+        "updates": 2280,
+        "stage": "G"
+      },
+      "D04": {
+        "excluded": [
+          0,
+          4
+        ],
+        "n_train": 755,
+        "held": 345,
+        "updates": 1900,
+        "stage": "G"
+      },
+      "D12": {
+        "excluded": [
+          1,
+          2
+        ],
+        "n_train": 532,
+        "held": 568,
+        "updates": 1340,
+        "stage": "F"
+      },
+      "D13": {
+        "excluded": [
+          1,
+          3
+        ],
+        "n_train": 831,
+        "held": 269,
+        "updates": 2080,
+        "stage": "G"
+      },
+      "D14": {
+        "excluded": [
+          1,
+          4
+        ],
+        "n_train": 681,
+        "held": 419,
+        "updates": 1720,
+        "stage": "G"
+      },
+      "D23": {
+        "excluded": [
+          2,
+          3
+        ],
+        "n_train": 427,
+        "held": 673,
+        "updates": 1080,
+        "stage": "F"
+      },
+      "D24": {
+        "excluded": [
+          2,
+          4
+        ],
+        "n_train": 277,
+        "held": 823,
+        "updates": 700,
+        "stage": "F"
+      },
+      "D34": {
+        "excluded": [
+          3,
+          4
+        ],
+        "n_train": 576,
+        "held": 524,
+        "updates": 1440,
+        "stage": "G"
+      },
+      "E0": {
+        "excluded": [
+          0
+        ],
+        "n_train": 1092,
+        "held": 8,
+        "updates": 2740,
+        "stage": "G"
+      },
+      "E1": {
+        "excluded": [
+          1
+        ],
+        "n_train": 1018,
+        "held": 82,
+        "updates": 2560,
+        "stage": "G"
+      },
+      "E2": {
+        "excluded": [
+          2
+        ],
+        "n_train": 614,
+        "held": 486,
+        "updates": 1540,
+        "stage": "F"
+      },
+      "E3": {
+        "excluded": [
+          3
+        ],
+        "n_train": 913,
+        "held": 187,
+        "updates": 2300,
+        "stage": "G"
+      },
+      "E4": {
+        "excluded": [
+          4
+        ],
+        "n_train": 763,
+        "held": 337,
+        "updates": 1920,
+        "stage": "G"
+      }
+    },
+    "pilot": [
+      "D02",
+      "D12",
+      "D23",
+      "D24",
+      "E2"
+    ],
+    "rest": [
+      "D01",
+      "D03",
+      "D04",
+      "D13",
+      "D14",
+      "D34",
+      "E0",
+      "E1",
+      "E3",
+      "E4"
+    ],
+    "production": "ALL_official1100",
+    "external": "PRETRAIN_EXTERNAL2000",
+    "pilot_updates": 6180,
+    "rest_updates": 21480,
+    "all_updates": 27660,
+    "roles": "Dij serves inner_o{j}_i{i} (fold i) and inner_o{i}_i{j} (fold j); Eo serves outer_o{o}"
+  },
+  "outputs": {
+    "V_external": "external-initialized visual max-view sigmoid, nested threshold",
+    "F_external": "0.5 * YN_3seed_mean + 0.5 * V_external, same nested rule",
+    "yn_reuse": "the 20 inner and 5 outer YN roles come from the frozen rev2 role_scores (SHA e06bad7b...)"
+  },
+  "threshold_rule": {
+    "decision": "score >= threshold",
+    "pool": "for outer o the four inner roles (1100 minus the outer fold)",
+    "tie_break": [
+      "exact rational F1",
+      "recall",
+      "widest score-free plateau",
+      "lower representative"
+    ],
+    "midpoint": "adjacent representable floats without a representable midpoint use the upper endpoint",
+    "forbidden": [
+      "official test images",
+      "model self-scoring",
+      "per-source thresholds",
+      "epsilon merging"
+    ]
+  },
+  "gates": {
+    "qualification_f1_min": 0.89413,
+    "replacement_best_v_official_f1": 0.9232571763327475,
+    "replacement_order": [
+      "full F1",
+      "Recall",
+      "same-machine measured inference time"
+    ],
+    "research_reference_f1": 0.928257,
+    "pilot_gate": {
+      "outer": 2,
+      "v_official_f1": 0.9107142857142857,
+      "v_official_roc_auc": 0.9381233319286416,
+      "v_official_confusion": {
+        "tp": 306,
+        "fp": 27,
+        "fn": 33,
+        "tn": 120
+      },
+      "continue": "V_external strictly improves F1 or ROC-AUC on outer 2",
+      "stop": "STOP_EXTERNAL_AFTER_PILOT: no G, no H, keep existing candidates"
+    },
+    "tolerances": {
+      "logit": 0.0001,
+      "loss": 1e-05,
+      "parameter": 1e-06,
+      "speedup_min": 1.2
+    },
+    "replacement_best_v_official_recall": 0.9120370370370371
+  },
+  "capacity": {
+    "prefix_bytes_per_image": 37158912,
+    "external_prefix_bytes": 74317824000,
+    "min_new_free_bytes": 90000000000,
+    "headroom_bytes": 15000000000
+  },
+  "budget": {
+    "gpu_limit_yuan": 200,
+    "warning_yuan": 170,
+    "production_reserve_yuan": 20,
+    "storage": "accounted separately",
+    "note": "phase caps are loss-control bounds, not prepayments; each new paid range is measured and confirmed by the owner",
+    "historical_gpu_cny_planning_carry": 33
+  },
+  "environment_lock": {
+    "python": "3.11.",
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "cuda": "12.8",
+    "ultralytics": "8.4.78",
+    "opencv": "4.13.0.92"
+  },
+  "scope_note": "all numbers are source-isolated internal validation over repeatedly studied data; not an independent blind test and not the official score",
+  "engineering": {
+    "sample_members": 24,
+    "sample_facets": [
+      "multi-fire-box positive",
+      "mixed fire+smoke positive (external)",
+      "background negative",
+      "pure-smoke negative (external)",
+      "smallest-fire positive",
+      "portrait member",
+      "landscape member",
+      "one positive",
+      "one negative",
+      "one member per source_family"
+    ],
+    "sample_selection": "deterministic: first member of each facet in file-name order, remaining slots by the frozen-seed shuffle; identity fixed before any candidate score",
+    "comparisons": [
+      "21 view logits per image",
+      "argmax per image",
+      "one real 8-image update: group loss",
+      "all trainable gradients",
+      "post-update parameters",
+      "save/reload re-scoring"
+    ],
+    "engineering_model": "stored separately; never becomes the formal initialization",
+    "single_path_default": true,
+    "dual_path_rule": "fixed 96-image/12-update serial control plus three dual-path measurements; enabled only when consistent and every speedup >= 1.20, otherwise back to single path",
+    "execution_path": "serial before verified new-initialization dual benchmark; two slots only with R1-reviewed receipt, immutable initialization/cache/source binding and three speedups >=1.20"
+  },
+  "inputs_lock": {
+    "manifest_scope": "external_visual_adaptation_v2_20261009_inputs",
+    "official_prepared_copy_sha256": "8c7430f8f0ebb2bcbc31d53aa5ab623308dcc447b5118dc0bbefcfe29410d0b7",
+    "reference_head_sha256": "60ef16b5fcd65778d6f08f320df0e120d2c263760abbc722cea85c7a6a455c0e",
+    "external_prepared_sha256": "9808ef282c4b8aedb9b6dab38c4a727b3673603f2d49605d57380fd9ab689268"
+  },
+  "review_boundaries": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ]
+}

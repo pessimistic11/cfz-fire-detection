@@ -1,0 +1,3110 @@
+{
+  "scope": "D human binary retrospective; only score >=0.55 has CLIP forward",
+  "human_rows": 284,
+  "clip_images": 95,
+  "clip_views": 190,
+  "frozen_model": {
+    "model_id": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "files_sha256": {
+      "config.json": "b575ef3c36f2a057fa19e221650105052d61cc9c1a972ec15019c6261ec98770",
+      "merges.txt": "f526393189112391ce6f9795d4695f704121ce452c3aad1f5335cc41337eba85",
+      "preprocessor_config.json": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd",
+      "pytorch_model.bin": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+      "special_tokens_map.json": "f8c0d6c39aee3f8431078ef6646567b0aba7f2246e9c54b8b99d55c22b707cbf",
+      "tokenizer.json": "b556ac8c99757ffb677208af34bc8c6721572114111a6e0aaf5fa69ff0b8d842",
+      "tokenizer_config.json": "34b7336e4bee12e0a9730eaf5189f582ef3c3eea5027f65730e5717256755aad",
+      "vocab.json": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363"
+    }
+  },
+  "fire_prompts": [
+    "a surveillance camera image showing real open flames and fire",
+    "a small open flame burning material",
+    "a white flame from combustion seen by a black and white security camera",
+    "an orange flame with an irregular outline rising from burning material",
+    "a camera view of a real fire with flames and smoke"
+  ],
+  "light_prompts": [
+    "a bright electric light bulb or lamp attached to a wall or ceiling",
+    "a vehicle headlamp or headlight illuminating the scene",
+    "bright sunlight shining through a window or doorway",
+    "a bright reflection of a lamp on glass or shiny metal",
+    "a round lens flare or camera glare from a strong light source"
+  ],
+  "margin": 2.0,
+  "results": {
+    "T055": {
+      "TP": 52,
+      "FP": 43,
+      "FN": 5,
+      "TN": 184,
+      "small_hits": 24,
+      "f1": 0.6842105263157895,
+      "weighted_f1": 0.593514915693904
+    },
+    "T055_red": {
+      "TP": 52,
+      "FP": 21,
+      "FN": 5,
+      "TN": 206,
+      "small_hits": 24,
+      "f1": 0.8,
+      "weighted_f1": 0.6787303470780184
+    },
+    "T055_clip": {
+      "TP": 52,
+      "FP": 42,
+      "FN": 5,
+      "TN": 185,
+      "small_hits": 24,
+      "f1": 0.6887417218543046,
+      "weighted_f1": 0.5969214714322985
+    }
+  },
+  "seconds_forward_and_decode": 3.1961292999912985,
+  "old_removed_fp_rejected": 1,
+  "old_retained_fp_rejected": 0,
+  "true_fire_rejected": [],
+  "rows": [
+    {
+      "id": "D033",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        577,
+        66
+      ],
+      "score": 0.9886682464686385,
+      "red_pixels": 16775,
+      "near_gray_fraction": 0.5857851080246913,
+      "white_fraction": 0.02640190972222222,
+      "view_white_fraction": 0.06749131944444445,
+      "view": 2,
+      "box": [
+        768,
+        0,
+        1920,
+        648
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -3.861034393310547
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.271446228027344
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D053",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9964063974185798,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 0.04000048225308642,
+      "view_white_fraction": 0.4280264060356653,
+      "view": 7,
+      "box": [
+        896,
+        0,
+        1472,
+        324
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -7.9270172119140625
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -5.22471809387207
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D057",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.998498817743263,
+      "red_pixels": 11176,
+      "near_gray_fraction": 0.5130439814814814,
+      "white_fraction": 0.06459153163580247,
+      "view_white_fraction": 0.0017521862139917696,
+      "view": 14,
+      "box": [
+        448,
+        504,
+        1024,
+        828
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -3.530729293823242
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -8.582267761230469
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D059",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9973683260251155,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 0.00020941840277777777,
+      "view_white_fraction": 0.0007716049382716049,
+      "view": 7,
+      "box": [
+        597,
+        0,
+        981,
+        216
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -6.915782928466797
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -3.116170883178711
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D063",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9496693674025232,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 0.01037580911351166,
+      "view_white_fraction": 0.005739483186471908,
+      "view": 10,
+      "box": [
+        537,
+        302,
+        1229,
+        691
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -3.7844505310058594
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -7.850044250488281
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D070",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9984021545059827,
+      "red_pixels": 80,
+      "near_gray_fraction": 0.49465904706790126,
+      "white_fraction": 0.0,
+      "view_white_fraction": 0.0,
+      "view": 10,
+      "box": [
+        448,
+        252,
+        1024,
+        576
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -1.899942398071289
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.2143497467041016
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D075",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9982453855899006,
+      "red_pixels": 1712,
+      "near_gray_fraction": 0.21255208333333334,
+      "white_fraction": 0.005126350308641976,
+      "view_white_fraction": 3.2150205761316875e-05,
+      "view": 12,
+      "box": [
+        1344,
+        252,
+        1920,
+        576
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -1.8534183502197266
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": 0.2008686065673828
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D076",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9986749775827868,
+      "red_pixels": 20456,
+      "near_gray_fraction": 0.6105309606481482,
+      "white_fraction": 0.03486255787037037,
+      "view_white_fraction": 0.009789737654320988,
+      "view": 4,
+      "box": [
+        768,
+        432,
+        1920,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -7.66270637512207
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -7.779050827026367
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D107",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9939024378074247,
+      "red_pixels": 2671,
+      "near_gray_fraction": 0.5854470486111111,
+      "white_fraction": 0.0020301649305555555,
+      "view_white_fraction": 0.0012719425154320988,
+      "view": 4,
+      "box": [
+        512,
+        288,
+        1280,
+        720
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.537128448486328
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -0.9113616943359375
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D115",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9986329743543437,
+      "red_pixels": 2839,
+      "near_gray_fraction": 0.5575612461419753,
+      "white_fraction": 0.041226851851851855,
+      "view_white_fraction": 0.007850008573388204,
+      "view": 12,
+      "box": [
+        1344,
+        252,
+        1920,
+        576
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -1.83123779296875
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -5.327358245849609
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D129",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9984021545059827,
+      "red_pixels": 14071,
+      "near_gray_fraction": 0.4619430881076389,
+      "white_fraction": 0.0015866427951388888,
+      "view_white_fraction": 0.0002290702160493827,
+      "view": 9,
+      "box": [
+        0,
+        336,
+        768,
+        768
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": 1.0433998107910156
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -6.356550216674805
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D149",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9985449370614672,
+      "red_pixels": 158,
+      "near_gray_fraction": 0.8323773871527778,
+      "white_fraction": 0.021769205729166668,
+      "view_white_fraction": 0.14114342206790123,
+      "view": 10,
+      "box": [
+        597,
+        336,
+        1365,
+        768
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -3.929777145385742
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -0.8840522766113281
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D189",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9985896415033819,
+      "red_pixels": 29,
+      "near_gray_fraction": 0.9476576967592593,
+      "white_fraction": 0.03817756558641975,
+      "view_white_fraction": 0.062258873456790126,
+      "view": 10,
+      "box": [
+        448,
+        252,
+        1024,
+        576
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -1.9692153930664062
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -6.903913497924805
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D192",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9986329743543437,
+      "red_pixels": 8382,
+      "near_gray_fraction": 0.9522270447530864,
+      "white_fraction": 8.439429012345679e-05,
+      "view_white_fraction": 0.00022773062414266118,
+      "view": 3,
+      "box": [
+        0,
+        432,
+        1152,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -1.5223426818847656
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.801534652709961
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D194",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.8529354795409523,
+      "red_pixels": 5073,
+      "near_gray_fraction": 0.6687953317901234,
+      "white_fraction": 0.0013980516975308642,
+      "view_white_fraction": 0.001173482510288066,
+      "view": 4,
+      "box": [
+        768,
+        432,
+        1920,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.804595947265625
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.938283920288086
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D195",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9986329743543437,
+      "red_pixels": 1009,
+      "near_gray_fraction": 0.8492901234567901,
+      "white_fraction": 0.017406442901234567,
+      "view_white_fraction": 0.001253858024691358,
+      "view": 9,
+      "box": [
+        0,
+        252,
+        576,
+        576
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.310462951660156
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -6.24359130859375
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D197",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9955316157335089,
+      "red_pixels": 2032,
+      "near_gray_fraction": 0.6798857060185185,
+      "white_fraction": 0.05806375385802469,
+      "view_white_fraction": 0.08378879458161866,
+      "view": 16,
+      "box": [
+        1344,
+        504,
+        1920,
+        828
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": 2.309734344482422
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.3808345794677734
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D201",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9986329743543437,
+      "red_pixels": 10880,
+      "near_gray_fraction": 0.6980656828703704,
+      "white_fraction": 0.032004243827160495,
+      "view_white_fraction": 0.0011359739368998628,
+      "view": 13,
+      "box": [
+        0,
+        504,
+        576,
+        828
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -3.7833900451660156
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -7.609209060668945
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D215",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9986749775827868,
+      "red_pixels": 11084,
+      "near_gray_fraction": 0.9627580054012346,
+      "white_fraction": 0.0002271412037037037,
+      "view_white_fraction": 0.0002271412037037037,
+      "view": 0,
+      "box": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -10.104537963867188
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -10.104537963867188
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D216",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9956684979794361,
+      "red_pixels": 54456,
+      "near_gray_fraction": 0.27400270061728393,
+      "white_fraction": 0.049373070987654324,
+      "view_white_fraction": 0.018140753600823047,
+      "view": 2,
+      "box": [
+        768,
+        0,
+        1920,
+        648
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -5.703790664672852
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.242086410522461
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D217",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.998498817743263,
+      "red_pixels": 87470,
+      "near_gray_fraction": 0.32353868272569447,
+      "white_fraction": 0.038165690104166664,
+      "view_white_fraction": 0.0022816599151234567,
+      "view": 12,
+      "box": [
+        1792,
+        336,
+        2560,
+        768
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -0.9832077026367188
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.11669921875
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D224",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.6006569437713151,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 0.003347800925925926,
+      "view_white_fraction": 0.003347800925925926,
+      "view": 0,
+      "box": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -7.052946090698242
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -7.052946090698242
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D229",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9986329743543437,
+      "red_pixels": 165870,
+      "near_gray_fraction": 0.35223765432098764,
+      "white_fraction": 0.08593074845679012,
+      "view_white_fraction": 0.00340926140260631,
+      "view": 4,
+      "box": [
+        768,
+        432,
+        1920,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -0.5050697326660156
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.874727249145508
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D236",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9985449370614672,
+      "red_pixels": 9173,
+      "near_gray_fraction": 0.5262721836419753,
+      "white_fraction": 0.025257040895061728,
+      "view_white_fraction": 0.0006483624828532236,
+      "view": 15,
+      "box": [
+        896,
+        504,
+        1472,
+        828
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.5445098876953125
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -3.767498016357422
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D240",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9978842965994068,
+      "red_pixels": 7356,
+      "near_gray_fraction": 0.5595066550925926,
+      "white_fraction": 0.026554783950617285,
+      "view_white_fraction": 0.0034400720164609053,
+      "view": 19,
+      "box": [
+        896,
+        756,
+        1472,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.695173263549805
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -5.816173553466797
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D271",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9952448000901669,
+      "red_pixels": 145276,
+      "near_gray_fraction": 0.44829671223958334,
+      "white_fraction": 0.016368543836805555,
+      "view_white_fraction": 0.008749879436728395,
+      "view": 8,
+      "box": [
+        1792,
+        0,
+        2560,
+        432
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -0.5494670867919922
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.886150360107422
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D277",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.998498817743263,
+      "red_pixels": 118,
+      "near_gray_fraction": 0.5341943995233637,
+      "white_fraction": 0.01054557834709337,
+      "view_white_fraction": 0.0012261837389171855,
+      "view": 16,
+      "box": [
+        434,
+        177,
+        620,
+        291
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -6.22674560546875
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -9.89567756652832
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D289",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9059898203834277,
+      "red_pixels": 3841,
+      "near_gray_fraction": 0.10920717592592592,
+      "white_fraction": 0.045026523919753085,
+      "view_white_fraction": 0.19631451474622771,
+      "view": 10,
+      "box": [
+        448,
+        252,
+        1024,
+        576
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -0.19028472900390625
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.432140350341797
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D296",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9985896415033819,
+      "red_pixels": 67,
+      "near_gray_fraction": 0.9322887731481482,
+      "white_fraction": 0.009834104938271604,
+      "view_white_fraction": 0.00987011316872428,
+      "view": 10,
+      "box": [
+        448,
+        252,
+        1024,
+        576
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -2.0986194610595703
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -12.095943450927734
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D297",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9985896415033819,
+      "red_pixels": 815,
+      "near_gray_fraction": 0.7954340277777778,
+      "white_fraction": 0.02560956790123457,
+      "view_white_fraction": 0.05074776020233196,
+      "view": 2,
+      "box": [
+        768,
+        0,
+        1920,
+        648
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -1.2173576354980469
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": 0.01296234130859375
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D298",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9787126482065489,
+      "red_pixels": 303,
+      "near_gray_fraction": 0.8859862075617284,
+      "white_fraction": 0.0413551311728395,
+      "view_white_fraction": 0.0005251200274348423,
+      "view": 6,
+      "box": [
+        448,
+        0,
+        1024,
+        324
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -5.480749130249023
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a bright electric light bulb or lamp attached to a wall or ceiling",
+        "margin": -1.637125015258789
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D309",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        577,
+        66
+      ],
+      "score": 0.9911526449170697,
+      "red_pixels": 15906,
+      "near_gray_fraction": 0.7950108506944444,
+      "white_fraction": 9.494357638888889e-05,
+      "view_white_fraction": 9.343653549382716e-05,
+      "view": 6,
+      "box": [
+        597,
+        0,
+        1365,
+        432
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -0.6860103607177734
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -1.3371467590332031
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D316",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9985449370614672,
+      "red_pixels": 3304,
+      "near_gray_fraction": 0.13043981481481481,
+      "white_fraction": 0.036041666666666666,
+      "view_white_fraction": 0.036041666666666666,
+      "view": 0,
+      "box": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -3.505847930908203
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -3.505847930908203
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D319",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9985449370614672,
+      "red_pixels": 2566,
+      "near_gray_fraction": 0.8895756172839506,
+      "white_fraction": 0.041154996141975306,
+      "view_white_fraction": 0.2545331790123457,
+      "view": 14,
+      "box": [
+        448,
+        504,
+        1024,
+        828
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -3.1319828033447266
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -3.7899627685546875
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D330",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9974490875787134,
+      "red_pixels": 5495,
+      "near_gray_fraction": 0.8161275077160494,
+      "white_fraction": 0.03792004243827161,
+      "view_white_fraction": 0.026456940157750342,
+      "view": 1,
+      "box": [
+        0,
+        0,
+        1152,
+        648
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.7976856231689453
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.8274898529052734
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D331",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9986329743543437,
+      "red_pixels": 280333,
+      "near_gray_fraction": 0.16387201003086418,
+      "white_fraction": 0.03005931712962963,
+      "view_white_fraction": 0.002464849108367627,
+      "view": 10,
+      "box": [
+        448,
+        252,
+        1024,
+        576
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -0.18302536010742188
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -8.411247253417969
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D334",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9937100978631075,
+      "red_pixels": 24784,
+      "near_gray_fraction": 0.23625,
+      "white_fraction": 0.0013416280864197532,
+      "view_white_fraction": 0.0011105216906721535,
+      "view": 1,
+      "box": [
+        0,
+        0,
+        1152,
+        648
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.864412307739258
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -3.8554725646972656
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D338",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.998498817743263,
+      "red_pixels": 331,
+      "near_gray_fraction": 0.24588541666666666,
+      "white_fraction": 0.003009741512345679,
+      "view_white_fraction": 0.003009741512345679,
+      "view": 0,
+      "box": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.377857208251953
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.377857208251953
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D348",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9986749775827868,
+      "red_pixels": 4242,
+      "near_gray_fraction": 0.8497820216049383,
+      "white_fraction": 0.0008227237654320988,
+      "view_white_fraction": 0.002285343792866941,
+      "view": 1,
+      "box": [
+        0,
+        0,
+        1152,
+        648
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.823831558227539
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.23286247253418
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D369",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9974490875787134,
+      "red_pixels": 12954,
+      "near_gray_fraction": 0.5763699604552469,
+      "white_fraction": 0.00010886863425925926,
+      "view_white_fraction": 0.0008372449417009602,
+      "view": 14,
+      "box": [
+        896,
+        1008,
+        2048,
+        1656
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a vehicle headlamp or headlight illuminating the scene",
+        "margin": 0.08350563049316406
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -5.099287033081055
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D376",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9980732653366725,
+      "red_pixels": 2125,
+      "near_gray_fraction": 0.6576441936728395,
+      "white_fraction": 0.00814236111111111,
+      "view_white_fraction": 0.02619170096021948,
+      "view": 14,
+      "box": [
+        448,
+        504,
+        1024,
+        828
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -1.3253154754638672
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.537240982055664
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D381",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.997603269129871,
+      "red_pixels": 106583,
+      "near_gray_fraction": 0.5301912133487654,
+      "white_fraction": 0.0027681327160493825,
+      "view_white_fraction": 0.002077707047325103,
+      "view": 14,
+      "box": [
+        896,
+        1008,
+        2048,
+        1656
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a bright reflection of a lamp on glass or shiny metal",
+        "margin": -0.04395866394042969
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.1913394927978516
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D399",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9984021545059827,
+      "red_pixels": 659344,
+      "near_gray_fraction": 0.3671400282118056,
+      "white_fraction": 0.00042805989583333335,
+      "view_white_fraction": 0.0003345630787037037,
+      "view": 9,
+      "box": [
+        0,
+        336,
+        768,
+        768
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -8.815767288208008
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -9.056961059570312
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D409",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9294404038127071,
+      "red_pixels": 316,
+      "near_gray_fraction": 0.2245822482638889,
+      "white_fraction": 0.07793836805555555,
+      "view_white_fraction": 0.0024112654320987653,
+      "view": 13,
+      "box": [
+        0,
+        336,
+        384,
+        552
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -5.864419937133789
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -1.0357646942138672
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D411",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.91610961358942,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 0.0011775716145833333,
+      "view_white_fraction": 0.012125651041666666,
+      "view": 5,
+      "box": [
+        0,
+        0,
+        768,
+        432
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -9.775480270385742
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.685382843017578
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D414",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9960545931933981,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 0.0018033854166666667,
+      "view_white_fraction": 0.01617657696759259,
+      "view": 8,
+      "box": [
+        896,
+        0,
+        1280,
+        288
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a vehicle headlamp or headlight illuminating the scene",
+        "margin": -9.540708541870117
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -9.858097076416016
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D418",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9985449370614672,
+      "red_pixels": 12132,
+      "near_gray_fraction": 0.8117255015432099,
+      "white_fraction": 0.002182195216049383,
+      "view_white_fraction": 0.002182195216049383,
+      "view": 0,
+      "box": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -1.2866935729980469
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -1.2866935729980469
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D424",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9940889311437562,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 0.01042751736111111,
+      "view_white_fraction": 0.07799238040123457,
+      "view": 7,
+      "box": [
+        597,
+        0,
+        981,
+        216
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -6.0623779296875
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -5.914739608764648
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D430",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9985896415033819,
+      "red_pixels": 7500,
+      "near_gray_fraction": 0.5349860146604938,
+      "white_fraction": 0.026784336419753085,
+      "view_white_fraction": 0.003916966735253772,
+      "view": 18,
+      "box": [
+        448,
+        756,
+        1024,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.942485809326172
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.53172492980957
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D431",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9928785712542649,
+      "red_pixels": 478,
+      "near_gray_fraction": 0.7846556712962963,
+      "white_fraction": 0.03054783950617284,
+      "view_white_fraction": 0.1685153034979424,
+      "view": 14,
+      "box": [
+        448,
+        504,
+        1024,
+        828
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.7907638549804688
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.5059051513671875
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D432",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9985449370614672,
+      "red_pixels": 338,
+      "near_gray_fraction": 0.017389564043209876,
+      "white_fraction": 0.0009249614197530864,
+      "view_white_fraction": 0.002569337277091907,
+      "view": 1,
+      "box": [
+        0,
+        0,
+        1152,
+        648
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -1.6469440460205078
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -2.1402149200439453
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D448",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9875683491468141,
+      "red_pixels": 442,
+      "near_gray_fraction": 0.6230695408950617,
+      "white_fraction": 0.002663966049382716,
+      "view_white_fraction": 0.0021165552126200275,
+      "view": 13,
+      "box": [
+        0,
+        504,
+        576,
+        828
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -5.932859420776367
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -6.225322723388672
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D454",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9972850145309949,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 0.015555555555555555,
+      "view_white_fraction": 0.015555555555555555,
+      "view": 0,
+      "box": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.659198760986328
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.659198760986328
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D474",
+      "truth": 1,
+      "small": "uncertain",
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.998498817743263,
+      "red_pixels": 88,
+      "near_gray_fraction": 0.9149565972222222,
+      "white_fraction": 9.211033950617283e-05,
+      "view_white_fraction": 0.0008412637174211249,
+      "view": 6,
+      "box": [
+        448,
+        0,
+        1024,
+        324
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -0.3463706970214844
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -0.9099311828613281
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D489",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9979492564600826,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 0.009632161458333333,
+      "view_white_fraction": 0.015412507233796295,
+      "view": 1,
+      "box": [
+        0,
+        0,
+        1536,
+        864
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -8.19483757019043
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -9.003789901733398
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D491",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9986749775827868,
+      "red_pixels": 52741,
+      "near_gray_fraction": 0.6828409529320988,
+      "white_fraction": 0.0026567322530864196,
+      "view_white_fraction": 0.0026567322530864196,
+      "view": 0,
+      "box": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -10.504405975341797
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -10.504405975341797
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D493",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9986749775827868,
+      "red_pixels": 4313,
+      "near_gray_fraction": 0.9588261959876543,
+      "white_fraction": 0.00019290123456790122,
+      "view_white_fraction": 0.001328875171467764,
+      "view": 15,
+      "box": [
+        896,
+        504,
+        1472,
+        828
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -9.918685913085938
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -9.191207885742188
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D500",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.6766198986579665,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 0.039989149305555555,
+      "view_white_fraction": 0.4354353539737654,
+      "view": 7,
+      "box": [
+        1195,
+        0,
+        1963,
+        432
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -5.564924240112305
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -1.9313030242919922
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D514",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.8824278664544911,
+      "red_pixels": 1760,
+      "near_gray_fraction": 0.8545818865740741,
+      "white_fraction": 0.0454783950617284,
+      "view_white_fraction": 0.28175904492455417,
+      "view": 15,
+      "box": [
+        896,
+        504,
+        1472,
+        828
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": 2.613252639770508
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.619609832763672
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D516",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.998451238905712,
+      "red_pixels": 39407,
+      "near_gray_fraction": 0.19148678626543209,
+      "white_fraction": 0.023782793209876543,
+      "view_white_fraction": 0.014393915037722908,
+      "view": 3,
+      "box": [
+        0,
+        432,
+        1152,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -0.9228248596191406
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -1.9116687774658203
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D525",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9986749775827868,
+      "red_pixels": 76200,
+      "near_gray_fraction": 0.3611053240740741,
+      "white_fraction": 0.0020109953703703705,
+      "view_white_fraction": 0.00477832433127572,
+      "view": 1,
+      "box": [
+        0,
+        0,
+        1152,
+        648
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -3.0378570556640625
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a bright electric light bulb or lamp attached to a wall or ceiling",
+        "margin": -4.1703643798828125
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D540",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9982992775885648,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 0.06934895833333334,
+      "view_white_fraction": 0.10523432141632373,
+      "view": 4,
+      "box": [
+        768,
+        432,
+        1920,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -9.9422607421875
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -10.24189567565918
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D545",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9811668701095654,
+      "red_pixels": 257,
+      "near_gray_fraction": 0.49817997685185184,
+      "white_fraction": 0.010243537808641975,
+      "view_white_fraction": 0.0003804441015089163,
+      "view": 11,
+      "box": [
+        896,
+        252,
+        1472,
+        576
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -1.615121841430664
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.1705665588378906
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D550",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9986749775827868,
+      "red_pixels": 3491,
+      "near_gray_fraction": 0.7507638888888889,
+      "white_fraction": 0.0727319637345679,
+      "view_white_fraction": 0.007721407750342936,
+      "view": 14,
+      "box": [
+        448,
+        504,
+        1024,
+        828
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -3.834848403930664
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -6.346426010131836
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D558",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9845754479181588,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 0.36729383680555555,
+      "view_white_fraction": 0.0003255208333333333,
+      "view": 6,
+      "box": [
+        299,
+        0,
+        683,
+        216
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -0.1412944793701172
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a bright reflection of a lamp on glass or shiny metal",
+        "margin": -2.5422420501708984
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D562",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9752018398044143,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 0.0016861979166666666,
+      "view_white_fraction": 0.006751543209876543,
+      "view": 6,
+      "box": [
+        299,
+        0,
+        683,
+        216
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.5270442962646484
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -1.125040054321289
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D568",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9979492564600826,
+      "red_pixels": 22,
+      "near_gray_fraction": 0.4058328510802469,
+      "white_fraction": 0.027666859567901235,
+      "view_white_fraction": 0.22018604252400548,
+      "view": 16,
+      "box": [
+        1344,
+        504,
+        1920,
+        828
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -0.3175086975097656
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": 1.302743911743164
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D576",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9983515170581486,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 0.06072145061728395,
+      "view_white_fraction": 0.16178921253429354,
+      "view": 3,
+      "box": [
+        0,
+        432,
+        1152,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -5.359973907470703
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.853181838989258
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D579",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9728307684643189,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 0.016612413194444446,
+      "view_white_fraction": 0.010271990740740741,
+      "view": 6,
+      "box": [
+        299,
+        0,
+        683,
+        216
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.147937774658203
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a bright reflection of a lamp on glass or shiny metal",
+        "margin": -2.9898681640625
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D589",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9985449370614672,
+      "red_pixels": 3436,
+      "near_gray_fraction": 0.4092746913580247,
+      "white_fraction": 0.012505304783950618,
+      "view_white_fraction": 0.11481910150891632,
+      "view": 10,
+      "box": [
+        448,
+        252,
+        1024,
+        576
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": 0.07084083557128906
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": 1.1843757629394531
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D600",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9986749775827868,
+      "red_pixels": 11386,
+      "near_gray_fraction": 0.7114776234567901,
+      "white_fraction": 0.03049238040123457,
+      "view_white_fraction": 0.00015003429355281208,
+      "view": 17,
+      "box": [
+        0,
+        756,
+        576,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -3.923727035522461
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -5.809633255004883
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D605",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9986749775827868,
+      "red_pixels": 128024,
+      "near_gray_fraction": 0.6639491705246914,
+      "white_fraction": 0.0031061921296296298,
+      "view_white_fraction": 0.0031061921296296298,
+      "view": 0,
+      "box": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -11.703311920166016
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -11.703311920166016
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D607",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9985896415033819,
+      "red_pixels": 9591,
+      "near_gray_fraction": 0.9472236689814815,
+      "white_fraction": 0.0005960648148148148,
+      "view_white_fraction": 0.0015592849794238684,
+      "view": 14,
+      "box": [
+        448,
+        504,
+        1024,
+        828
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -5.023185729980469
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -5.3415985107421875
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D614",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9986329743543437,
+      "red_pixels": 14269,
+      "near_gray_fraction": 0.6056872106481481,
+      "white_fraction": 0.005380015432098766,
+      "view_white_fraction": 0.005380015432098766,
+      "view": 0,
+      "box": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -8.85096549987793
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -8.85096549987793
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D615",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9973683260251155,
+      "red_pixels": 44851,
+      "near_gray_fraction": 0.3953154839409722,
+      "white_fraction": 0.0036846245659722223,
+      "view_white_fraction": 0.0036846245659722223,
+      "view": 0,
+      "box": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -3.228527069091797
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -3.228527069091797
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D618",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9986329743543437,
+      "red_pixels": 4609,
+      "near_gray_fraction": 0.917875675154321,
+      "white_fraction": 0.0001654128086419753,
+      "view_white_fraction": 0.0001661093964334705,
+      "view": 3,
+      "box": [
+        0,
+        432,
+        1152,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.780487060546875
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -9.669252395629883
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D621",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.998498817743263,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 0.025789930555555556,
+      "view_white_fraction": 0.0675244743441358,
+      "view": 4,
+      "box": [
+        512,
+        288,
+        1280,
+        720
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -3.6553382873535156
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -7.875608444213867
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D638",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9986749775827868,
+      "red_pixels": 3352,
+      "near_gray_fraction": 0.4072511574074074,
+      "white_fraction": 0.0056028163580246915,
+      "view_white_fraction": 0.011986668381344307,
+      "view": 4,
+      "box": [
+        768,
+        432,
+        1920,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -3.145536422729492
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.352500915527344
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D641",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.997603269129871,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 0.004555952074759945,
+      "view_white_fraction": 0.01639003224512237,
+      "view": 5,
+      "box": [
+        0,
+        0,
+        692,
+        389
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -9.062057495117188
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -1.903219223022461
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D642",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9985449370614672,
+      "red_pixels": 187,
+      "near_gray_fraction": 0.36657888290053897,
+      "white_fraction": 0.0014775232729054386,
+      "view_white_fraction": 0.00015915119363395225,
+      "view": 19,
+      "box": [
+        586,
+        582,
+        963,
+        832
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.8686389923095703
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -6.068687438964844
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D675",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9947798743064417,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 0.001405658143939394,
+      "view_white_fraction": 0.012296869887664957,
+      "view": 8,
+      "box": [
+        492,
+        0,
+        704,
+        173
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.748378753662109
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -6.078023910522461
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D685",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9496693674025232,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 0.0008851453993055556,
+      "view_white_fraction": 0.00018159842785493826,
+      "view": 3,
+      "box": [
+        0,
+        576,
+        1536,
+        1440
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.912708282470703
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -7.043855667114258
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D691",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9985896415033819,
+      "red_pixels": 93887,
+      "near_gray_fraction": 0.40966290509259257,
+      "white_fraction": 0.07338107638888888,
+      "view_white_fraction": 1.071673525377229e-05,
+      "view": 15,
+      "box": [
+        896,
+        504,
+        1472,
+        828
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -1.5070610046386719
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a bright reflection of a lamp on glass or shiny metal",
+        "margin": -8.79475212097168
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D701",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9905874104123901,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 0.0013642939814814815,
+      "view_white_fraction": 0.001103823731138546,
+      "view": 1,
+      "box": [
+        0,
+        0,
+        1152,
+        648
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -5.634698867797852
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -5.810903549194336
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D707",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9986329743543437,
+      "red_pixels": 2440,
+      "near_gray_fraction": 0.9322752700617284,
+      "white_fraction": 0.023664641203703703,
+      "view_white_fraction": 0.10425240054869685,
+      "view": 14,
+      "box": [
+        448,
+        504,
+        1024,
+        828
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -0.27718353271484375
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.770042419433594
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D708",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9783846672373524,
+      "red_pixels": 243,
+      "near_gray_fraction": 0.2570548804012346,
+      "white_fraction": 0.03031057098765432,
+      "view_white_fraction": 0.0,
+      "view": 4,
+      "box": [
+        768,
+        432,
+        1920,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -1.5028419494628906
+      },
+      "clip_crop": {
+        "fire": "a small open flame burning material",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -0.9095668792724609
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D710",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.998451238905712,
+      "red_pixels": 3112,
+      "near_gray_fraction": 0.8003337191358024,
+      "white_fraction": 0.002298900462962963,
+      "view_white_fraction": 0.0016128686556927299,
+      "view": 11,
+      "box": [
+        896,
+        252,
+        1472,
+        576
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.185514450073242
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -1.31103515625
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D724",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9830850867332734,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 0.0306900505829904,
+      "view_white_fraction": 0.3345988677058413,
+      "view": 12,
+      "box": [
+        1612,
+        302,
+        2304,
+        691
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": 2.5435962677001953
+      },
+      "clip_crop": {
+        "fire": "a small open flame burning material",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": 3.1819076538085938
+      },
+      "clip_veto": true
+    },
+    {
+      "id": "D726",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.998451238905712,
+      "red_pixels": 517,
+      "near_gray_fraction": 0.8137755594135803,
+      "white_fraction": 0.035573398919753085,
+      "view_white_fraction": 0.04395468964334705,
+      "view": 11,
+      "box": [
+        896,
+        252,
+        1472,
+        576
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -0.019947052001953125
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -4.28449821472168
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D739",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        577,
+        66
+      ],
+      "score": 0.997748152720497,
+      "red_pixels": 3947,
+      "near_gray_fraction": 0.6231254822530864,
+      "white_fraction": 0.07784239969135802,
+      "view_white_fraction": 0.13973819015775035,
+      "view": 2,
+      "box": [
+        768,
+        0,
+        1920,
+        648
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -3.9271183013916016
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -3.829496383666992
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D741",
+      "truth": 0,
+      "small": null,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9867771782476948,
+      "red_pixels": 0,
+      "near_gray_fraction": 1.0,
+      "white_fraction": 4.2317708333333335e-05,
+      "view_white_fraction": 0.00010850694444444444,
+      "view": 12,
+      "box": [
+        896,
+        168,
+        1280,
+        384
+      ],
+      "clip_whole": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -5.157758712768555
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "bright sunlight shining through a window or doorway",
+        "margin": -2.8577308654785156
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D745",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9986329743543437,
+      "red_pixels": 2179,
+      "near_gray_fraction": 0.8513941936728395,
+      "white_fraction": 0.004201388888888889,
+      "view_white_fraction": 0.0005465534979423868,
+      "view": 1,
+      "box": [
+        0,
+        0,
+        1152,
+        648
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -7.07176399230957
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -5.506040573120117
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D758",
+      "truth": 1,
+      "small": 1,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9985449370614672,
+      "red_pixels": 134,
+      "near_gray_fraction": 0.8107552083333334,
+      "white_fraction": 0.00016348379629629628,
+      "view_white_fraction": 0.0004541216563786008,
+      "view": 2,
+      "box": [
+        768,
+        0,
+        1920,
+        648
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -3.1372928619384766
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a vehicle headlamp or headlight illuminating the scene",
+        "margin": -0.35921287536621094
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D786",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9986329743543437,
+      "red_pixels": 106373,
+      "near_gray_fraction": 0.7576398533950617,
+      "white_fraction": 0.0015108989197530865,
+      "view_white_fraction": 0.0015108989197530865,
+      "view": 0,
+      "box": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -6.678863525390625
+      },
+      "clip_crop": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -6.678863525390625
+      },
+      "clip_veto": false
+    },
+    {
+      "id": "D794",
+      "truth": 1,
+      "small": 0,
+      "weight_ratio": [
+        1,
+        1
+      ],
+      "score": 0.9985896415033819,
+      "red_pixels": 19200,
+      "near_gray_fraction": 0.8815060763888889,
+      "white_fraction": 0.0354002700617284,
+      "view_white_fraction": 0.038017618312757205,
+      "view": 16,
+      "box": [
+        1344,
+        504,
+        1920,
+        828
+      ],
+      "clip_whole": {
+        "fire": "a surveillance camera image showing real open flames and fire",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -2.3486080169677734
+      },
+      "clip_crop": {
+        "fire": "a white flame from combustion seen by a black and white security camera",
+        "light": "a round lens flare or camera glare from a strong light source",
+        "margin": -8.835981369018555
+      },
+      "clip_veto": false
+    }
+  ]
+}

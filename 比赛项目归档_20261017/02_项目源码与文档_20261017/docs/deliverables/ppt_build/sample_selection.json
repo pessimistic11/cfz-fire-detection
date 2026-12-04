@@ -1,0 +1,36 @@
+{
+ "sel_tp": [
+  "20250526_firesmoke_00805.jpg",
+  "20260116_fs_sjt_00903.jpg",
+  "20260116_fs_sjt_00119.jpg",
+  "raw_fire_relabel_dp_20565.jpg",
+  "20260116_fs_sjt_00693.jpg",
+  "raw_fire_relabel_dp_20566.jpg",
+  "20260320_sjt_fs_2110.jpg",
+  "raw_fire_relabel_dp_20354.jpg",
+  "20260116_fs_sjt_00166.jpg",
+  "20260320_sjt_fs_1920.jpg"
+ ],
+ "sel_fp": [
+  "raw_fire_relabel_dp_20662.jpg",
+  "20260116_fs_sjt_00739.jpg",
+  "20260116_fs_sjt_00560.jpg",
+  "20250526_firesmoke_01208.jpg",
+  "20260116_fs_sjt_00974.jpg",
+  "raw_fire_relabel_dp_20681.jpg"
+ ],
+ "gal": [
+  "raw_fire_relabel_dp_20435.jpg",
+  "20260116_fs_sjt_00902.jpg",
+  "raw_fire_relabel_dp_20436.jpg",
+  "raw_fire_relabel_dp_20474.jpg",
+  "20260116_fs_sjt_00325.jpg",
+  "20260320_sjt_fs_1546.jpg",
+  "raw_fire_relabel_dp_20449.jpg",
+  "20250526_firesmoke_00141.jpg",
+  "20260116_fs_sjt_00312.jpg",
+  "20250526_firesmoke_00969.jpg",
+  "raw_fire_relabel_dp_20661.jpg",
+  "0ceaac62c19eb77b75d3d34475d3615e_07705.jpg"
+ ]
+}

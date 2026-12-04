@@ -1,0 +1,71 @@
+{
+  "script": "a16_preflight_for_b_20261124.py",
+  "b_rule_module": "F:\\AI\\决赛准备_20261118\\多尺度视图复核_20261124\\B_规则与指标\\multiscale_rule.py",
+  "b_rule_sha256": "1bb1b12fe5e312ace7870aae6ce0a632f1fbede8fc519e4a7adec4fa30e610c7",
+  "receipt_binding": {
+    "3a7a6492acd3fae982cdefe74f1c51b797f3e76b6fa7db1ff45c444092111cec": true,
+    "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283": true,
+    "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54": true,
+    "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215": true
+  },
+  "receipt_binding_ok": true,
+  "rows": 1200,
+  "ids_match_expected_1200": true,
+  "label_fields_present": [],
+  "label_free": true,
+  "box_failures": [],
+  "box_failure_count": 0,
+  "score_failures": [],
+  "score_failure_count": 0,
+  "geometry_probe_100px": {
+    "5": [
+      1
+    ],
+    "6": [
+      1
+    ],
+    "7": [
+      2
+    ],
+    "8": [
+      2
+    ],
+    "9": [
+      1
+    ],
+    "10": [
+      1
+    ],
+    "11": [
+      2
+    ],
+    "12": [
+      2
+    ],
+    "13": [
+      3
+    ],
+    "14": [
+      3
+    ],
+    "15": [
+      4
+    ],
+    "16": [
+      4
+    ],
+    "17": [
+      3
+    ],
+    "18": [
+      3
+    ],
+    "19": [
+      4
+    ],
+    "20": [
+      4
+    ]
+  },
+  "pass": true
+}

@@ -1,0 +1,32 @@
+# 本机 / 离线评估依赖最小集（2026-07-17）
+#
+# 用途：运行 docs/validation/ 下的离线评估脚本（bootstrap CI、candidate 比较、image-level 评估）
+# 与 scripts/ 下的纯逻辑脚本（multiscale_fusion、search_trigger_rules_v2、build_* 等）。
+# **不**用于云端 VLM 训练（参见 requirements-train-cloud.txt）。
+#
+# 版本标注口径（与 docs/experiments/Q1环境与命令复现清单_20260717.md §2.2 一致）：
+#   - 本机实测 = 当前 C 盘 tmp/pytest_venv 实测
+#   - Q1 历史记录 = data/prototypes/qwen2vl_pilot_q1_no_neftune_20260715/run_manifest.json
+#   - 未知       = 无证据；用 >= 最小可行版本兜底，绝不假造精确版本
+#
+# 本机实测参考命令：
+#   tmp/pytest_venv/Scripts/python.exe -c "import importlib.metadata as m; print(m.version('pillow'))"
+
+# ---- 本机已实测 ----
+pillow==12.3.0        # 本机实测: importlib.metadata.version('pillow') -> 12.3.0
+                       # Q1 历史 (run_manifest.json:15): Pillow 12.3.0 — 同源
+
+# ---- 本机未装但评估脚本可能需要 ----
+# numpy:  本机 unknown；Q1 历史 run_manifest.json:16 = 2.5.1
+#        当前评估脚本（bootstrap_metric_ci / evaluate_*）以 numpy 数值为主；
+#        因 Q1 历史与本机均无法精确锁定到主版本号，**用最小可行版本**。
+numpy>=1.24,<3.0      # 未知精确主版本；>=1.24 兼容 3.13（Q1 使用 Python 3.13.5），<3 避免破坏性变更
+
+# ---- 离线评估脚本常用 ----
+# 这些脚本在 docs/validation/ 下跑盲评指标，本身不依赖 torch；
+# 但 evaluate_blind_image_level.py 等会复用 torch 的 image-level 评估。
+# 为避免误锁 torch 大版本（Q1 = 2.13.0，但本机未装），标记为"未知精确版本"。
+torch>=2.0,<3.0       # 未知精确版本；>=2.0 与 Q1 路径一致
+torchvision>=0.15,<1.0  # 未知精确版本
+pyyaml>=6.0,<7.0      # 未知精确版本（candidates_val.yaml 等依赖）
+pytest>=8.0,<10.0     # 本地回归测试入口 scripts/run_unit_tests.py 需要

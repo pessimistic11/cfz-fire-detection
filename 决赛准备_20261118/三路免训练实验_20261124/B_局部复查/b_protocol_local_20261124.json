@@ -1,0 +1,53 @@
+{
+  "protocol": {
+    "protocol_id": "CFZ_local_recheck_20261124",
+    "revision": 1,
+    "start_set": "纯0.55=1 且 只查光源=0",
+    "matched_component_rect": "已匹配显著亮斑包围框的合并外接矩形",
+    "workspace": "最高分视图 1.5 倍上下文；只跑整图时取整图",
+    "crops": {
+      "order": [
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ],
+      "left": "[L,T,l,B]",
+      "right": "[r,T,R,B]",
+      "top": "[L,T,R,t]",
+      "bottom": "[L,b,R,B]",
+      "side_min_pixels_inclusive": 48,
+      "area_min_workspace_ratio": [
+        1,
+        20
+      ],
+      "dedupe": "按左、右、上、下顺序对裁剪几何去重",
+      "max_crops": 4,
+      "resample": "原图 RGB，保留原色"
+    },
+    "local_scoring": {
+      "model": "V_official 冻结权重",
+      "views": 21,
+      "preprocess": "384 letterbox pad=128，BF16 autocast，8+8+5",
+      "fire_p_min_inclusive": 0.55
+    },
+    "decision": {
+      "any_local_ge": "恢复原主模型告警",
+      "otherwise": "维持上轮撤回",
+      "no_valid_crop": "保留原主模型告警，单列 local_insufficient，不计入定位找回真火"
+    }
+  },
+  "frozen_at": "2026-11-24T12:00:00+08:00",
+  "note": "本文件在读取任何评估标签前写入；B 的配对结果不含火情真值，评估另存",
+  "code_sha256": {
+    "01_脚本/b_local_rules_20261124.py": "9dbc32f5e4b0a6ab6685398d39d6b08fe1e07f868afc1b267722a90baf74a0b3",
+    "01_脚本/b_local_run_20261124.py": "24862ffbf69ece5b06bbcbfd62de2126e43ae28d379a68604a3b198071fad4a0",
+    "01_脚本/b_local_geometry_tests_20261124.py": "b705df3ed984de442bb693428ce552922e9d6791568d65dfe9ac38c7c00a3e01"
+  },
+  "upstream_sha256": {
+    "A/light_recheck.py": "250044ad2f54ab8b899fafc9e217dc431c97e7fe4a3b640606298cac2c4bef91",
+    "A/protocol_20261124.json": "1a3648f92e60cb57f8ae2d862400c635c1b46703419ca7f1f95cf4ac44600fde",
+    "只查光源结果": "89479e5dc56b15a045084019c58682a2cae90b3bdb469cd3ea2c9e1f89e3933b",
+    "21视图缓存": "3a7a6492acd3fae982cdefe74f1c51b797f3e76b6fa7db1ff45c444092111cec"
+  }
+}

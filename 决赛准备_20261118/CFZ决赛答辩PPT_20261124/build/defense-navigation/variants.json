@@ -1,0 +1,54 @@
+{
+  "sections": [
+    {
+      "slide": 2,
+      "chapter": 0,
+      "art": "architecture"
+    },
+    {
+      "slide": 3,
+      "chapter": 1,
+      "art": "architecture"
+    },
+    {
+      "slide": 4,
+      "chapter": 1,
+      "art": "results"
+    },
+    {
+      "slide": 5,
+      "chapter": 2,
+      "art": "cases"
+    },
+    {
+      "slide": 6,
+      "chapter": 2,
+      "art": "results"
+    },
+    {
+      "slide": 7,
+      "chapter": 3,
+      "art": "cases"
+    },
+    {
+      "slide": 8,
+      "chapter": 3,
+      "art": "cases"
+    },
+    {
+      "slide": 9,
+      "chapter": 4,
+      "art": "results"
+    },
+    {
+      "slide": 11,
+      "chapter": 5,
+      "art": "cases"
+    }
+  ],
+  "assets": {
+    "architecture": "06_架构训练_浅青蓝仓储线稿.png",
+    "cases": "07_实测复判_冷灰折光.png",
+    "results": "08_实验结果_暖白香槟光.png"
+  }
+}

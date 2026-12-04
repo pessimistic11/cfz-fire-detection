@@ -1,0 +1,55 @@
+{
+  "scope": "roi_red_pixel_veto_safe_20261017",
+  "created_at_utc": "2026-10-17T04:26:44.670100+00:00",
+  "rule": "whole_zero_red_veto; otherwise exact_replay_only_roi_zero_red_veto; other positives preserved",
+  "threshold": 0.55,
+  "replay_abs_tolerance": 1e-06,
+  "red_mask": "((H<=10)|(H>=170))&(S>=80)&(V>=80)",
+  "window_definition": "current replay first argmax among all21 including full image; no claim of original saved window",
+  "numeric_mismatch_action": "preserve baseline positive; no per-image allowlist",
+  "post_test_method_revision": true,
+  "old_rev2_remains_stopped": true,
+  "new_official_score": null,
+  "automatic_upload": false,
+  "sources": [
+    {
+      "path": "C:/Users/34756/Desktop/人工智能挑战赛/scripts/roi_red_pixel_veto_safe_20261017/export_safe_20261017.py",
+      "sha256": "18529449a8a2546084735249d342f4f3021a50273eddd82e9b73b6144068223a"
+    },
+    {
+      "path": "C:/Users/34756/Desktop/人工智能挑战赛/scripts/roi_red_pixel_veto_safe_20261017/test_safe_20261017.py",
+      "sha256": "4027098644dc87d31d5986872fbe690418eccd9adfd9a5a97c319503224f1afc"
+    },
+    {
+      "path": "C:/Users/34756/Desktop/人工智能挑战赛/scripts/red_pixel_veto_20261017/run.py",
+      "sha256": "834cf5811f35b558e82462ab563e4a8537163613b023abfb370d93f7aac26644"
+    },
+    {
+      "path": "C:/Users/34756/Desktop/人工智能挑战赛/scripts/roi_red_pixel_veto_20261017/gallery.py",
+      "sha256": "2ec5b32b7d8c8b9b546321f1d9e6263b06b24a6d507b2d70bdf183e2c6467189"
+    }
+  ],
+  "json_inputs": {
+    "baseline": {
+      "path": "F:/AI/fire_project/runs/visual_threshold_candidates_20261016/attempt1_20261016/submission_ready_20261016/V_official_T055_20261016.json",
+      "sha256": "e8d8ceadac0ad71b0a563ce599ada409c5e53ba5c3fcf5f614ecde4a550a8970"
+    },
+    "manifest": {
+      "path": "F:/AI/fire_project/runs/official_test_release_20261014/attempt1_20261014/test_manifest_20261014.json",
+      "sha256": "733ca129ac78a682fb3d32b1a284a96859e4990e03f449709c71e5ca1f5198b7"
+    },
+    "reviewed_diagnostic_audit": {
+      "path": "F:/AI/fire_project/reviews/roi_red_pixel_veto_20261017/full_review_attempt1_20261017/diagnostic_reaudit_20261017.json",
+      "sha256": "f40b6acb6dfbc57cf25d99bbc3ed5c6e369b0182d1e34551092b6b462d581589"
+    }
+  },
+  "score_csv": {
+    "path": "F:/AI/fire_project/runs/competition_day_20261014/B_inference/formal_attempt1_20261014/final/predictions_20261014.csv",
+    "sha256": "f2506df15b016a51393cb181d09dac58e041ba6ea3f699c19789800faa4012d9"
+  },
+  "diagnostic_progress": {
+    "path": "F:/AI/fire_project/runs/roi_red_pixel_veto_20261017/diagnostic_attempt3_20261017/diagnostic_progress_20261017.jsonl",
+    "sha256": "ff2bc13879fd7eb60ef100bff2a31fa0dbcc2b2f6a2748c4a41d14b969058fb3"
+  },
+  "images_root": "F:/AI/火灾/数据集/算法1  测试集及结果提交说明/火情测试集图像"
+}

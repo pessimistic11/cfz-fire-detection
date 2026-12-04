@@ -1,0 +1,23 @@
+{
+  "scope": "Post-hoc diagnostic ceiling only, no deployment parameter selection",
+  "observed_no_loss_threshold": 0.07084083557128908,
+  "positives": {
+    "median": -5.134922027587891,
+    "fixed_margin_rejected": [],
+    "best_rejected_preserving_all_observed_positive": []
+  },
+  "old_blocked": {
+    "median": -6.496903419494629,
+    "fixed_margin_rejected": [
+      "D724"
+    ],
+    "best_rejected_preserving_all_observed_positive": [
+      "D724"
+    ]
+  },
+  "old_retained": {
+    "median": -3.929777145385742,
+    "fixed_margin_rejected": [],
+    "best_rejected_preserving_all_observed_positive": []
+  }
+}

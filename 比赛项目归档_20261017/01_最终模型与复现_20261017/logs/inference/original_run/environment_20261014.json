@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "scope": "competition_execution_20261014_environment",
+  "created_at_utc": "2026-10-14T11:24:59Z",
+  "environment_sha256": "a6404c79117f2e8534ada47ae3579d3cc8a805592f74f300a5df70edb07b9096",
+  "core": {
+    "interpreter": "F:\\AI\\fire_yolo\\Scripts\\python.exe",
+    "python_version": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+    "python_version_short": "3.11.0",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "os": {
+      "system": "Windows",
+      "release": "10",
+      "version": "10.0.26200"
+    },
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "cuda": "12.8",
+      "cudnn": 91900,
+      "transformers": "4.57.6",
+      "Pillow": "12.2.0",
+      "numpy": "2.4.4",
+      "ultralytics": "8.4.78",
+      "opencv-python": "4.13.0.92"
+    },
+    "torch_importable": true,
+    "cuda_available": true,
+    "tf32_defaults": {
+      "matmul_tf32": false,
+      "cudnn_tf32": true
+    },
+    "gpu_nvidia_smi": [
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "driver_version": "610.47",
+        "memory_total_mib": "8188 MiB",
+        "compute_cap": "8.9"
+      }
+    ]
+  },
+  "extra": {
+    "gpu_mode": "full",
+    "bf16_supported": true,
+    "device": null,
+    "notes": [
+      "CUDA context probe failed: AttributeError: 'torch._C._CudaDeviceProperties' object has no attribute 'major_minor'"
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+name: qwen2vl_qlora_pilot_v1
+status: q1_no_neftune_complete_passed_dev_only
+purpose: 验证短程 QLoRA 是否稳定、是否坍缩，以及 NEFTune 是否带来可重复收益。
+scope: engineering_development_only
+
+base_model:
+  cloud_path: /root/hf_cache/qwen2vl_2b
+  processor_backend: slow_pil
+  max_pixels: 100352
+  trust_remote_code: true
+  identity_manifest: /root/results/base_model_identity_20260715/manifest.json
+  identity_manifest_sha256: 8b7cd1c41cf6bdbbf01daf6162e3964e5ffb6f65f32c135d60f7bcfcce4cfa45
+  directory_identity_sha256: fdaade243a821de6329ab104ace8d1b1330c638e8d5a20fb92ff78515e4e5759
+
+train_data:
+  local_manifest: data/training/qwen_pilot_100_seed20260715/manifest.jsonl
+  cloud_manifest: /root/data/qwen_pilot_100_seed20260715/manifest.jsonl
+  source_manifest_sha256: e661fef93e9789d2eeeb26031215a7ae2d2e83aa2ce3db1a6032456295f79f4f
+  selected_manifest_sha256: d38a55efdae8e81d72b81a68f930f7468a058306dc282a95b2fffd0ae34de8ea
+  samples: 100
+  positives: 50
+  negatives: 50
+  selection_seed: 20260715
+
+evaluation:
+  cloud_manifest: /root/data/blind_val_v1/manifest.csv
+  cloud_images_dir: /root/data/blind_val_v1/images
+  filter_split: dev
+  expected_samples: 138
+  lockbox_allowed: false
+  note: 仅用于工程验证与早停，不具备候选晋升资格。
+  p0_same_environment:
+    completed_at: 2026-07-15
+    cloud_output_dir: /root/results/p0_slow_backend_baseline_20260715_v1
+    samples: 138
+    tp: 55
+    fp: 1
+    fn: 15
+    tn: 67
+    precision: 0.9821428571428571
+    recall: 0.7857142857142857
+    f1: 0.873015873015873
+    positive_rate: 0.4057971014492754
+
+common_training:
+  epochs: 2
+  batch_size: 1
+  gradient_accumulation_steps: 4
+  learning_rate: 0.00002
+  seed: 20260715
+  lora_rank: 16
+  lora_alpha: 32
+  use_4bit: true
+  eval_every_epochs: 1
+  early_stop_patience: 1
+  early_stop_min_delta: 0.003
+  collapse_min_positive_rate: 0.05
+  collapse_max_positive_rate: 0.95
+
+experiments:
+  - id: Q1_no_neftune
+    neftune_noise_alpha: 0.0
+    output_dir: /root/runs/qwen2vl_pilot_q1_no_neftune_20260715
+    local_output_dir: data/prototypes/qwen2vl_pilot_q1_no_neftune_20260715
+    completed_at: 2026-07-15
+    exit_code: 0
+    run_manifest_sha256: efff47dbd30519edb20e247cae1898dadb63bb7315bc435c8d5ef4f28382deed
+    adapter_model_sha256: 933707fb176459ff6dd263d77cf68053f8ea108b1587425d787393dd698b4c79
+    adapter_identity_sha256: 025cbf2e5a59e6933a241269e105aed9b9b6f1fda5cf2a79ea5f2a7e36266d74
+    best_epoch: 2
+    metrics:
+      samples: 138
+      tp: 68
+      fp: 2
+      fn: 2
+      tn: 66
+      precision: 0.9714285714285714
+      recall: 0.9714285714285714
+      f1: 0.9714285714285714
+      positive_rate: 0.5072463768115942
+    gate_decision: passed_engineering_gate_dev_only
+    note: 仅证明 QLoRA 短程工程可行；该结果仍基于 blind_val_v1 dev，不得视为正式泛化结论。
+  - id: Q2_neftune_alpha5
+    neftune_noise_alpha: 5.0
+    output_dir: /root/runs/qwen2vl_pilot_q2_neftune5_20260715
+    status: pending_q1_audit_decision
+
+technical_gate:
+  finite_loss_required: true
+  adapter_all_tensors_finite_required: true
+  run_manifest_required: true
+  eval_history_required: true
+  positive_rate_min: 0.05
+  positive_rate_max: 0.95
+
+engineering_gate:
+  minimum_f1: 0.80
+  minimum_recall: 0.65
+  maximum_f1_regression_vs_zero_shot: 0.03
+  zero_shot_reference_f1: 0.873015873015873
+  zero_shot_reference_recall: 0.7857142857142857
+  note: 未达到门槛则停止 QLoRA；达到门槛也只能等待 blind_val_v2 dev 后再决定是否扩大训练。
+
+full_d2_training:
+  allowed: false
+  unlock_condition: Q1/Q2 至少一组通过工程门槛，且 blind_val_v2 dev 已完成隔离审计。

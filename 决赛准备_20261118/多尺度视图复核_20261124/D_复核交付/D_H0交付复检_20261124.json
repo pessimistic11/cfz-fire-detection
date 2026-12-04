@@ -1,0 +1,18 @@
+{
+  "checked_at_bjt": "2026-11-24T01:31:34+08:00",
+  "preflight": {
+    "pass": true,
+    "checksummed_files": 217,
+    "matching_images": 200,
+    "fire": 49,
+    "safe": 151
+  },
+  "sealed_package": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\D_复核交付\\H0_封存技术包",
+  "manifest_sha256": "cddca470e908805eb6520b7b76a3c59a2605551c8ed63eeff13953f4d1b6e220",
+  "team_form_sha256": "959bbe25ab8e6c54a1a3dd3226d95da814bee0cff997527cbbde67a9ce1e6c44",
+  "unsigned_pledge_sha256": "f8d7f0cd5cfe559f6eb1bee4fab01599a2f8bdfe8a8106e7c80a0bf1f292fe42",
+  "signed_pdf_in_materials_folder": false,
+  "final_zip_exists": false,
+  "netdisk_download_verification": false,
+  "packaging_runbook": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\D_复核交付\\D_H0签字后打包与提交_20261123.md"
+}

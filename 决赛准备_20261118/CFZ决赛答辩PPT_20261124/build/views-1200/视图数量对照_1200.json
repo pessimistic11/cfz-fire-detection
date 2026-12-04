@@ -1,0 +1,193 @@
+{
+  "images": 1200,
+  "scored": 1190,
+  "uncertain": 10,
+  "threshold": 0.55,
+  "metrics": {
+    "1": {
+      "tp": 45,
+      "fp": 16,
+      "fn": 41,
+      "tn": 1088,
+      "f1": 0.6122448979591837,
+      "small_hits": 11,
+      "small_total": 40
+    },
+    "5": {
+      "tp": 63,
+      "fp": 67,
+      "fn": 23,
+      "tn": 1037,
+      "f1": 0.5833333333333334,
+      "small_hits": 21,
+      "small_total": 40
+    },
+    "21": {
+      "tp": 78,
+      "fp": 152,
+      "fn": 8,
+      "tn": 952,
+      "f1": 0.4936708860759494,
+      "small_hits": 34,
+      "small_total": 40
+    }
+  },
+  "cases": {
+    "D189": {
+      "image_id": "D189",
+      "image_sha256": "c07de8f4aa12426169eee8e9eac52230289d4a485910a2b67d528fb89d37b020",
+      "label": 1,
+      "split": "调参",
+      "label_source": "human",
+      "small_fire": true,
+      "scores": {
+        "1": 0.0029810327298548972,
+        "5": 0.0030753698500482333,
+        "21": 0.9985896415033819
+      },
+      "predictions": {
+        "1": 0,
+        "5": 0,
+        "21": 1
+      },
+      "highest_view_index": 10,
+      "highest_view_box": [
+        448,
+        252,
+        1024,
+        576
+      ],
+      "pixel_size": [
+        1920,
+        1080
+      ],
+      "original": "F:\\AI\\离线火情规则研究_1200张_20261123\\原图\\调参\\D189.jpg"
+    },
+    "D296": {
+      "image_id": "D296",
+      "image_sha256": "6753b2df6c3220b9e667461b13efdc052374dd964f3ae3466c71369cdfe2672d",
+      "label": 1,
+      "split": "调参",
+      "label_source": "human",
+      "small_fire": true,
+      "scores": {
+        "1": 0.003945406806602022,
+        "5": 0.003945406806602022,
+        "21": 0.9985896415033819
+      },
+      "predictions": {
+        "1": 0,
+        "5": 0,
+        "21": 1
+      },
+      "highest_view_index": 10,
+      "highest_view_box": [
+        448,
+        252,
+        1024,
+        576
+      ],
+      "pixel_size": [
+        1920,
+        1080
+      ],
+      "original": "F:\\AI\\离线火情规则研究_1200张_20261123\\原图\\调参\\D296.jpg"
+    },
+    "D424": {
+      "image_id": "D424",
+      "image_sha256": "092ca83a299255e3b0f85a6d4f9c74843fee06adfdb9b30f89bf9a5d56625ee7",
+      "label": 0,
+      "split": "调参",
+      "label_source": "human",
+      "small_fire": false,
+      "scores": {
+        "1": 0.16451646289656316,
+        "5": 0.16451646289656316,
+        "21": 0.9940889311437562
+      },
+      "predictions": {
+        "1": 0,
+        "5": 0,
+        "21": 1
+      },
+      "highest_view_index": 7,
+      "highest_view_box": [
+        597,
+        0,
+        981,
+        216
+      ],
+      "pixel_size": [
+        1280,
+        720
+      ],
+      "original": "F:\\AI\\离线火情规则研究_1200张_20261123\\原图\\调参\\D424.jpg"
+    },
+    "D724": {
+      "image_id": "D724",
+      "image_sha256": "d27ce3f4fe20341d082fb33f8c293e6b6e968a01f163e6f29fd70f3f68168f7d",
+      "label": 0,
+      "split": "调参",
+      "label_source": "human",
+      "small_fire": false,
+      "scores": {
+        "1": 0.0029810327298548972,
+        "5": 0.004905405705722035,
+        "21": 0.9830850867332734
+      },
+      "predictions": {
+        "1": 0,
+        "5": 0,
+        "21": 1
+      },
+      "highest_view_index": 12,
+      "highest_view_box": [
+        1612,
+        302,
+        2304,
+        691
+      ],
+      "pixel_size": [
+        2304,
+        1296
+      ],
+      "original": "F:\\AI\\离线火情规则研究_1200张_20261123\\原图\\调参\\D724.jpg"
+    },
+    "R170": {
+      "image_id": "R170",
+      "image_sha256": "d3b6f754b3fdacdb696cfd69bd7835a2009ab9164ff4d28e86949eee13b91c51",
+      "label": 1,
+      "split": "留出",
+      "label_source": "human",
+      "small_fire": true,
+      "scores": {
+        "1": 0.032589744766025344,
+        "5": 0.9981897889737974,
+        "21": 0.9983515170581486
+      },
+      "predictions": {
+        "1": 0,
+        "5": 1,
+        "21": 1
+      },
+      "highest_view_index": 18,
+      "highest_view_box": [
+        448,
+        756,
+        1024,
+        1080
+      ],
+      "pixel_size": [
+        1920,
+        1080
+      ],
+      "original": "F:\\AI\\离线火情规则研究_1200张_20261123\\原图\\留出\\R170.jpg"
+    }
+  },
+  "max_visual_score_difference": 1.1102230246251565e-16,
+  "inputs": {
+    "F:\\AI\\决赛准备_20261118\\多尺度视图复核_20261124\\A_视图分数\\out\\A_21视图分数_20261124.jsonl": "3a7a6492acd3fae982cdefe74f1c51b797f3e76b6fa7db1ff45c444092111cec",
+    "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\result_1200.json": "9831586d8c329d78204b01a4e8cb1e8dc65b561e8f7a30146a12c1ef8f25aac3",
+    "F:\\AI\\决赛准备_20261118\\答辩算法证据_20261124\\视觉视图数量对照_20261124.json": "ba78ce3f83855ef34fd8aa50d9b16d59aecf5aa7ea11fc5bc4bb299f209ea357"
+  }
+}

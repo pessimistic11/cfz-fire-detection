@@ -1,0 +1,24 @@
+{"at_utc": "2026-10-14T11:25:15Z", "event": "resume_decision", "shard": "shard_00", "reuse": true, "reason": null}
+{"at_utc": "2026-10-14T11:25:15Z", "event": "resume_decision", "shard": "shard_01", "reuse": true, "reason": null}
+{"at_utc": "2026-10-14T11:25:15Z", "event": "resume_decision", "shard": "shard_02", "reuse": true, "reason": null}
+{"at_utc": "2026-10-14T11:25:15Z", "event": "resume_decision", "shard": "shard_03", "reuse": true, "reason": null}
+{"at_utc": "2026-10-14T11:25:15Z", "event": "resume_decision", "shard": "shard_04", "reuse": true, "reason": null}
+{"at_utc": "2026-10-14T11:25:15Z", "event": "resume_decision", "shard": "shard_05", "reuse": true, "reason": null}
+{"at_utc": "2026-10-14T11:25:15Z", "event": "resume_decision", "shard": "shard_06", "reuse": true, "reason": null}
+{"at_utc": "2026-10-14T11:25:15Z", "event": "resume_decision", "shard": "shard_07", "reuse": true, "reason": null}
+{"at_utc": "2026-10-14T11:25:15Z", "event": "resume_decision", "shard": "shard_08", "reuse": true, "reason": null}
+{"at_utc": "2026-10-14T11:25:15Z", "event": "resume_decision", "shard": "shard_09", "reuse": true, "reason": null}
+{"at_utc": "2026-10-14T11:25:15Z", "event": "resume_decision", "shard": "shard_10", "reuse": false, "reason": "not reusable: Shard shard_10 state is 'RUNNING', not VERIFIED"}
+{"at_utc": "2026-10-14T11:25:15Z", "event": "shard_reused", "shard": "shard_00", "source": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_00"}
+{"at_utc": "2026-10-14T11:25:16Z", "event": "shard_reused", "shard": "shard_01", "source": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_01"}
+{"at_utc": "2026-10-14T11:25:16Z", "event": "shard_reused", "shard": "shard_02", "source": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_02"}
+{"at_utc": "2026-10-14T11:25:16Z", "event": "shard_reused", "shard": "shard_03", "source": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_03"}
+{"at_utc": "2026-10-14T11:25:16Z", "event": "shard_reused", "shard": "shard_04", "source": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_04"}
+{"at_utc": "2026-10-14T11:25:16Z", "event": "shard_reused", "shard": "shard_05", "source": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_05"}
+{"at_utc": "2026-10-14T11:25:16Z", "event": "shard_reused", "shard": "shard_06", "source": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_06"}
+{"at_utc": "2026-10-14T11:25:16Z", "event": "shard_reused", "shard": "shard_07", "source": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_07"}
+{"at_utc": "2026-10-14T11:25:17Z", "event": "shard_reused", "shard": "shard_08", "source": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_08"}
+{"at_utc": "2026-10-14T11:25:17Z", "event": "shard_reused", "shard": "shard_09", "source": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_09"}
+{"at_utc": "2026-10-14T11:25:17Z", "event": "device_lock_acquired", "path": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\executor_device_20261014.lock", "took_over_from_stale": false}
+{"at_utc": "2026-10-14T11:25:17Z", "event": "shard_started", "shard": "shard_10", "count": 193}
+{"at_utc": "2026-10-14T11:28:04Z", "event": "shard_verified", "shard": "shard_10", "seconds": 166.8, "labels_positive": 47}

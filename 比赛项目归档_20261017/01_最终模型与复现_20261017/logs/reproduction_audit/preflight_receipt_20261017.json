@@ -1,0 +1,10 @@
+{
+  "pass": true,
+  "count": 1100,
+  "positive": 864,
+  "rois": 1445,
+  "views": 23100,
+  "historical_records_exact": true,
+  "source_sha256": "c0ed84528c4549f9e0d83d631639048d907e0a96289aac9d7957f6d0cf75e18f",
+  "original_final_model_weights_not_loaded": true
+}

@@ -1,0 +1,19 @@
+{
+  "protocol_sha256": "1a3648f92e60cb57f8ae2d862400c635c1b46703419ca7f1f95cf4ac44600fde",
+  "input_manifest_sha256": "02d507c751aed20fa75332b2b3f3e11f43ce8eb75df9197095e3e4792d117df1",
+  "input_manifest": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\independent_controls_01\\detector_manifest_blind.jsonl",
+  "prepare_receipt_sha256": "cc38ff3f0abbda6f99db1d1a0be6c23b5da64c0c934b9c275deb5e580618dd1c",
+  "output_sha256": "46ce2fc480e52481bec2b698ad077eb0e5736bc3b2c8a51eab13560a690f92e1",
+  "detector_lock_sha256": "aa5c1442ff01f32f86612dece90d3a946d514fb1e7044b0cc70d2f1a44a0c4ed",
+  "approval_sha256": "d63fa9595a53f952aa0124e5c12cef35bfa1ca09b30827f9390802d62eaf06d3",
+  "rows": 56,
+  "members": 32,
+  "view_counts": {
+    "whole/ok": 32,
+    "context/ok": 24
+  },
+  "failures": [],
+  "detector_seconds": 18.215231899972423,
+  "seconds": 18.319849499996053,
+  "peak_reserved_mib": 3148.0
+}

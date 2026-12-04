@@ -1,0 +1,15 @@
+{
+  "calibration_source": "2026-10-08 production registration, official training-only 1100 OOF",
+  "candidate": "V_official",
+  "color_rule": false,
+  "frozen_files_sha256": {
+    "01-代码/predict_20261118.py": "77a54d0ed4905c434075dfb97e055150bee50af98d85a21ac8eea10e03eec764",
+    "01-代码/visual_inference_20261118.py": "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283",
+    "02-权重/models/FINAL_VISUAL/last.pt": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54",
+    "02-权重/pack_config.json": "394f43d016c0e55bd80366bc4451ff7fb80a5bc929373766c256e785f81b9c9e",
+    "02-权重/vision_weights/config.json": "b1b2481aa448d0cd29001bcf5244e72fa8f916dd8348bd18abf9e5533105b96c",
+    "02-权重/vision_weights/model.safetensors": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215"
+  },
+  "no_test_selection": true,
+  "threshold": "0.014730332884937525"
+}

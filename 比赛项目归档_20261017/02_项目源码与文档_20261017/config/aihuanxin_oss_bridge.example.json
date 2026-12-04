@@ -1,0 +1,7 @@
+{
+  "bridge_id": "fire-detection-910b",
+  "remote_base": "aihuanxin/REPLACE_BUCKET/codex-bridge/fire-detection-910b",
+  "hmac_key_file": "bridge_hmac.key",
+  "mc_bin": "tools/minio/mc.exe",
+  "mc_config_dir": "mc"
+}

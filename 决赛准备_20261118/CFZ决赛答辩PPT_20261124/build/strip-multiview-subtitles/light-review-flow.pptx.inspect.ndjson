@@ -1,0 +1,27 @@
+{"kind":"deck","id":"pr/oioo8e","name":"Deck"}
+{"kind":"layout","id":"ly/43y58za9","editable":false,"name":"Master","type":"master"}
+{"kind":"layout","id":"ly/utsvqdgb","editable":false,"name":"Title Slide","type":"title","placeholders":[{"name":"title","type":"title"},{"name":"subtitle","type":"subtitle"}]}
+{"kind":"layout","id":"ly/1cbuhcvi","editable":false,"name":"Section Header","type":"sectionHeader","placeholders":[{"name":"title","type":"title"}]}
+{"kind":"layout","id":"ly/o76dsb21","editable":false,"name":"Title and Body","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/vq147u5g","editable":false,"name":"Title and Two Column","type":"twoColTx","placeholders":[{"name":"title","type":"title"},{"name":"Left column","type":"body"},{"name":"Right column","type":"body"}]}
+{"kind":"layout","id":"ly/yp0fahwj","editable":false,"name":"Title and One Column","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/yt03el43","editable":false,"name":"Blank","type":"blank"}
+{"kind":"slide","id":"sl/l64lfb","slideIndex":0,"layout":{"id":"ly/yt03el43","name":"Blank"},"title":"光源复判","textShapes":6,"backgroundColor":"rgba(255,255,255,1)"}
+{"kind":"shape","id":"sh/03elsf6l","slideIndex":0,"position":{"left":355,"top":510,"width":244,"height":62},"name":"光源复判流程底","geometry":"roundRect","fillColor":"#F7FBFC","lineColor":"#A6C3CA","lineWidth":1.1}
+{"kind":"textbox","id":"sh/fi54za50","slideIndex":0,"position":{"left":364,"top":514,"width":226,"height":32},"name":"光源复判流程名称","text":"光源复判","geometry":"rect","lineWidth":0,"style":{"fontSize":22,"typeface":"Microsoft YaHei","color":"#112F3D","bold":true,"alignment":"center"}}
+{"kind":"textbox","id":"sh/ehw3q5of","slideIndex":0,"position":{"left":364,"top":543,"width":226,"height":24},"name":"光源复判流程状态","text":"撤回告警","geometry":"rect","lineWidth":0,"style":{"fontSize":16,"typeface":"Microsoft YaHei","color":"#456575","alignment":"center"}}
+{"kind":"shape","id":"sh/p8nm5kn2","slideIndex":0,"position":{"left":681,"top":510,"width":244,"height":62},"name":"火焰框复核流程底","geometry":"roundRect","fillColor":"#133C4A","lineColor":"#133C4A","lineWidth":1.1}
+{"kind":"textbox","id":"sh/o7elwf6h","slideIndex":0,"position":{"left":690,"top":514,"width":226,"height":32},"name":"火焰框复核流程名称","text":"火焰框复核","geometry":"rect","lineWidth":0,"style":{"fontSize":22,"typeface":"Microsoft YaHei","color":"#F3FAFB","bold":true,"alignment":"center"}}
+{"kind":"textbox","id":"sh/n6543a5w","slideIndex":0,"position":{"left":690,"top":543,"width":226,"height":24},"name":"火焰框复核流程状态","text":"双框配对通过","geometry":"rect","lineWidth":0,"style":{"fontSize":16,"typeface":"Microsoft YaHei","color":"#CDE6E9","alignment":"center"}}
+{"kind":"shape","id":"sh/25w3u5ob","slideIndex":0,"position":{"left":611,"top":534,"width":57,"height":12},"name":"撤回原图进入复核","geometry":"rightArrow","fillColor":"#447A86","lineWidth":0}
+{"kind":"shape","id":"sh/5c32tgny","slideIndex":0,"position":{"left":802,"top":572,"width":2,"height":20},"name":"火焰框复核分支主干","geometry":"rect","fillColor":"#447A86","lineWidth":0}
+{"kind":"shape","id":"sh/4bulkb6d","slideIndex":0,"position":{"left":340,"top":591,"width":463,"height":33},"name":"分支到路灯案例","geometry":"custom","lineColor":"#BE704C","lineWidth":2}
+{"kind":"shape","id":"sh/idsvm5kf","slideIndex":0,"position":{"left":803,"top":591,"width":137,"height":33},"name":"分支到小火案例","geometry":"custom","lineColor":"#2F8589","lineWidth":2}
+{"kind":"shape","id":"sh/3e1cva10","slideIndex":0,"position":{"left":799,"top":587,"width":8,"height":8},"name":"双框通过分支节点","geometry":"ellipse","fillColor":"#447A86","lineWidth":0}
+{"kind":"shape","id":"sh/4fadof2l","slideIndex":0,"position":{"left":170,"top":627,"width":340,"height":49},"name":"误恢复路灯告警结果底","geometry":"roundRect","fillColor":"#F7ECE6","lineColor":"#E0B8A3","lineWidth":1.1}
+{"kind":"shape","id":"sh/5gjuxkj6","slideIndex":0,"position":{"left":335,"top":616,"width":10,"height":13},"name":"误恢复路灯告警箭头端","geometry":"downArrow","fillColor":"#BE704C","lineWidth":0}
+{"kind":"textbox","id":"sh/qhcvqpkr","slideIndex":0,"position":{"left":180,"top":629,"width":320,"height":44},"name":"误恢复路灯告警结果名称","text":"误恢复路灯告警","geometry":"rect","lineWidth":0,"style":{"fontSize":23,"typeface":"Microsoft YaHei","color":"#A3472D","bold":true,"alignment":"center"}}
+{"kind":"shape","id":"sh/rilczu1w","slideIndex":0,"position":{"left":770,"top":627,"width":340,"height":49},"name":"恢复小火告警结果底","geometry":"roundRect","fillColor":"#E0F1EE","lineColor":"#A2C9C3","lineWidth":1.1}
+{"kind":"shape","id":"sh/sjudsz2h","slideIndex":0,"position":{"left":935,"top":616,"width":10,"height":13},"name":"恢复小火告警箭头端","geometry":"downArrow","fillColor":"#2F8589","lineWidth":0}
+{"kind":"textbox","id":"sh/dk3u14j2","slideIndex":0,"position":{"left":780,"top":629,"width":320,"height":44},"name":"恢复小火告警结果名称","text":"恢复小火告警","geometry":"rect","lineWidth":0,"style":{"fontSize":23,"typeface":"Microsoft YaHei","color":"#176775","bold":true,"alignment":"center"}}
+{"kind":"notes","id":"nt/l64lfb","slideIndex":0,"text":""}

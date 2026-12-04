@@ -1,0 +1,147 @@
+{
+  "group": "external_49",
+  "members": 49,
+  "p_ge_090": 31,
+  "schemes": {
+    "A1": {
+      "members": 49,
+      "entered": 5,
+      "compressed": 5,
+      "no_pixels_changed": 0,
+      "dropped_below_055": 0,
+      "new_false_positive_0_to_1": 0,
+      "flips_down_ids": [],
+      "flips_up_ids": [],
+      "entered_by_label": {
+        "fire": 5,
+        "no_fire": 0,
+        "uncertain": 0
+      },
+      "entered_clusters": [
+        "FLAME-T:Point A/Tau",
+        "FLAME-T:Point B/Tau",
+        "FLAME-T:Point C/Tau",
+        "FLAME-T:Point D/Tau",
+        "FLAME-T:Point F/Tau"
+      ],
+      "entered_cluster_count": 5,
+      "dropped_by_label": {
+        "fire": 0,
+        "no_fire": 0,
+        "small_fire": 0
+      },
+      "confusion": {
+        "TP": 24,
+        "FP": 8,
+        "FN": 0,
+        "TN": 17
+      }
+    },
+    "A2": {
+      "members": 49,
+      "entered": 5,
+      "compressed": 5,
+      "no_pixels_changed": 0,
+      "dropped_below_055": 0,
+      "new_false_positive_0_to_1": 0,
+      "flips_down_ids": [],
+      "flips_up_ids": [],
+      "entered_by_label": {
+        "fire": 5,
+        "no_fire": 0,
+        "uncertain": 0
+      },
+      "entered_clusters": [
+        "FLAME-T:Point A/Tau",
+        "FLAME-T:Point B/Tau",
+        "FLAME-T:Point C/Tau",
+        "FLAME-T:Point D/Tau",
+        "FLAME-T:Point F/Tau"
+      ],
+      "entered_cluster_count": 5,
+      "dropped_by_label": {
+        "fire": 0,
+        "no_fire": 0,
+        "small_fire": 0
+      },
+      "confusion": {
+        "TP": 24,
+        "FP": 8,
+        "FN": 0,
+        "TN": 17
+      }
+    },
+    "A3": {
+      "members": 49,
+      "entered": 5,
+      "compressed": 5,
+      "no_pixels_changed": 0,
+      "dropped_below_055": 0,
+      "new_false_positive_0_to_1": 0,
+      "flips_down_ids": [],
+      "flips_up_ids": [],
+      "entered_by_label": {
+        "fire": 5,
+        "no_fire": 0,
+        "uncertain": 0
+      },
+      "entered_clusters": [
+        "FLAME-T:Point A/Tau",
+        "FLAME-T:Point B/Tau",
+        "FLAME-T:Point C/Tau",
+        "FLAME-T:Point D/Tau",
+        "FLAME-T:Point F/Tau"
+      ],
+      "entered_cluster_count": 5,
+      "dropped_by_label": {
+        "fire": 0,
+        "no_fire": 0,
+        "small_fire": 0
+      },
+      "confusion": {
+        "TP": 24,
+        "FP": 8,
+        "FN": 0,
+        "TN": 17
+      }
+    }
+  },
+  "baseline_pure_055": {
+    "TP": 24,
+    "FP": 8,
+    "FN": 0,
+    "TN": 17
+  },
+  "receipt": {
+    "script": "a41_scheme_matrix_20261124.py",
+    "group": "external_49",
+    "members": 49,
+    "forwards": 5,
+    "reused_forwards": 5,
+    "seconds": 7.724,
+    "per_forward_seconds": {
+      "mean": 0.723,
+      "p50": 0.529,
+      "p95": 1.533,
+      "max": 1.533
+    },
+    "peak_cuda_reserved_mib": 888.0,
+    "protocol_sha256": "518cb88740f15d5705cb3a730bf77ebd50dcede6f1a2d07015835089764204d6",
+    "rule_module_sha256": "ac245bff9bef5a8652afe16f0bafc9c444b7f72093da11b916eea84ed542b095",
+    "code_sha256": "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283",
+    "weights": {
+      "last.pt": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54",
+      "model.safetensors": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215"
+    },
+    "environment": {
+      "python": "3.11.0",
+      "torch": "2.11.0+cu128",
+      "cuda": "12.8",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+    },
+    "output": {
+      "path": "F:\\AI\\决赛准备_20261118\\A长程探索_20261124\\运行\\A_逐图对照_external_49_20261124.jsonl",
+      "sha256": "4fada93a6923fe9b12946dfda1b1b15fc46a9798f9ed1099a7eb50fffd7adc01"
+    }
+  }
+}

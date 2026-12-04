@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "scope": "red_pixel_veto_20261017",
+  "created_date": "2026-10-17",
+  "status": "FROZEN_BEFORE_PIXEL_COUNTS",
+  "base_official_f1_display": "0.6455",
+  "baseline": {
+    "path": "F:/AI/fire_project/runs/visual_threshold_candidates_20261016/attempt1_20261016/submission_ready_20261016/V_official_T055_20261016.json",
+    "sha256": "e8d8ceadac0ad71b0a563ce599ada409c5e53ba5c3fcf5f614ecde4a550a8970",
+    "positive_count": 1199,
+    "total_count": 5313
+  },
+  "manifest": {
+    "path": "F:/AI/fire_project/runs/official_test_release_20261014/attempt1_20261014/test_manifest_20261014.json",
+    "sha256": "733ca129ac78a682fb3d32b1a284a96859e4990e03f449709c71e5ca1f5198b7"
+  },
+  "images_root": "F:/AI/火灾/数据集/算法1  测试集及结果提交说明/火情测试集图像",
+  "display_scores": {
+    "path": "F:/AI/fire_project/runs/competition_day_20261014/B_inference/formal_attempt1_20261014/final/predictions_20261014.csv",
+    "sha256": "f2506df15b016a51393cb181d09dac58e041ba6ea3f699c19789800faa4012d9",
+    "column": "old_visual_score",
+    "use": "audit_display_only_never_select_rule"
+  },
+  "rule": {
+    "decode": "PIL.ImageOps.exif_transpose(image).convert('RGB')",
+    "resolution": "full_original_oriented_no_resize_no_crop",
+    "color_conversion": "cv2.COLOR_RGB2HSV",
+    "hue_scale": "OpenCV_uint8_0_to_179",
+    "red": "((H <= 10) OR (H >= 170)) AND (S >= 80) AND (V >= 80)",
+    "keep_if": "red_pixel_count >= 1",
+    "apply_to": "baseline_label == 1",
+    "original_zero": "unchanged",
+    "roi_or_ratio_or_component_or_score_exception": false
+  },
+  "candidate_file": "V_official_T055_RED_VETO_20261017.json",
+  "review_status": "PENDING_R",
+  "no_gpu_no_training_no_upload": true,
+  "visual_review": "Display removed images only; no manual per-image label correction."
+}

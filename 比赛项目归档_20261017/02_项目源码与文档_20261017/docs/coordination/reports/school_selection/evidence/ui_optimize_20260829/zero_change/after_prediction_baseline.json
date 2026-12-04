@@ -1,0 +1,1021 @@
+{
+  "positive_image": {
+    "final_label": 1,
+    "global_seed_scores": [
+      0.6594551205635071,
+      0.5908375382423401,
+      0.5530269742012024
+    ],
+    "global_ensemble_score": 0.6011065443356832,
+    "threshold_distance": 0.5684308708856832,
+    "positive_votes": 3,
+    "global_boxes": [
+      [
+        {
+          "xyxy": [
+            853.1456298828125,
+            477.60491943359375,
+            893.203857421875,
+            513.2460327148438
+          ],
+          "confidence": 0.6594551205635071,
+          "source": "global_seed20260721",
+          "area_ratio": 0.001549175157949018
+        },
+        {
+          "xyxy": [
+            279.5240783691406,
+            341.56072998046875,
+            299.0220031738281,
+            356.068115234375
+          ],
+          "confidence": 0.17032736539840698,
+          "source": "global_seed20260721",
+          "area_ratio": 0.00030692698219758716
+        },
+        {
+          "xyxy": [
+            272.76690673828125,
+            339.0920104980469,
+            299.79144287109375,
+            358.5397644042969
+          ],
+          "confidence": 0.12325349450111389,
+          "source": "global_seed20260721",
+          "area_ratio": 0.0005702761807090913
+        },
+        {
+          "xyxy": [
+            254.258056640625,
+            339.120361328125,
+            301.16717529296875,
+            362.0455322265625
+          ],
+          "confidence": 0.01949065923690796,
+          "source": "global_seed20260721",
+          "area_ratio": 0.001166883205078193
+        },
+        {
+          "xyxy": [
+            277.7275390625,
+            327.6138916015625,
+            301.6439208984375,
+            357.0963134765625
+          ],
+          "confidence": 0.007120667025446892,
+          "source": "global_seed20260721",
+          "area_ratio": 0.0007650964181973702
+        },
+        {
+          "xyxy": [
+            269.57818603515625,
+            329.74847412109375,
+            302.2930908203125,
+            358.85687255859375
+          ],
+          "confidence": 0.0064233774319291115,
+          "source": "global_seed20260721",
+          "area_ratio": 0.001033288284864587
+        },
+        {
+          "xyxy": [
+            224.83534240722656,
+            218.00405883789062,
+            237.43553161621094,
+            228.43899536132812
+          ],
+          "confidence": 0.0027234540320932865,
+          "source": "global_seed20260721",
+          "area_ratio": 0.0001426672901248417
+        },
+        {
+          "xyxy": [
+            292.0256652832031,
+            379.4226379394531,
+            300.8125915527344,
+            387.9836120605469
+          ],
+          "confidence": 0.002533815335482359,
+          "source": "global_seed20260721",
+          "area_ratio": 8.162396744511271e-05
+        },
+        {
+          "xyxy": [
+            801.64013671875,
+            541.968994140625,
+            822.5750732421875,
+            553.6251220703125
+          ],
+          "confidence": 0.0020269888918846846,
+          "source": "global_seed20260721",
+          "area_ratio": 0.00026477896952807595
+        },
+        {
+          "xyxy": [
+            276.6672668457031,
+            316.9300537109375,
+            301.0824890136719,
+            355.535400390625
+          ],
+          "confidence": 0.0018601205665618181,
+          "source": "global_seed20260721",
+          "area_ratio": 0.0010227410113455133
+        },
+        {
+          "xyxy": [
+            807.4129638671875,
+            541.7015380859375,
+            824.9451904296875,
+            553.2420654296875
+          ],
+          "confidence": 0.0012000501155853271,
+          "source": "global_seed20260721",
+          "area_ratio": 0.00021954333771848016
+        },
+        {
+          "xyxy": [
+            321.2864074707031,
+            381.6861572265625,
+            333.8382873535156,
+            388.601806640625
+          ],
+          "confidence": 0.0011709482641890645,
+          "source": "global_seed20260721",
+          "area_ratio": 9.418880290468223e-05
+        }
+      ],
+      [
+        {
+          "xyxy": [
+            853.1714477539062,
+            479.87353515625,
+            892.7776489257812,
+            513.2884521484375
+          ],
+          "confidence": 0.5908375382423401,
+          "source": "global_seed20260722",
+          "area_ratio": 0.0014360220535309053
+        },
+        {
+          "xyxy": [
+            275.17010498046875,
+            338.9053955078125,
+            302.71636962890625,
+            357.09814453125
+          ],
+          "confidence": 0.039645563811063766,
+          "source": "global_seed20260722",
+          "area_ratio": 0.0005437741745683727
+        },
+        {
+          "xyxy": [
+            268.85302734375,
+            334.48974609375,
+            302.57989501953125,
+            358.3896484375
+          ],
+          "confidence": 0.03777167201042175,
+          "source": "global_seed20260722",
+          "area_ratio": 0.0008746406725387917
+        },
+        {
+          "xyxy": [
+            321.1368408203125,
+            380.9028625488281,
+            333.2867431640625,
+            388.8860168457031
+          ],
+          "confidence": 0.025777466595172882,
+          "source": "global_seed20260722",
+          "area_ratio": 0.00010524581716809835
+        },
+        {
+          "xyxy": [
+            301.5291442871094,
+            379.15716552734375,
+            334.4740905761719,
+            390.67059326171875
+          ],
+          "confidence": 0.01025309693068266,
+          "source": "global_seed20260722",
+          "area_ratio": 0.0004115768861892219
+        },
+        {
+          "xyxy": [
+            843.4699096679688,
+            475.22882080078125,
+            896.7411499023438,
+            517.3027954101562
+          ],
+          "confidence": 0.008018826134502888,
+          "source": "global_seed20260722",
+          "area_ratio": 0.002432001745910384
+        },
+        {
+          "xyxy": [
+            253.83035278320312,
+            334.288330078125,
+            305.1800842285156,
+            361.54443359375
+          ],
+          "confidence": 0.007831775583326817,
+          "source": "global_seed20260722",
+          "area_ratio": 0.0015186562454133916
+        },
+        {
+          "xyxy": [
+            517.6756591796875,
+            377.8095703125,
+            528.3809814453125,
+            389.9071044921875
+          ],
+          "confidence": 0.007326980587095022,
+          "source": "global_seed20260722",
+          "area_ratio": 0.00014052517579532124
+        },
+        {
+          "xyxy": [
+            290.7762451171875,
+            379.10076904296875,
+            318.502685546875,
+            390.19781494140625
+          ],
+          "confidence": 0.003591107437387109,
+          "source": "global_seed20260722",
+          "area_ratio": 0.000333855883299192
+        },
+        {
+          "xyxy": [
+            803.2734985351562,
+            541.662109375,
+            820.7642211914062,
+            554.5076904296875
+          ],
+          "confidence": 0.0014136334648355842,
+          "source": "global_seed20260722",
+          "area_ratio": 0.00024379177038402606
+        },
+        {
+          "xyxy": [
+            254.16940307617188,
+            322.07421875,
+            306.3565979003906,
+            360.2896728515625
+          ],
+          "confidence": 0.001217472949065268,
+          "source": "global_seed20260722",
+          "area_ratio": 0.0021640162201543313
+        },
+        {
+          "xyxy": [
+            225.71670532226562,
+            217.49676513671875,
+            237.29251098632812,
+            226.85162353515625
+          ],
+          "confidence": 0.0011515486985445023,
+          "source": "global_seed20260722",
+          "area_ratio": 0.00011750219491659663
+        },
+        {
+          "xyxy": [
+            852.0099487304688,
+            468.8345031738281,
+            894.5203247070312,
+            514.9384765625
+          ],
+          "confidence": 0.0011337731266394258,
+          "source": "global_seed20260722",
+          "area_ratio": 0.002126624612376165
+        }
+      ],
+      [
+        {
+          "xyxy": [
+            852.5853881835938,
+            476.333984375,
+            892.9514770507812,
+            513.9891357421875
+          ],
+          "confidence": 0.5530269742012024,
+          "source": "global_seed20260723",
+          "area_ratio": 0.0016492959921823867
+        },
+        {
+          "xyxy": [
+            275.94317626953125,
+            339.872314453125,
+            296.75860595703125,
+            358.798583984375
+          ],
+          "confidence": 0.07511098682880402,
+          "source": "global_seed20260723",
+          "area_ratio": 0.0004274722576762239
+        },
+        {
+          "xyxy": [
+            502.3663635253906,
+            260.2523193359375,
+            511.4092712402344,
+            273.06146240234375
+          ],
+          "confidence": 0.014439864084124565,
+          "source": "global_seed20260723",
+          "area_ratio": 0.0001256856539233316
+        },
+        {
+          "xyxy": [
+            268.81597900390625,
+            332.292724609375,
+            299.87457275390625,
+            359.38751220703125
+          ],
+          "confidence": 0.013821910135447979,
+          "source": "global_seed20260723",
+          "area_ratio": 0.000913114150106493
+        },
+        {
+          "xyxy": [
+            489.39447021484375,
+            242.69305419921875,
+            517.3674926757812,
+            266.17291259765625
+          ],
+          "confidence": 0.007614977192133665,
+          "source": "global_seed20260723",
+          "area_ratio": 0.000712676439191758
+        },
+        {
+          "xyxy": [
+            254.00015258789062,
+            328.01776123046875,
+            301.1616516113281,
+            361.50885009765625
+          ],
+          "confidence": 0.006634334102272987,
+          "source": "global_seed20260723",
+          "area_ratio": 0.001713856287872962
+        },
+        {
+          "xyxy": [
+            274.6736145019531,
+            330.6846923828125,
+            302.2713317871094,
+            358.585205078125
+          ],
+          "confidence": 0.006175403483211994,
+          "source": "global_seed20260723",
+          "area_ratio": 0.0008354931222614444
+        },
+        {
+          "xyxy": [
+            225.73760986328125,
+            216.75726318359375,
+            237.64617919921875,
+            228.52041625976562
+          ],
+          "confidence": 0.0053632985800504684,
+          "source": "global_seed20260723",
+          "area_ratio": 0.00015199904949743845
+        },
+        {
+          "xyxy": [
+            367.6017150878906,
+            232.36187744140625,
+            380.9219665527344,
+            249.1441650390625
+          ],
+          "confidence": 0.005354565568268299,
+          "source": "global_seed20260723",
+          "area_ratio": 0.00024256107959647326
+        },
+        {
+          "xyxy": [
+            843.3538818359375,
+            473.7090148925781,
+            897.8775634765625,
+            515.28125
+          ],
+          "confidence": 0.002027845475822687,
+          "source": "global_seed20260723",
+          "area_ratio": 0.0024594957813436243
+        },
+        {
+          "xyxy": [
+            484.658203125,
+            230.95098876953125,
+            524.6630859375,
+            260.52899169921875
+          ],
+          "confidence": 0.0020074606873095036,
+          "source": "global_seed20260723",
+          "area_ratio": 0.0012839241981661568
+        },
+        {
+          "xyxy": [
+            822.6978759765625,
+            199.02261352539062,
+            845.8719482421875,
+            229.70761108398438
+          ],
+          "confidence": 0.0015298889484256506,
+          "source": "global_seed20260723",
+          "area_ratio": 0.0007715889224103496
+        },
+        {
+          "xyxy": [
+            303.999755859375,
+            159.0765838623047,
+            315.3067626953125,
+            170.3005828857422
+          ],
+          "confidence": 0.0010451708221808076,
+          "source": "global_seed20260723",
+          "area_ratio": 0.0001377059827306463
+        }
+      ]
+    ],
+    "research_route_recommended": true,
+    "uncertainty_reason": [
+      "small_positive_box"
+    ]
+  },
+  "negative_clear_image": {
+    "final_label": 0,
+    "global_seed_scores": [
+      0.0,
+      0.0,
+      0.0021598930470645428
+    ],
+    "global_ensemble_score": 0.0007199643490215143,
+    "threshold_distance": 0.03195570910097848,
+    "positive_votes": 0,
+    "global_boxes": [
+      [],
+      [],
+      [
+        {
+          "xyxy": [
+            1007.67578125,
+            135.30670166015625,
+            1026.177490234375,
+            154.43682861328125
+          ],
+          "confidence": 0.0021598930470645428,
+          "source": "global_seed20260723",
+          "area_ratio": 0.0003840495244367048
+        }
+      ]
+    ],
+    "research_route_recommended": false,
+    "uncertainty_reason": []
+  },
+  "negative_hard_image": {
+    "final_label": 1,
+    "global_seed_scores": [
+      0.12877346575260162,
+      0.0035206906031817198,
+      0.021963540464639664
+    ],
+    "global_ensemble_score": 0.051419232273474336,
+    "threshold_distance": 0.018743558823474338,
+    "positive_votes": 1,
+    "global_boxes": [
+      [
+        {
+          "xyxy": [
+            706.0924682617188,
+            213.8434295654297,
+            717.7782592773438,
+            225.63294982910156
+          ],
+          "confidence": 0.12877346575260162,
+          "source": "global_seed20260721",
+          "area_ratio": 0.00026380566401605713
+        },
+        {
+          "xyxy": [
+            627.4991455078125,
+            205.0414581298828,
+            643.0460815429688,
+            216.16676330566406
+          ],
+          "confidence": 0.012222068384289742,
+          "source": "global_seed20260721",
+          "area_ratio": 0.00033119716593800523
+        },
+        {
+          "xyxy": [
+            705.8516235351562,
+            210.4027862548828,
+            719.8482055664062,
+            224.85145568847656
+          ],
+          "confidence": 0.006027077324688435,
+          "source": "global_seed20260721",
+          "area_ratio": 0.0003872395583825624
+        },
+        {
+          "xyxy": [
+            625.6803588867188,
+            205.15206909179688,
+            643.1709594726562,
+            219.26840209960938
+          ],
+          "confidence": 0.005755491089075804,
+          "source": "global_seed20260721",
+          "area_ratio": 0.00047277715682010987
+        },
+        {
+          "xyxy": [
+            746.321044921875,
+            16.75067138671875,
+            960.0,
+            533.634033203125
+          ],
+          "confidence": 0.003960053902119398,
+          "source": "global_seed20260721",
+          "area_ratio": 0.21148724082835116
+        },
+        {
+          "xyxy": [
+            701.8502197265625,
+            213.19129943847656,
+            718.3309936523438,
+            226.5442657470703
+          ],
+          "confidence": 0.0032971904147416353,
+          "source": "global_seed20260721",
+          "area_ratio": 0.0004213909676978159
+        },
+        {
+          "xyxy": [
+            333.939697265625,
+            459.88177490234375,
+            508.83856201171875,
+            544.0
+          ],
+          "confidence": 0.0015309287700802088,
+          "source": "global_seed20260721",
+          "area_ratio": 0.02817130452289455
+        }
+      ],
+      [
+        {
+          "xyxy": [
+            299.64111328125,
+            165.08230590820312,
+            475.0509338378906,
+            537.1550903320312
+          ],
+          "confidence": 0.0035206906031817198,
+          "source": "global_seed20260722",
+          "area_ratio": 0.12497169950557852
+        }
+      ],
+      [
+        {
+          "xyxy": [
+            706.1485595703125,
+            214.7860107421875,
+            717.6302490234375,
+            224.03402709960938
+          ],
+          "confidence": 0.021963540464639664,
+          "source": "global_seed20260723",
+          "area_ratio": 0.00020332194369128797
+        },
+        {
+          "xyxy": [
+            627.9464721679688,
+            204.77833557128906,
+            642.5899658203125,
+            216.78662109375
+          ],
+          "confidence": 0.004677788820117712,
+          "source": "global_seed20260723",
+          "area_ratio": 0.0003367096599718292
+        },
+        {
+          "xyxy": [
+            274.0649719238281,
+            4.5749030113220215,
+            285.6885070800781,
+            21.304733276367188
+          ],
+          "confidence": 0.00302892760373652,
+          "source": "global_seed20260723",
+          "area_ratio": 0.00037235709682109327
+        },
+        {
+          "xyxy": [
+            809.6874389648438,
+            310.8946228027344,
+            960.0,
+            544.0
+          ],
+          "confidence": 0.002031685085967183,
+          "source": "global_seed20260723",
+          "area_ratio": 0.06709303430910522
+        },
+        {
+          "xyxy": [
+            802.2595825195312,
+            172.38381958007812,
+            954.9957275390625,
+            544.0
+          ],
+          "confidence": 0.0011226192582398653,
+          "source": "global_seed20260723",
+          "area_ratio": 0.10868417360642899
+        }
+      ]
+    ],
+    "research_route_recommended": true,
+    "uncertainty_reason": [
+      "seed_vote_disagreement",
+      "near_image_threshold",
+      "large_seed_spread"
+    ]
+  },
+  "video_all_clear": {
+    "summary": {
+      "决策权威": "B0_N3_three_seed + B6_temporal_state",
+      "B5状态": "已拒绝，不参与视频判定",
+      "输入视频": "synthetic_clear_fire_clear.mp4",
+      "原始FPS": 5.0,
+      "视频总帧数": 17,
+      "处理步长": 1,
+      "输出FPS": 5.0,
+      "处理帧数": 17,
+      "处理覆盖": "原始第0–16帧（0.0s–3.2s），共17帧",
+      "B0正帧数": 0,
+      "是否进入ALARM": false,
+      "首次正帧秒": null,
+      "首次报警秒": null,
+      "确认延迟秒": null,
+      "最终状态": "CLEAR",
+      "状态切换": [],
+      "输出编码": "H.264 (yuv420p, faststart)",
+      "声明边界": "B6用于视频报警稳定性展示，不参与官方静态图片F1排名"
+    },
+    "timeline": [
+      {
+        "frame_index": 0,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 1
+      },
+      {
+        "frame_index": 1,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 2
+      },
+      {
+        "frame_index": 2,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 3
+      },
+      {
+        "frame_index": 3,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 4
+      },
+      {
+        "frame_index": 4,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 5
+      },
+      {
+        "frame_index": 5,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 6
+      },
+      {
+        "frame_index": 6,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 7
+      },
+      {
+        "frame_index": 7,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 8
+      },
+      {
+        "frame_index": 8,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 9
+      },
+      {
+        "frame_index": 9,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 10
+      },
+      {
+        "frame_index": 10,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 11
+      },
+      {
+        "frame_index": 11,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 12
+      },
+      {
+        "frame_index": 12,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 13
+      },
+      {
+        "frame_index": 13,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 14
+      },
+      {
+        "frame_index": 14,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 15
+      },
+      {
+        "frame_index": 15,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 16
+      },
+      {
+        "frame_index": 16,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 17
+      }
+    ]
+  },
+  "video_state_machine": {
+    "summary": {
+      "决策权威": "B0_N3_three_seed + B6_temporal_state",
+      "B5状态": "已拒绝，不参与视频判定",
+      "输入视频": "baseline_state_machine_input.mp4",
+      "原始FPS": 10.0,
+      "视频总帧数": 24,
+      "处理步长": 1,
+      "输出FPS": 10.0,
+      "处理帧数": 24,
+      "处理覆盖": "原始第0–23帧（0.0s–2.3s），共24帧",
+      "B0正帧数": 6,
+      "是否进入ALARM": true,
+      "首次正帧秒": 0.8,
+      "首次报警秒": 1.0,
+      "确认延迟秒": 0.19999999999999996,
+      "最终状态": "CLEAR",
+      "状态切换": [
+        "CLEAR->PREALARM",
+        "PREALARM->ALARM",
+        "ALARM->CLEAR"
+      ],
+      "输出编码": "H.264 (yuv420p, faststart)",
+      "声明边界": "B6用于视频报警稳定性展示，不参与官方静态图片F1排名"
+    },
+    "timeline": [
+      {
+        "frame_index": 0,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 1
+      },
+      {
+        "frame_index": 1,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 2
+      },
+      {
+        "frame_index": 2,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 3
+      },
+      {
+        "frame_index": 3,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 4
+      },
+      {
+        "frame_index": 4,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 5
+      },
+      {
+        "frame_index": 5,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 6
+      },
+      {
+        "frame_index": 6,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 7
+      },
+      {
+        "frame_index": 7,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 8
+      },
+      {
+        "frame_index": 8,
+        "frame_label": 1,
+        "state": "PREALARM",
+        "transition": "CLEAR->PREALARM",
+        "window_positive_count": 1,
+        "consecutive_negatives": 0
+      },
+      {
+        "frame_index": 9,
+        "frame_label": 1,
+        "state": "PREALARM",
+        "transition": null,
+        "window_positive_count": 2,
+        "consecutive_negatives": 0
+      },
+      {
+        "frame_index": 10,
+        "frame_label": 1,
+        "state": "ALARM",
+        "transition": "PREALARM->ALARM",
+        "window_positive_count": 3,
+        "consecutive_negatives": 0
+      },
+      {
+        "frame_index": 11,
+        "frame_label": 1,
+        "state": "ALARM",
+        "transition": null,
+        "window_positive_count": 4,
+        "consecutive_negatives": 0
+      },
+      {
+        "frame_index": 12,
+        "frame_label": 1,
+        "state": "ALARM",
+        "transition": null,
+        "window_positive_count": 5,
+        "consecutive_negatives": 0
+      },
+      {
+        "frame_index": 13,
+        "frame_label": 1,
+        "state": "ALARM",
+        "transition": null,
+        "window_positive_count": 5,
+        "consecutive_negatives": 0
+      },
+      {
+        "frame_index": 14,
+        "frame_label": 0,
+        "state": "ALARM",
+        "transition": null,
+        "window_positive_count": 4,
+        "consecutive_negatives": 1
+      },
+      {
+        "frame_index": 15,
+        "frame_label": 0,
+        "state": "ALARM",
+        "transition": null,
+        "window_positive_count": 3,
+        "consecutive_negatives": 2
+      },
+      {
+        "frame_index": 16,
+        "frame_label": 0,
+        "state": "ALARM",
+        "transition": null,
+        "window_positive_count": 2,
+        "consecutive_negatives": 3
+      },
+      {
+        "frame_index": 17,
+        "frame_label": 0,
+        "state": "ALARM",
+        "transition": null,
+        "window_positive_count": 1,
+        "consecutive_negatives": 4
+      },
+      {
+        "frame_index": 18,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": "ALARM->CLEAR",
+        "window_positive_count": 0,
+        "consecutive_negatives": 5
+      },
+      {
+        "frame_index": 19,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 6
+      },
+      {
+        "frame_index": 20,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 7
+      },
+      {
+        "frame_index": 21,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 8
+      },
+      {
+        "frame_index": 22,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 9
+      },
+      {
+        "frame_index": 23,
+        "frame_label": 0,
+        "state": "CLEAR",
+        "transition": null,
+        "window_positive_count": 0,
+        "consecutive_negatives": 10
+      }
+    ]
+  }
+}

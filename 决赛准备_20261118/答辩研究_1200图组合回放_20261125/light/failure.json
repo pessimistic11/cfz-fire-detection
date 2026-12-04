@@ -1,0 +1,18 @@
+{
+  "status": "error",
+  "stage": "light",
+  "message": "D025 validate_image: baseline_visual 与 21 视图分数不符",
+  "traceback": "Traceback (most recent call last):\n  File \"F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\c_cross_scene.py\", line 268, in light\n    raise ValueError(f\"{field} 与 21 视图分数不符\")\nValueError: baseline_visual 与 21 视图分数不符\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\c_cross_scene.py\", line 769, in main\n    args.handler(args, out)\n  File \"F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\c_cross_scene.py\", line 310, in light\n    raise ValueError(f\"{key} {stage}: {error}\") from error\nValueError: D025 validate_image: baseline_visual 与 21 视图分数不符\n",
+  "elapsed_seconds": 12.123,
+  "adapter": {
+    "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\c_cross_scene.py",
+    "sha256": "9b67b7bb44b3db7258608689bc0fe83cfa3ae47d02ee27b770bb23d5b6a41325"
+  },
+  "arguments": [
+    "light",
+    "--anchor-input",
+    "答辩研究_1200图组合回放_20261125\\input",
+    "--out",
+    "答辩研究_1200图组合回放_20261125\\light"
+  ]
+}

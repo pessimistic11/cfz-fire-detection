@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "parent_protocol": "n3_yolo11n_official1100_source_family_oof_then_full_train",
+  "model": "yolo11n",
+  "seeds": [
+    20260723
+  ],
+  "folds": 5,
+  "source_isolated": true,
+  "training": {
+    "imgsz": 960,
+    "epochs": 50,
+    "batch": 16,
+    "optimizer": "auto",
+    "lr0": 0.01,
+    "mosaic": 1.0,
+    "close_mosaic": 10,
+    "mixup": 0.0,
+    "patience": 0,
+    "deterministic": true,
+    "workers": 4,
+    "device": 0
+  },
+  "inference": {
+    "imgsz": 960,
+    "minimum_saved_confidence": 0.001,
+    "image_score": "maximum fire bounding-box confidence; zero when no box",
+    "ensemble_score": "arithmetic mean of the three fixed seed scores"
+  },
+  "calibration": {
+    "primary": "maximum pooled OOF image-level F1",
+    "tie_break_1": "maximum Recall",
+    "tie_break_2": "widest score-free threshold plateau",
+    "tie_break_3": "closest to historical threshold 0.11",
+    "weight_search": false
+  },
+  "promotion_gates": {
+    "pooled_oof_f1_minimum": 0.89413,
+    "recall_minimum": 0.94,
+    "specificity_minimum": 0.330508,
+    "map50_delta_minimum": -0.01,
+    "nondecreasing_fold_f1_count_minimum": 3
+  },
+  "development_evidence_warning": "N5 was designed from N3 errors on the same 1100 images; this OOF is a source-isolated development comparison, not an independent hidden-test estimate.",
+  "protocol": "n5_r_yolo11n_imgsz960",
+  "candidate": "N5.R",
+  "targeted_gates": {
+    "small_or_distant_fn_recovered_minimum": 4,
+    "total_fn_maximum": 42
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-11-24T11:05:39.390213+08:00",
+  "historical_B_standalone_cache_rows": 368,
+  "historical_members": 284,
+  "prediction_differences": [],
+  "reason_differences": [],
+  "input_sha256": {
+    "..\\B\\03_D组95\\B_D组95检测框_20261124.jsonl": "9b8180fdb973db822b0b7df09de390750bdfbcc553b979fa654101b7f5f2330e",
+    "..\\B\\03_D组95\\B_D组95回执_20261124.json": "90123eaac7ba7f651a28af737264dfb1ad0862b6bc897c4e1c6ef879ee1537ac",
+    "historical_evaluation_02\\candidate_unlabeled.jsonl": "eed9b5f58ce4e8e6e991e75ea2622eee96df11bb9833ded4459486938be185e6",
+    "historical_evaluation_02\\receipt.json": "9013e93ade7ae475e448406b06eae73ead7f63a8ce6ff797e942c47695535c8e",
+    "independent_evaluation_02\\receipt.json": "361a5f226db2bdf931b267898773bf6b22b72fe4ec7c0ea65a74f712bf3e8298"
+  },
+  "verified": {
+    "historical_output_members": 284,
+    "independent_output_members": 49,
+    "historical_overlays": 50,
+    "independent_overlays": 19,
+    "both_review_attempts_same_metrics": true
+  }
+}

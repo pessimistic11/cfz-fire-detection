@@ -1,0 +1,64 @@
+{
+  "script": "b_model_sanity_20261124.py",
+  "purpose": "冻结 V_official 在合成输入上的响应；判断局部高分能否作为火焰证据",
+  "weights_sha256": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215",
+  "results": {
+    "uniform_gray_128": {
+      "p": 0.0341,
+      "max_logit": -3.3438,
+      "size": [
+        384,
+        384
+      ]
+    },
+    "uniform_black": {
+      "p": 0.054199,
+      "max_logit": -2.8594,
+      "size": [
+        300,
+        300
+      ]
+    },
+    "uniform_white": {
+      "p": 0.100879,
+      "max_logit": -2.1875,
+      "size": [
+        300,
+        300
+      ]
+    },
+    "uniform_red": {
+      "p": 0.086323,
+      "max_logit": -2.3594,
+      "size": [
+        320,
+        240
+      ]
+    },
+    "portrait_gray_strip": {
+      "p": 0.005555,
+      "max_logit": -5.1875,
+      "size": [
+        268,
+        486
+      ]
+    },
+    "gauss_noise_384": {
+      "p": 0.944995,
+      "max_logit": 2.8438,
+      "size": [
+        384,
+        384
+      ]
+    },
+    "gauss_noise_256x270": {
+      "p": 0.409693,
+      "max_logit": -0.3652,
+      "size": [
+        256,
+        270
+      ]
+    }
+  },
+  "reading": "均匀色块 0.03-0.10、纯随机纹理 0.945：响应由高频细节驱动，局部高分不构成火焰证据"
+}

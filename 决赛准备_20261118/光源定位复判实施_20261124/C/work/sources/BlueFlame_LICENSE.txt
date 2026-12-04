@@ -1,0 +1,6 @@
+BlueFlame-RGBT dataset
+
+This dataset is proposed for release under the Creative Commons Attribution 4.0 International (CC-BY-4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+Before public release, confirm that this license is compatible with institutional and third-party rights.

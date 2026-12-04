@@ -1,0 +1,100 @@
+{
+  "script": "a07_verify_official1100_20261123.py",
+  "data_root": "F:\\AI\\比赛项目归档_20261017\\01_最终模型与复现_20261017\\data\\official1100",
+  "images": {
+    "declared": 1100,
+    "present_on_disk": 1100,
+    "sha256_verified": 1100,
+    "mismatched": [],
+    "missing": []
+  },
+  "labels": {
+    "rows": 1100,
+    "label_counts": {
+      "0": 236,
+      "1": 864
+    },
+    "format": "flat {file_name: 0|1}"
+  },
+  "coco": {
+    "images": 1100,
+    "annotations": 1445,
+    "categories": 1,
+    "images_with_boxes": 864,
+    "boxes_total": 1445
+  },
+  "folds": {
+    "rows": 1100,
+    "columns": [
+      "file_name",
+      "label",
+      "source_family",
+      "fold",
+      "sha256",
+      "phash64",
+      "width",
+      "height",
+      "bytes"
+    ],
+    "fold_column": "fold",
+    "group_column": "source_family",
+    "name_column": "file_name",
+    "fold_sizes": {
+      "0": 8,
+      "1": 82,
+      "2": 486,
+      "3": 187,
+      "4": 337
+    },
+    "fold_label_counts": {
+      "0": {
+        "0": 8
+      },
+      "1": {
+        "1": 57,
+        "0": 25
+      },
+      "2": {
+        "0": 147,
+        "1": 339
+      },
+      "3": {
+        "1": 178,
+        "0": 9
+      },
+      "4": {
+        "1": 290,
+        "0": 47
+      }
+    },
+    "group_count": 5,
+    "groups": {
+      "20260116_fs_sjt": 486,
+      "raw_fire_relabel_dp": 337,
+      "20260320_sjt_fs": 187,
+      "20250526_firesmoke": 82,
+      "0ceaac62c19eb77b75d3d34475d3615e": 8
+    },
+    "derived_outer_pool_sizes": {
+      "0": 1092,
+      "1": 1018,
+      "2": 614,
+      "3": 913,
+      "4": 763
+    },
+    "historical_outer_pool_sizes": [
+      1092,
+      1018,
+      614,
+      913,
+      763
+    ],
+    "outer_pool_match": true,
+    "outer_pool_match_ordered_by_fold": true
+  },
+  "notes": [
+    "earlier screening: 47 near-grayscale frames, 42 of them in one fold",
+    "418 small-fire training images, 363 with warm pixels inside the fire box",
+    "196/236 fire-free images also show warm pixels -> warm colour is a candidate locator, not a decision rule"
+  ]
+}

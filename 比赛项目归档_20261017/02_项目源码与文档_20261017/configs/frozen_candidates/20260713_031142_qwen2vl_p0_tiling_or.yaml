@@ -1,0 +1,20 @@
+candidate: qwen2vl_p0_tiling_or
+mode: qwen2_vl
+threshold: 0.5
+base_model: Qwen/Qwen2-VL-2B-Instruct
+lora_path: null
+prompt_id: P0
+prompt: |-
+  你是一个专业的火灾图像审核员。
+  请判断这张图片里是否存在任何明火（火焰、火苗、火点、车辆/机器/建筑物的排气管火、烛火、烟花等）。
+  注意：夕阳红光、夜间城市灯光、香烟雾柱、橙色山轮廓都不算明火。
+  只回答一个英文词：YES（有明火）或 NO（没有明火）。
+views: [full, top_left, top_right, bottom_left, bottom_right]
+aggregation: or_hardmax
+max_pixels: 100352
+predictions_path: F:/AI/fire_project/runs/cloud_infer_20260713/results/tiling_or_submission.json
+frozen_at: '2026-07-13T03:11:42'
+intended_use: reconstructed_dev_inference_engineering_candidate
+eval_pool: blind_val_v1_dev
+reconstructed: true
+reconstruction_evidence: docs/experiments/large_model/inference_engineering_sweep_20260713.md

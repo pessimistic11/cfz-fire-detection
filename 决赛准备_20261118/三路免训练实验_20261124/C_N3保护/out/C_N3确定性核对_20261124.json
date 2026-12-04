@@ -1,0 +1,28 @@
+{
+ "scope": "same-environment determinism and per-image isolation for the frozen N3 extraction",
+ "seeds": {
+  "20260721": {
+   "images": 25,
+   "rerun_identical_boxes": true
+  },
+  "20260722": {
+   "images": 25,
+   "rerun_identical_boxes": true
+  },
+  "20260723": {
+   "images": 25,
+   "rerun_identical_boxes": true
+  }
+ },
+ "single_image_isolation": {
+  "image_id": "D070",
+  "identical_to_full_run": true
+ },
+ "deliverable": {
+  "path": "out\\C_N3三种子火焰框_20261124.jsonl",
+  "sha256": "3c533fbec98ce4805c7daf9b2b4157b6acbd17cb042afaf6c3c630df430dbd85",
+  "contains_timings": false,
+  "note": "wall-clock fields live only in the per-seed caches so the deliverable hash is a pure function of the boxes"
+ },
+ "environment": "F:/AI/n3_env_20261124 (see logs/C_N3环境锁_20261124.txt)"
+}

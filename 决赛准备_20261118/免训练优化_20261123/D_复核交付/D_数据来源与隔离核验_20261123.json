@@ -1,0 +1,10 @@
+{
+  "sample_source_zip": "F:/AI/火灾/数据集/算法1  测试集及结果提交说明/火情测试集图像.zip",
+  "source_zip_members_sha256_matched": 1200,
+  "source_zip_names_normalized_cp437_to_gbk": 1200,
+  "D_and_R_duplicate_content_count": 0,
+  "production_200_source_member_overlap": 0,
+  "production_200_original_byte_overlap": 0,
+  "production_200_packaged_byte_overlap": 0,
+  "official_training_1100_byte_overlap": 0
+}

@@ -1,0 +1,438 @@
+# YOLO Lineage Orphan Clearance 注册（2026-07-26）
+
+#
+#
+
+images_dir: F:/AI/fire_project/datasets/fire_yolo/images/val
+output_dir: F:/AI/fire_project/runs/orphan_clearance_20260726_eval
+device: "0"
+expected_count: 220
+
+outputs:
+  history_path: F:/AI/fire_project/runs/submissions_history.jsonl
+
+candidates:
+
+# ============================================================
+# Block 1: 3 archived candidates (already under _archived_candidates/)
+# Judgment: provenance_unknown; no need for re-eval; lineage records them
+# as `kept_with_caveats` so they stop polluting the orphan scan.
+# ============================================================
+  - name: orphan_archived_yolo11n_hardneg_mined_clean_v1_seed20260629
+    candidate_id: orphan_archived_yolo11n_hardneg_mined_clean_v1_seed20260629
+    mode: single
+    threshold: 0.0
+    tag: orphan_archive
+    purpose: archive_path_record_only
+    version: v1
+    data_version: hardneg_mined_clean_v1
+    source_eligibility: unknown
+    selection_provenance: unknown
+    model: F:/AI/fire_project/runs/_archived_candidates/yolo11n_hardneg_mined_clean_v1_seed20260629/weights/best.pt
+    models:
+      - path: F:/AI/fire_project/runs/_archived_candidates/yolo11n_hardneg_mined_clean_v1_seed20260629/weights/best.pt
+        weight: 1.0
+        source_eligibility: unknown
+        selection_provenance: unknown
+        member_id: yolo11n_hardneg_mined_clean_v1_seed20260629
+        promotion_eligible: false
+    lineage_completeness: incomplete
+    training_member_set:
+      note: "args.yaml absent from _archived_candidates; data lineage not recoverable"
+      overlap_with_fixed_220_dev: unknown
+
+  - name: orphan_archived_yolo11n_dfire_hardneg_v1_seed20260629
+    candidate_id: orphan_archived_yolo11n_dfire_hardneg_v1_seed20260629
+    mode: single
+    threshold: 0.0
+    tag: orphan_archive
+    purpose: archive_path_record_only
+    version: v1
+    data_version: dfire_hardneg_v1
+    source_eligibility: unknown
+    selection_provenance: unknown
+    model: F:/AI/fire_project/runs/_archived_candidates/yolo11n_dfire_hardneg_v1_seed20260629/weights/best.pt
+    models:
+      - path: F:/AI/fire_project/runs/_archived_candidates/yolo11n_dfire_hardneg_v1_seed20260629/weights/best.pt
+        weight: 1.0
+        source_eligibility: unknown
+        selection_provenance: unknown
+        member_id: yolo11n_dfire_hardneg_v1_seed20260629
+        promotion_eligible: false
+    lineage_completeness: incomplete
+    training_member_set:
+      note: "args.yaml absent from _archived_candidates; data lineage not recoverable"
+      overlap_with_fixed_220_dev: unknown
+
+  - name: orphan_archived_yolo11n_dfire_balanced_v1_seed20260629
+    candidate_id: orphan_archived_yolo11n_dfire_balanced_v1_seed20260629
+    mode: single
+    threshold: 0.0
+    tag: orphan_archive
+    purpose: archive_path_record_only
+    version: v1
+    data_version: dfire_balanced_v1
+    source_eligibility: unknown
+    selection_provenance: unknown
+    model: F:/AI/fire_project/runs/_archived_candidates/yolo11n_dfire_balanced_v1_seed20260629/weights/best.pt
+    models:
+      - path: F:/AI/fire_project/runs/_archived_candidates/yolo11n_dfire_balanced_v1_seed20260629/weights/best.pt
+        weight: 1.0
+        source_eligibility: unknown
+        selection_provenance: unknown
+        member_id: yolo11n_dfire_balanced_v1_seed20260629
+        promotion_eligible: false
+    lineage_completeness: incomplete
+    training_member_set:
+      note: "args.yaml absent from _archived_candidates; data lineage not recoverable"
+      overlap_with_fixed_220_dev: unknown
+
+# ============================================================
+# Block 2: 1 small-fire pilot (independent_eval_only; uses val:true)
+# Judgment: uses fire_yolo_smallfire_os_v1 (smoke_no_flame risk path
+# per §9.4); no dev-overlap documented in args; threshold 0.14 not
+# recorded → independent_eval_only until Indoor holdout phase.
+# ============================================================
+  - name: orphan_yolo11n_smallfire_os_v1_img768_seed20260705
+    candidate_id: orphan_yolo11n_smallfire_os_v1_img768_seed20260705
+    mode: single
+    threshold: 0.14
+    tag: orphan_smoke_no_flame_pilot
+    purpose: small_fire_smoke_pilot_for_indoor_holdout_phase
+    version: v1
+    data_version: fire_yolo_smallfire_os_v1
+    source_eligibility: eligible
+    selection_provenance: unknown
+    model: F:/AI/fire_project/runs/yolo11n_smallfire_os_v1_img768_seed20260705/weights/best.pt
+    models:
+      - path: F:/AI/fire_project/runs/yolo11n_smallfire_os_v1_img768_seed20260705/weights/best.pt
+        weight: 1.0
+        source_eligibility: eligible
+        selection_provenance: unknown
+        member_id: yolo11n_smallfire_os_v1_img768_seed20260705
+        promotion_eligible: false
+    lineage_completeness: complete
+    training_member_set:
+      data_yaml: F:/AI/fire_project/datasets/fire_yolo_smallfire_os_v1/data.yaml
+      seed_declared: 20260705
+      imgsz_declared: 768
+      base_model_declared: yolo11n_baseline_seed20260626/weights/best.pt
+      overlap_with_fixed_220_dev: unknown
+      val_metrics_used_during_training: true
+
+# ============================================================
+# Block 3: 1 resume-from-B-layer (independent_eval_only; not C-tier split)
+# yolo11n_img768_finetune_workers0: uses fire_yolo (880/220), but the
+# resume base is B-layer yolo11n_img768_seed20260626 (provenance_unknown).
+# ============================================================
+  - name: orphan_yolo11n_img768_finetune_workers0_seed20260626
+    candidate_id: orphan_yolo11n_img768_finetune_workers0_seed20260626
+    mode: single
+    threshold: 0.14
+    tag: orphan_resume_from_b_layer
+    purpose: finetune_workers0_baseline
+    version: v1
+    data_version: fire_yolo
+    source_eligibility: eligible
+    selection_provenance: unknown
+    model: F:/AI/fire_project/runs/yolo11n_img768_finetune_workers0_seed20260626/weights/best.pt
+    models:
+      - path: F:/AI/fire_project/runs/yolo11n_img768_finetune_workers0_seed20260626/weights/best.pt
+        weight: 1.0
+        source_eligibility: eligible
+        selection_provenance: unknown
+        member_id: yolo11n_img768_finetune_workers0_seed20260626
+        promotion_eligible: false
+    lineage_completeness: complete
+    training_member_set:
+      data_yaml: F:/AI/fire_project/datasets/fire_yolo/data.yaml
+      seed_declared: 20260626
+      imgsz_declared: 768
+      base_model_declared: yolo11n_img768_seed20260626/weights/best.pt
+      overlap_with_fixed_220_dev: 0
+      val_metrics_used_during_training: true
+
+# ============================================================
+# Block 4: 4 C-tier random splits (dev_contaminated per §7.2)
+# ============================================================
+  - name: orphan_yolo11n_img640_seed20260703_lr003
+    candidate_id: orphan_yolo11n_img640_seed20260703_lr003
+    mode: single
+    threshold: 0.14
+    tag: orphan_c_tier_split
+    purpose: c_tier_split_test_record_only
+    version: v1
+    data_version: fire_yolo_seed20260703
+    source_eligibility: ineligible
+    selection_provenance: train_derived
+    model: F:/AI/fire_project/runs/yolo11n_img640_seed20260703_lr003/weights/best.pt
+    models:
+      - path: F:/AI/fire_project/runs/yolo11n_img640_seed20260703_lr003/weights/best.pt
+        weight: 1.0
+        source_eligibility: ineligible
+        selection_provenance: train_derived
+        member_id: yolo11n_img640_seed20260703_lr003
+        promotion_eligible: false
+    lineage_completeness: complete
+    training_member_set:
+      data_yaml: F:/AI/fire_project/datasets/fire_yolo_seed20260703/data.yaml
+      seed_declared: 20260703
+      imgsz_declared: 640
+      base_model_declared: yolo11n.pt
+      overlap_with_fixed_220_dev: unknown
+      val_metrics_used_during_training: true
+      c_tier_reason: "C-tier per §7.2: random split different from fixed 880/220"
+
+  - name: orphan_yolo11n_img640_seed20260629_lr003
+    candidate_id: orphan_yolo11n_img640_seed20260629_lr003
+    mode: single
+    threshold: 0.14
+    tag: orphan_c_tier_split
+    purpose: c_tier_split_test_record_only
+    version: v1
+    data_version: fire_yolo_seed20260629
+    source_eligibility: ineligible
+    selection_provenance: train_derived
+    model: F:/AI/fire_project/runs/yolo11n_img640_seed20260629_lr003/weights/best.pt
+    models:
+      - path: F:/AI/fire_project/runs/yolo11n_img640_seed20260629_lr003/weights/best.pt
+        weight: 1.0
+        source_eligibility: ineligible
+        selection_provenance: train_derived
+        member_id: yolo11n_img640_seed20260629_lr003
+        promotion_eligible: false
+    lineage_completeness: complete
+    training_member_set:
+      data_yaml: F:/AI/fire_project/datasets/fire_yolo_seed20260629/data.yaml
+      seed_declared: 20260629
+      imgsz_declared: 640
+      base_model_declared: yolo11n.pt
+      overlap_with_fixed_220_dev: unknown
+      val_metrics_used_during_training: true
+      c_tier_reason: "C-tier per §7.2: random split different from fixed 880/220"
+
+  - name: orphan_yolo11n_img640_seed20260627
+    candidate_id: orphan_yolo11n_img640_seed20260627
+    mode: single
+    threshold: 0.14
+    tag: orphan_c_tier_split
+    purpose: c_tier_split_test_record_only
+    version: v1
+    data_version: fire_yolo_seed20260627
+    source_eligibility: ineligible
+    selection_provenance: train_derived
+    model: F:/AI/fire_project/runs/yolo11n_img640_seed20260627/weights/best.pt
+    models:
+      - path: F:/AI/fire_project/runs/yolo11n_img640_seed20260627/weights/best.pt
+        weight: 1.0
+        source_eligibility: ineligible
+        selection_provenance: train_derived
+        member_id: yolo11n_img640_seed20260627
+        promotion_eligible: false
+    lineage_completeness: complete
+    training_member_set:
+      data_yaml: F:/AI/fire_project/datasets/fire_yolo_seed20260627/data.yaml
+      seed_declared: 20260626
+      imgsz_declared: 640
+      base_model_declared: yolo11n.pt
+      overlap_with_fixed_220_dev: unknown
+      val_metrics_used_during_training: true
+      c_tier_reason: "C-tier per §7.2: random split different from fixed 880/220"
+
+# ============================================================
+# Block 5: 3 hardneg-filtered v1c/d/e (independent_eval_only path per §9.4)
+# Uses fire_yolo_hardneg_filtered_v1_20260708 (filtered dev hardneg).
+# ============================================================
+  - name: orphan_yolo11n_hardneg_v1c_seed20260708
+    candidate_id: orphan_yolo11n_hardneg_v1c_seed20260708
+    mode: single
+    threshold: 0.14
+    tag: orphan_hardneg_pilot
+    purpose: hardneg_pilot_for_indoor_holdout_phase
+    version: v1
+    data_version: fire_yolo_hardneg_filtered_v1_20260708
+    source_eligibility: eligible
+    selection_provenance: unknown
+    model: F:/AI/fire_project/runs/yolo11n_hardneg_v1c_seed20260708/weights/best.pt
+    models:
+      - path: F:/AI/fire_project/runs/yolo11n_hardneg_v1c_seed20260708/weights/best.pt
+        weight: 1.0
+        source_eligibility: eligible
+        selection_provenance: unknown
+        member_id: yolo11n_hardneg_v1c_seed20260708
+        promotion_eligible: false
+    lineage_completeness: complete
+    training_member_set:
+      data_yaml: F:/AI/fire_project/datasets/fire_yolo_hardneg_filtered_v1_20260708/data_v1c.yaml
+      seed_declared: 20260708
+      imgsz_declared: 640
+      base_model_declared: yolo11n_baseline_seed20260626/weights/best.pt
+      overlap_with_fixed_220_dev: unknown
+      val_metrics_used_during_training: true
+
+  - name: orphan_yolo11n_hardneg_v1d_seed20260708
+    candidate_id: orphan_yolo11n_hardneg_v1d_seed20260708
+    mode: single
+    threshold: 0.14
+    tag: orphan_hardneg_pilot
+    purpose: hardneg_pilot_for_indoor_holdout_phase
+    version: v1
+    data_version: fire_yolo_hardneg_filtered_v1_20260708
+    source_eligibility: eligible
+    selection_provenance: unknown
+    model: F:/AI/fire_project/runs/yolo11n_hardneg_v1d_seed20260708/weights/best.pt
+    models:
+      - path: F:/AI/fire_project/runs/yolo11n_hardneg_v1d_seed20260708/weights/best.pt
+        weight: 1.0
+        source_eligibility: eligible
+        selection_provenance: unknown
+        member_id: yolo11n_hardneg_v1d_seed20260708
+        promotion_eligible: false
+    lineage_completeness: complete
+    training_member_set:
+      data_yaml: F:/AI/fire_project/datasets/fire_yolo_hardneg_filtered_v1_20260708/data_v1c.yaml
+      seed_declared: 20260708
+      imgsz_declared: 640
+      base_model_declared: yolo11n.pt
+      overlap_with_fixed_220_dev: unknown
+      val_metrics_used_during_training: true
+
+  - name: orphan_yolo11n_hardneg_v1e_seed20260708
+    candidate_id: orphan_yolo11n_hardneg_v1e_seed20260708
+    mode: single
+    threshold: 0.14
+    tag: orphan_hardneg_pilot
+    purpose: hardneg_pilot_for_indoor_holdout_phase
+    version: v1
+    data_version: fire_yolo_hardneg_filtered_v1_20260708
+    source_eligibility: eligible
+    selection_provenance: unknown
+    model: F:/AI/fire_project/runs/yolo11n_hardneg_v1e_seed20260708/weights/best.pt
+    models:
+      - path: F:/AI/fire_project/runs/yolo11n_hardneg_v1e_seed20260708/weights/best.pt
+        weight: 1.0
+        source_eligibility: eligible
+        selection_provenance: unknown
+        member_id: yolo11n_hardneg_v1e_seed20260708
+        promotion_eligible: false
+    lineage_completeness: complete
+    training_member_set:
+      data_yaml: F:/AI/fire_project/datasets/fire_yolo_hardneg_filtered_v1_20260708/data_v1c.yaml
+      seed_declared: 20260708
+      imgsz_declared: 640
+      base_model_declared: yolo11n.pt
+      overlap_with_fixed_220_dev: unknown
+      val_metrics_used_during_training: true
+
+# ============================================================
+# Block 6: 4 extneg (D-tier per §7.2; independent_eval_only until
+# D-tier holdout phase). All use fire_yolo_extneg_v1/v3 — extneg
+# adds extra negatives from external sources.
+# ============================================================
+  - name: orphan_yolo11n_extneg_v1_seed20260701
+    candidate_id: orphan_yolo11n_extneg_v1_seed20260701
+    mode: single
+    threshold: 0.14
+    tag: orphan_extneg_pilot
+    purpose: extneg_pilot_d_tier_record_only
+    version: v1
+    data_version: fire_yolo_extneg_v1_20260701
+    source_eligibility: eligible
+    selection_provenance: unknown
+    model: F:/AI/fire_project/runs/yolo11n_extneg_v1_seed20260701/weights/best.pt
+    models:
+      - path: F:/AI/fire_project/runs/yolo11n_extneg_v1_seed20260701/weights/best.pt
+        weight: 1.0
+        source_eligibility: eligible
+        selection_provenance: unknown
+        member_id: yolo11n_extneg_v1_seed20260701
+        promotion_eligible: false
+    lineage_completeness: complete
+    training_member_set:
+      data_yaml: F:/AI/fire_project/datasets/fire_yolo_extneg_v1_20260701/data.yaml
+      seed_declared: 0
+      imgsz_declared: 640
+      base_model_declared: yolo11n_img640_seed20260631_lr003/weights/best.pt
+      overlap_with_fixed_220_dev: unknown
+      val_metrics_used_during_training: true
+
+  - name: orphan_yolo11n_extneg_v2_seed20260701
+    candidate_id: orphan_yolo11n_extneg_v2_seed20260701
+    mode: single
+    threshold: 0.14
+    tag: orphan_extneg_pilot
+    purpose: extneg_pilot_d_tier_record_only
+    version: v1
+    data_version: fire_yolo_extneg_v1_20260701
+    source_eligibility: eligible
+    selection_provenance: unknown
+    model: F:/AI/fire_project/runs/yolo11n_extneg_v2_seed20260701/weights/best.pt
+    models:
+      - path: F:/AI/fire_project/runs/yolo11n_extneg_v2_seed20260701/weights/best.pt
+        weight: 1.0
+        source_eligibility: eligible
+        selection_provenance: unknown
+        member_id: yolo11n_extneg_v2_seed20260701
+        promotion_eligible: false
+    lineage_completeness: complete
+    training_member_set:
+      data_yaml: F:/AI/fire_project/datasets/fire_yolo_extneg_v1_20260701/data.yaml
+      seed_declared: 0
+      imgsz_declared: 640
+      base_model_declared: yolo11n.pt
+      overlap_with_fixed_220_dev: unknown
+      val_metrics_used_during_training: true
+
+  - name: orphan_yolo11n_extneg_v3_seed20260701
+    candidate_id: orphan_yolo11n_extneg_v3_seed20260701
+    mode: single
+    threshold: 0.14
+    tag: orphan_extneg_pilot
+    purpose: extneg_pilot_d_tier_record_only
+    version: v1
+    data_version: fire_yolo_extneg_v3_20260701
+    source_eligibility: eligible
+    selection_provenance: unknown
+    model: F:/AI/fire_project/runs/yolo11n_extneg_v3_seed20260701/weights/best.pt
+    models:
+      - path: F:/AI/fire_project/runs/yolo11n_extneg_v3_seed20260701/weights/best.pt
+        weight: 1.0
+        source_eligibility: eligible
+        selection_provenance: unknown
+        member_id: yolo11n_extneg_v3_seed20260701
+        promotion_eligible: false
+    lineage_completeness: complete
+    training_member_set:
+      data_yaml: F:/AI/fire_project/datasets/fire_yolo_extneg_v3_20260701/data.yaml
+      seed_declared: 20260701
+      imgsz_declared: 640
+      base_model_declared: yolo11n.pt
+      overlap_with_fixed_220_dev: unknown
+      val_metrics_used_during_training: true
+
+  - name: orphan_yolo11n_extneg_v3b_seed20260702
+    candidate_id: orphan_yolo11n_extneg_v3b_seed20260702
+    mode: single
+    threshold: 0.14
+    tag: orphan_extneg_pilot
+    purpose: extneg_pilot_d_tier_record_only
+    version: v1
+    data_version: fire_yolo_extneg_v3_20260701
+    source_eligibility: eligible
+    selection_provenance: unknown
+    model: F:/AI/fire_project/runs/yolo11n_extneg_v3b_seed20260702/weights/best.pt
+    models:
+      - path: F:/AI/fire_project/runs/yolo11n_extneg_v3b_seed20260702/weights/best.pt
+        weight: 1.0
+        source_eligibility: eligible
+        selection_provenance: unknown
+        member_id: yolo11n_extneg_v3b_seed20260702
+        promotion_eligible: false
+    lineage_completeness: complete
+    training_member_set:
+      data_yaml: F:/AI/fire_project/datasets/fire_yolo_extneg_v3_20260701/data.yaml
+      seed_declared: 20260702
+      imgsz_declared: 640
+      base_model_declared: yolo11n.pt
+      overlap_with_fixed_220_dev: unknown
+      val_metrics_used_during_training: true

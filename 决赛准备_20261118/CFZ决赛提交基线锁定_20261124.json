@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "locked_date_beijing": "2026-11-24",
+  "status": "locked",
+  "decision_basis": "用户与指导老师确定 0.963 为本次决赛提交概率阈值，沿用现有整图 HSV 条件",
+  "package_root": "决赛提交_阈值0963_20261124/提交材料_20261118",
+  "package_archive_name": "算法挑战赛_CFZ_陈乐观_决赛材料.zip",
+  "pack_script": {
+    "path": "决赛提交_阈值0963_20261124/签字后生成0963正式包_20261124.ps1",
+    "sha256": "c06edd99603ecd5fd256c885ca9a711c19106ad8bbdb131202a6bc8907d22e12"
+  },
+  "model": "V_official",
+  "views": {
+    "whole": 1,
+    "ratio_0.60": 4,
+    "ratio_0.30": 16
+  },
+  "score": "sigmoid(max view logit)",
+  "decision_rule": {
+    "score_min_inclusive": 0.963,
+    "color_space": "OpenCV HSV",
+    "color_region": "EXIF 校正后的原尺寸整图",
+    "fire_if": "p >= 0.963 and any((H <= 10 or H >= 170) and S >= 80 and V >= 80)",
+    "labels": {
+      "fire": 1,
+      "no_fire": 0
+    }
+  },
+  "package_manifest": {
+    "path": "决赛提交_阈值0963_20261124/提交材料_20261118/03-运行说明/SHA256SUMS_20261118.txt",
+    "sha256": "ab7ab11af899d87a41ec8b57676fcbdf818b82bd0d0f9bc911f131d11165d3b7"
+  },
+  "key_package_member_sha256": {
+    "01-代码/predict_20261118.py": "e7ecb0ea69772f5a9d9ce70ec1ae24e296fe0f2f05dc4d13d793536f48456ae5",
+    "01-代码/visual_inference_20261118.py": "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283",
+    "01-代码/decision_rule_20261124.py": "b9265856a25751483a5ad1dc3f17f0f98a7b5ed54d8e9cbec12a043b2bcd7b34",
+    "02-权重/pack_config.json": "394f43d016c0e55bd80366bc4451ff7fb80a5bc929373766c256e785f81b9c9e",
+    "02-权重/models/FINAL_VISUAL/last.pt": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54",
+    "02-权重/vision_weights/model.safetensors": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215",
+    "04-自测数据与结果/单图预测汇总_20261118.json": "4062ca2ee3fb917d0f218cb6c0e4c40598a5161c85d94889c4087146770aecf7",
+    "04-自测数据与结果/整目录预测_20261118.json": "4062ca2ee3fb917d0f218cb6c0e4c40598a5161c85d94889c4087146770aecf7"
+  },
+  "verification": {
+    "pass": true,
+    "checksummed_files": 247,
+    "matching_images": 200,
+    "fire": 29,
+    "safe": 171,
+    "offline_directory_matching_images": 200,
+    "receipt": {
+      "path": "决赛提交_阈值0963_20261124/候选技术包验收_20261124.json",
+      "sha256": "3e9d67c5bfc480f0652e859d913bc308135d1d973ad9c52881742881a7791596"
+    }
+  },
+  "defense": {
+    "script": "CFZ决赛选版与答辩讲稿_20261124.md",
+    "scope": "主讲 A1 高光复判与 C 火焰空间保护研究原型，附实际提交方案与逐图缓存回放",
+    "research_replay": "CFZ答辩AC组合回放_20261124.json"
+  },
+  "historical_reference": {
+    "package_root": "打榜最高版候选_20261124/提交材料_20261118",
+    "decision_rule": {
+      "score_min_inclusive": 0.55,
+      "color_space": "OpenCV HSV",
+      "color_region": "EXIF 校正后的原尺寸整图",
+      "fire_if": "p >= 0.55 and any((H <= 10 or H >= 170) and S >= 80 and V >= 80)",
+      "labels": {
+        "fire": 1,
+        "no_fire": 0
+      }
+    },
+    "package_manifest_sha256": "6bc7a63cfa0e87bc524a98a0bcbbe7c7e70d4dfc852d0b4e25d55749e572ae7f",
+    "preliminary_leaderboard_f1": 0.6711
+  }
+}

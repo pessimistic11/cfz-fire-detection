@@ -1,0 +1,26 @@
+# 临时 candidates yaml — 仅 G3 云端重训 2 sub-model 推理验证使用
+# 见 docs/coordination/reports/yolo/cloud_yolo_retrain_2sub_20260722.md（事后报告）
+
+images_dir: F:/AI/fire_project/datasets/fire_yolo/images/val
+output_dir: F:/AI/fire_project/runs/cloud_retrain_2sub_20260722/predictions
+device: "0"
+expected_count: 220
+
+candidates:
+  - name: cloud_retrain_seed20260630
+    mode: single
+    threshold: 0.18
+    tag: g3_cloud_retrain
+    purpose: g3_f1_drift_check
+    version: v1
+    data_version: cloud_retrain_seed20260630
+    model: F:/AI/fire_project/runs/cloud_retrain_2sub_20260722/seed20260630/yolo11n_img640_seed20260630_lr003/weights/best.pt
+
+  - name: cloud_retrain_seed20260631
+    mode: single
+    threshold: 0.18
+    tag: g3_cloud_retrain
+    purpose: g3_f1_drift_check
+    version: v1
+    data_version: cloud_retrain_seed20260631
+    model: F:/AI/fire_project/runs/cloud_retrain_2sub_20260722/seed20260631/yolo11n_img640_seed20260631_lr003/weights/best.pt

@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Infrared photo of a fire.jpg",
+    "error": "429 Client Error: Too many requests. Please contact the Wikimedia SRE team at noc@wikimedia.org and refer to this message. (daab851) for url: https://upload.wikimedia.org/wikipedia/commons/3/3d/Infrared_photo_of_a_fire.jpg"
+  },
+  {
+    "title": "Dark room with street light shining through window (night mode off).jpg",
+    "error": "HTTPSConnectionPool(host='upload.wikimedia.org', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "title": "Yellow lamps near a window (Unsplash).jpg",
+    "error": "HTTPSConnectionPool(host='upload.wikimedia.org', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "title": "Streetlamp (night).jpg",
+    "error": "HTTPSConnectionPool(host='upload.wikimedia.org', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "title": "Street light night.jpg",
+    "error": "HTTPSConnectionPool(host='upload.wikimedia.org', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "title": "Street at night, black and white.jpg",
+    "error": "HTTPSConnectionPool(host='upload.wikimedia.org', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "title": "Night, Street, Lamp... (4267111310).jpg",
+    "error": "HTTPSConnectionPool(host='upload.wikimedia.org', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "title": "Lamppost at night.jpg",
+    "error": "HTTPSConnectionPool(host='upload.wikimedia.org', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "title": "Working streetlamp.JPG",
+    "error": "HTTPSConnectionPool(host='upload.wikimedia.org', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "title": "Streetlights.JPG",
+    "error": "HTTPSConnectionPool(host='upload.wikimedia.org', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "title": "Sunlight reflection on a window in Paris.jpg",
+    "error": "HTTPSConnectionPool(host='upload.wikimedia.org', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "title": "Fire burning in a fireplace.jpg",
+    "error": "HTTPSConnectionPool(host='upload.wikimedia.org', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "title": "Fireplace Burning.jpg",
+    "error": "HTTPSConnectionPool(host='upload.wikimedia.org', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "title": "Cabin fireplace.JPG",
+    "error": "HTTPSConnectionPool(host='upload.wikimedia.org', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "title": "A Man Walking At Night London England Black And White Street Photography (182917619).jpeg",
+    "error": "HTTPSConnectionPool(host='upload.wikimedia.org', port=443): Read timed out. (read timeout=15)"
+  }
+]

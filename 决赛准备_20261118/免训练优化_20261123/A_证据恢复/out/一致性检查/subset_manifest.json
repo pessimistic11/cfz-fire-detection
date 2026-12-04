@@ -1,0 +1,254 @@
+{
+  "images": [
+    {
+      "id": "R025",
+      "split": "留出",
+      "label_source": "ai_only",
+      "fire_label": "0",
+      "small_fire_label": "None",
+      "sha256": "0e66de51a41073fc7a38fe7d5e0d67eaf867becec20e20029750e7567a16fc19",
+      "official_rel": "原图/留出/R025.jpg",
+      "renamed_rel": "改名重排/sub1/z001_6be1e0f7.jpg"
+    },
+    {
+      "id": "R230",
+      "split": "留出",
+      "label_source": "ai_only",
+      "fire_label": "0",
+      "small_fire_label": "None",
+      "sha256": "6553f5111779a033be36976552745beee26d879e6621811d77417e1c8d18b1bd",
+      "official_rel": "原图/留出/R230.jpg",
+      "renamed_rel": "改名重排/sub2/z002_6f9089d5.jpg"
+    },
+    {
+      "id": "R218",
+      "split": "留出",
+      "label_source": "ai_only",
+      "fire_label": "0",
+      "small_fire_label": "None",
+      "sha256": "a96806a0d0aab4d83d53d5115943188ec6a211a2629ac14f31aa824df0510abe",
+      "official_rel": "原图/留出/R218.jpg",
+      "renamed_rel": "改名重排/sub0/z003_539b608d.jpg"
+    },
+    {
+      "id": "R300",
+      "split": "留出",
+      "label_source": "human",
+      "fire_label": "0",
+      "small_fire_label": "None",
+      "sha256": "1623cfe7808b7121c88b9a6e744206c7e4d66f278e97a17d4467f3b62b041045",
+      "official_rel": "原图/留出/R300.jpg",
+      "renamed_rel": "改名重排/sub1/z004_2c18b869.jpg"
+    },
+    {
+      "id": "R219",
+      "split": "留出",
+      "label_source": "human",
+      "fire_label": "0",
+      "small_fire_label": "None",
+      "sha256": "6848d570902ea921eebc62d9d4b6b4400d590ef6a2276c03be8e2643b83e0d08",
+      "official_rel": "原图/留出/R219.jpg",
+      "renamed_rel": "改名重排/sub2/z005_ea3eaf9b.jpg"
+    },
+    {
+      "id": "R245",
+      "split": "留出",
+      "label_source": "human",
+      "fire_label": "0",
+      "small_fire_label": "None",
+      "sha256": "afb60132eacf2805d282342a2548ceda0a24e6387dbb431c0511afea0ea13d26",
+      "official_rel": "原图/留出/R245.jpg",
+      "renamed_rel": "改名重排/sub0/z006_a2171628.jpg"
+    },
+    {
+      "id": "R162",
+      "split": "留出",
+      "label_source": "human",
+      "fire_label": "1",
+      "small_fire_label": "0",
+      "sha256": "0522bea667c3316a74d1c2bc729d53537895e927827a9fc215a34d00c172ec04",
+      "official_rel": "原图/留出/R162.jpg",
+      "renamed_rel": "改名重排/sub1/z007_b3d51abd.jpg"
+    },
+    {
+      "id": "R308",
+      "split": "留出",
+      "label_source": "human",
+      "fire_label": "1",
+      "small_fire_label": "0",
+      "sha256": "324bb5d44654f278a3e0c9adf5cab5656fc84365cef471499c0c8380b4276dd6",
+      "official_rel": "原图/留出/R308.jpg",
+      "renamed_rel": "改名重排/sub2/z008_82f66ab2.jpg"
+    },
+    {
+      "id": "R280",
+      "split": "留出",
+      "label_source": "human",
+      "fire_label": "1",
+      "small_fire_label": "0",
+      "sha256": "bcd2647f1d00d85c7aab3210a9ac3b7afd6d3af78e796612d35b3936b6e23995",
+      "official_rel": "原图/留出/R280.jpg",
+      "renamed_rel": "改名重排/sub0/z009_f5475fab.jpg"
+    },
+    {
+      "id": "R318",
+      "split": "留出",
+      "label_source": "human",
+      "fire_label": "uncertain",
+      "small_fire_label": "None",
+      "sha256": "27a3458fe9752bcf30a6e979dcc2b7dc0f1f582444e839351af6c6d9e3073b6e",
+      "official_rel": "原图/留出/R318.jpg",
+      "renamed_rel": "改名重排/sub1/z010_3ca5b8b5.jpg"
+    },
+    {
+      "id": "R271",
+      "split": "留出",
+      "label_source": "human",
+      "fire_label": "uncertain",
+      "small_fire_label": "None",
+      "sha256": "35869d643490831d344023506d242d7309b4b5774625555d1b186805d67b4cef",
+      "official_rel": "原图/留出/R271.jpg",
+      "renamed_rel": "改名重排/sub2/z011_949921d3.jpg"
+    },
+    {
+      "id": "R096",
+      "split": "留出",
+      "label_source": "human",
+      "fire_label": "uncertain",
+      "small_fire_label": "None",
+      "sha256": "3f79791ff5c7fbebd48773056727f8ab16e2e57a30e4a523f1021a3bdf624a32",
+      "official_rel": "原图/留出/R096.jpg",
+      "renamed_rel": "改名重排/sub0/z012_4b07949f.jpg"
+    },
+    {
+      "id": "D185",
+      "split": "调参",
+      "label_source": "ai_only",
+      "fire_label": "0",
+      "small_fire_label": "None",
+      "sha256": "0e1c3b71f0130eba7c9a7600a5d2dbdf6a0f7a751adebf8122f6e06ae76691fd",
+      "official_rel": "原图/调参/D185.jpg",
+      "renamed_rel": "改名重排/sub1/z013_b5c7ca93.jpg"
+    },
+    {
+      "id": "D027",
+      "split": "调参",
+      "label_source": "ai_only",
+      "fire_label": "0",
+      "small_fire_label": "None",
+      "sha256": "5d98ba13b53cb8297658c651cd2380d7020b389c1074b6406e5c57b2d51a7ca9",
+      "official_rel": "原图/调参/D027.jpg",
+      "renamed_rel": "改名重排/sub2/z014_ffea755e.jpg"
+    },
+    {
+      "id": "D268",
+      "split": "调参",
+      "label_source": "ai_only",
+      "fire_label": "0",
+      "small_fire_label": "None",
+      "sha256": "a961bf6464bf69247c2bb769abed1dddf0a6197ba477f75603c17d052423c171",
+      "official_rel": "原图/调参/D268.jpg",
+      "renamed_rel": "改名重排/sub0/z015_1f1dcd84.jpg"
+    },
+    {
+      "id": "D143",
+      "split": "调参",
+      "label_source": "human",
+      "fire_label": "0",
+      "small_fire_label": "None",
+      "sha256": "0f44c6f95f6ecd824ac81e015ce8d0fd781988234f8285b46f16518aad1a750c",
+      "official_rel": "原图/调参/D143.jpg",
+      "renamed_rel": "改名重排/sub1/z016_cea7948f.jpg"
+    },
+    {
+      "id": "D686",
+      "split": "调参",
+      "label_source": "human",
+      "fire_label": "0",
+      "small_fire_label": "None",
+      "sha256": "62258a5e903aceee77f6e4e6637211daa3f80c9d9148144a1de743cb8214a999",
+      "official_rel": "原图/调参/D686.jpg",
+      "renamed_rel": "改名重排/sub2/z017_f6c07227.jpg"
+    },
+    {
+      "id": "D184",
+      "split": "调参",
+      "label_source": "human",
+      "fire_label": "0",
+      "small_fire_label": "None",
+      "sha256": "a5106623b5e0c9300d6ecf67d422e070a88a3fc19a956a0300de1c5bcef70402",
+      "official_rel": "原图/调参/D184.jpg",
+      "renamed_rel": "改名重排/sub0/z018_d0e3e3fd.jpg"
+    },
+    {
+      "id": "D600",
+      "split": "调参",
+      "label_source": "human",
+      "fire_label": "1",
+      "small_fire_label": "1",
+      "sha256": "06c5a42ee63e6b80a113d64aa4c8dd1113b7f569d8e95f9c17f6089d3c884b96",
+      "official_rel": "原图/调参/D600.jpg",
+      "renamed_rel": "改名重排/sub1/z019_da2fee92.jpg"
+    },
+    {
+      "id": "D768",
+      "split": "调参",
+      "label_source": "human",
+      "fire_label": "1",
+      "small_fire_label": "0",
+      "sha256": "66eab6a44c4d5171a319a5b2d3e79ad71380635c68beac7faca8b69bc907e867",
+      "official_rel": "原图/调参/D768.jpg",
+      "renamed_rel": "改名重排/sub2/z020_91c3edb0.jpg"
+    },
+    {
+      "id": "D021",
+      "split": "调参",
+      "label_source": "human",
+      "fire_label": "1",
+      "small_fire_label": "1",
+      "sha256": "a8eac22be3a84cbbe0aab3a13bffd78cd781967433aaac00ca8e64a3395e5c20",
+      "official_rel": "原图/调参/D021.jpg",
+      "renamed_rel": "改名重排/sub0/z021_f934ed0f.jpg"
+    },
+    {
+      "id": "D774",
+      "split": "调参",
+      "label_source": "human",
+      "fire_label": "uncertain",
+      "small_fire_label": "None",
+      "sha256": "0d35dade00e8222356b76851fabfd965596fa1ab305efb09d9c2ed7de13a0d91",
+      "official_rel": "原图/调参/D774.jpg",
+      "renamed_rel": "改名重排/sub1/z022_d229b489.jpg"
+    },
+    {
+      "id": "D295",
+      "split": "调参",
+      "label_source": "human",
+      "fire_label": "uncertain",
+      "small_fire_label": "None",
+      "sha256": "4543a03078de8f81f920c58b6f00e2113e996ed812cc8cf73300ba1d537a81f4",
+      "official_rel": "原图/调参/D295.jpg",
+      "renamed_rel": "改名重排/sub2/z023_934cd395.jpg"
+    },
+    {
+      "id": "D186",
+      "split": "调参",
+      "label_source": "human",
+      "fire_label": "uncertain",
+      "small_fire_label": "None",
+      "sha256": "4ae3ccaa40d03df427919c104f99db911718ca7eb107636c4a01f97ae44aea2b",
+      "official_rel": "原图/调参/D186.jpg",
+      "renamed_rel": "改名重排/sub0/z024_16b5def1.jpg"
+    }
+  ],
+  "strata_covered": [
+    "留出/ai_only/0",
+    "留出/human/0",
+    "留出/human/1",
+    "留出/human/uncertain",
+    "调参/ai_only/0",
+    "调参/human/0",
+    "调参/human/1",
+    "调参/human/uncertain"
+  ]
+}

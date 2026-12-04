@@ -1,0 +1,68 @@
+{
+  "sections": [
+    {
+      "slide": 2,
+      "chapter": 0,
+      "art": "overhead",
+      "wash": 0
+    },
+    {
+      "slide": 3,
+      "chapter": 1,
+      "art": "left-racks",
+      "wash": 24
+    },
+    {
+      "slide": 4,
+      "chapter": 1,
+      "art": "camera",
+      "wash": 10
+    },
+    {
+      "slide": 5,
+      "chapter": 2,
+      "art": "residential",
+      "wash": 31
+    },
+    {
+      "slide": 6,
+      "chapter": 2,
+      "art": "loading",
+      "wash": 16
+    },
+    {
+      "slide": 7,
+      "chapter": 3,
+      "art": "garage",
+      "wash": 8
+    },
+    {
+      "slide": 8,
+      "chapter": 3,
+      "art": "street",
+      "wash": 38
+    },
+    {
+      "slide": 9,
+      "chapter": 4,
+      "art": "loading",
+      "wash": 25
+    },
+    {
+      "slide": 11,
+      "chapter": 5,
+      "art": "fire",
+      "wash": 6
+    }
+  ],
+  "assets": {
+    "overhead": "09_统一青蓝_仓库俯视.png",
+    "fire": "10_统一青蓝_装卸区局部火情.png",
+    "loading": "11_统一青蓝_卷帘门与地面反光.png",
+    "camera": "12_统一青蓝_梁架与监控摄像头.png",
+    "left-racks": "13_统一青蓝_左侧货架与托盘.png",
+    "residential": "14_统一青蓝_左侧居民区.png",
+    "garage": "15_统一青蓝_右侧地下车库.png",
+    "street": "16_统一青蓝_左侧沿街商铺.png"
+  }
+}

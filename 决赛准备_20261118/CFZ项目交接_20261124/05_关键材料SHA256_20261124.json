@@ -1,0 +1,713 @@
+{
+  "snapshot_date": "2026-11-24",
+  "timestamp_beijing": "2026-11-24T18:45:01+08:00",
+  "scope": "项目接续定位及现有证据绑定。链接大目录与大归档只查存在。技术包用原校验器校验。无训练、前向或对外提交。",
+  "handover_relative_links_checked": 83,
+  "candidate_local_verification": {
+    "pass": true,
+    "checksummed_files": 247,
+    "matching_images": 200,
+    "fire": 31,
+    "safe": 169
+  },
+  "historical_platform_predictions": {
+    "count": 5313,
+    "fire": 1093,
+    "safe": 4220,
+    "sha256": "e351ce5f62ee1dfb25f4796d8016f5b2a137d3474bdbbfaff51db79ada45ddee"
+  },
+  "study_artifacts_hashes_rechecked": 19,
+  "paths": [
+    {
+      "path": "F:/AI/决赛准备_20261118/A_C跨场景验证_20261124",
+      "kind": "directory",
+      "check": "exists",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/A_C跨场景验证_20261124/C/C_接手与复跑_20261124.md",
+      "kind": "file",
+      "bytes": 5171,
+      "sha256": "941ed5d4f741f4f91f7850f311d68702d3781cbd14eb7fdace6556bc00155b31",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/A_C跨场景验证_20261124/复核/AC35图独立验收与后续_20261124.md",
+      "kind": "file",
+      "bytes": 6030,
+      "sha256": "8b059eef3c0f9cd1aa3ee3a985aaaab6b32da2c227c931c27e0e6918545ccd7a",
+      "references": [
+        "03_A路研究接续与风险_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/A_C跨场景验证_20261124/复核/补样批次02_R0独立复核与放行_20261124.md",
+      "kind": "file",
+      "bytes": 5104,
+      "sha256": "3a81050579e56e6de2c5e26609294af7847d7979da758a915e08a8d70be3653a",
+      "references": [
+        "03_A路研究接续与风险_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/A_C跨场景验证_20261124/补样批次_02_20261124/C/探查01_R0_01/R0_触发覆盖_20261124.md",
+      "kind": "file",
+      "bytes": 2686,
+      "sha256": "32900525ebfdc6d482c44bce67fc1587c765649cd5360ebf75bb062c23b06231",
+      "references": [
+        "03_A路研究接续与风险_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/A压高光长程探索与跨场景验证任务书_20261124.md",
+      "kind": "file",
+      "bytes": 17629,
+      "sha256": "b49901706d396274c2fa34946bc1f7ac489608fdf8792da9a629288c629b9c69",
+      "references": [
+        "03_A路研究接续与风险_20261124.md",
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/A长程探索_20261124",
+      "kind": "directory",
+      "check": "exists",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/A长程探索_20261124/协议/A_方案冻结_20261124.json",
+      "kind": "file",
+      "bytes": 3582,
+      "sha256": "518cb88740f15d5705cb3a730bf77ebd50dcede6f1a2d07015835089764204d6",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/A长程探索_20261124/报告/A_R0覆盖报告_20261124.md",
+      "kind": "file",
+      "bytes": 7734,
+      "sha256": "4ebb572d7bda4d80d81e173db872846a49f74b0769302ee6249a87b3250d1625",
+      "references": [
+        "03_A路研究接续与风险_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/A长程探索_20261124/报告/A_R1机制与方案筛选_20261124.md",
+      "kind": "file",
+      "bytes": 7748,
+      "sha256": "ea2940e53c05d6164365a33ac63653c79e10d71ded743c7fea42f22951d2817b",
+      "references": [
+        "03_A路研究接续与风险_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/A长程探索_20261124/报告/A_压力测试回执_20261124.json",
+      "kind": "file",
+      "bytes": 1621,
+      "sha256": "579e9785ea583f9d3da7e5d5cc6b388eb5c3d4379397005b9f1b3dad5a57745a",
+      "references": [
+        "03_A路研究接续与风险_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/A长程探索_20261124/报告/A_运行回执_20261124.json",
+      "kind": "file",
+      "bytes": 2758,
+      "sha256": "e1ae0ddcbc2e9d3591b8ef4633910689e64bab9f027d7f5410340106c5bc5b49",
+      "references": [
+        "03_A路研究接续与风险_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/A长程探索_20261124/运行/A_逐图对照_historical_1200_20261124.jsonl",
+      "kind": "file",
+      "bytes": 962139,
+      "sha256": "76ab258cf3941e7b22d2a1d243e118a200c34f693d0de14a642b1c3f8a3c2beb",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/CFZ决赛答辩讲稿初稿_20261118.md",
+      "kind": "file",
+      "bytes": 4881,
+      "sha256": "153720f9c083dd01930b41c8648bce8c9d9eff142e64c78cd3fe4f040c163af3",
+      "references": [
+        "01_决赛交付与答辩操作手册_20261124.md",
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/CFZ算法1决赛准备清单_20261118.md",
+      "kind": "file",
+      "bytes": 9357,
+      "sha256": "7da626c09fbc7a22777f76f48fc69a730d2be125b8f1bce38745e133d5592285",
+      "references": [
+        "01_决赛交付与答辩操作手册_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/CFZ项目交接_20261124/01_决赛交付与答辩操作手册_20261124.md",
+      "kind": "file",
+      "bytes": 6566,
+      "sha256": "e020ea550b3d85887794d16d57db839553f8310870f3293905325d409945a38a",
+      "references": [
+        "00_接手先读_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/CFZ项目交接_20261124/02_项目技术与实验沿革_20261124.md",
+      "kind": "file",
+      "bytes": 6142,
+      "sha256": "882ebd2f50452a4aa3f5b5e13c49618fe28a54a9079628df9affa3a1df3a0be3",
+      "references": [
+        "00_接手先读_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/CFZ项目交接_20261124/03_A路研究接续与风险_20261124.md",
+      "kind": "file",
+      "bytes": 6611,
+      "sha256": "4abbbd408d5fe5c3cddf60ad2ccae60a6902fc19fd508773a4558f2c8d75dd2d",
+      "references": [
+        "00_接手先读_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/CFZ项目交接_20261124/04_目录与证据索引_20261124.md",
+      "kind": "file",
+      "bytes": 5668,
+      "sha256": "86105567c1309b8ae7bde68cc92a1131f9b420c19f1fd82f06298031cf36c561",
+      "references": [
+        "00_接手先读_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/三路免训练实验_20261124/三路独立复核与换包裁决_20261124.md",
+      "kind": "file",
+      "bytes": 4617,
+      "sha256": "041679ef1fa85d213fd234ba034a57f83a2536beb22281efbb811c7b319dc1e2",
+      "references": [
+        "03_A路研究接续与风险_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/光源定位复判实施_20261124",
+      "kind": "directory",
+      "check": "exists",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/光源定位复判实施_20261124/D/R1_独立验收结论_20261124.md",
+      "kind": "file",
+      "bytes": 2843,
+      "sha256": "30a649058286f728132d39eb6327ea187dee43873d828ef205e1051f2249b087",
+      "references": [
+        "03_A路研究接续与风险_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/免训练优化_20261123/D_复核交付/D_H0签字后打包与提交_20261123.md",
+      "kind": "file",
+      "bytes": 3113,
+      "sha256": "58ac99a688a9594163de1700f833efb5b6a28fc7e09967d818627b650132f451",
+      "references": [
+        "01_决赛交付与答辩操作手册_20261124.md",
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/免训练优化_20261123/D_复核交付/D_独立复核与提交选择_20261123.md",
+      "kind": "file",
+      "bytes": 8295,
+      "sha256": "f50da240249183a295dd302d9c8e5da1621580233658539f49c48e523ead7f0c",
+      "references": [
+        "03_A路研究接续与风险_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/免训练优化_20261123/D_复核交付/H0_封存技术包",
+      "kind": "directory",
+      "check": "exists",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/决赛邮件草稿_20261118.md",
+      "kind": "file",
+      "bytes": 912,
+      "sha256": "2660145dd22ddae9013a1e8ebf1a00912865b16b5434ca5121ab8e95d2b3d66f",
+      "references": [
+        "01_决赛交付与答辩操作手册_20261124.md",
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/多尺度视图复核_20261124/D_复核交付/D_多尺度复核与换包结论_20261124.md",
+      "kind": "file",
+      "bytes": 7729,
+      "sha256": "428de7f6ccf3c2d2fe25987d1731d90964643d93c839cc46070af1d85bcc5b95",
+      "references": [
+        "03_A路研究接续与风险_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/打榜最高版候选_20261124/候选技术包验收_20261124.json",
+      "kind": "file",
+      "bytes": 368,
+      "sha256": "c4ca058f22b377884ab2ed5adf3017fe0f0ae157102e5d011106e389c8417845",
+      "references": [
+        "01_决赛交付与答辩操作手册_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/打榜最高版候选_20261124/提交材料_20261118",
+      "kind": "directory",
+      "check": "exists",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/打榜最高版候选_20261124/提交材料_20261118/01-代码/decision_rule_20261124.py",
+      "kind": "file",
+      "bytes": 669,
+      "sha256": "66bba3ca917c46f9ba80f5a96f0b664fcdb1db9f0d840525f21c47f54c889317",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/打榜最高版候选_20261124/提交材料_20261118/01-代码/predict_20261118.py",
+      "kind": "file",
+      "bytes": 4817,
+      "sha256": "e7ecb0ea69772f5a9d9ce70ec1ae24e296fe0f2f05dc4d13d793536f48456ae5",
+      "references": [
+        "02_项目技术与实验沿革_20261124.md",
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/打榜最高版候选_20261124/提交材料_20261118/01-代码/visual_inference_20261118.py",
+      "kind": "file",
+      "bytes": 4159,
+      "sha256": "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/打榜最高版候选_20261124/提交材料_20261118/02-权重/models/FINAL_VISUAL/last.pt",
+      "kind": "file",
+      "bytes": 372763283,
+      "sha256": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54",
+      "references": [
+        "首选技术包身份"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/打榜最高版候选_20261124/提交材料_20261118/02-权重/pack_config.json",
+      "kind": "file",
+      "bytes": 1890,
+      "sha256": "394f43d016c0e55bd80366bc4451ff7fb80a5bc929373766c256e785f81b9c9e",
+      "references": [
+        "首选技术包身份"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/打榜最高版候选_20261124/提交材料_20261118/02-权重/vision_weights/model.safetensors",
+      "kind": "file",
+      "bytes": 372729016,
+      "sha256": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215",
+      "references": [
+        "首选技术包身份"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/打榜最高版候选_20261124/提交材料_20261118/03-运行说明/README.md",
+      "kind": "file",
+      "bytes": 28312,
+      "sha256": "a66fb72531ae57455ec08e8fb600bc269d519d890c5240bf061d00885fa8dfb1",
+      "references": [
+        "01_决赛交付与答辩操作手册_20261124.md",
+        "02_项目技术与实验沿革_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/打榜最高版候选_20261124/提交材料_20261118/03-运行说明/SHA256SUMS_20261118.txt",
+      "kind": "file",
+      "bytes": 28499,
+      "sha256": "6bc7a63cfa0e87bc524a98a0bcbbe7c7e70d4dfc852d0b4e25d55749e572ae7f",
+      "references": [
+        "04_目录与证据索引_20261124.md",
+        "首选技术包身份"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/打榜最高版候选_20261124/提交材料_20261118/03-运行说明/verify_20261118.py",
+      "kind": "file",
+      "bytes": 2760,
+      "sha256": "4612d97a922eb2db88c24555606c93f8005b3b707b160a5dea9fed3f2e37d393",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/打榜最高版候选_20261124/提交材料_20261118/04-自测数据与结果/单图预测汇总_20261118.json",
+      "kind": "file",
+      "bytes": 4626,
+      "sha256": "f7ab29c59e7f093bd3ff7b3d6ef8262f272c4ba607f63e1b7c7c7a38005b11fc",
+      "references": [
+        "首选技术包身份"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/打榜最高版候选_20261124/提交材料_20261118/04-自测数据与结果/整目录预测_20261118.json",
+      "kind": "file",
+      "bytes": 4626,
+      "sha256": "f7ab29c59e7f093bd3ff7b3d6ef8262f272c4ba607f63e1b7c7c7a38005b11fc",
+      "references": [
+        "首选技术包身份"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/打榜最高版候选_20261124/提交材料_20261118/04-自测数据与结果/自测复现回执_20261124.json",
+      "kind": "file",
+      "bytes": 92087,
+      "sha256": "db5e1788a350df0d3f514b95a5e5d0f2f492f5b601bdc55406dcd67465cb0c60",
+      "references": [
+        "首选技术包身份"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/打榜最高版候选_20261124/提交材料_20261118/04-自测数据与结果/自测运行简报_20261124.md",
+      "kind": "file",
+      "bytes": 905,
+      "sha256": "feed7428571efd92f0e029cee5d4a7dd7e7ba4f10adb9367b1b9e6d19b36db4f",
+      "references": [
+        "01_决赛交付与答辩操作手册_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/打榜最高版候选_20261124/最高版候选交付入口_20261124.md",
+      "kind": "file",
+      "bytes": 2672,
+      "sha256": "ee4b469a8371f7471f577ea1e633dec6bd4b3266e7ac910b9527bcee994c480e",
+      "references": [
+        "01_决赛交付与答辩操作手册_20261124.md",
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/打榜最高版候选_20261124/真实CLI验收_20261124",
+      "kind": "directory",
+      "check": "exists",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/打榜最高版候选_20261124/签字后生成最高版正式包_20261124.ps1",
+      "kind": "file",
+      "bytes": 486,
+      "sha256": "c06edd99603ecd5fd256c885ca9a711c19106ad8bbdb131202a6bc8907d22e12",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/签字与报名材料_20261118",
+      "kind": "directory",
+      "check": "exists",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/签字与报名材料_20261118/CFZ决赛承诺书_签字前核对稿_统一版式_20261118.pdf",
+      "kind": "file",
+      "bytes": 59859,
+      "sha256": "f8d7f0cd5cfe559f6eb1bee4fab01599a2f8bdfe8a8106e7c80a0bf1f292fe42",
+      "references": [
+        "01_决赛交付与答辩操作手册_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛准备_20261118/签字与报名材料_20261118/CFZ决赛队伍信息核对表_20261118.pdf",
+      "kind": "file",
+      "bytes": 46131,
+      "sha256": "959bbe25ab8e6c54a1a3dd3226d95da814bee0cff997527cbbde67a9ce1e6c44",
+      "references": [
+        "01_决赛交付与答辩操作手册_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛文件",
+      "kind": "directory",
+      "check": "exists",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛文件/关于中国移动杯·第二届浙江省大学生人工智能竞赛决赛安排的通知.pdf",
+      "kind": "file",
+      "bytes": 1261379,
+      "sha256": "6d68e43ce7e3264a0a3046be79095ac9f88f2c4ca6e95a8cc3ab523abdab4ce0",
+      "references": [
+        "01_决赛交付与答辩操作手册_20261124.md",
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛文件/关于公布中国移动杯·第二届浙江省大学生人工智能竞赛算法挑战赛决赛入围名单及有关事项的通知.pdf",
+      "kind": "file",
+      "bytes": 86376,
+      "sha256": "f1415f2c3d3ed70702e25345419c61f51a8922d6b5b318f435b977efbbd963a3",
+      "references": [
+        "01_决赛交付与答辩操作手册_20261124.md",
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛文件/附件1：中国移动杯·2026年第二届浙江省大学生人工智能竞赛算法挑战赛决赛入围名单.pdf",
+      "kind": "file",
+      "bytes": 52591,
+      "sha256": "1f75046d975be00150986f30c9e56030a326467c16d711ed9f0cab1a55a4374a",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/决赛文件/附件2：算法1决赛代码提交要求-监控场景的火情识别算法设计和实现.docx",
+      "kind": "file",
+      "bytes": 2877129,
+      "sha256": "55ea4ed05cfcbb03f7f662aeef99aa0828e29038b796ff85f7ce17a5ccf1fada",
+      "references": [
+        "01_决赛交付与答辩操作手册_20261124.md",
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目归档_20261017/01_最终模型与复现_20261017",
+      "kind": "directory",
+      "check": "exists",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目归档_20261017/01_最终模型与复现_20261017/docs/审核者完整复现手册_20261017.md",
+      "kind": "file",
+      "bytes": 8823,
+      "sha256": "eb8ea2388aec07573642e8d13a81f8f5a19e465b1b7f4e223dc33d4ba7b2c178",
+      "references": [
+        "02_项目技术与实验沿革_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目归档_20261017/01_最终模型与复现_20261017/docs/平台成绩与最终文件对应_20261017.md",
+      "kind": "file",
+      "bytes": 1252,
+      "sha256": "1b89f6c1ca55183f3b95fdbb4c89fd2e159d4e3bfe88ec01caf1d0f254aaea7e",
+      "references": [
+        "02_项目技术与实验沿革_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目归档_20261017/01_最终模型与复现_20261017/docs/训练日志与算法说明_20261017.md",
+      "kind": "file",
+      "bytes": 2582,
+      "sha256": "e756be4f37de2391754719566c1050ab689fb8adf736a9796696be1be769341d",
+      "references": [
+        "02_项目技术与实验沿革_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目归档_20261017/01_最终模型与复现_20261017/logs/reproduction_audit/复现审核汇总_20261017.json",
+      "kind": "file",
+      "bytes": 2292,
+      "sha256": "e9bbcafd0e863f7adfdddfe5f4d9abb5960333de73c31a7a231cf9e1ddb330dd",
+      "references": [
+        "02_项目技术与实验沿革_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目归档_20261017/01_最终模型与复现_20261017/predict_final_20261017.py",
+      "kind": "file",
+      "bytes": 8244,
+      "sha256": "a0996f0d5f245907a44c8c9c3f1fde14e80c61b49af29623818a5ba932e39790",
+      "references": [
+        "02_项目技术与实验沿革_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目归档_20261017/01_最终模型与复现_20261017/results/FINAL_T055_WHOLE_RED_20261017.json",
+      "kind": "file",
+      "bytes": 225470,
+      "sha256": "e351ce5f62ee1dfb25f4796d8016f5b2a137d3474bdbbfaff51db79ada45ddee",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目归档_20261017/01_最终模型与复现_20261017/开始阅读_20261017.md",
+      "kind": "file",
+      "bytes": 3674,
+      "sha256": "e5729f20998b1d2d2b218543733197bdc8d072d1d4eb5f1537580218c9939460",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目归档_20261017/02_项目源码与文档_20261017/AGENTS.md",
+      "kind": "file",
+      "bytes": 14686,
+      "sha256": "41c8275a181eb5f350f0497f23b5603e4483039b2658bb8c2bd10d598f2d6478",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目归档_20261017/02_项目源码与文档_20261017/docs/coordination/N3提交基线冻结书_20260830.md",
+      "kind": "file",
+      "bytes": 4917,
+      "sha256": "8f3dc02e76b9f952d82b3e76d8a02a84e4c9d9e61316d66c788251cc241b2114",
+      "references": [
+        "02_项目技术与实验沿革_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目归档_20261017/02_项目源码与文档_20261017/docs/coordination/reports",
+      "kind": "directory",
+      "check": "exists",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目归档_20261017/02_项目源码与文档_20261017/docs/coordination/reports/image_classifier/DINO局部火焰监督来源隔离事实报告_20261001.md",
+      "kind": "file",
+      "bytes": 9952,
+      "sha256": "8bbfaf65036ac0eb07fb1655d27bcac147e9c767322cd237bb87a835d15c2a00",
+      "references": [
+        "02_项目技术与实验沿革_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目归档_20261017/02_项目源码与文档_20261017/docs/coordination/reports/metric_advancement/C2五先导独立复核与停止裁决_20261011.md",
+      "kind": "file",
+      "bytes": 6515,
+      "sha256": "2caa76e4b17804abee36f966252780791ac289e9f1452e7e52101a098ff47119",
+      "references": [
+        "02_项目技术与实验沿革_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目归档_20261017/02_项目源码与文档_20261017/docs/coordination/reports/metric_advancement/S3a_C1双视觉融合生产交付独立复核_20261011.md",
+      "kind": "file",
+      "bytes": 8719,
+      "sha256": "b59a091ea6d3ef34e596ede645967d53248477a930ce068d6036c03e60bcc55d",
+      "references": [
+        "02_项目技术与实验沿革_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目归档_20261017/02_项目源码与文档_20261017/docs/coordination/reports/metric_advancement/外部v2收尾执行报告_20261011.md",
+      "kind": "file",
+      "bytes": 9586,
+      "sha256": "b874c3aff23dce8bb14880a5312dee7badc9cdb9b05eb1f16fcd1aeb814cf573",
+      "references": [
+        "02_项目技术与实验沿革_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目归档_20261017/02_项目源码与文档_20261017/docs/coordination/reports/metric_advancement/达标候选B阶段生产交付与V_official后验登记_20261008.md",
+      "kind": "file",
+      "bytes": 9183,
+      "sha256": "67c80c23c0fd9b8fc830b4fb6cb1b31688500ac2b85ebfd4e932472a83da4352",
+      "references": [
+        "02_项目技术与实验沿革_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目归档_20261017/02_项目源码与文档_20261017/docs/coordination/reports/yolo/YOLO训练侧难负加权重训双臂事实报告_20261002.md",
+      "kind": "file",
+      "bytes": 6258,
+      "sha256": "8e391ff2d2b6252b2ac8d85fc68919e512da133fdb4c5c90b46865005220dc84",
+      "references": [
+        "02_项目技术与实验沿革_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目归档_20261017/02_项目源码与文档_20261017/README.md",
+      "kind": "file",
+      "bytes": 1494,
+      "sha256": "ec0579f65f89a670e324e9a8d537eef2fd53c8ddb03fc2e8a42e05854a72bb0d",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目归档_20261017/04_原始数据_20261017.zip",
+      "kind": "large_archive",
+      "check": "exists",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目归档_20261017/05_版本与清单_20261017",
+      "kind": "directory",
+      "check": "exists",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目归档_20261017/先读_归档总览与恢复说明_20261017.md",
+      "kind": "file",
+      "bytes": 5383,
+      "sha256": "c67d2fc94965850f24b366739b19fddff16b4fe79b166d743a85219c01849cbe",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/比赛项目补充归档_20261018/先读_补充归档与原目录清理说明_20261018.md",
+      "kind": "file",
+      "bytes": 4155,
+      "sha256": "4eba17e79905f1935f7726f3c95b094096c8c22c4fda0850ee5d491117d0ee65",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/离线火情规则研究_1200张_20261123",
+      "kind": "directory",
+      "check": "exists",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    },
+    {
+      "path": "F:/AI/离线火情规则研究_1200张_20261123/打榜策略对照_20261123/打榜研究合并标签_1200张_20261123.json",
+      "kind": "file",
+      "bytes": 553744,
+      "sha256": "9a130a020dbf7c8a6b0dcf0720f3f971852833f7fd9e0c2a6b8cbf6bcd5433dd",
+      "references": [
+        "04_目录与证据索引_20261124.md"
+      ]
+    }
+  ]
+}

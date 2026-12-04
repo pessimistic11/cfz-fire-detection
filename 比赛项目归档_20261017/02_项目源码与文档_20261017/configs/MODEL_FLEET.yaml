@@ -1,0 +1,174 @@
+schema_version: 1
+registry_status: reconstructed_from_surviving_artifacts
+reconstructed_at: '2026-07-15'
+artifact_root: F:/AI/fire_project/runs
+notes:
+  - 此处仅登记已整理且仍有产物的模型，并不包含每一个历史运行目录。
+  - 本地指标来自各次运行在历史 220 张图像验证集上生成的 image_level_eval JSON。
+  - 盲测指标记录在 docs/validation/blind_eval_records.md 中，优先级必须高于本地指标。
+
+models:
+  - id: yolo11n_baseline_seed20260626
+    framework: ultralytics_yolo
+    role: baseline_seed
+    status: active
+    artifact: F:/AI/fire_project/runs/yolo11n_baseline_seed20260626/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo11n_baseline_seed20260626/args.yaml
+    local_best: {threshold: 0.11, f1: 0.93678, precision: 0.93143, recall: 0.94220, fp: 12, fn: 10}
+
+  - id: yolo11n_img640_seed20260627
+    framework: ultralytics_yolo
+    role: diversity_nano
+    status: reserve
+    artifact: F:/AI/fire_project/runs/yolo11n_img640_seed20260627/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo11n_img640_seed20260627/args.yaml
+  - id: yolo11n_img640_seed20260628_lr003
+    framework: ultralytics_yolo
+    role: diversity_nano
+    status: active_candidate_member
+    artifact: F:/AI/fire_project/runs/yolo11n_img640_seed20260628_lr003/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo11n_img640_seed20260628_lr003/args.yaml
+    local_best: {threshold: 0.09, f1: 0.95129, precision: 0.94318, recall: 0.95954, fp: 10, fn: 7}
+  - id: yolo11n_img640_seed20260629_lr003
+    framework: ultralytics_yolo
+    role: diversity_nano
+    status: reserve
+    artifact: F:/AI/fire_project/runs/yolo11n_img640_seed20260629_lr003/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo11n_img640_seed20260629_lr003/args.yaml
+  - id: yolo11n_img640_seed20260630_lr003
+    framework: ultralytics_yolo
+    role: diversity_nano
+    status: active_candidate_member
+    artifact: F:/AI/fire_project/runs/yolo11n_img640_seed20260630_lr003/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo11n_img640_seed20260630_lr003/args.yaml
+    local_best: {threshold: 0.06, f1: 0.94915, precision: 0.92818, recall: 0.97110, fp: 13, fn: 5}
+  - id: yolo11n_img640_seed20260631_lr003
+    framework: ultralytics_yolo
+    role: risk_aware_main
+    status: active_candidate_member
+    artifact: F:/AI/fire_project/runs/yolo11n_img640_seed20260631_lr003/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo11n_img640_seed20260631_lr003/args.yaml
+    local_best: {threshold: 0.18, f1: 0.95652, precision: 0.95930, recall: 0.95376, fp: 7, fn: 8}
+  - id: yolo11n_img640_seed20260701_lr003
+    framework: ultralytics_yolo
+    role: diversity_nano
+    status: active_candidate_member
+    artifact: F:/AI/fire_project/runs/yolo11n_img640_seed20260701_lr003/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo11n_img640_seed20260701_lr003/args.yaml
+    local_best: {threshold: 0.09, f1: 0.95429, precision: 0.94350, recall: 0.96532, fp: 10, fn: 6}
+  - id: yolo11n_img640_seed20260702_lr003
+    framework: ultralytics_yolo
+    role: diversity_nano
+    status: active_candidate_member
+    artifact: F:/AI/fire_project/runs/yolo11n_img640_seed20260702_lr003/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo11n_img640_seed20260702_lr003/args.yaml
+    local_best: {threshold: 0.09, f1: 0.95480, precision: 0.93370, recall: 0.97688, fp: 12, fn: 4}
+  - id: yolo11n_img640_seed20260703_lr003
+    framework: ultralytics_yolo
+    role: diversity_nano
+    status: reserve
+    artifact: F:/AI/fire_project/runs/yolo11n_img640_seed20260703_lr003/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo11n_img640_seed20260703_lr003/args.yaml
+  - id: yolo11n_img640_seed20260704_lr003
+    framework: ultralytics_yolo
+    role: diversity_nano
+    status: active_candidate_member
+    artifact: F:/AI/fire_project/runs/yolo11n_img640_seed20260704_lr003/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo11n_img640_seed20260704_lr003/args.yaml
+    local_best: {threshold: 0.14, f1: 0.95072, precision: 0.95349, recall: 0.94798, fp: 8, fn: 9}
+
+  - id: yolo11n_extneg_v2_seed20260701
+    framework: ultralytics_yolo
+    role: hard_negative_specialist
+    status: reserve_standalone_only
+    artifact: F:/AI/fire_project/runs/yolo11n_extneg_v2_seed20260701/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo11n_extneg_v2_seed20260701/args.yaml
+    local_best: {threshold: 0.03, f1: 0.92857, precision: 0.88482, recall: 0.97688, fp: 22, fn: 4}
+  - id: yolo11n_extneg_v3b_seed20260702
+    framework: ultralytics_yolo
+    role: hard_negative_specialist
+    status: reserve_standalone_only
+    artifact: F:/AI/fire_project/runs/yolo11n_extneg_v3b_seed20260702/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo11n_extneg_v3b_seed20260702/args.yaml
+    local_best: {threshold: 0.06, f1: 0.94587, precision: 0.93258, recall: 0.95954, fp: 12, fn: 7}
+  - id: yolo11n_hardneg_v1c_seed20260708
+    framework: ultralytics_yolo
+    role: hard_negative_experiment
+    status: rejected_local
+    artifact: F:/AI/fire_project/runs/yolo11n_hardneg_v1c_seed20260708/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo11n_hardneg_v1c_seed20260708/args.yaml
+    local_best: {threshold: 0.01, f1: 0.88432, precision: 0.79630, recall: 0.99422, fp: 44, fn: 1}
+  - id: yolo11n_hardneg_v1d_seed20260708
+    framework: ultralytics_yolo
+    role: hard_negative_experiment
+    status: rejected_local
+    artifact: F:/AI/fire_project/runs/yolo11n_hardneg_v1d_seed20260708/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo11n_hardneg_v1d_seed20260708/args.yaml
+    local_best: {threshold: 0.04, f1: 0.88705, precision: 0.84737, recall: 0.93064, fp: 29, fn: 12}
+  - id: yolo11n_hardneg_v1e_seed20260708
+    framework: ultralytics_yolo
+    role: hard_negative_experiment
+    status: rejected_local
+    artifact: F:/AI/fire_project/runs/yolo11n_hardneg_v1e_seed20260708/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo11n_hardneg_v1e_seed20260708/args.yaml
+    local_best: {threshold: 0.04, f1: 0.90617, precision: 0.84500, recall: 0.97688, fp: 31, fn: 4}
+  - id: yolo11n_smallfire_os_v1_img768_seed20260705
+    framework: ultralytics_yolo
+    role: hard_positive_experiment
+    status: rejected_local
+    artifact: F:/AI/fire_project/runs/yolo11n_smallfire_os_v1_img768_seed20260705/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo11n_smallfire_os_v1_img768_seed20260705/args.yaml
+    local_best: {threshold: 0.21, f1: 0.93064, precision: 0.93064, recall: 0.93064, fp: 12, fn: 12}
+
+  - id: yolo11n_img768_seed20260626
+    framework: ultralytics_yolo
+    role: large_or_highres
+    status: archived_exploration
+    artifact: F:/AI/fire_project/runs/yolo11n_img768_seed20260626/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo11n_img768_seed20260626/args.yaml
+  - id: yolo11s_img640_seed20260626
+    framework: ultralytics_yolo
+    role: large_or_highres
+    status: archived_exploration
+    artifact: F:/AI/fire_project/runs/yolo11s_img640_seed20260626/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo11s_img640_seed20260626/args.yaml
+  - id: yolo11s_img768_seed20260626
+    framework: ultralytics_yolo
+    role: large_or_highres
+    status: archived_exploration
+    artifact: F:/AI/fire_project/runs/yolo11s_img768_seed20260626/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo11s_img768_seed20260626/args.yaml
+  - id: yolo11s_img896_seed20260628_batch4_overnight
+    framework: ultralytics_yolo
+    role: large_or_highres
+    status: archived_exploration
+    artifact: F:/AI/fire_project/runs/yolo11s_img896_seed20260628_batch4_overnight/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo11s_img896_seed20260628_batch4_overnight/args.yaml
+  - id: yolo11m_img640_seed20260628_batch4_overnight
+    framework: ultralytics_yolo
+    role: large_or_highres
+    status: archived_exploration
+    artifact: F:/AI/fire_project/runs/yolo11m_img640_seed20260628_batch4_overnight/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo11m_img640_seed20260628_batch4_overnight/args.yaml
+  - id: yolo26n_img640_seed20260628_lr003
+    framework: ultralytics_yolo
+    role: large_or_highres
+    status: archived_exploration
+    artifact: F:/AI/fire_project/runs/yolo26n_img640_seed20260628_lr003/weights/best.pt
+    training_args: F:/AI/fire_project/runs/yolo26n_img640_seed20260628_lr003/args.yaml
+
+  - id: qwen2vl_lora_v2_20260710
+    framework: transformers_peft
+    role: vlm_finetune
+    status: rejected_eval
+    artifact: F:/AI/fire_project/runs/qwen2vl_lora_v2_20260710/adapter/adapter_model.safetensors
+    training_summary: F:/AI/fire_project/runs/qwen2vl_lora_v2_20260710/train_complete.json
+    evaluation_summary: F:/AI/fire_project/runs/qwen2vl_lora_v2_eval_20260712/summary_PARSEFIXED.json
+    eval: {f1: 0.4580, precision: 0.9677, recall: 0.3000, fp: 1, fn: 70}
+  - id: qwen2vl_p0_tiling_or
+    framework: transformers
+    role: vlm_inference_candidate
+    status: dev_candidate
+    artifact: F:/AI/fire_project/runs/cloud_infer_20260713/results/tiling_or_submission.json
+    evidence: F:/AI/fire_project/runs/cloud_infer_20260713/results/true_baseline.json
+    dev_eval: {f1: 0.9185, precision: 0.954, recall: 0.886, fp: 3, fn: 8}

@@ -1,0 +1,21 @@
+{
+  "status": "ok",
+  "stage": "adapt_blind",
+  "adapter": {
+    "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\c_cross_scene.py",
+    "sha256": "9b67b7bb44b3db7258608689bc0fe83cfa3ae47d02ee27b770bb23d5b6a41325"
+  },
+  "inputs": {
+    "source": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\数据\\manifest_blind_20261124.jsonl",
+      "sha256": "015ba1387f6a6ed57c3f4121366bd0e9dfea8db87b79cbd9a905c6aea69ca64e"
+    }
+  },
+  "members": 35,
+  "outputs": {
+    "manifest_blind_20261124.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\诊断暂存35_01\\adapter_blind\\manifest_blind_20261124.jsonl",
+      "sha256": "14b98e9e118b8f4853998f2c833b4dda7b453ee267bebd519ddfb4e3b90056e2"
+    }
+  }
+}

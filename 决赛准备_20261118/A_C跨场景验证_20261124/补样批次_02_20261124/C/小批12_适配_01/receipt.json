@@ -1,0 +1,109 @@
+{
+  "status": "ok",
+  "stage": "match_historical_small12",
+  "adapter": {
+    "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\c_cross_scene.py",
+    "sha256": "9b67b7bb44b3db7258608689bc0fe83cfa3ae47d02ee27b770bb23d5b6a41325"
+  },
+  "inputs": {
+    "manifest": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\数据\\小批12_20261124\\manifest_blind.jsonl",
+      "sha256": "66a38f28c16a0e47b5f87d20d70db021bf47539f1943c1a1d5e2b9a9589592e2"
+    },
+    "labels": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\数据\\小批12_20261124\\private_labels.jsonl",
+      "sha256": "f4ea4dc5e9196e59c266a3b89318cac81298ea3b5f44368b563400143be895c2"
+    },
+    "cache": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\A\\out\\A_小批12_基础缓存.jsonl",
+      "sha256": "bb23758ee72803b935b846d643e287fc505e60512b10babf5db1c98be6fd3805"
+    },
+    "current_a_table": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\A\\out\\A_小批12_触发表.json",
+      "sha256": "2adfb3c7cb70e1dd23aed3b97b14024bb020c6505e81dc2d9f0005c1c0ca374d"
+    },
+    "a_run": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\A\\out\\A_小批12_回执.json",
+      "sha256": "e5e4eab3bc0e83db1b36f51451732df8b6e3df1ba2e76aaf482b838eb78af475"
+    },
+    "a_dedup": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\数据\\小批12_20261124\\dedup_20261124.json",
+      "sha256": "6fe453d23bd49a85474661cfd84134ba36528764a6796999bf2c282f9bc8bf5f"
+    },
+    "a_selection": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\数据\\小批12_20261124\\selection_receipt_20261124.json",
+      "sha256": "aeb4bf2c6395a893a1519b3c790d9016e272a3be445ecb1c72004dcd336709e0"
+    },
+    "visual_code": {
+      "path": "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\01-代码\\visual_inference_20261118.py",
+      "sha256": "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283"
+    },
+    "visual_checkpoint": {
+      "path": "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\02-权重\\models\\FINAL_VISUAL\\last.pt",
+      "sha256": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54"
+    },
+    "visual_backbone": {
+      "path": "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\02-权重\\vision_weights\\model.safetensors",
+      "sha256": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215"
+    },
+    "external49": {
+      "path": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\independent_01\\manifest_blind.jsonl",
+      "sha256": "7f0e0e8f50b5db2ccb052084f5338bb00a5ecc4f6d5d7df25b7ddbc888c399a4"
+    },
+    "previous9": {
+      "path": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\A_高光压缩\\new_source\\manifest_blind.jsonl",
+      "sha256": "f49a7c2c1d1e310f4b6420941043579dd392de57cbda4f5bcb1dc4ffba9424c8"
+    },
+    "crossscene35": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\数据\\manifest_blind_20261124.jsonl",
+      "sha256": "015ba1387f6a6ed57c3f4121366bd0e9dfea8db87b79cbd9a905c6aea69ca64e"
+    },
+    "probe01": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\数据\\探查01\\manifest_blind_20261124.jsonl",
+      "sha256": "55647a08b2115373c6b7afe041b4e80f81988181d35403a6ca2352e418a930f2"
+    }
+  },
+  "historical_scope": true,
+  "members": 10,
+  "shared_exact_by_sha": {
+    "M05": {
+      "external49": "C0016"
+    },
+    "M06": {
+      "external49": "C0017"
+    },
+    "M07": {
+      "external49": "C0019"
+    },
+    "M08": {
+      "external49": "C0021"
+    },
+    "M09": {
+      "external49": "C0034"
+    },
+    "M10": {
+      "external49": "C0015"
+    }
+  },
+  "reused_capture_members": [
+    "M03",
+    "M04"
+  ],
+  "new_source_members": [
+    "M01",
+    "M02"
+  ],
+  "old_a_table_sha256": "8aea9147ff0b11eab190236006a935aa7c3c990987e3fee1bc46776a59be4a60",
+  "current_a_table_sha256": "2adfb3c7cb70e1dd23aed3b97b14024bb020c6505e81dc2d9f0005c1c0ca374d",
+  "a_visual_forward_reused": true,
+  "outputs": {
+    "labels_20261124.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\C\\小批12_适配_01\\labels_20261124.jsonl",
+      "sha256": "59ea023719a5d0ab6cb25e8b5f63e0fd6e073f789947270839c4ee0510677b59"
+    },
+    "manifest_blind_20261124.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\C\\小批12_适配_01\\manifest_blind_20261124.jsonl",
+      "sha256": "244264665973cda7ce67a55642ef110fa51e4441403f7808e432bbe35457eccc"
+    }
+  }
+}

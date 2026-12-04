@@ -1,0 +1,18 @@
+sample_id,sha256,candidate_path,source_id,source_url,license_status,license_evidence_url,permitted_internal_evaluation,family_id,event_id,collection_date,proposed_use,review_package_status,exclusion_status,notes
+# 表头示例（按任务书 §3 顺序）
+# sample_id         : 候选样本唯一 ID（CSV 内不允许重复）
+# sha256            : 图片 SHA-256（小写 64 位 hex）
+# candidate_path    : 候选图片绝对路径（建议 F:/AI/fire_project/datasets/...）
+# source_id         : 数据源 ID（如 boreal_forest_fire_subset_b / mivia_fire_review_set 等）；
+#                    默认禁用：dfire_archive / official_competition_train / blind_val_v1
+# source_url        : 数据源原始 URL 或可追溯引用
+# license_status    : 必须是 confirmed
+# license_evidence_url : 许可证据 URL（缺则拒绝）
+# permitted_internal_evaluation : 必须是 true
+# family_id         : 火灾 family 分组（缺/unknown/n-a 拒绝）
+# event_id          : 具体事件 ID（缺/unknown/n-a 拒绝）
+# collection_date   : 采集日期 YYYY-MM-DD（缺则拒绝）
+# proposed_use      : 必须是 stress_dev_candidate
+# review_package_status : 必须是 not_yet_reviewed
+# exclusion_status  : 必须是 clear
+# notes             : 备注（允许中文）

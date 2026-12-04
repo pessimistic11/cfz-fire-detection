@@ -1,0 +1,18 @@
+{
+  "count": 3,
+  "baseline_positive": 2,
+  "positive": 1,
+  "negative": 2,
+  "removed": 1,
+  "submission_sha256": "5ab6aecd898c4297925890afc145696b47aab956cb1008737483856c339c731f",
+  "scores_sha256": "c4196339c2b596565f930fd34b40cf5e0cb1bc9d4566e4e9ed82deb0462908e1",
+  "pass": true,
+  "mode": "GPU_FROZEN_FORWARD_PLUS_CPU_COLOR",
+  "base_pack_sha256": "8d635cd4400ade37c3637e660cf74d1e9f29391e0413c93b2ce56c78bd8f354a",
+  "threshold": "0.55",
+  "color_rule": "((H<=10)|(H>=170))&(S>=80)&(V>=80); keep >=1",
+  "whole_original_exif_oriented_rgb": true,
+  "per_image_manual_override": false,
+  "finished_at_utc": "2026-10-17T08:32:19.342227+00:00",
+  "entry_sha256": "a0996f0d5f245907a44c8c9c3f1fde14e80c61b49af29623818a5ba932e39790"
+}

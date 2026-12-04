@@ -1,0 +1,223 @@
+{
+  "script": "b_coordinate_tests_20261124.py",
+  "tests": {
+    "view_boxes_vs_cache": {
+      "checked_images": 200,
+      "views_per_image": 21,
+      "match": true
+    },
+    "context_arithmetic": {
+      "cases": [
+        {
+          "highest_box": [
+            0,
+            0,
+            1920,
+            1080
+          ],
+          "size": [
+            1920,
+            1080
+          ],
+          "context": [
+            0,
+            0,
+            1920,
+            1080
+          ]
+        },
+        {
+          "highest_box": [
+            149,
+            299,
+            341,
+            491
+          ],
+          "size": [
+            640,
+            640
+          ],
+          "context": [
+            101,
+            251,
+            389,
+            539
+          ]
+        },
+        {
+          "highest_box": [
+            1152,
+            648,
+            1920,
+            1080
+          ],
+          "size": [
+            1920,
+            1080
+          ],
+          "context": [
+            960,
+            540,
+            1920,
+            1080
+          ]
+        },
+        {
+          "highest_box": [
+            0,
+            0,
+            576,
+            324
+          ],
+          "size": [
+            1920,
+            1080
+          ],
+          "context": [
+            0,
+            0,
+            720,
+            405
+          ]
+        },
+        {
+          "highest_box": [
+            1344,
+            756,
+            1920,
+            1080
+          ],
+          "size": [
+            1920,
+            1080
+          ],
+          "context": [
+            1200,
+            675,
+            1920,
+            1080
+          ]
+        },
+        {
+          "highest_box": [
+            896,
+            252,
+            1472,
+            576
+          ],
+          "size": [
+            1920,
+            1080
+          ],
+          "context": [
+            752,
+            171,
+            1616,
+            657
+          ]
+        },
+        {
+          "highest_box": [
+            224,
+            0,
+            512,
+            164
+          ],
+          "size": [
+            960,
+            544
+          ],
+          "context": [
+            152,
+            0,
+            584,
+            205
+          ]
+        }
+      ],
+      "count": 7
+    },
+    "offset_direction": {
+      "crop": [
+        480,
+        0,
+        1920,
+        810
+      ],
+      "raw": [
+        10.0,
+        20.0,
+        30.0,
+        40.0
+      ],
+      "mapped": [
+        490.0,
+        20.0,
+        510.0,
+        40.0
+      ]
+    },
+    "pixel_identity": {
+      "highest_view_index": 2,
+      "highest_box": [
+        768,
+        0,
+        1920,
+        648
+      ],
+      "context_crop": [
+        480,
+        0,
+        1920,
+        810
+      ],
+      "raw_box_in_context": [
+        200.0,
+        100.0,
+        300.0,
+        200.0
+      ],
+      "mapped_box_in_original": [
+        680.0,
+        100.0,
+        780.0,
+        200.0
+      ],
+      "pixel_equal": true,
+      "shape": [
+        100,
+        100,
+        3
+      ]
+    },
+    "dedup_and_filters": {
+      "dedup": true,
+      "dropped_light_area": 1,
+      "dropped_empty": 1,
+      "edge_kept": true
+    },
+    "label_normalization": {
+      "labels": [
+        " Lamp. ",
+        "LIGHT BULB.",
+        "vehicle headlight",
+        "window..",
+        "fire",
+        ""
+      ],
+      "roles": {
+        "lamp": "light",
+        "light bulb": "light",
+        "vehicle headlight": "light",
+        "headlight": "light",
+        "window": "light",
+        "doorway": "light",
+        "flame": "flame",
+        "fire": "other",
+        "lamp post": "other",
+        "": "other"
+      }
+    }
+  },
+  "all_passed": true
+}

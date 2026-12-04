@@ -1,0 +1,9 @@
+transformers==4.57.6
+numpy==2.4.4
+Pillow==12.2.0
+opencv-python==4.13.0.92
+safetensors==0.8.0
+huggingface_hub==0.36.2
+ultralytics==8.4.78
+ultralytics-thop==2.0.20
+# Install torch==2.11.0+cu128 and torchvision==0.26.0+cu128 using the cu128 index first.

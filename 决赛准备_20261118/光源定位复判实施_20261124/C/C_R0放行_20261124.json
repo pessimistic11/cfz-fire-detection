@@ -1,0 +1,11 @@
+{
+  "stage": "R0",
+  "approved": true,
+  "authorization": "用户在本对话回复 放行两组固定推理",
+  "approved_at": "2026-11-24T10:59:30.265712+08:00",
+  "protocol_sha256": "1a3648f92e60cb57f8ae2d862400c635c1b46703419ca7f1f95cf4ac44600fde",
+  "manifests": {
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\prepare_03\\A_D95_detector_manifest.jsonl": "e1be45e05302dc38915ecb0f9bc0b4bb4764a86147249444c07bce1328c93ce4",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\independent_controls_01\\detector_manifest_blind.jsonl": "02d507c751aed20fa75332b2b3f3e11f43ce8eb75df9197095e3e4792d117df1"
+  }
+}

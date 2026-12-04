@@ -1,0 +1,41 @@
+{
+  "stage": "fixed_rule_run",
+  "group": "ind49",
+  "rule": {
+    "trigger_p_min": 0.9,
+    "low_chroma_max_spread": 8,
+    "low_chroma_min_fraction": 0.98,
+    "output_threshold": 0.55,
+    "tone_map": "Y>200: Y'=200+0.4*(Y-200), RGB scaled by Y'/Y, rint uint8"
+  },
+  "rows": 49,
+  "triggered": 5,
+  "flips_1_to_0": 0,
+  "illegal_0_to_1": [],
+  "flipped_ids": [],
+  "seconds": 2.349,
+  "code_sha256": "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283",
+  "runner_sha256": "ac245bff9bef5a8652afe16f0bafc9c444b7f72093da11b916eea84ed542b095",
+  "weights": {
+    "last.pt": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54",
+    "model.safetensors": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215"
+  },
+  "output_jsonl": "out\\A_压光逐图_ind49_20261124.jsonl",
+  "output_sha256": "a112d72e47dc2b76c09d6fb998dd3b1f8fff441453493006da5d76adee03b2fc",
+  "peak_cuda_reserved_mib": 888.0,
+  "environment": {
+    "python": "3.11.0",
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "PIL": "12.2.0",
+    "numpy": "2.4.4",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.22.2",
+    "huggingface_hub": "0.36.2",
+    "opencv": "not installed in the inference environment; cv2.COLOR_RGB2GRAY reproduced by validated 15-bit integer formula",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "preprocessing": "EXIF transpose -> RGB -> gray Y (OpenCV 15-bit exact) -> Y>200 compressed to 200+0.4*(Y-200) -> save lossless PNG",
+  "saturation_caveat": "Pixels with Y>200 are scaled by Y'/Y, so a channel that was clipped at 255 receives no new information: the tone map compresses dynamic range rather than restoring detail. In truly saturated regions the original texture is already lost and stays lost; the rule can only change how the model sees the remaining gradient."
+}

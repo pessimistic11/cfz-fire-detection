@@ -1,0 +1,73 @@
+{
+  "pass": true,
+  "cpu_preflight_reconstructed_records": 1100,
+  "records_exact_to_original": true,
+  "gpu_cache_rebuilt_images": 16,
+  "cache_derived_from_original_pretrained_only": true,
+  "gpu_training_engineering_runs": 2,
+  "updates_per_run": 2,
+  "image_passes_per_run": 16,
+  "two_runs_all_parameter_tensors_exact": true,
+  "checkpoint_tensor_count": 210,
+  "two_runs_loss_gradient_lr_trace_exact": true,
+  "head_parameters_really_updated": true,
+  "frozen_prefix_identity_unchanged": true,
+  "fresh_reload_rgb_logits_exact": true,
+  "post_update_cache_vs_rgb_max_logit_difference": 0.0,
+  "post_update_cache_vs_rgb_argmax_equal": true,
+  "real_gpu_delivered_model_images": 3,
+  "three_single_image_runs_match_list_exact": true,
+  "three_real_forward_scores_equal_original": true,
+  "three_final_labels_equal_original": true,
+  "cache_negative_cases": [
+    {
+      "case": "incomplete",
+      "rejected": true,
+      "reason": "Engineering subset cache is not valid for complete training"
+    },
+    {
+      "case": "weights",
+      "rejected": true,
+      "reason": "Cache initialization/data changed"
+    },
+    {
+      "case": "records",
+      "rejected": true,
+      "reason": "Cache initialization/data changed"
+    },
+    {
+      "case": "duplicates",
+      "rejected": true,
+      "reason": "Cache membership mismatch"
+    },
+    {
+      "case": "image",
+      "rejected": true,
+      "reason": "Cache image/ROI dependency mismatch"
+    },
+    {
+      "case": "roi",
+      "rejected": true,
+      "reason": "Cache image/ROI dependency mismatch"
+    },
+    {
+      "case": "unsafe_path",
+      "rejected": true,
+      "reason": "Unsafe cache member"
+    },
+    {
+      "case": "corrupt_file",
+      "rejected": true,
+      "reason": "Damaged prefix cache"
+    }
+  ],
+  "engineering_checkpoint_refused_by_full_prediction_entry": true,
+  "all_project_imports_resolve_inside_delivered_package": true,
+  "new_full_20epoch_training_executed": false,
+  "new_full5313_gpu_forward_executed": false,
+  "clean_new_virtualenv_install_executed": false,
+  "original_full5313_cpu_replay_byte_exact_reused": true,
+  "cross_hardware_exact_checkpoint_or_f1_promised": false,
+  "paid_cloud_used": false,
+  "errors": []
+}

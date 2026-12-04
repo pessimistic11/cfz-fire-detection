@@ -1,0 +1,298 @@
+{
+  "status": "ok",
+  "stage": "n3",
+  "adapter": {
+    "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\c_cross_scene.py",
+    "sha256": "9b67b7bb44b3db7258608689bc0fe83cfa3ae47d02ee27b770bb23d5b6a41325"
+  },
+  "members": 1200,
+  "eligible": 42,
+  "anchor": true,
+  "light_receipt": {
+    "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\light_055\\receipt.json",
+    "sha256": "d6e70af9163a07090ae0ae7bd71a78d416c6185102712b4f09139531fd11c18a"
+  },
+  "coverage_receipt": null,
+  "manifest": {
+    "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\n3_manifest.jsonl",
+    "sha256": "507c4d90497efdf761dc47113104dabd3e1a8cc69b2d13e46da8c6d2f6412fdf"
+  },
+  "frozen_rule": {
+    "conf_min_inclusive": 0.25,
+    "iou_min_inclusive": 0.3,
+    "distinct_seeds_required": 2,
+    "seed_order": [
+      20260721,
+      20260722,
+      20260723
+    ],
+    "centre_test": "centre inside the highest-scoring view box, original half-open coordinates, inclusive lower boundary",
+    "fire_class": 0,
+    "boxes_may_overlap_bright_areas": true,
+    "only_direction": "0->1 restoration of a pure-0.55 alarm withdrawn by the light branch",
+    "predict": {
+      "imgsz": 640,
+      "rect": false,
+      "half": false,
+      "conf": 0.001,
+      "iou": 0.7,
+      "max_det": 300,
+      "augment": false,
+      "agnostic_nms": false,
+      "classes": [
+        0
+      ],
+      "tf32_matmul": false,
+      "tf32_cudnn": false
+    }
+  },
+  "reference": {
+    "path": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\out\\C_N3规则冻结_20261124.json",
+    "sha256": "21bf71e45c304b110356b92301f44200cf75b99c01246dd46828197dd0c46ccd"
+  },
+  "frozen_paths": {
+    "extract_code": {
+      "path": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\scripts\\c_n3_extract.py",
+      "sha256": "1a9fd3ebd8fbbbdf265f522125baa3f040ed3a2bd8904c08cbbdbdc644d9b9ce"
+    },
+    "protect_code": {
+      "path": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\scripts\\c_n3_protect.py",
+      "sha256": "7cb34d737413a317940dd55fceb5ee239cc2dc74c10c6ce0006921d211e82df6"
+    },
+    "n3_protocol": {
+      "path": "F:\\AI\\比赛项目归档_20261017\\02_项目源码与文档_20261017\\configs\\n3_threshold_portfolio_rev2_20261016\\protocol_rev2_20261016.json",
+      "sha256": "444c0d82ab7e424405342e9ddb841c9e439b74321dca2dd5ca2c3cad0eef3da1"
+    },
+    "environment_lock": {
+      "path": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\logs\\C_N3环境锁_20261124.txt",
+      "sha256": "04590d6f09acff6249f3d62f1b220c84c65657a8c310c09f76ee59854b0f50d5"
+    },
+    "weight_seed20260721": {
+      "path": "F:\\AI\\比赛项目归档_20261017\\02_项目源码与文档_20261017\\models\\n3_final\\seed20260721.pt",
+      "sha256": "b055b0b008f2331f376061adc10f8c65594787d085ab93bf6a3ebc2372c3745b"
+    },
+    "weight_seed20260722": {
+      "path": "F:\\AI\\比赛项目归档_20261017\\02_项目源码与文档_20261017\\models\\n3_final\\seed20260722.pt",
+      "sha256": "842b084d6a443e437df45c304eed903327a59001af84426c426de6a104ef8b59"
+    },
+    "weight_seed20260723": {
+      "path": "F:\\AI\\比赛项目归档_20261017\\02_项目源码与文档_20261017\\models\\n3_final\\seed20260723.pt",
+      "sha256": "957b9c5a4c4584029ee6f0b0ba0f9b50f12490e0c802a63ae494743b4aff14d9"
+    }
+  },
+  "environment": {
+    "python": "3.11.0",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "ultralytics": "8.4.78",
+    "cv2": "4.13.0",
+    "numpy": "2.4.4",
+    "pillow": "12.2.0",
+    "tf32_matmul": false,
+    "tf32_cudnn": false,
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "cudnn": 91900
+  },
+  "forwards": 126,
+  "forward_seconds": 2.533,
+  "peak_cuda_allocated_mib": 82.0,
+  "labels_read": false,
+  "outputs": {
+    "C_predictions.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\C_predictions.jsonl",
+      "sha256": "d37b679f32c728ba6b6321297ca23e47074d5059fd3a101290386dcdd369f6b5"
+    },
+    "n3_boxes.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\n3_boxes.jsonl",
+      "sha256": "d53247ce6f104c506857598d7be78f8b8d3b89ff553d79e16e2a7c053cb66fe6"
+    },
+    "n3_errors.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\n3_errors.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "n3_manifest.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\n3_manifest.jsonl",
+      "sha256": "507c4d90497efdf761dc47113104dabd3e1a8cc69b2d13e46da8c6d2f6412fdf"
+    },
+    "overlays\\001.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\001.png",
+      "sha256": "f6d29b82ba8a6e36f9e2fbe3bbd2a77a471eedd79d8879a98571f8582d00fde7"
+    },
+    "overlays\\002.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\002.png",
+      "sha256": "c0375e462287c3bb2a8d3cade121395b26015f27cca4f5460d4f3d150fc2fe2d"
+    },
+    "overlays\\003.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\003.png",
+      "sha256": "1b641b944ee4400c83dc5d626157ba669dae3e83992152727ba1035a9cd461c0"
+    },
+    "overlays\\004.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\004.png",
+      "sha256": "c12ff3e3224be1644dd396af74859a7dc6bc519b996acdb2c5a3d4268d7f44db"
+    },
+    "overlays\\005.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\005.png",
+      "sha256": "c65233e8b8ddb34442b3d4af67ae506c9b1faf2514eb36be0d7543dcc9a285e5"
+    },
+    "overlays\\006.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\006.png",
+      "sha256": "147cb816b3cd87cef24ee1f25d96d1b4877f5fae522a0324a8b5ebb2839f239a"
+    },
+    "overlays\\007.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\007.png",
+      "sha256": "8d2cedf5d2bb36bc02f0fdf800c85cd9a85809a19d1249d57941e8d242e4229b"
+    },
+    "overlays\\008.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\008.png",
+      "sha256": "a740a0ad86c3e068e444de25ef500f9e88ed0a06ee587e0747dbabbff0c333fa"
+    },
+    "overlays\\009.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\009.png",
+      "sha256": "ba452dd4b6a88b78e44f1fbce8744ba4c07ae62b0ff32da63d8105d8f312f383"
+    },
+    "overlays\\010.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\010.png",
+      "sha256": "80a2793ba1a5f5c51dc7ce59448b3c08426bbe8804f913096cfb1b4579d58920"
+    },
+    "overlays\\011.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\011.png",
+      "sha256": "1b60f2bef320a2c89f1c65a9ec88f611cf51f761c5a265875ae8435fb95e68ce"
+    },
+    "overlays\\012.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\012.png",
+      "sha256": "748f0b4715950d8420fa6c669befc0d00709c7a9a95293c9c9c632f54a42e680"
+    },
+    "overlays\\013.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\013.png",
+      "sha256": "b790e28cfb31702ddee9ade47cdd7b2bd353a6d9f6df1e067276a33cbe2d3eab"
+    },
+    "overlays\\014.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\014.png",
+      "sha256": "cbdc810ed129ce292cf2485832e10b5e22bcde2bc9f045fc679aa9dadf6477a6"
+    },
+    "overlays\\015.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\015.png",
+      "sha256": "caebd8160ba05f212b1e081d99e85d99dbc7af73835c64771dd565174415878c"
+    },
+    "overlays\\016.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\016.png",
+      "sha256": "10f9ffbaf6c5c10e29a78467095cd812b8e65a0f8dc19f907090ff3757fcc49e"
+    },
+    "overlays\\017.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\017.png",
+      "sha256": "03b1739080953ba605fd067963fed631fd1cc03b129190675ea9d5971ccc92dd"
+    },
+    "overlays\\018.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\018.png",
+      "sha256": "02df5adc42bf2fc73ce6a255535a0026b9111e331a3888390e656b2a0ff4c49d"
+    },
+    "overlays\\019.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\019.png",
+      "sha256": "bb5e92ca1788c6fe236893e5b4e93947ac090e38dcd9afc74d9e34dda2ba9bae"
+    },
+    "overlays\\020.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\020.png",
+      "sha256": "c1815c0c4f179a88471dc90a1e209d80b44bd6caa22ab14f7034adaca84958fe"
+    },
+    "overlays\\021.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\021.png",
+      "sha256": "245c2068f5dd0763c540158e98542d65e5b19a6fe95135114a4d4d405563c14a"
+    },
+    "overlays\\022.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\022.png",
+      "sha256": "97ea7143d49e250e2506ac538a1b56e824f888bc8c6de19c570f9ef5c22c4267"
+    },
+    "overlays\\023.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\023.png",
+      "sha256": "dfa806e026a57ccb7c868cef1286a56e976df9afb2a423e56dca23d1f3d2c643"
+    },
+    "overlays\\024.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\024.png",
+      "sha256": "c5bf3f6453f964081d4e02f0bbb047fe5199679c3c90eda603a9c5401042c380"
+    },
+    "overlays\\025.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\025.png",
+      "sha256": "593d91a0a0eda0059c2b0f4471bf086f6916f6c5c466fb5655a1663dabd9f25e"
+    },
+    "overlays\\026.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\026.png",
+      "sha256": "a707d66d40f13f3722bf83cf8ab000d469be3a66100899e7f699d24bb58242dc"
+    },
+    "overlays\\027.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\027.png",
+      "sha256": "ca0206e787c29d310c2802d208f92cff1d8f8e2415b9db3e93f5737431da57b0"
+    },
+    "overlays\\028.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\028.png",
+      "sha256": "7b41e650434729701353a31689198feb6d772eea9b0a10cb4e4dcb77e7cb5a25"
+    },
+    "overlays\\029.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\029.png",
+      "sha256": "30b34b0908e3037197ddba667b49a39c00f84965051c0002708e6ca1877973ec"
+    },
+    "overlays\\030.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\030.png",
+      "sha256": "4a95bfa7c89bcf5b21cff3d056b7ededc670c525804816cb9a3d2cb714ae32ce"
+    },
+    "overlays\\031.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\031.png",
+      "sha256": "78e85d43a63697f4251306c16a5f1c9981bd080fb32f09cce2bc1fed85281e0e"
+    },
+    "overlays\\032.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\032.png",
+      "sha256": "c7d6e41933ea7caeb333d6ec9341f8d7ceac2412b9980e29261025be19164126"
+    },
+    "overlays\\033.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\033.png",
+      "sha256": "c3353400cba1fc5fdef68931a57cbf4106647ce96798049713813a4a55a58885"
+    },
+    "overlays\\034.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\034.png",
+      "sha256": "c18691ad4bcafee16246038d9da31fcef817d4cdd9d56a4b390e2a24642aa6eb"
+    },
+    "overlays\\035.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\035.png",
+      "sha256": "c842b9f8ed23e0d67d76c70e3fde614ba4c4265c2c1f43b2f9afb02efa1fecc3"
+    },
+    "overlays\\036.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\036.png",
+      "sha256": "4a72411d9a527a805e300d9b6c39512eaef6ad990f6746630a28563df320bc4a"
+    },
+    "overlays\\037.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\037.png",
+      "sha256": "75a915945100ec6fbf947c93f393e9f71b467aa89a839474db84202a2eb1c1e3"
+    },
+    "overlays\\038.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\038.png",
+      "sha256": "e80b596a0050dcca5c248f5448fd1d9ceb03d64f887c348e814b7ea2f8d68baa"
+    },
+    "overlays\\039.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\039.png",
+      "sha256": "1f017843e6009e45528305b82b6df681818fe1cfde1467557bdde0f9027c8566"
+    },
+    "overlays\\040.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\040.png",
+      "sha256": "78470f1f4902f066a4876cf4b24cf2c17e73c4ba1c599c362504d8e5d5b45054"
+    },
+    "overlays\\041.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\041.png",
+      "sha256": "9bdb0178c62330bd79226f599e7b69fd182d801cc5519284a8eec224c987ab43"
+    },
+    "overlays\\042.png": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\overlays\\042.png",
+      "sha256": "cde88bbdbae1011c7f153f962490f28ff623679977dcd788e61d821ccc670625"
+    },
+    "seed_20260721.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\seed_20260721.jsonl",
+      "sha256": "7ea67bf73465601bd6022863c8f8a8fbb6b18c8404735e61056bc86d6ffda44c"
+    },
+    "seed_20260722.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\seed_20260722.jsonl",
+      "sha256": "656dfe7583c37726f67aa25f8ec5f4d524a19f9b83f4498ca92bac6752bbfb69"
+    },
+    "seed_20260723.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\n3_055\\seed_20260723.jsonl",
+      "sha256": "dcfc3e407920b9da78d9d00f0e1ec955974be58910a5f90e66447e791dbbf067"
+    }
+  }
+}

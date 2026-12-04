@@ -1,0 +1,55 @@
+{
+  "status": "ok",
+  "stage": "check_anchors",
+  "adapter": {
+    "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\c_cross_scene.py",
+    "sha256": "9b67b7bb44b3db7258608689bc0fe83cfa3ae47d02ee27b770bb23d5b6a41325"
+  },
+  "historical_only": true,
+  "inputs": {
+    "light_result": {
+      "path": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\D\\只查光源实测_20261124_尝试2\\只查光源结果_20261124.json",
+      "sha256": "89479e5dc56b15a045084019c58682a2cae90b3bdb469cd3ea2c9e1f89e3933b"
+    },
+    "boxes": {
+      "path": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\out\\C_N3三种子火焰框_20261124.jsonl",
+      "sha256": "3c533fbec98ce4805c7daf9b2b4157b6acbd17cb042afaf6c3c630df430dbd85"
+    },
+    "predictions": {
+      "path": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\out\\C_N3保护配对_20261124.jsonl",
+      "sha256": "4048696a425c4f2dc7cfae2b8c1a7f313bd28d3e1d44d4019bb62aad9818b78c"
+    },
+    "light_boxes_independent_49": {
+      "path": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\D\\只查光源实测_20261124_尝试2\\independent_49_只查光源检测框_20261124.jsonl",
+      "sha256": "2a84d802c19bdc6b5ca890c8d542fdafc79bdb8b63a3f11ee46d09d48aa3eba9"
+    },
+    "light_boxes_historical_D": {
+      "path": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\D\\只查光源实测_20261124_尝试2\\historical_D_只查光源检测框_20261124.jsonl",
+      "sha256": "76d5ed54e94b48c4d073397c61fc30a10762ca59a8811e8ce14e97fcb8279b7d"
+    },
+    "light": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\R0_anchors_02\\both\\light\\receipt.json",
+      "sha256": "9b1436b0e005859cf39db86f5a0e0d8cc8c5b098f038a257aebf0667aa58744f"
+    },
+    "n3": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\R0_anchors_02\\both\\n3\\receipt.json",
+      "sha256": "02ca4de73919b626284e50211ad024676cbc4be6016458e8e35f61713ef1a704"
+    },
+    "single": {
+      "C0017": {
+        "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\R0_anchors_02\\C0017\\n3\\receipt.json",
+        "sha256": "104bba0052cf47bb6f2ef5dc2cdc2ab974a6b86116587312b11bd30e36a19040"
+      },
+      "D724": {
+        "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\R0_anchors_02\\D724\\n3\\receipt.json",
+        "sha256": "eddf228852ec5e4642e49163f1bf9df6761c78cc1f554d6801c46e1cafcabad1"
+      }
+    }
+  },
+  "outputs": {
+    "anchors.json": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\R0_anchors_02\\check\\anchors.json",
+      "sha256": "38068d5c600b1c4465cb4bb85358986c5eea6ff7ed8066a1bfabdb08679bfa38"
+    }
+  }
+}

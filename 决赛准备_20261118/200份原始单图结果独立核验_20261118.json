@@ -1,0 +1,26 @@
+{
+  "single_cli_successes": 200,
+  "native_failures": [
+    {
+      "attempt": 1,
+      "case": "case_128.jpg",
+      "exit_code": 2147483651
+    },
+    {
+      "attempt": 2,
+      "case": "case_148.jpg",
+      "exit_code": 1
+    },
+    {
+      "attempt": 3,
+      "case": "case_187.jpg",
+      "exit_code": 2147483651
+    }
+  ],
+  "sha_in_original_cli_logs_verified": 200,
+  "single_count_by_label": {
+    "0": 151,
+    "1": 49
+  },
+  "date": "2026-11-18"
+}

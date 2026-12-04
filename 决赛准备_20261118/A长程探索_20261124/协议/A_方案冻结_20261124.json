@@ -1,0 +1,72 @@
+{
+  "protocol": "A_longrange_three_schemes_20261124",
+  "frozen_at": "2026-11-24",
+  "status": "frozen_before_any_A2_A3_result",
+  "note": "Written and hashed before the A2/A3 matrix was run. A1 is the accepted rule restated verbatim; A2 and A3 differ from A1 in exactly one place each, as the task book specifies.",
+  "rule_module": {
+    "path": "三路免训练实验_20261124/A_高光压缩/scripts/a20_highlight_rule_20261124.py",
+    "sha256": "ac245bff9bef5a8652afe16f0bafc9c444b7f72093da11b916eea84ed542b095",
+    "imported_functions": ["tonemap", "gray_u8", "low_chroma_fraction"]
+  },
+  "model": {
+    "name": "V_official",
+    "weights": {
+      "last.pt": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54",
+      "model.safetensors": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215"
+    },
+    "code_sha256": "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283",
+    "views": 21,
+    "preprocess": "EXIF-transposed RGB, 384 letterbox with RGB 128 padding, (px/255-0.5)/0.5, BF16 autocast",
+    "score": "sigmoid(max logit over the 21 views)"
+  },
+  "shared": {
+    "entry_p_min": 0.90,
+    "entry_p_comparison": ">=",
+    "low_chroma_max_spread": 8,
+    "low_chroma_spread_comparison": "<=",
+    "low_chroma_min_fraction": 0.98,
+    "low_chroma_fraction_comparison": ">=",
+    "low_chroma_definition": "fraction of pixels with max(R,G,B)-min(R,G,B) <= 8 on the EXIF-transposed RGB original",
+    "gray_formula": "OpenCV 15-bit fixed point: (R*9798 + G*19235 + B*3735 + 16384) >> 15",
+    "tone_map_condition": "Y > 200 (strict)",
+    "tone_map": "Y' = 200 + 0.4*(Y-200); R,G,B scaled by Y'/Y; np.rint half-to-even; uint8",
+    "output_threshold": 0.55,
+    "output_p_comparison": ">=",
+    "argmax_view": "index of max logit on the original 21 views, ties -> earliest index",
+    "rescore": "full 21 views on the processed image, same order and boxes, max logit -> sigmoid",
+    "pixel_identity_reuse": "processed images with identical pixel bytes share one forward"
+  },
+  "schemes": {
+    "A1": {
+      "entry": {"p": "original", "chroma_region": "whole image"},
+      "compression_region": "whole image",
+      "hypothesis": "the accepted rule's effect transfers to new sources",
+      "no_op_behaviour": "not applicable: entry already requires whole-image low chroma"
+    },
+    "A2": {
+      "entry": {"p": "original", "chroma_region": "whole image"},
+      "compression_region": "the original argmax box only, half-open [x1,x2) x [y1,y2)",
+      "hypothesis": "limiting compression to the responsive view keeps small fires elsewhere while still removing a local light source",
+      "no_op_behaviour": "if no pixel inside the box has Y > 200, reuse the original score, status no_pixels_changed"
+    },
+    "A3": {
+      "entry": {"p": "original", "chroma_region": "the original argmax box only"},
+      "compression_region": "whole image",
+      "hypothesis": "a whole-image colour veto may be blocking local near-gray overexposure; the responsive view is the relevant region",
+      "no_op_behaviour": "not applicable"
+    }
+  },
+  "forbidden": [
+    "new model or weights",
+    "fine-tuning or self-supervision",
+    "new modality",
+    "crop search or view-order search",
+    "threshold or operator search inside this protocol"
+  ],
+  "selection_rule": {
+    "precondition": "no confirmed small fire may be lost",
+    "prefer": "fewer light false positives than pure 0.55 with higher F1",
+    "then": "compare F1, recall and extra forwards against the highest version",
+    "tie_break": ["A1", "A2", "A3"]
+  }
+}

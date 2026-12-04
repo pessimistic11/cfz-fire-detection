@@ -1,0 +1,26 @@
+# 临时 candidates yaml — 仅 Follow-up #2 本地 RTX 4060 重训 2 sub-model 推理验证使用
+# 见 docs/coordination/reports/yolo/local_yolo_retrain_2sub_20260723.md（事后报告）
+
+images_dir: F:/AI/fire_project/datasets/fire_yolo/images/val
+output_dir: F:/AI/fire_project/runs/local_retrain_2sub_20260723/predictions
+device: "0"
+expected_count: 220
+
+candidates:
+  - name: local_retrain_seed20260630
+    mode: single
+    threshold: 0.18
+    tag: followup2_local_retrain
+    purpose: followup2_drift_attribution
+    version: v1
+    data_version: fire_yolo
+    model: F:/AI/fire_project/runs/local_retrain_2sub_20260723/seed20260630/weights/best.pt
+
+  - name: local_retrain_seed20260631
+    mode: single
+    threshold: 0.18
+    tag: followup2_local_retrain
+    purpose: followup2_drift_attribution
+    version: v1
+    data_version: fire_yolo
+    model: F:/AI/fire_project/runs/local_retrain_2sub_20260723/seed20260631/weights/best.pt

@@ -1,0 +1,29 @@
+{
+  "script": "a37_trigger_table_20261124.py",
+  "batch": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\数据\\小批12_20261124",
+  "images": 10,
+  "labels_sha256": "f4ea4dc5e9196e59c266a3b89318cac81298ea3b5f44368b563400143be895c2",
+  "manifest_sha256": "66a38f28c16a0e47b5f87d20d70db021bf47539f1943c1a1d5e2b9a9589592e2",
+  "cache": {
+    "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\A\\out\\A_小批12_基础缓存.jsonl",
+    "sha256": "bb23758ee72803b935b846d643e287fc505e60512b10babf5db1c98be6fd3805"
+  },
+  "table": {
+    "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\A\\out\\A_小批12_触发表.json",
+    "sha256": "8aea9147ff0b11eab190236006a935aa7c3c990987e3fee1bc46776a59be4a60"
+  },
+  "code_sha256": "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283",
+  "weights": {
+    "last.pt": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54",
+    "model.safetensors": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215"
+  },
+  "environment": {
+    "python": "3.11.0",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "seconds": 9.77,
+  "peak_cuda_reserved_mib": 888.0,
+  "compression_run": false
+}

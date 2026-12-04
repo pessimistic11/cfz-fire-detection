@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "stage": "anchor_input",
+  "members": 1200,
+  "scope": "Historical replay on the complete archive, with original camera/event metadata unavailable.",
+  "inputs": {
+    "打榜研究合并标签_1200张_20261123.json": {
+      "path": "F:\\AI\\离线火情规则研究_1200张_20261123\\打榜策略对照_20261123\\打榜研究合并标签_1200张_20261123.json",
+      "sha256": "9a130a020dbf7c8a6b0dcf0720f3f971852833f7fd9e0c2a6b8cbf6bcd5433dd"
+    },
+    "A_21视图分数_20261124.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\多尺度视图复核_20261124\\A_视图分数\\out\\A_21视图分数_20261124.jsonl",
+      "sha256": "3a7a6492acd3fae982cdefe74f1c51b797f3e76b6fa7db1ff45c444092111cec"
+    },
+    "A_逐图对照_historical_1200_20261124.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A长程探索_20261124\\运行\\A_逐图对照_historical_1200_20261124.jsonl",
+      "sha256": "76ab258cf3941e7b22d2a1d243e118a200c34f693d0de14a642b1c3f8a3c2beb"
+    },
+    "prepare_1200_055.py": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\prepare_1200_055.py",
+      "sha256": "2fe9c9b6e4d6d7b530cdd7eb5617f3dfa8a48e454a61caac7df650601ee53657"
+    }
+  },
+  "outputs": {
+    "manifest_blind_20261124.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\input_055\\manifest_blind_20261124.jsonl",
+      "sha256": "718a0ccd225790736304d4876d5965843cd938953fd00becc6cc4b5e808a66bf"
+    },
+    "visual.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\答辩研究_1200图组合回放_20261125\\input_055\\visual.jsonl",
+      "sha256": "a2d4f8980dce5dffb96f5a68fd87ca1ae3be5fc9eeafb9ec9b3e6b29fc8a1c33"
+    }
+  }
+}

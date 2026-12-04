@@ -1,0 +1,22 @@
+{
+  "script": "a27_shared_cache_20261124.py",
+  "new_group_views": {
+    "path": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\A_高光压缩\\out\\A_21视图_new_20261124.jsonl",
+    "rows": 9,
+    "sha256": "572473f74d2fe30f8f25db3525c14627b90150ef33d87525c184c45bb9825a77"
+  },
+  "shared_members": 858,
+  "by_group": {
+    "historical_D": 800,
+    "independent_49": 49,
+    "new_independent": 9
+  },
+  "caches": {
+    "historical_D": "F:\\AI\\决赛准备_20261118\\多尺度视图复核_20261124\\A_视图分数\\out\\A_21视图分数_20261124.jsonl",
+    "independent_49": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\R1_b_handoff_01\\A_C49_recheck.jsonl",
+    "new_independent": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\A_高光压缩\\out\\A_21视图_new_20261124.jsonl"
+  },
+  "rule": "each shared member has exactly one base 21-view forward; routes must read the listed cache instead of re-running the model",
+  "seconds": 3.625,
+  "peak_cuda_reserved_mib": 888.0
+}

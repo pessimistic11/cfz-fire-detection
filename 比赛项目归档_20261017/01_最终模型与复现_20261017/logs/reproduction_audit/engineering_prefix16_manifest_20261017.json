@@ -1,0 +1,350 @@
+{
+  "scope": "reviewer_rebuilt_prefix_20261017",
+  "records_sha256": "06400af1dc688d32919625c612f8d2b3d8a4bacdd1bd8e49e808d590af8660fb",
+  "weights_sha256": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215",
+  "prefix_parameter_sha256": "a5d7b4b03a3c17d7edf6e1d3679defe832128a6efa941792b8cb2a6744e44e70",
+  "complete_official1100": false,
+  "items": [
+    {
+      "file_name": "raw_fire_relabel_dp_20484.jpg",
+      "image_sha256": "be24b9cd0b5525d81cafbbb4c36db1cef12435043113416e35cb79d41806dc7d",
+      "roi_ids": [
+        1307,
+        1308
+      ],
+      "files": {
+        "prefix": {
+          "path": "raw_fire_relabel_dp_20484.jpg.prefix.npy",
+          "bytes": 37159040,
+          "sha256": "032df83112b6968d644c81736267c441428d5cc46909bf364f2dc17ff546f433",
+          "shape": [
+            21,
+            576,
+            768
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    {
+      "file_name": "raw_fire_relabel_dp_20681.jpg",
+      "image_sha256": "9ce3c95b00932bae25daafd90f6dc52016508994da03ebfd484b18fd4b73e8b9",
+      "roi_ids": [],
+      "files": {
+        "prefix": {
+          "path": "raw_fire_relabel_dp_20681.jpg.prefix.npy",
+          "bytes": 37159040,
+          "sha256": "1022e4fa12131d675d73c546afc08fd3ed629275f323aa786733041ec5bd0b7c",
+          "shape": [
+            21,
+            576,
+            768
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    {
+      "file_name": "raw_fire_relabel_dp_20364.jpg",
+      "image_sha256": "48726a278886e0161c520557f45b6c7b8d33d12e6437617cd3ecf59472f3b644",
+      "roi_ids": [
+        938,
+        939,
+        940
+      ],
+      "files": {
+        "prefix": {
+          "path": "raw_fire_relabel_dp_20364.jpg.prefix.npy",
+          "bytes": 37159040,
+          "sha256": "27d72c08cd7c53e02af11afd7c593070094f3e6ee1332a6b201f3cdbe13333fd",
+          "shape": [
+            21,
+            576,
+            768
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    {
+      "file_name": "raw_fire_relabel_dp_20507.jpg",
+      "image_sha256": "a740f26b7f292b43d86dfa50a7f13bf321a8fa637ef946fd6490bfc6b88b9605",
+      "roi_ids": [
+        257,
+        258
+      ],
+      "files": {
+        "prefix": {
+          "path": "raw_fire_relabel_dp_20507.jpg.prefix.npy",
+          "bytes": 37159040,
+          "sha256": "bdb1dbe75d6b6dc711781b3272b5a415b9399ae3e8970e329aaf548e713eddf2",
+          "shape": [
+            21,
+            576,
+            768
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    {
+      "file_name": "20260116_fs_sjt_00838.jpg",
+      "image_sha256": "64e6cb47f9cf5360e9e0b37267cb0ec98168bf98d945455425133abb0c075450",
+      "roi_ids": [
+        1569
+      ],
+      "files": {
+        "prefix": {
+          "path": "20260116_fs_sjt_00838.jpg.prefix.npy",
+          "bytes": 37159040,
+          "sha256": "ef22a35f736bbee8666346f081c72bb73ac3bc8b38cd54a04beeacbef63385e9",
+          "shape": [
+            21,
+            576,
+            768
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    {
+      "file_name": "20260320_sjt_fs_1510.jpg",
+      "image_sha256": "d3f7c7bc80ccb7c1ad0f0cc25a6eda241325d5a1921a5970a3f36fa7002f5f64",
+      "roi_ids": [
+        1884
+      ],
+      "files": {
+        "prefix": {
+          "path": "20260320_sjt_fs_1510.jpg.prefix.npy",
+          "bytes": 37159040,
+          "sha256": "f03cc1edd9ba0a627206c8e08a19a222a4b1432e00dfaa2ba3e19c5962023f00",
+          "shape": [
+            21,
+            576,
+            768
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    {
+      "file_name": "raw_fire_relabel_dp_20594.jpg",
+      "image_sha256": "e857cae42f1b595de15888c187d8f9c5c7768b133c23189d3ecfed2566fa1d35",
+      "roi_ids": [
+        81
+      ],
+      "files": {
+        "prefix": {
+          "path": "raw_fire_relabel_dp_20594.jpg.prefix.npy",
+          "bytes": 37159040,
+          "sha256": "6c177f5c35c2948e41e672fa7fb2a5bc540e55884005248558a1695e1e402908",
+          "shape": [
+            21,
+            576,
+            768
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    {
+      "file_name": "20260320_sjt_fs_1437.jpg",
+      "image_sha256": "cc04c2edc08fcb9e18705b315d124e3c33115cba2c74c8e2ba45a96c7c1e1909",
+      "roi_ids": [
+        587
+      ],
+      "files": {
+        "prefix": {
+          "path": "20260320_sjt_fs_1437.jpg.prefix.npy",
+          "bytes": 37159040,
+          "sha256": "84c8be7d0521ab4134e2786391ba6263be59f5ec8cfe68627831a11bb040f387",
+          "shape": [
+            21,
+            576,
+            768
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    {
+      "file_name": "20260320_sjt_fs_1536.jpg",
+      "image_sha256": "77f23d66a6613065709cd2c9cb509da6667dca5f5cd69ce13f6eb3ff66d94376",
+      "roi_ids": [
+        1353
+      ],
+      "files": {
+        "prefix": {
+          "path": "20260320_sjt_fs_1536.jpg.prefix.npy",
+          "bytes": 37159040,
+          "sha256": "d7cd7fd1a9259a0abc2f6a3c4d9cdeb05fe721a4193fae28a63b76e063894b2e",
+          "shape": [
+            21,
+            576,
+            768
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    {
+      "file_name": "20250526_firesmoke_00645.jpg",
+      "image_sha256": "530c299c9f326a87be89598e63692ed620d03ab7b315f6e35a8ea3596bc96805",
+      "roi_ids": [
+        764
+      ],
+      "files": {
+        "prefix": {
+          "path": "20250526_firesmoke_00645.jpg.prefix.npy",
+          "bytes": 37159040,
+          "sha256": "73c602e0d05ded1fb9decb7e6302c3eb5aa0b58a9560889b22989d4c7c2c168c",
+          "shape": [
+            21,
+            576,
+            768
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    {
+      "file_name": "raw_fire_relabel_dp_20636.jpg",
+      "image_sha256": "cd7f89b258ccf710f74026759aae74c1f7dbfc33ea4a6ec1f0b42d12869709e8",
+      "roi_ids": [
+        1775
+      ],
+      "files": {
+        "prefix": {
+          "path": "raw_fire_relabel_dp_20636.jpg.prefix.npy",
+          "bytes": 37159040,
+          "sha256": "db27275648c3011abe3cd32739916a176c35cdc7cf2eccef00cb591361b62513",
+          "shape": [
+            21,
+            576,
+            768
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    {
+      "file_name": "20260116_fs_sjt_00884.jpg",
+      "image_sha256": "2a3a17511c8edf49e4551e3f4918d4b72d66c4f5da9da7a44609c8eb6c99f406",
+      "roi_ids": [
+        571
+      ],
+      "files": {
+        "prefix": {
+          "path": "20260116_fs_sjt_00884.jpg.prefix.npy",
+          "bytes": 37159040,
+          "sha256": "5c5b160e34461c17f6a482d2b30915ff72678269c3a7c4f2dc9da40c283223a3",
+          "shape": [
+            21,
+            576,
+            768
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    {
+      "file_name": "20260116_fs_sjt_00693.jpg",
+      "image_sha256": "2907f240685f6dcc65c50100056a0c0745cd7b3b97878580f8faf754785d63df",
+      "roi_ids": [
+        644
+      ],
+      "files": {
+        "prefix": {
+          "path": "20260116_fs_sjt_00693.jpg.prefix.npy",
+          "bytes": 37159040,
+          "sha256": "7a2e33a61f9d6a4fbcf8b017be7af9ed110c6f821a247a6a40f5bb866f919ea9",
+          "shape": [
+            21,
+            576,
+            768
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    {
+      "file_name": "20260116_fs_sjt_00819.jpg",
+      "image_sha256": "209ab9f9c02847208bed6c2a433e29df9e57116e4be37784868c8419e5f5aa8b",
+      "roi_ids": [
+        221
+      ],
+      "files": {
+        "prefix": {
+          "path": "20260116_fs_sjt_00819.jpg.prefix.npy",
+          "bytes": 37159040,
+          "sha256": "2aadca04dbad61a3e5265f512a76ef471ca087c0865b41b920026974f7394fa7",
+          "shape": [
+            21,
+            576,
+            768
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    {
+      "file_name": "20260320_sjt_fs_1380.jpg",
+      "image_sha256": "8f31fb079bfc9159da453aee848057ecf360040a46de206b6e76097fe28115f8",
+      "roi_ids": [
+        347
+      ],
+      "files": {
+        "prefix": {
+          "path": "20260320_sjt_fs_1380.jpg.prefix.npy",
+          "bytes": 37159040,
+          "sha256": "003699d5f1c624eaf0664e5a64b04e1f7cddf97ddcdd2369b42cff50ee9d5de4",
+          "shape": [
+            21,
+            576,
+            768
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    {
+      "file_name": "20260116_fs_sjt_00657.jpg",
+      "image_sha256": "8028b3b3e43c7e02b3cc1cefa7c18fa69d3d20f83add751e99aa6738f3444deb",
+      "roi_ids": [
+        758
+      ],
+      "files": {
+        "prefix": {
+          "path": "20260116_fs_sjt_00657.jpg.prefix.npy",
+          "bytes": 37159040,
+          "sha256": "dabf9dc781dace9725a768d03baa0b050a5d1473b27f9e73acfd1e63dfeb6e50",
+          "shape": [
+            21,
+            576,
+            768
+          ],
+          "dtype": "float32"
+        }
+      }
+    }
+  ],
+  "runtime": {
+    "scope": "execution",
+    "python": "3.11.0",
+    "executable": "F:\\AI\\fire_yolo\\Scripts\\python.exe",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "cuda": "12.8",
+    "cuda_available": true,
+    "bf16_supported": true,
+    "matmul_tf32": false,
+    "cudnn_tf32": false,
+    "recorded_at_utc": "2026-10-17T08:34:22Z",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "gpu_total_bytes": 8585216000
+  },
+  "engineering_updates": 2,
+  "gradient_path": "original_RGB_batch1",
+  "source_sha256": "c0ed84528c4549f9e0d83d631639048d907e0a96289aac9d7957f6d0cf75e18f"
+}

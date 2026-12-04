@@ -1,0 +1,120 @@
+{
+  "stage": "evaluate",
+  "finished_beijing": "2026-11-24T11:14:22+08:00",
+  "protocol_sha256": "1a3648f92e60cb57f8ae2d862400c635c1b46703419ca7f1f95cf4ac44600fde",
+  "a_code_sha256": {
+    "light_recheck.py": "250044ad2f54ab8b899fafc9e217dc431c97e7fe4a3b640606298cac2c4bef91",
+    "run_a.py": "92082f0b1f521cd4045282e9587898171b502e4d29a7454d0af76d743a6eea5c",
+    "historical_d_inputs_20261124.json": "c4123afc392a18b45706b05d889d092c7d0a70254ac8da10cd4f29fb7cee3172"
+  },
+  "scope": "label-free B cache validation, A recheck and comparison with C candidate decisions",
+  "bbox_edge_diagnostic_tolerance_px": 2,
+  "sets": {
+    "historical_D": {
+      "manifest_sha256": "908197f2a5db8916465df49b3739798d1ec8e392494f0b1d7ced5c20643213e6",
+      "candidate_sha256": "13cc5cc7f142919b5dadbad0a621e484df6fab1542627f708488da836a403d9b",
+      "filename": "A_D284_recheck.jsonl",
+      "members": 284,
+      "triggered": 95,
+      "detector_rows": 368,
+      "statuses": {
+        "not_triggered": 189,
+        "ok": 179
+      },
+      "c_predictions_and_reasons_matching": 284,
+      "withdrawn_ids": [
+        "D319",
+        "D514"
+      ],
+      "edge_boxes": 3,
+      "edge_eligible_light_boxes": []
+    },
+    "independent_49": {
+      "manifest_sha256": "7f0e0e8f50b5db2ccb052084f5338bb00a5ecc4f6d5d7df25b7ddbc888c399a4",
+      "candidate_sha256": "20cd4b6f56f518479fb7fa566415031411e8c08d2b2e27f9db2f7707ddeacb07",
+      "filename": "A_C49_recheck.jsonl",
+      "members": 49,
+      "triggered": 32,
+      "detector_rows": 73,
+      "statuses": {
+        "not_triggered": 17,
+        "ok": 56
+      },
+      "c_predictions_and_reasons_matching": 49,
+      "withdrawn_ids": [],
+      "edge_boxes": 12,
+      "edge_eligible_light_boxes": [
+        {
+          "image_id": "C0011",
+          "prediction": 1,
+          "reasons": [
+            "detector_flame",
+            "high_score_view_separate_from_matched_light"
+          ],
+          "detection_index": 5,
+          "view": "context",
+          "crop": [
+            400,
+            300,
+            640,
+            480
+          ],
+          "box": [
+            399.9968671798706,
+            300.01935482025146,
+            639.9968414306641,
+            480.0
+          ],
+          "text_label": "window",
+          "score": 0.4322066307067871,
+          "kind": "light",
+          "matched_component_labels": [
+            1,
+            2,
+            38
+          ]
+        }
+      ]
+    }
+  },
+  "inputs": {
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\prepare_03\\receipt.json": "e6e66492c3ca5939ac0ca04e1506534b74b7b4013173e20be07584277576a5b3",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\C_R0放行_20261124.json": "d63fa9595a53f952aa0124e5c12cef35bfa1ca09b30827f9390802d62eaf06d3",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\protocol_20261124.json": "1a3648f92e60cb57f8ae2d862400c635c1b46703419ca7f1f95cf4ac44600fde",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\apply_b_handoff.py": "575c2f80ea36014c4a557e1f7b1723255cc72b756704eacf2242fa2e4eb7a98a",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\prepare_03\\A_D284_evidence.jsonl": "f7f80e4652eb400e0da5b7fc8dcbba4b738b11c41c4bb8feeee2df0ba579bcba",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\independent_01\\manifest_blind.jsonl": "7f0e0e8f50b5db2ccb052084f5338bb00a5ecc4f6d5d7df25b7ddbc888c399a4",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\independent_01\\lock_receipt.json": "38d0a2776be23871b74ad689d61739d0c2dd47763eacbdf776d603aad65039d9",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\independent_controls_01\\receipt.json": "cc38ff3f0abbda6f99db1d1a0be6c23b5da64c0c934b9c275deb5e580618dd1c",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\independent_controls_01\\evidence.jsonl": "d5db2785b26b3bc5749bc4499ddb9734b10d202b7eb174d1bede9af4dfe5db58",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\B\\00_模型缓存\\GroundingDINO_tiny_a2bb814\\config.json": "eec82c5ab66e16df12a9a212e68ac011779927c2536cf9078658e35d85f0c67a",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\B\\00_模型缓存\\GroundingDINO_tiny_a2bb814\\preprocessor_config.json": "8454179ba95e2ad22947835aad7b45862a601fc0055ab88bf1ee70892d3aea60",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\B\\00_模型缓存\\GroundingDINO_tiny_a2bb814\\added_tokens.json": "909e96cb32d92ce728a01bc99850cbba26196d74115c17ebeb019275412588f2",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\B\\00_模型缓存\\GroundingDINO_tiny_a2bb814\\special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\B\\00_模型缓存\\GroundingDINO_tiny_a2bb814\\tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\B\\00_模型缓存\\GroundingDINO_tiny_a2bb814\\tokenizer_config.json": "d40ab645b68211910b9170d22433d43186a6ec8ee6fd10ba170524b25bf4fb56",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\B\\00_模型缓存\\GroundingDINO_tiny_a2bb814\\vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\B\\00_模型缓存\\GroundingDINO_tiny_a2bb814\\model.safetensors": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\B\\03_D组95\\B_D组95回执_20261124.json": "90123eaac7ba7f651a28af737264dfb1ad0862b6bc897c4e1c6ef879ee1537ac",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\B\\03_D组95\\B_D组95检测框_20261124.jsonl": "9b8180fdb973db822b0b7df09de390750bdfbcc553b979fa654101b7f5f2330e",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\historical_D\\manifest_blind.jsonl": "908197f2a5db8916465df49b3739798d1ec8e392494f0b1d7ced5c20643213e6",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\prepare_03\\A_D95_detector_manifest.jsonl": "e1be45e05302dc38915ecb0f9bc0b4bb4764a86147249444c07bce1328c93ce4",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\B\\01_脚本\\b_detector_20261124.py": "7fec8d5e39e20004407762b2d1ac35e338b32275d22596260119855ae273b7b4",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\B\\01_脚本\\b_run_d_group_20261124.py": "30f3e4748e367e1128c68202ab76f9bc9bef668258f154908cab7fe567b23b30",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\historical_evaluation_02\\receipt.json": "9013e93ade7ae475e448406b06eae73ead7f63a8ce6ff797e942c47695535c8e",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\historical_evaluation_02\\candidate_unlabeled.jsonl": "eed9b5f58ce4e8e6e991e75ea2622eee96df11bb9833ded4459486938be185e6",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\B\\04_独立验证49\\B_清单前向回执_20261124.json": "67c4f55d53b9d1a95918b3c71e72e6901165c19ea604172d9ac1e209eb038ec7",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\B\\04_独立验证49\\B_清单前向检测框_20261124.jsonl": "f1b20584623d900a073eb1db505ad0d7dd7c28a93867742f720f019b2d025586",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\independent_controls_01\\detector_manifest_blind.jsonl": "02d507c751aed20fa75332b2b3f3e11f43ce8eb75df9197095e3e4792d117df1",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\B\\01_脚本\\b_smoke_20261124.py": "aa7b8366130ce67b18e3a7f1a82021a2097c8936248708805af868ac5cb1fc08",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\B\\01_脚本\\b_run_manifest_20261124.py": "c45402cc41239383a4aad3e88ed240342a24c4c01b5032760d4d87d75ed96173",
+    "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\01-代码\\visual_inference_20261118.py": "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\independent_evaluation_02\\receipt.json": "361a5f226db2bdf931b267898773bf6b22b72fe4ec7c0ea65a74f712bf3e8298",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\independent_evaluation_02\\candidate_unlabeled.jsonl": "99fb05f10a9a279ab40a45885e424b5043eaadac0d1e1f0b50b1b4868b7f3a90"
+  },
+  "artifacts": {
+    "A_D284_recheck.jsonl": "13cc5cc7f142919b5dadbad0a621e484df6fab1542627f708488da836a403d9b",
+    "A_C49_recheck.jsonl": "20cd4b6f56f518479fb7fa566415031411e8c08d2b2e27f9db2f7707ddeacb07"
+  },
+  "seconds": 0.829
+}

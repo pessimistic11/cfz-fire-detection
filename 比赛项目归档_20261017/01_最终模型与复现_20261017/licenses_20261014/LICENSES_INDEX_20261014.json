@@ -1,0 +1,271 @@
+{
+ "scope": "competition_delivery_20261014",
+ "utc": "2026-10-14T05:16:04.980341Z",
+ "entries": [
+  {
+   "member": "torch/torch-2.11.0+cu128.dist-info/LICENSE",
+   "bytes": 385089,
+   "sha256": "3e289336d947fdf82f085f2a5ca757088084dd67d6530d46b4f02eb07461bb13",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\torch-2.11.0+cu128.dist-info\\LICENSE",
+   "source_sha256": "3e289336d947fdf82f085f2a5ca757088084dd67d6530d46b4f02eb07461bb13",
+   "license_note": "BSD-3-Clause; NVIDIA CUDA notice included"
+  },
+  {
+   "member": "torch/torch-2.11.0+cu128.dist-info/NOTICE",
+   "bytes": 24088,
+   "sha256": "1c3dec6c0342c7ed9e12af59b296c7bb1d394af5cf881db74191cc8299efce5c",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\torch-2.11.0+cu128.dist-info\\NOTICE",
+   "source_sha256": "1c3dec6c0342c7ed9e12af59b296c7bb1d394af5cf881db74191cc8299efce5c",
+   "license_note": "BSD-3-Clause; NVIDIA CUDA notice included"
+  },
+  {
+   "member": "torchvision/torchvision-0.26.0+cu128.dist-info/LICENSE",
+   "bytes": 1546,
+   "sha256": "c06363f9d33627dc5173b13522444cc85fbb4739f63e16d4587d5c0a165b5b1e",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\torchvision-0.26.0+cu128.dist-info\\LICENSE",
+   "source_sha256": "c06363f9d33627dc5173b13522444cc85fbb4739f63e16d4587d5c0a165b5b1e",
+   "license_note": "BSD-3-Clause"
+  },
+  {
+   "member": "transformers/licenses/LICENSE",
+   "bytes": 11418,
+   "sha256": "77fd4710def9ec3c0f6225800e0235f15a425abd4a8b03559127fcd782612049",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\transformers-4.57.6.dist-info\\licenses\\LICENSE",
+   "source_sha256": "77fd4710def9ec3c0f6225800e0235f15a425abd4a8b03559127fcd782612049",
+   "license_note": "Apache-2.0"
+  },
+  {
+   "member": "numpy/licenses/LICENSE.txt",
+   "bytes": 45831,
+   "sha256": "a804dff0ead9fadc5293456410bcbfc32bf024be9c4513459663fb7b442d2341",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\numpy-2.4.4.dist-info\\licenses\\LICENSE.txt",
+   "source_sha256": "a804dff0ead9fadc5293456410bcbfc32bf024be9c4513459663fb7b442d2341",
+   "license_note": "BSD-3-Clause main; bundled third-party notices under licenses/numpy/"
+  },
+  {
+   "member": "pillow/licenses/LICENSE",
+   "bytes": 78014,
+   "sha256": "75bb81b58f9b39786eeb2e56a1eb829aae501042d49e1dc766ca187b6ce9656f",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\pillow-12.2.0.dist-info\\licenses\\LICENSE",
+   "source_sha256": "75bb81b58f9b39786eeb2e56a1eb829aae501042d49e1dc766ca187b6ce9656f",
+   "license_note": "MIT-CMU"
+  },
+  {
+   "member": "opencv-python/opencv_python-4.13.0.92.dist-info/LICENSE.txt",
+   "bytes": 1090,
+   "sha256": "edef0fac1eb08d29d34563f724742e078da2513e196133a12c6ad9ff01e26107",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\opencv_python-4.13.0.92.dist-info\\LICENSE.txt",
+   "source_sha256": "edef0fac1eb08d29d34563f724742e078da2513e196133a12c6ad9ff01e26107",
+   "license_note": "Apache-2.0 + third-party notices"
+  },
+  {
+   "member": "opencv-python/opencv_python-4.13.0.92.dist-info/LICENSE-3RD-PARTY.txt",
+   "bytes": 181410,
+   "sha256": "55bf7d4a1de21d130a39ca38824eb61ba061edbf8449838634246bde30fde403",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\opencv_python-4.13.0.92.dist-info\\LICENSE-3RD-PARTY.txt",
+   "source_sha256": "55bf7d4a1de21d130a39ca38824eb61ba061edbf8449838634246bde30fde403",
+   "license_note": "Apache-2.0 + third-party notices"
+  },
+  {
+   "member": "ultralytics/licenses/LICENSE",
+   "bytes": 34523,
+   "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\ultralytics-8.4.78.dist-info\\licenses\\LICENSE",
+   "source_sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+   "license_note": "AGPL-3.0"
+  },
+  {
+   "member": "ultralytics-thop/licenses/LICENSE",
+   "bytes": 34523,
+   "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\ultralytics_thop-2.0.20.dist-info\\licenses\\LICENSE",
+   "source_sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef",
+   "license_note": "AGPL-3.0 (per installed metadata)"
+  },
+  {
+   "member": "safetensors/licenses/LICENSE",
+   "bytes": 11558,
+   "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\safetensors-0.8.0.dist-info\\licenses\\LICENSE",
+   "source_sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6",
+   "license_note": "Apache-2.0"
+  },
+  {
+   "member": "huggingface-hub/licenses/LICENSE",
+   "bytes": 11357,
+   "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\huggingface_hub-0.36.2.dist-info\\licenses\\LICENSE",
+   "source_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+   "license_note": "Apache-2.0"
+  },
+  {
+   "member": "python/python/LICENSE.txt",
+   "bytes": 32763,
+   "sha256": "bef662129c6ebf939116e16bb2be76ced8dc38957fbf55d87e541f97be3f6ed3",
+   "source_path": "D:\\python\\LICENSE.txt",
+   "source_sha256": "bef662129c6ebf939116e16bb2be76ced8dc38957fbf55d87e541f97be3f6ed3",
+   "license_note": "PSF-2.0 (base interpreter license)"
+  },
+  {
+   "member": "dfire-dataset/sources/LICENSE_source_20261007.txt",
+   "bytes": 7335,
+   "sha256": "4620dc6794449f067b4b663a6d680e865191ba5057941a9e609b4c6bdd41205a",
+   "source_path": "F:\\AI\\fire_project\\datasets\\dfire_audit_20261007\\sources\\LICENSE_source_20261007.txt",
+   "source_sha256": "4620dc6794449f067b4b663a6d680e865191ba5057941a9e609b4c6bdd41205a",
+   "license_note": "D-Fire repo license/README (project-preserved copies; authors state they do not own collected images)"
+  },
+  {
+   "member": "dfire-dataset/sources/README_source_20261007.md",
+   "bytes": 3226,
+   "sha256": "c5395ce455e05f2b617c8c6de8193c143695b069c8d2dfa4367678c403741218",
+   "source_path": "F:\\AI\\fire_project\\datasets\\dfire_audit_20261007\\sources\\README_source_20261007.md",
+   "source_sha256": "c5395ce455e05f2b617c8c6de8193c143695b069c8d2dfa4367678c403741218",
+   "license_note": "D-Fire repo license/README (project-preserved copies; authors state they do not own collected images)"
+  },
+  {
+   "member": "numpy/licenses/numpy/fft/pocketfft/LICENSE.md",
+   "bytes": 1523,
+   "sha256": "8db000e158c162e7249787852d8c69764706502ccee725c06641b31c1e95c8af",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\numpy-2.4.4.dist-info\\licenses\\numpy\\fft\\pocketfft\\LICENSE.md",
+   "source_sha256": "8db000e158c162e7249787852d8c69764706502ccee725c06641b31c1e95c8af",
+   "license_note": "numpy bundled third-party license originals"
+  },
+  {
+   "member": "numpy/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+   "bytes": 2314,
+   "sha256": "19060ef465e1797d682ee0fc3081bd25ab1395e995e43d25c9d13c95d9a3cd6b",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\numpy-2.4.4.dist-info\\licenses\\numpy\\linalg\\lapack_lite\\LICENSE.txt",
+   "source_sha256": "19060ef465e1797d682ee0fc3081bd25ab1395e995e43d25c9d13c95d9a3cd6b",
+   "license_note": "numpy bundled third-party license originals"
+  },
+  {
+   "member": "numpy/licenses/numpy/ma/LICENSE",
+   "bytes": 1616,
+   "sha256": "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\numpy-2.4.4.dist-info\\licenses\\numpy\\ma\\LICENSE",
+   "source_sha256": "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7",
+   "license_note": "numpy bundled third-party license originals"
+  },
+  {
+   "member": "numpy/licenses/numpy/random/LICENSE.md",
+   "bytes": 3582,
+   "sha256": "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\numpy-2.4.4.dist-info\\licenses\\numpy\\random\\LICENSE.md",
+   "source_sha256": "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a",
+   "license_note": "numpy bundled third-party license originals"
+  },
+  {
+   "member": "numpy/licenses/numpy/random/src/distributions/LICENSE.md",
+   "bytes": 2805,
+   "sha256": "cf5619f25b112d5ce7c896efffc8e610bcb345dfadcc19f2c1460aa48fff2c9e",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\numpy-2.4.4.dist-info\\licenses\\numpy\\random\\src\\distributions\\LICENSE.md",
+   "source_sha256": "cf5619f25b112d5ce7c896efffc8e610bcb345dfadcc19f2c1460aa48fff2c9e",
+   "license_note": "numpy bundled third-party license originals"
+  },
+  {
+   "member": "numpy/licenses/numpy/random/src/mt19937/LICENSE.md",
+   "bytes": 2986,
+   "sha256": "92c10699884321f1c2947fe2a70ab23b0fbf1507f756d89dd08f38c61fc3d4fa",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\numpy-2.4.4.dist-info\\licenses\\numpy\\random\\src\\mt19937\\LICENSE.md",
+   "source_sha256": "92c10699884321f1c2947fe2a70ab23b0fbf1507f756d89dd08f38c61fc3d4fa",
+   "license_note": "numpy bundled third-party license originals"
+  },
+  {
+   "member": "numpy/licenses/numpy/random/src/pcg64/LICENSE.md",
+   "bytes": 1176,
+   "sha256": "41190663b77bee5302386495a07b7eabfbfa571aa0ae2f11da6764162062fc4f",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\numpy-2.4.4.dist-info\\licenses\\numpy\\random\\src\\pcg64\\LICENSE.md",
+   "source_sha256": "41190663b77bee5302386495a07b7eabfbfa571aa0ae2f11da6764162062fc4f",
+   "license_note": "numpy bundled third-party license originals"
+  },
+  {
+   "member": "numpy/licenses/numpy/random/src/philox/LICENSE.md",
+   "bytes": 1540,
+   "sha256": "322ac46d870c8aeead6c53adcccc839296fb3c8e456eae155081297daf7f8013",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\numpy-2.4.4.dist-info\\licenses\\numpy\\random\\src\\philox\\LICENSE.md",
+   "source_sha256": "322ac46d870c8aeead6c53adcccc839296fb3c8e456eae155081297daf7f8013",
+   "license_note": "numpy bundled third-party license originals"
+  },
+  {
+   "member": "numpy/licenses/numpy/random/src/sfc64/LICENSE.md",
+   "bytes": 1253,
+   "sha256": "28cad82ce1379dc529df30da78ec012d7d0d1d576b03ddcb93388aee53659f59",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\numpy-2.4.4.dist-info\\licenses\\numpy\\random\\src\\sfc64\\LICENSE.md",
+   "source_sha256": "28cad82ce1379dc529df30da78ec012d7d0d1d576b03ddcb93388aee53659f59",
+   "license_note": "numpy bundled third-party license originals"
+  },
+  {
+   "member": "numpy/licenses/numpy/random/src/splitmix64/LICENSE.md",
+   "bytes": 340,
+   "sha256": "454ec7350e478e037061850b67395753b425b1cb0a34bbc26290b020bf89d763",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\numpy-2.4.4.dist-info\\licenses\\numpy\\random\\src\\splitmix64\\LICENSE.md",
+   "source_sha256": "454ec7350e478e037061850b67395753b425b1cb0a34bbc26290b020bf89d763",
+   "license_note": "numpy bundled third-party license originals"
+  },
+  {
+   "member": "numpy/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+   "bytes": 1039,
+   "sha256": "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\numpy-2.4.4.dist-info\\licenses\\numpy\\_core\\include\\numpy\\libdivide\\LICENSE.txt",
+   "source_sha256": "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150",
+   "license_note": "numpy bundled third-party license originals"
+  },
+  {
+   "member": "numpy/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+   "bytes": 704,
+   "sha256": "aea41976c720f91bd19725c16916a1ace40eb1ea42620d340e587a5de4bbcea0",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\numpy-2.4.4.dist-info\\licenses\\numpy\\_core\\src\\common\\pythoncapi-compat\\COPYING",
+   "source_sha256": "aea41976c720f91bd19725c16916a1ace40eb1ea42620d340e587a5de4bbcea0",
+   "license_note": "numpy bundled third-party license originals"
+  },
+  {
+   "member": "numpy/licenses/numpy/_core/src/highway/LICENSE",
+   "bytes": 21155,
+   "sha256": "d208152e2777ffd0126eacc1bd21c0320d69e4e6b622d21a2a12a47e8ef73763",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\numpy-2.4.4.dist-info\\licenses\\numpy\\_core\\src\\highway\\LICENSE",
+   "source_sha256": "d208152e2777ffd0126eacc1bd21c0320d69e4e6b622d21a2a12a47e8ef73763",
+   "license_note": "numpy bundled third-party license originals"
+  },
+  {
+   "member": "numpy/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+   "bytes": 1441,
+   "sha256": "b0fd592d4ead563148e3977e7b589169d46a5ef2ff133c755a81af880a3fc919",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\numpy-2.4.4.dist-info\\licenses\\numpy\\_core\\src\\multiarray\\dragon4_LICENSE.txt",
+   "source_sha256": "b0fd592d4ead563148e3977e7b589169d46a5ef2ff133c755a81af880a3fc919",
+   "license_note": "numpy bundled third-party license originals"
+  },
+  {
+   "member": "numpy/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+   "bytes": 1542,
+   "sha256": "a732977853530066790c42817087f4829b518dd98d340c916acbfd227e39d3cb",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\numpy-2.4.4.dist-info\\licenses\\numpy\\_core\\src\\npysort\\x86-simd-sort\\LICENSE.md",
+   "source_sha256": "a732977853530066790c42817087f4829b518dd98d340c916acbfd227e39d3cb",
+   "license_note": "numpy bundled third-party license originals"
+  },
+  {
+   "member": "numpy/licenses/numpy/_core/src/umath/svml/LICENSE",
+   "bytes": 1573,
+   "sha256": "585483905b13d4b42f800c55ba99e89d6e2e33ccd5f503e201c07531d148ff41",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\numpy-2.4.4.dist-info\\licenses\\numpy\\_core\\src\\umath\\svml\\LICENSE",
+   "source_sha256": "585483905b13d4b42f800c55ba99e89d6e2e33ccd5f503e201c07531d148ff41",
+   "license_note": "numpy bundled third-party license originals"
+  },
+  {
+   "member": "siglip2-base-patch16-384/LICENSE_apache2_canonical_copy_from_transformers",
+   "bytes": 11418,
+   "sha256": "77fd4710def9ec3c0f6225800e0235f15a425abd4a8b03559127fcd782612049",
+   "source_path": "F:\\AI\\fire_yolo\\Lib\\site-packages\\transformers-4.57.6.dist-info\\licenses\\LICENSE",
+   "source_sha256": "77fd4710def9ec3c0f6225800e0235f15a425abd4a8b03559127fcd782612049",
+   "license_note": "canonical Apache-2.0 text copy for the pretrained SigLIP2 weights (google/siglip2-base-patch16-384 @ f775b65a79762255128c981547af89addcfe0f88; HF model card license field apache-2.0, web-verified 2026-10-14; direct HF repo LICENSE fetch failed ECONNRESET, canonical text provided from transformers package instead)"
+  },
+  {
+   "member": "siglip2-base-patch16-384/PROVENANCE_20261014.md",
+   "bytes": 707,
+   "sha256": "c4d35932fe6aca566b071c73df8d7ebe0b7fab06db55681884ca0c0050e230ec",
+   "source_path": "authored 2026-10-14",
+   "source_sha256": null,
+   "license_note": "provenance note authored by role C"
+  }
+ ],
+ "entries_added_second_pass": 18
+}

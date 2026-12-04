@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "experiment": "dino_training_only_hard_negative_20261001",
+  "model_id": "facebook/dinov2-base",
+  "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "feature": "l2_normalized_post_layernorm_patch_tokens",
+  "feature_dim": 768,
+  "preprocessing": {
+    "size": 518,
+    "pad_rgb": [
+      124,
+      116,
+      104
+    ],
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "resize": "bicubic_keep_aspect_center_pad",
+    "exif_transpose": true
+  },
+  "encoder": {
+    "fp32": true,
+    "tf32": false,
+    "training": false,
+    "initial_batch": 8,
+    "oom_batches": [
+      4,
+      2,
+      1
+    ]
+  },
+  "head": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 5000,
+    "tol": 1e-06,
+    "class_weight": null,
+    "penalty": "l2"
+  },
+  "recall_floor": 0.94,
+  "gate_f1": 0.89413,
+  "gate_fp_exclusive": 158,
+  "gate_nonworse_families": 3,
+  "threshold_ties": [
+    "f1",
+    "recall",
+    "widest_plateau",
+    "lower_threshold"
+  ],
+  "budget_seconds": 14400,
+  "recovery_reserve_seconds": 2400,
+  "label_disputes": [
+    "raw_fire_relabel_dp_20662.jpg",
+    "raw_fire_relabel_dp_20550.jpg"
+  ],
+  "extra_training_data": false,
+  "validation_claim": "source-isolated internal validation on repeatedly studied data; fixed training-only hard-negative replacement",
+  "token_count": 1369,
+  "patch_size": 14,
+  "token_grid": 37,
+  "patch_normalization": "per-token L2, float64 norm then float32 output; zero norm rejected",
+  "attention_implementation": "eager",
+  "local_encoder_packages": {
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "transformers": "4.57.6",
+    "huggingface-hub": "0.36.2",
+    "safetensors": "0.8.0",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.0",
+    "Pillow": "11.3.0"
+  },
+  "local_head_packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.5.2"
+  },
+  "max_training_patches_per_image": 32,
+  "positive_patch_min_box_fraction": 0.25,
+  "positive_box_representative": "best overlap per box, then coverage descending, index ascending",
+  "negative_patches": "16 uniform plus 16 highest seed-logit excluding uniform; one replacement pass",
+  "valid_patch": "positive area intersection with rounded content rectangle; exclude all-padding patches; no bbox at inference",
+  "weighting": "equal image mass within class, equal positive/negative total mass, sum weights equals training patches",
+  "scaler": "weighted training patches only",
+  "image_score": "max positive probability over valid content patches",
+  "bbox_coordinates": "EXIF-oriented image; clip derived boxes, never change official annotations",
+  "extra_hyperparameter_search": false,
+  "feature_budget_seconds": 1800,
+  "evaluation_budget_seconds": 1800,
+  "verification_budget_seconds": 1800,
+  "batch_max_abs_tolerance": 0.001,
+  "cls_anchor_max_abs_tolerance": 0.001,
+  "device_policy": "local CUDA only; no paid cloud restart",
+  "negative_uniform_count": 16,
+  "negative_hard_count": 16,
+  "mining_passes": 1,
+  "mining_seed": "sealed prior exact corresponding train-member head, never full-data head",
+  "mining_order": "FP64 unsquashed logit descending, patch index ascending",
+  "calibration_change": false,
+  "aggregation_change": false,
+  "gpu_forward_required": false
+}

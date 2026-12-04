@@ -1,0 +1,5 @@
+# Install this file only inside a venv created with --system-site-packages.
+# The official image's torch==2.4.0 and torch-npu==2.4.0.post2 must not be replaced.
+transformers==4.49.0
+peft==0.14.0
+accelerate==1.2.1

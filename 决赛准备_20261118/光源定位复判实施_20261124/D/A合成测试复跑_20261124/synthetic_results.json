@@ -1,0 +1,103 @@
+{
+  "scope": "synthetic examples only",
+  "protocol_sha256": "1a3648f92e60cb57f8ae2d862400c635c1b46703419ca7f1f95cf4ac44600fde",
+  "a_code_sha256": {
+    "light_recheck.py": "250044ad2f54ab8b899fafc9e217dc431c97e7fe4a3b640606298cac2c4bef91",
+    "run_a.py": "92082f0b1f521cd4045282e9587898171b502e4d29a7454d0af76d743a6eea5c",
+    "historical_d_inputs_20261124.json": "c4123afc392a18b45706b05d889d092c7d0a70254ac8da10cd4f29fb7cee3172"
+  },
+  "test_code_sha256": "522bad2c8455ad5d1cf29b3460c512066feca6238da564603529ddf9bd6e5c8a",
+  "seconds": 0.292,
+  "run": 22,
+  "success": true,
+  "cases": [
+    {
+      "test": "__main__.Geometry.test_centroid_is_required_even_with_enough_pixels",
+      "status": "pass"
+    },
+    {
+      "test": "__main__.Geometry.test_component_pixels_not_bbox_area",
+      "status": "pass"
+    },
+    {
+      "test": "__main__.Geometry.test_context_and_original_coordinates",
+      "status": "pass"
+    },
+    {
+      "test": "__main__.Geometry.test_context_rounds_outward_and_clips",
+      "status": "pass"
+    },
+    {
+      "test": "__main__.Geometry.test_coverage_exact_seventy_percent_and_half_open",
+      "status": "pass"
+    },
+    {
+      "test": "__main__.Geometry.test_detached_view_protects_at_exact_threshold",
+      "status": "pass"
+    },
+    {
+      "test": "__main__.Geometry.test_equal_threshold_and_stable_sigmoid",
+      "status": "pass"
+    },
+    {
+      "test": "__main__.Geometry.test_exact_component_area_limit",
+      "status": "pass"
+    },
+    {
+      "test": "__main__.Geometry.test_flame_beside_window_and_grayscale_fire",
+      "status": "pass"
+    },
+    {
+      "test": "__main__.Geometry.test_full_and_context_empty_and_order_independent",
+      "status": "pass"
+    },
+    {
+      "test": "__main__.Geometry.test_higher_quantile_includes_equal_y",
+      "status": "pass"
+    },
+    {
+      "test": "__main__.Geometry.test_irrelevant_phrase_light_score_area_and_clipping",
+      "status": "pass"
+    },
+    {
+      "test": "__main__.Geometry.test_tied_maximum_keeps_first_full_image",
+      "status": "pass"
+    },
+    {
+      "test": "__main__.Geometry.test_tiny_components_and_eight_connectivity",
+      "status": "pass"
+    },
+    {
+      "test": "__main__.Geometry.test_two_lights_both_need_evidence",
+      "status": "pass"
+    },
+    {
+      "test": "__main__.Geometry.test_weight_boundary_tie_order_and_max_component_count",
+      "status": "pass"
+    },
+    {
+      "test": "__main__.Geometry.test_white_image_and_no_valid_component",
+      "status": "pass"
+    },
+    {
+      "test": "__main__.Validation.test_bad_image_and_exif_orientation",
+      "status": "pass"
+    },
+    {
+      "test": "__main__.Validation.test_batch_join_expected_missing_or_reused_identity",
+      "status": "pass"
+    },
+    {
+      "test": "__main__.Validation.test_missing_view_duplicate_view_bad_crop_and_detector_failure",
+      "status": "pass"
+    },
+    {
+      "test": "__main__.Validation.test_model_file_missing_and_hash_mismatch_are_explicit",
+      "status": "pass"
+    },
+    {
+      "test": "__main__.Validation.test_nan_visual_and_detector_and_huge_json_number",
+      "status": "pass"
+    }
+  ]
+}

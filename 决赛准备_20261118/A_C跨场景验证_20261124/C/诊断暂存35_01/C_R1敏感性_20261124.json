@@ -1,0 +1,73 @@
+{
+  "scope": "predeclared exclusions, same frozen predictions and remaining staged labels",
+  "inputs": {
+    "C_R0覆盖核对_20261124.md": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\诊断暂存35_01\\C_R0覆盖核对_20261124.md",
+      "sha256": "508a8dfa6bdca6aba78f51c265f2725e9a82071c701ed9fbad72ab5e9394717a"
+    },
+    "paired_predictions.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\诊断暂存35_01\\R1\\paired_predictions.jsonl",
+      "sha256": "b4ac46c3ad01de69cc0f7e94e9e02733c378d4a252c074caae7717b22a045282"
+    }
+  },
+  "exclusions": {
+    "T019": "author_box_label_empty",
+    "T020": "author_box_label_empty",
+    "T033": "exact_duplicate_previous_9",
+    "T034": "exact_duplicate_previous_9",
+    "T035": "exact_duplicate_previous_9"
+  },
+  "rows": 30,
+  "schemes": {
+    "pure_055": {
+      "tp": 22,
+      "fp": 0,
+      "fn": 2,
+      "tn": 6,
+      "f1": 0.9565217391304348,
+      "recall": 0.9166666666666666,
+      "small_hits": 22,
+      "small_total": 24
+    },
+    "highest": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 24,
+      "tn": 6,
+      "f1": 0.0,
+      "recall": 0.0,
+      "small_hits": 0,
+      "small_total": 24
+    },
+    "light": {
+      "tp": 19,
+      "fp": 0,
+      "fn": 5,
+      "tn": 6,
+      "f1": 0.8837209302325582,
+      "recall": 0.7916666666666666,
+      "small_hits": 19,
+      "small_total": 24
+    },
+    "A": {
+      "tp": 22,
+      "fp": 0,
+      "fn": 2,
+      "tn": 6,
+      "f1": 0.9565217391304348,
+      "recall": 0.9166666666666666,
+      "small_hits": 22,
+      "small_total": 24
+    },
+    "C": {
+      "tp": 21,
+      "fp": 0,
+      "fn": 3,
+      "tn": 6,
+      "f1": 0.9333333333333333,
+      "recall": 0.875,
+      "small_hits": 21,
+      "small_total": 24
+    }
+  }
+}

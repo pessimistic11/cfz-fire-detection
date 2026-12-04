@@ -1,0 +1,26 @@
+{
+  "pass": true,
+  "official_images": 1100,
+  "positive_training_labels": 864,
+  "official_boxes": 1445,
+  "optimizer_steps": 2760,
+  "training_image_passes": 22000,
+  "epochs": 20,
+  "original_shards": 11,
+  "original_test_scores": 5313,
+  "shard_scores_match_final": true,
+  "cpu_replay_byte_exact": true,
+  "replay_sha256": "e351ce5f62ee1dfb25f4796d8016f5b2a137d3474bdbbfaff51db79ada45ddee",
+  "original_source_files_rehashed": 1284,
+  "new_gpu_forward_run": false,
+  "external_tar_closure": {
+    "pass": true,
+    "images": 2000,
+    "labels": 2000,
+    "verified_data_members": 4000,
+    "tar_sha256": "b6a1fa2b8c30a0811ce5ec7d5c6924e482008d49187daecee461b9f279fffb3a"
+  },
+  "errors": [],
+  "official_f1_evidence": "user_supplied_screenshot_display_0.6711",
+  "platform_downloaded_result_not_obtained": true
+}

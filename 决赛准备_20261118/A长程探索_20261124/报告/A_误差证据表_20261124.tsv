@@ -1,0 +1,11 @@
+id	dataset	fire_label	small_fire	p_original	whole_low_chroma	box_low_chroma	entry_A1	entry_A3	argmax_before	argmax_after	top1_logit_before	top1_logit_after	changed_pixels	changed_fraction	bright_pixels	p_compressed_A1	decision_A1	flip_A1	p_compressed_A2	decision_A2	flip_A2	note
+D063	historical_1200	0	0	0.949669	1.0	1.0	1	1	10	10	2.9375	-5.5625	146677	0.049122	146677	0.003824	0	-1	0.003824	0	-1	historical false positive suppressed by A1
+D424	historical_1200	0	0	0.994089	1.0	1.0	1	1	7	7	5.125	-1.828125	21562	0.023396	21562	0.138462	0	-1	0.937211	1	0	historical false positive suppressed by A1
+D685	historical_1200	0	0	0.949669	1.0	1.0	1	1	3	3	2.9375	-1.203125	42426	0.011509	42426	0.23092	0	-1	0.23092	0	-1	historical false positive suppressed by A1
+D701	historical_1200	0	0	0.990587	1.0	1.0	1	1	1	0	4.65625	-5.71875	49242	0.023747	49242	0.003273	0	-1	0.003273	0	-1	historical false positive suppressed by A1
+D562	historical_1200	0	0	0.975202	1.0	1.0	1	1	6	19	3.671875	2.171875	32409	0.035166	32409	0.897695	1	0	0.296654	0	-1	A1 keeps it, A2 drops it: compression region decides the outcome
+P201	TF1770_white_hot	1	1	0.973241	1.0		1	1	14	14	3.59375	4.0625	481	0.001566		0.983085	1	0				white-hot small fire; nearly nothing to compress, score rises
+P209	Commons-RaiseTheSail	0	0	0.997817	0.765244	0.664242	0	0	6													high-score street lamp; blocked by both the whole-image and box chroma gates
+M05	FLAME-T	1	1	0.92944	1.0	1.0	1	1	17	17	1.421875	1.421875	8	9.3e-05	8	0.805632	1	0	0.805632	1	0	grey thermal small fire, compression harmless
+M06	FLAME-T	1	1	0.998352	1.0	1.0	1	1	10	10	6.46875	6.46875	30	0.000349	30	0.998451	1	0	0.998451	1	0	grey thermal small fire, compression harmless
+M09	FLAME-T	1	1	0.997748	1.0	1.0	1	1	11	11	6.3125	6.3125	6	7e-05	6	0.99819	1	0	0.99819	1	0	grey thermal small fire, compression harmless

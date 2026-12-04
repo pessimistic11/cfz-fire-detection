@@ -1,0 +1,424 @@
+{
+  "script": "a35_trigger_population_20261124.py",
+  "study_images": 1200,
+  "high_score_images": {
+    "调参": 138,
+    "留出": 71
+  },
+  "high_score_total": 209,
+  "trigger_by_split": {
+    "调参": 28,
+    "留出": 15
+  },
+  "trigger_total": 43,
+  "composition": {
+    "调参": {
+      "fire=0|ai_only": 7,
+      "fire=0|human": 20,
+      "fire=uncertain|human": 1
+    },
+    "留出": {
+      "fire=0|human": 3,
+      "fire=0|ai_only": 12
+    }
+  },
+  "split_lowchroma_counts": {
+    "留出|low_chroma>=0.98=False": 56,
+    "留出|low_chroma>=0.98=True": 15,
+    "调参|low_chroma>=0.98=False": 110,
+    "调参|low_chroma>=0.98=True": 28
+  },
+  "detail": {
+    "调参": [
+      {
+        "image_id": "D024",
+        "split": "调参",
+        "p": 0.9974490875787134,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "ai_only",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D053",
+        "split": "调参",
+        "p": 0.9964063974185798,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D059",
+        "split": "调参",
+        "p": 0.9973683260251155,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D063",
+        "split": "调参",
+        "p": 0.9496693674025232,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D312",
+        "split": "调参",
+        "p": 0.9980732653366725,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "ai_only",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D322",
+        "split": "调参",
+        "p": 0.995929862284104,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "ai_only",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D373",
+        "split": "调参",
+        "p": 0.9956684979794361,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "ai_only",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D375",
+        "split": "调参",
+        "p": 0.9921841112107114,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "ai_only",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D411",
+        "split": "调参",
+        "p": 0.91610961358942,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D414",
+        "split": "调参",
+        "p": 0.9960545931933981,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D424",
+        "split": "调参",
+        "p": 0.9940889311437562,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D454",
+        "split": "调参",
+        "p": 0.9972850145309949,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D489",
+        "split": "调参",
+        "p": 0.9979492564600826,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D520",
+        "split": "调参",
+        "p": 0.9982992775885648,
+        "low_chroma_fraction": 1.0,
+        "fire_label": "uncertain",
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D540",
+        "split": "调参",
+        "p": 0.9982992775885648,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D558",
+        "split": "调参",
+        "p": 0.9845754479181588,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D562",
+        "split": "调参",
+        "p": 0.9752018398044143,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D576",
+        "split": "调参",
+        "p": 0.9983515170581486,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D579",
+        "split": "调参",
+        "p": 0.9728307684643189,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D621",
+        "split": "调参",
+        "p": 0.998498817743263,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D641",
+        "split": "调参",
+        "p": 0.997603269129871,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D675",
+        "split": "调参",
+        "p": 0.9947798743064417,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D680",
+        "split": "调参",
+        "p": 0.9046505351008906,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "ai_only",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D685",
+        "split": "调参",
+        "p": 0.9496693674025232,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D701",
+        "split": "调参",
+        "p": 0.9905874104123901,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D724",
+        "split": "调参",
+        "p": 0.9830850867332734,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D741",
+        "split": "调参",
+        "p": 0.9867771782476948,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "D790",
+        "split": "调参",
+        "p": 0.9981324340221067,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "ai_only",
+        "small_fire_label": null
+      }
+    ],
+    "留出": [
+      {
+        "image_id": "R003",
+        "split": "留出",
+        "p": 0.9830850867332734,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "R036",
+        "split": "留出",
+        "p": 0.9967269350293284,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "ai_only",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "R053",
+        "split": "留出",
+        "p": 0.9981897889737974,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "ai_only",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "R077",
+        "split": "留出",
+        "p": 0.9916842215225259,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "ai_only",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "R122",
+        "split": "留出",
+        "p": 0.9875683491468141,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "ai_only",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "R124",
+        "split": "留出",
+        "p": 0.9981324340221067,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "ai_only",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "R131",
+        "split": "留出",
+        "p": 0.9615338079816756,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "ai_only",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "R145",
+        "split": "留出",
+        "p": 0.9059898203834277,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "ai_only",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "R157",
+        "split": "留出",
+        "p": 0.98504291340685,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "ai_only",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "R212",
+        "split": "留出",
+        "p": 0.9883127420043056,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "R221",
+        "split": "留出",
+        "p": 0.998498817743263,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "ai_only",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "R222",
+        "split": "留出",
+        "p": 0.993096161928778,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "ai_only",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "R266",
+        "split": "留出",
+        "p": 0.9241418199787566,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "human",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "R338",
+        "split": "留出",
+        "p": 0.9845754479181588,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "ai_only",
+        "small_fire_label": null
+      },
+      {
+        "image_id": "R372",
+        "split": "留出",
+        "p": 0.998012225787616,
+        "low_chroma_fraction": 1.0,
+        "fire_label": 0,
+        "label_source": "ai_only",
+        "small_fire_label": null
+      }
+    ]
+  }
+}

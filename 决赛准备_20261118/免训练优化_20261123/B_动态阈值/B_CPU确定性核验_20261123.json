@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "synthetic_images": 5,
+  "checks": [
+    "pixel and fraction boundary",
+    "EXIF orientation",
+    "gray source",
+    "per-image independence",
+    "probability endpoints",
+    "inclusive threshold",
+    "logit offset",
+    "missing/bad image",
+    "weighted F1",
+    "tie-break"
+  ],
+  "originals": {
+    "official": {
+      "n": 1100,
+      "renamed_and_reordered_matches": 17,
+      "groups": {
+        "0/True": 8,
+        "1/False": 15,
+        "1/True": 67,
+        "2/False": 232,
+        "2/True": 254,
+        "3/False": 85,
+        "3/True": 102,
+        "4/False": 29,
+        "4/True": 308
+      },
+      "small_fire_n": 418,
+      "fire_size_unknown_n": 0,
+      "sha256": "6e736ea012700d6c27ae7a826c052298fd1fa506692a48e4c453f9217d6afbe1"
+    },
+    "research": {
+      "n": 1200,
+      "renamed_and_reordered_matches": 4,
+      "groups": {
+        "D/False": 534,
+        "D/True": 266,
+        "R/False": 266,
+        "R/True": 134
+      },
+      "small_fire_n": 0,
+      "fire_size_unknown_n": 0,
+      "sha256": "5e0506db0f0eede5036c433e6eacc9e48c8f18ac14bd8c55b0968a6f552716ec"
+    }
+  },
+  "seconds": 2.006
+}

@@ -1,0 +1,16 @@
+{
+  "status": "TECHNICAL_READY_SIGNATURE_AND_TEAM_FORM_PENDING",
+  "verified": {
+    "pass": true,
+    "checksummed_files": 217,
+    "matching_images": 200,
+    "fire": 49,
+    "safe": 151
+  },
+  "sha256sums_sha256": "cddca470e908805eb6520b7b76a3c59a2605551c8ed63eeff13953f4d1b6e220",
+  "sealed_utc": "2026-11-18T14:27:09.086139+00:00",
+  "verification_revision": 2,
+  "audit_correction": "Add the third recovered Windows startup failure to the technical report. Model and predictions unchanged.",
+  "corrected_utc": "2026-11-18T14:28:21.717911+00:00",
+  "original_cli_logs_verified": 200
+}

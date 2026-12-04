@@ -1,0 +1,18 @@
+{
+  "count": 5313,
+  "baseline_positive": 1199,
+  "positive": 1093,
+  "negative": 4220,
+  "removed": 106,
+  "submission_sha256": "e351ce5f62ee1dfb25f4796d8016f5b2a137d3474bdbbfaff51db79ada45ddee",
+  "scores_sha256": "f2506df15b016a51393cb181d09dac58e041ba6ea3f699c19789800faa4012d9",
+  "pass": true,
+  "mode": "CPU_SAVED_SCORE_REPLAY",
+  "base_pack_sha256": "8d635cd4400ade37c3637e660cf74d1e9f29391e0413c93b2ce56c78bd8f354a",
+  "threshold": "0.55",
+  "color_rule": "((H<=10)|(H>=170))&(S>=80)&(V>=80); keep >=1",
+  "whole_original_exif_oriented_rgb": true,
+  "per_image_manual_override": false,
+  "finished_at_utc": "2026-10-17T08:15:54.825346+00:00",
+  "entry_sha256": "a0996f0d5f245907a44c8c9c3f1fde14e80c61b49af29623818a5ba932e39790"
+}

@@ -1,0 +1,4 @@
+gradio>=5.0,<6
+huggingface-hub>=0.34,<1.0
+# B6输出视频需要ffmpeg转码为浏览器可播放的H.264；imageio-ffmpeg自带静态ffmpeg，无需系统安装。
+imageio-ffmpeg>=0.4.9,<2

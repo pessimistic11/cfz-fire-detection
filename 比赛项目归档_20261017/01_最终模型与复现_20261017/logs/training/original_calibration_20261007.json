@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "scope": "f1_candidate_delivery_20261007_calibration",
+  "pass": true,
+  "rule": {
+    "decision": "score >= threshold",
+    "tie_break": [
+      "exact rational F1",
+      "recall",
+      "widest score-free plateau",
+      "lower representative"
+    ],
+    "midpoint": "adjacent representable floats without a representable midpoint use the upper endpoint; rounding must never include a lower-scored sample",
+    "pool": "global pooled five-Eo source-OOF fixed branch scores (1100 images, each scored by a fit that excluded its source family)",
+    "forbidden": [
+      "official test images",
+      "model self-scoring on the training run",
+      "recall floor",
+      "per-source thresholds",
+      "epsilon merging of near scores"
+    ]
+  },
+  "basis": {
+    "statistics_receipt_sha256": "fc89229f43b348249b1d45fe06df9abff3dc20c2ff6859475165e4ac6e4ff841",
+    "predictions_csv_sha256": "5318eded54ce5e0dc20aabfe314969ed25e1d9127ba2426f38e3ccebcdf4a792",
+    "role_scores_sha256": "e06bad7b72bdd67429eff46a3e7f0a9829cb11b381319bc8996cb7cbd7815ea8",
+    "independent_thresholds_sha256": "80794e29a19c64607eac3e66b431d7f4c664b60eb1585d8da3f43cb41e0f23dc",
+    "official_folds_csv_sha256": "30b9510b4b0f81cf6a1bcdbf41cdc71374090a78d6965c4cbc24c0c7e6b3a55d",
+    "official_labels_sha256": "d426ad88e05fd92f30580495e906d65745ab8ab35e5a09ecd10bca4be6e06ca4",
+    "screening_f1_per_outer_overall": 0.9064906490649065,
+    "screening_note": "the per-outer-threshold screening F1 stays the qualification figure"
+  },
+  "pool_identity": {
+    "images": 1100,
+    "pools": {
+      "outer_o0": 8,
+      "outer_o1": 82,
+      "outer_o2": 486,
+      "outer_o3": 187,
+      "outer_o4": 337
+    },
+    "max_definition_difference": 0.0,
+    "tolerance": 1e-12,
+    "definition": "F_official = 0.5 * YN_3seed_mean + 0.5 * adapted_visual_probability; V_official = adapted_visual_probability"
+  },
+  "candidates": {
+    "F_official": {
+      "definition": "0.5 * YN_3seed_mean + 0.5 * adapted_visual_probability",
+      "branch": "adapted/main",
+      "threshold": "0.15372359783699113",
+      "threshold_float": 0.15372359783699113,
+      "pool_size": 1100,
+      "pooled_confusion": {
+        "tp": 815,
+        "fp": 66,
+        "fn": 49,
+        "tn": 170
+      },
+      "pooled_metrics": {
+        "tp": 815,
+        "fp": 66,
+        "fn": 49,
+        "tn": 170,
+        "n": 1100,
+        "f1": 0.9340974212034384,
+        "recall": 0.9432870370370371,
+        "precision": 0.9250851305334846,
+        "specificity": 0.7203389830508474
+      },
+      "pool_names_sha256": "c795c4af5e8cad7f76eb8fe5afe1024998e744665db617d36da1f56e2894bc76",
+      "pool_scores_sha256": "c0e201856d867c27b72fde2fc22a2f21180e5d8dabf5bbbbedc498d8ef5c8484",
+      "cross_check_independent_review": {
+        "available": false
+      },
+      "tie_break_trace_sha256": "68dec02fe5828f79df6c69908cf9e2dc99874873dda2acc31da0840256777901",
+      "calibration_note": "threshold selection only; the pooled maximum F1 is not a generalization claim"
+    },
+    "V_official": {
+      "definition": "adapted_visual_probability with an independent threshold",
+      "branch": "adapted/visual_only",
+      "threshold": "0.014730332884937525",
+      "threshold_float": 0.014730332884937525,
+      "pool_size": 1100,
+      "pooled_confusion": {
+        "tp": 818,
+        "fp": 85,
+        "fn": 46,
+        "tn": 151
+      },
+      "pooled_metrics": {
+        "tp": 818,
+        "fp": 85,
+        "fn": 46,
+        "tn": 151,
+        "n": 1100,
+        "f1": 0.9258630447085455,
+        "recall": 0.9467592592592593,
+        "precision": 0.9058693244739756,
+        "specificity": 0.6398305084745762
+      },
+      "pool_names_sha256": "c795c4af5e8cad7f76eb8fe5afe1024998e744665db617d36da1f56e2894bc76",
+      "pool_scores_sha256": "494512daa9f355e5ef6684725cf8ae47e2783554a9bd7a1e3951268eb77e14a0",
+      "cross_check_independent_review": {
+        "available": false
+      },
+      "tie_break_trace_sha256": "145d596ca7e31559d0338f9b5f556616bed3372c800ef2557553ec44a11e0e30",
+      "calibration_note": "threshold selection only; the pooled maximum F1 is not a generalization claim"
+    }
+  },
+  "frozen_at_utc": "2026-10-07T13:34:49Z",
+  "production_ready": [
+    "F_official",
+    "V_official"
+  ],
+  "frozen_once": true
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "experiment": "dino_image_classifier_20261001",
+  "model_id": "facebook/dinov2-base",
+  "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+  "feature": "last_layer_cls_token",
+  "feature_dim": 768,
+  "preprocessing": {
+    "size": 518,
+    "pad_rgb": [
+      124,
+      116,
+      104
+    ],
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "resize": "bicubic_keep_aspect_center_pad",
+    "exif_transpose": true
+  },
+  "encoder": {
+    "fp32": true,
+    "tf32": false,
+    "training": false,
+    "initial_batch": 8,
+    "oom_batches": [
+      4,
+      2,
+      1
+    ]
+  },
+  "head": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 5000,
+    "tol": 1e-06,
+    "class_weight": null,
+    "penalty": "l2"
+  },
+  "recall_floor": 0.94,
+  "gate_f1": 0.89413,
+  "gate_fp_exclusive": 158,
+  "gate_nonworse_families": 3,
+  "threshold_ties": [
+    "f1",
+    "recall",
+    "widest_plateau",
+    "lower_threshold"
+  ],
+  "budget_seconds": 14400,
+  "recovery_reserve_seconds": 2400,
+  "label_disputes": [
+    "raw_fire_relabel_dp_20662.jpg",
+    "raw_fire_relabel_dp_20550.jpg"
+  ],
+  "extra_training_data": false,
+  "validation_claim": "source-isolated internal validation, previously studied data"
+}

@@ -1,0 +1,9 @@
+{"image_id": "P201", "image_sha256": "e4585367f0f98ecf7579960627a2ff7a8d6260b96615de5248633eab18e926ba", "fire_label": 1, "small_fire_label": 1, "fire_with_light": 0, "light_attribution": null}
+{"image_id": "P202", "image_sha256": "59ca550f357e23d6abf8e3cda0e33488d72a0914654d028f656cfb44959dbd94", "fire_label": "uncertain", "small_fire_label": null, "fire_with_light": null, "light_attribution": null}
+{"image_id": "P203", "image_sha256": "9c8c1409f010bb1187c1d86b160b71f877265ca24805c56ee0de500ceb6de2c1", "fire_label": 1, "small_fire_label": null, "fire_with_light": 0, "light_attribution": null}
+{"image_id": "P204", "image_sha256": "40a2b5926a805766fe0ca63b90a7cf28b632234082c6cd0975e5e9ab8c8563bc", "fire_label": "uncertain", "small_fire_label": null, "fire_with_light": null, "light_attribution": null}
+{"image_id": "P205", "image_sha256": "11f4ebc81b5befb4f51ecc75041ced1e5e803a41a2785328159d41cbf4b901b0", "fire_label": 1, "small_fire_label": 0, "fire_with_light": 1, "light_attribution": "illuminated_fire_engine_lights"}
+{"image_id": "P206", "image_sha256": "4ccb42838bfc70f8b636bbf7e1d8be7809ddaad1553625279edc4381ac96dc9d", "fire_label": 0, "small_fire_label": 0, "fire_with_light": 0, "light_attribution": "streetlamps_and_road_reflection"}
+{"image_id": "P207", "image_sha256": "67a477fd41de31bdee25e36c4b44166b7f06c28c345a1ebd87a2493a255a2059", "fire_label": 0, "small_fire_label": 0, "fire_with_light": 0, "light_attribution": "street_lamp"}
+{"image_id": "P208", "image_sha256": "abe54e70677b2f539bf7e82d849206479de7871379cd6e9abbaa179d9964b9f0", "fire_label": 0, "small_fire_label": 0, "fire_with_light": 0, "light_attribution": "streetlamp_glare"}
+{"image_id": "P209", "image_sha256": "a20f649b35d8fa503af38c3b7fa9318661e956a6e43caf259a830107d41fceaf", "fire_label": 0, "small_fire_label": 0, "fire_with_light": 0, "light_attribution": "streetlamp_and_branches"}

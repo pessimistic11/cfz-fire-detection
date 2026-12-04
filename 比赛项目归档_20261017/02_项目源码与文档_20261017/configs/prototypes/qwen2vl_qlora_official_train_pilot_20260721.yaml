@@ -1,0 +1,56 @@
+name: qwen2vl_qlora_official_train_pilot_20260721
+status: ready_for_cloud_preflight
+purpose: Re-establish a clean QLoRA engineering baseline using only the official train split.
+scope: engineering_development_only
+
+base_model:
+  cloud_path: /root/hf_cache/qwen2vl_2b
+  cache_dir: /root/hf_cache
+  use_4bit: true
+  max_pixels: 100352
+
+train_data:
+  local_manifest: data/training/qwen_pilot_100_official_train_seed20260721/manifest.jsonl
+  cloud_manifest: /root/data/qwen_pilot_100_official_train_seed20260721/manifest.jsonl
+  cloud_images_dir: /root/data/images
+  samples: 100
+  positives: 50
+  negatives: 50
+  selection_seed: 20260721
+  manifest_sha256: 8a6c0bdb2fb5a893d1220d12d5e023f13f596209bf39166b36bdd471e78d3dcc
+  excludes_official_val: true
+
+evaluation:
+  local_manifest: data/derived/fire_yolo_val/manifest.csv
+  cloud_manifest: /root/data/fire_yolo_val/manifest.csv
+  cloud_images_dir: /root/data/images
+  expected_samples: 220
+  split: val
+  blind_or_lockbox_allowed: false
+
+training:
+  epochs: 2
+  batch_size: 1
+  gradient_accumulation_steps: 4
+  learning_rate: 0.00002
+  seed: 20260721
+  lora_rank: 16
+  lora_alpha: 32
+  neftune_noise_alpha: 0.0
+  eval_every_epochs: 1
+  early_stop_patience: 1
+  early_stop_min_delta: 0.003
+  collapse_min_positive_rate: 0.05
+  collapse_max_positive_rate: 0.95
+
+output:
+  cloud_dir: /root/runs/qwen2vl_official_train_pilot_20260721
+  overwrite: false
+
+gates:
+  finite_loss_required: true
+  adapter_all_tensors_finite_required: true
+  run_manifest_required: true
+  eval_history_required: true
+  no_train_eval_filename_overlap_required: true
+  no_blind_or_lockbox_access_required: true

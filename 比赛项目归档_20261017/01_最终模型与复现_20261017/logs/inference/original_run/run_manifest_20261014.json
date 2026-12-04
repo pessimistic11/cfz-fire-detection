@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "scope": "competition_execution_20261014_run",
+  "stage": "resume",
+  "created_at_utc": "2026-10-14T11:25:17Z",
+  "owner": "34756",
+  "pid": 46476,
+  "run_root": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11_resume1",
+  "bindings": {
+    "plan_sha256": "939eb562e6e808b423df7991659e19579666c4bc231e0fc582ab7080856f75ee",
+    "package_logical_sha256": "efd77395c583bd6a7c1182ae4c5a404186405768960adb16d54a429ff7aa2eb9",
+    "combined_manifest_sha256": "fc069fa73162cfc9bb85d63a2dbed92f05c51136f1b20acd4a48ddff8d1d9ddf",
+    "source_sha256": "74d0b7cf214742f8d3819d07b0f2372010a86ea88e977c569038fd4c55adb229",
+    "environment_sha256": "a6404c79117f2e8534ada47ae3579d3cc8a805592f74f300a5df70edb07b9096",
+    "acceptance_receipt_sha256": "94fdd7315eb82b3f38401b7a02c20a24b5b0ba3e3b0eeda955db6a2e2fa3b70b",
+    "entry_module": "scripts.c1_combined_delivery_20261011.run_c1",
+    "python": "F:/AI/fire_yolo/Scripts/python.exe",
+    "mode": "formal",
+    "test_manifest_sha256": "733ca129ac78a682fb3d32b1a284a96859e4990e03f449709c71e5ca1f5198b7"
+  },
+  "lock_sha256": "4c44d3938bdce4b92d3d01c383b2b75239308d3cff058bd68c16cdde0f090b07",
+  "environment_receipt_sha256": "78f626fd7ee50ae4e791ec865a73a5eedd111ea3a381d0eed4a2416a4ba325ec",
+  "source_binding": {
+    "files": {
+      "__init__.py": "b3c706ea960bce7c085d16b5e691558ae3e16b6ac38bd13cce7f39ca7c1d96a0",
+      "__main__.py": "289e88e75f7f3522d74c841f98315baa8147325109c7e8032d5a4b6878ed44ff",
+      "common.py": "5c0dcff9cdd4f27ccad0c19d809413f2b9c65a76bdeabe69848b7c3131fd5c9e",
+      "env_probe.py": "d217d9076f4d80bf6c75733ab8e9e235f50964faebad6ecacedc28c79b321755",
+      "executor.py": "608531bb4e70cff08af2956b12dd8562e2b8650f3dbf82eda63555c74d5f12ce",
+      "merge_stage.py": "d4523c56817c9e393c466095d51a478fabf4ecf304f1436719cf71935990e27f",
+      "plan_stage.py": "dda340603b2755e1679cc34dd57834797417fabc2a17dcdd39f3d3c8ec6aeb32",
+      "tests/__init__.py": "0626974a3b706234dd5de595f6221533f227cd1fa2e3a99243a77fc5f1a3b993",
+      "tests/battery_20261014.py": "9c35d69a354d27e38ab2810bee6e6852bb7415f2ba2a3165f3ef48a80b3abbd6",
+      "tests/fake_c1_entry_20261014.py": "534e924c1356719b80b1a99473dfa7e71b459f4b73b9b11743f2d5075e0036c9",
+      "verify_stage.py": "defdf5be0d1126d3541aaffebad869baba833afd8e2701b49ee980dc207f990b"
+    },
+    "source_sha256": "74d0b7cf214742f8d3819d07b0f2372010a86ea88e977c569038fd4c55adb229"
+  },
+  "acceptance_result": {
+    "binding_pass": true,
+    "compared": {
+      "plan_sha256": "939eb562e6e808b423df7991659e19579666c4bc231e0fc582ab7080856f75ee",
+      "test_manifest_sha256": "733ca129ac78a682fb3d32b1a284a96859e4990e03f449709c71e5ca1f5198b7",
+      "combined_manifest_sha256": "fc069fa73162cfc9bb85d63a2dbed92f05c51136f1b20acd4a48ddff8d1d9ddf",
+      "combined_pack_sha256": "efd77395c583bd6a7c1182ae4c5a404186405768960adb16d54a429ff7aa2eb9",
+      "source_sha256": "74d0b7cf214742f8d3819d07b0f2372010a86ea88e977c569038fd4c55adb229",
+      "environment_sha256": "a6404c79117f2e8534ada47ae3579d3cc8a805592f74f300a5df70edb07b9096"
+    },
+    "uncompared": [],
+    "receipt_sha256": "94fdd7315eb82b3f38401b7a02c20a24b5b0ba3e3b0eeda955db6a2e2fa3b70b"
+  },
+  "inputs": {
+    "pass": true,
+    "images_verified": 5313,
+    "members": 5313,
+    "bytes_checked": true
+  },
+  "device_lock": {
+    "path": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\executor_device_20261014.lock",
+    "acquired_at_utc": "2026-10-14T11:24:55Z",
+    "takeover": null
+  },
+  "formal_gate": "satisfied",
+  "formal_test_inference_started": true,
+  "resumed_from": {
+    "root": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11",
+    "lock": {
+      "schema_version": 1,
+      "scope": "competition_execution_20261014_lock",
+      "owner": "34756",
+      "pid": 44304,
+      "host": "pessimistic",
+      "stage": "run",
+      "started_at_utc": "2026-10-14T09:40:51Z",
+      "run_root": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11"
+    },
+    "manifest_sha256": "40f51ec0bc06565d8934731df41ab8bcdb55cb5a13f71382105ffdd4220192e4",
+    "reused": [
+      {
+        "shard": "shard_00",
+        "source": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_00",
+        "receipt_sha256": "e7e67756e3deaefcbbe74f90c0441cb077269b7a1e501c67f0cd4eb22f983522"
+      },
+      {
+        "shard": "shard_01",
+        "source": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_01",
+        "receipt_sha256": "64a18110d08d5330061c490e20959d7ba0177450e1a40e6ec9b2e802e2c8b4cb"
+      },
+      {
+        "shard": "shard_02",
+        "source": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_02",
+        "receipt_sha256": "77d9277f109c7fd3fae5b78bb2f3b6438725e1dfd642717f1d423974442632b6"
+      },
+      {
+        "shard": "shard_03",
+        "source": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_03",
+        "receipt_sha256": "92c766e7056aaaa02a42346d0975076703893e4cd840c7996518c5da805d108a"
+      },
+      {
+        "shard": "shard_04",
+        "source": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_04",
+        "receipt_sha256": "7a190e375d317d83d1193ae6ec45711b4e91a5c5d09acd05a86f7e6b4d621cb4"
+      },
+      {
+        "shard": "shard_05",
+        "source": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_05",
+        "receipt_sha256": "18705d2d74d843ec1da8af9ccb9a47e3ee7e6449afc80db214abc13973cadc6e"
+      },
+      {
+        "shard": "shard_06",
+        "source": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_06",
+        "receipt_sha256": "7d3049c970ddcb90aee4974b96942049b8567d0694b0c59804c2ff898d9befa8"
+      },
+      {
+        "shard": "shard_07",
+        "source": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_07",
+        "receipt_sha256": "df3f1e9d8e6c8f177f2796841834c3e85b0da793ee03e2885dad59bb81b107da"
+      },
+      {
+        "shard": "shard_08",
+        "source": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_08",
+        "receipt_sha256": "cdf5cf9cf2e2dc009438273f99caaba723025f65c7c847b42c47a2900c3333a6"
+      },
+      {
+        "shard": "shard_09",
+        "source": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_09",
+        "receipt_sha256": "46f2e87779c997b153142d3dd586dd45abe4f2f44d493fc48fb8cce50f3f9476"
+      }
+    ],
+    "rerun": [
+      {
+        "shard": "shard_10",
+        "reason": "not reusable: Shard shard_10 state is 'RUNNING', not VERIFIED"
+      }
+    ]
+  }
+}

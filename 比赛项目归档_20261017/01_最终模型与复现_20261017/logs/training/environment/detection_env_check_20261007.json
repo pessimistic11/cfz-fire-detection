@@ -1,0 +1,89 @@
+{
+ "amp_note": "P3 detector recipe runs amp off (worker raises on amp_on); fp32 is the production precision",
+ "bf16_supported": true,
+ "constraints_file_sha256": "1e185ee7f2b7b8d9b066b9d5d8987acb4f264ec87012194793dfea69e5aa6d04",
+ "cuda": "12.8",
+ "cuda_available": true,
+ "cudnn_deterministic": true,
+ "detection_forward_backward": {
+  "bf16": {
+   "all_grads_finite": true,
+   "batch": 16,
+   "boxes_per_image": 1,
+   "bwd_seconds": 0.894,
+   "dtype": "torch.bfloat16",
+   "fwd_seconds": 0.237,
+   "grad_max_abs": 908.0,
+   "grad_nonzero_params": 247,
+   "imgsz": 640,
+   "loss_finite": true,
+   "loss_items": [
+    4.115680694580078,
+    7.601678371429443,
+    4.607490539550781
+   ],
+   "loss_value": 261.1976013183594,
+   "params_total": 2624080,
+   "params_with_grad": 255,
+   "peak_mem_allocated_bytes": 2244960768
+  },
+  "fp32": {
+   "all_grads_finite": true,
+   "batch": 16,
+   "boxes_per_image": 1,
+   "bwd_seconds": 0.265,
+   "dtype": "torch.float32",
+   "fwd_seconds": 0.712,
+   "grad_max_abs": 1649.442626953125,
+   "grad_nonzero_params": 247,
+   "imgsz": 640,
+   "loss_finite": true,
+   "loss_items": [
+    3.822814464569092,
+    7.488962650299072,
+    4.236152172088623
+   ],
+   "loss_value": 248.76687622070312,
+   "params_total": 2624080,
+   "params_with_grad": 255,
+   "peak_mem_allocated_bytes": 4128080384
+  }
+ },
+ "executable": "/root/miniconda3/envs/rev2/bin/python",
+ "gpu_nvidia_smi": "595.71.05, NVIDIA GeForce RTX 4090 D, 24564 MiB",
+ "host": "autodl-container-98884cbd0f-103c48ca",
+ "install_note": "15 frozen-pinned packages added for the detection branch per plan line 93 (ultralytics/opencv were absent; the earlier full frozen-stack install had failed on Windows-only pywin32)",
+ "loss_path_note": "model(batch) -> BaseModel.loss -> v8DetectionLoss (production path); raw checkpoint params start requires_grad=False and the trainer enables grads (mirrored here)",
+ "packages": {
+  "matplotlib": {
+   "error": "FileNotFoundError(2, 'No such file or directory')"
+  },
+  "nvidia-ml-py": {
+   "error": "FileNotFoundError(2, 'No such file or directory')"
+  },
+  "opencv-python": {
+   "error": "FileNotFoundError(2, 'No such file or directory')"
+  },
+  "polars": {
+   "error": "FileNotFoundError(2, 'No such file or directory')"
+  },
+  "psutil": {
+   "error": "FileNotFoundError(2, 'No such file or directory')"
+  },
+  "ultralytics": {
+   "error": "FileNotFoundError(2, 'No such file or directory')"
+  },
+  "ultralytics-thop": {
+   "error": "FileNotFoundError(2, 'No such file or directory')"
+  }
+ },
+ "pip_check": "No broken requirements found.",
+ "pip_freeze_sha256": "3b6b94541800f9021cafe25bf70b1ce0117178ac8522ddfd4ee62af6f8f9e7e5",
+ "python": "3.11.17",
+ "raw_checkpoint_requires_grad": false,
+ "recorded_at_utc": "2026-10-07T16:05:47Z",
+ "schema_version": 1,
+ "scope": "f1_candidate_delivery_20261007_detection_env",
+ "torch": "2.11.0+cu128",
+ "use_deterministic_algorithms": "warn_only"
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "protocol": "b5_mobilenetv3_small_source_isolated_oof_v1",
+  "frozen_at": "2026-08-26",
+  "expected_images": 1100,
+  "fold_manifest": "data/n3_20260820/official1100_grouped_folds.csv",
+  "fold_summary": "data/n3_20260820/fold_summary.json",
+  "near_duplicate_audit": "data/n3_20260820/cross_family_near_duplicates.json",
+  "images_dir": "dist/n3_nvidia_20260820/dataset/images/all",
+  "labels_dir": "dist/n3_nvidia_20260820/dataset/labels/all",
+  "oof_model_path_template": "runs/n3_20260820/recovered/extracted/n3_runs_20260820/oof/fold{fold}_seed{seed}/weights/best.pt",
+  "seeds": [20260721, 20260722, 20260723],
+  "proposal_inference": {
+    "imgsz": 640,
+    "minimum_saved_confidence": 0.001,
+    "image_threshold": 0.03267567345,
+    "routing": {
+      "threshold_margin": 0.015,
+      "seed_spread_min": 0.08,
+      "small_box_area_ratio_max": 0.002
+    }
+  },
+  "crop_policy": {
+    "input_size": 224,
+    "context_expansion_fraction": 0.25,
+    "proposal_nms_iou": 0.5,
+    "positive_match_iou_min": 0.2,
+    "proposal_confidence_min": 0.001,
+    "max_proposals_per_image": 6,
+    "positive_sources": ["ground_truth", "matched_oof_proposal"],
+    "negative_sources": ["oof_proposal_on_negative_image"],
+    "ignore_unmatched_proposals_on_positive_images": true,
+    "jpeg_quality": 95
+  },
+  "model": {
+    "architecture": "mobilenet_v3_small",
+    "initialization": "ImageNet1K_V1",
+    "classes": ["non_fire_interference", "visible_fire"]
+  },
+  "training": {
+    "outer_folds": 5,
+    "epochs": 20,
+    "batch_size": 64,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "seed": 20260826,
+    "outer_fold_early_stopping": false,
+    "class_sampling": "balanced_weighted_sampler",
+    "loss": "cross_entropy",
+    "scheduler": "cosine_annealing",
+    "num_workers": 4,
+    "automatic_mixed_precision": true,
+    "augmentation": {
+      "random_resized_crop_scale": [0.85, 1.0],
+      "random_resized_crop_ratio": [0.9, 1.1],
+      "horizontal_flip_probability": 0.5,
+      "color_jitter": {
+        "brightness": 0.15,
+        "contrast": 0.15,
+        "saturation": 0.1,
+        "hue": 0.02
+      },
+      "normalization_mean": [0.485, 0.456, 0.406],
+      "normalization_std": [0.229, 0.224, 0.225]
+    }
+  },
+  "fusion": {
+    "scope": "veto_only",
+    "b0_positive_score_min": 0.03267567345,
+    "review_score_max": 0.2,
+    "candidate_visible_fire_probability_min": 0.5,
+    "veto_when_all_candidates_below_threshold": true,
+    "negative_to_positive_rescue": false
+  },
+  "promotion": {
+    "oof_f1_min": 0.89413,
+    "oof_recall_min": 0.94,
+    "onnx_export_required": true,
+    "deployment_authority_before_promotion": "B0_N3_three_seed"
+  }
+}

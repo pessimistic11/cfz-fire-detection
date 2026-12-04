@@ -1,0 +1,1220 @@
+{
+  "all": {
+    "pure_055": {
+      "tp": 26,
+      "fp": 1,
+      "fn": 2,
+      "tn": 6,
+      "f1": 0.9454545454545454,
+      "recall": 0.9285714285714286,
+      "small_hits": 24,
+      "small_total": 26
+    },
+    "highest": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 26,
+      "tn": 6,
+      "f1": 0.12903225806451613,
+      "recall": 0.07142857142857142,
+      "small_hits": 0,
+      "small_total": 26
+    },
+    "light": {
+      "tp": 23,
+      "fp": 1,
+      "fn": 5,
+      "tn": 6,
+      "f1": 0.8846153846153846,
+      "recall": 0.8214285714285714,
+      "small_hits": 21,
+      "small_total": 26
+    },
+    "A": {
+      "tp": 26,
+      "fp": 1,
+      "fn": 2,
+      "tn": 6,
+      "f1": 0.9454545454545454,
+      "recall": 0.9285714285714286,
+      "small_hits": 24,
+      "small_total": 26
+    },
+    "C": {
+      "tp": 25,
+      "fp": 1,
+      "fn": 3,
+      "tn": 6,
+      "f1": 0.9259259259259259,
+      "recall": 0.8928571428571429,
+      "small_hits": 23,
+      "small_total": 26
+    }
+  },
+  "C_withdrawn": {
+    "pure_055": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0,
+      "f1": 1.0,
+      "recall": 1.0,
+      "small_hits": 3,
+      "small_total": 3
+    },
+    "highest": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3,
+      "tn": 0,
+      "f1": 0.0,
+      "recall": 0.0,
+      "small_hits": 0,
+      "small_total": 3
+    },
+    "light": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3,
+      "tn": 0,
+      "f1": 0.0,
+      "recall": 0.0,
+      "small_hits": 0,
+      "small_total": 3
+    },
+    "A": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0,
+      "f1": 1.0,
+      "recall": 1.0,
+      "small_hits": 3,
+      "small_total": 3
+    },
+    "C": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "tn": 0,
+      "f1": 0.8,
+      "recall": 0.6666666666666666,
+      "small_hits": 2,
+      "small_total": 3
+    }
+  },
+  "by_capture_component": {
+    "FLAME-T-PointA-A35": {
+      "pure_055": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "highest": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "small_hits": 0,
+        "small_total": 2
+      },
+      "light": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "A": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "C": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      }
+    },
+    "FLAME-T-PointA-Lepton": {
+      "pure_055": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "highest": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "small_hits": 0,
+        "small_total": 2
+      },
+      "light": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "f1": 0.6666666666666666,
+        "recall": 0.5,
+        "small_hits": 1,
+        "small_total": 2
+      },
+      "A": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "C": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "f1": 0.6666666666666666,
+        "recall": 0.5,
+        "small_hits": 1,
+        "small_total": 2
+      }
+    },
+    "FLAME-T-PointB-A35": {
+      "pure_055": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "highest": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "small_hits": 0,
+        "small_total": 2
+      },
+      "light": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "A": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "C": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      }
+    },
+    "FLAME-T-PointB-Lepton": {
+      "pure_055": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "highest": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "small_hits": 0,
+        "small_total": 2
+      },
+      "light": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "A": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "C": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      }
+    },
+    "FLAME-T-PointC-A35": {
+      "pure_055": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "small_hits": 0,
+        "small_total": 2
+      },
+      "highest": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "small_hits": 0,
+        "small_total": 2
+      },
+      "light": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "small_hits": 0,
+        "small_total": 2
+      },
+      "A": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "small_hits": 0,
+        "small_total": 2
+      },
+      "C": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "small_hits": 0,
+        "small_total": 2
+      }
+    },
+    "FLAME-T-PointC-Lepton": {
+      "pure_055": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "highest": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "small_hits": 0,
+        "small_total": 2
+      },
+      "light": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "A": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "C": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      }
+    },
+    "FLAME-T-PointD-A35": {
+      "pure_055": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "highest": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "small_hits": 0,
+        "small_total": 2
+      },
+      "light": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "small_hits": 0,
+        "small_total": 2
+      },
+      "A": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "C": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      }
+    },
+    "FLAME-T-PointD-Lepton": {
+      "pure_055": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "highest": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "small_hits": 0,
+        "small_total": 2
+      },
+      "light": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "A": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "C": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      }
+    },
+    "FLAME-T-PointE-A35": {
+      "pure_055": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "highest": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "small_hits": 0,
+        "small_total": 2
+      },
+      "light": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "A": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "C": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      }
+    },
+    "FLAME-T-PointE-Lepton": {
+      "pure_055": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "highest": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "small_hits": 0,
+        "small_total": 2
+      },
+      "light": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "A": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "C": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      }
+    },
+    "FLAME-T-PointE-Tau": {
+      "pure_055": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "highest": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "small_hits": 0,
+        "small_total": 2
+      },
+      "light": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "A": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "C": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      }
+    },
+    "FLAME-T-PointF-A35": {
+      "pure_055": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "highest": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "small_hits": 0,
+        "small_total": 2
+      },
+      "light": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "A": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "C": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      }
+    },
+    "FLAME-T-PointF-Lepton": {
+      "pure_055": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "highest": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "small_hits": 0,
+        "small_total": 2
+      },
+      "light": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "A": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      },
+      "C": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 2,
+        "small_total": 2
+      }
+    },
+    "FS-neg5": {
+      "pure_055": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "highest": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "light": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "A": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "C": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      }
+    },
+    "FS-pos9": {
+      "pure_055": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "highest": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "light": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "A": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "C": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "small_hits": 0,
+        "small_total": 0
+      }
+    },
+    "NIRPed-20200630": {
+      "pure_055": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "f1": null,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "highest": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "f1": null,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "light": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "f1": null,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "A": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "f1": null,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "C": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "f1": null,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      }
+    },
+    "NIRPed-20210120": {
+      "pure_055": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "f1": null,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "highest": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "f1": null,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "light": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "f1": null,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "A": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "f1": null,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "C": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "f1": null,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      }
+    },
+    "NIRPed-20210315": {
+      "pure_055": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "f1": null,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "highest": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "f1": null,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "light": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "f1": null,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "A": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "f1": null,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "C": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "f1": null,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      }
+    }
+  },
+  "by_imaging_type": {
+    "real_grey_thermal": {
+      "pure_055": {
+        "tp": 24,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "f1": 0.96,
+        "recall": 0.9230769230769231,
+        "small_hits": 24,
+        "small_total": 26
+      },
+      "highest": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 26,
+        "tn": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "small_hits": 0,
+        "small_total": 26
+      },
+      "light": {
+        "tp": 21,
+        "fp": 0,
+        "fn": 5,
+        "tn": 0,
+        "f1": 0.8936170212765957,
+        "recall": 0.8076923076923077,
+        "small_hits": 21,
+        "small_total": 26
+      },
+      "A": {
+        "tp": 24,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "f1": 0.96,
+        "recall": 0.9230769230769231,
+        "small_hits": 24,
+        "small_total": 26
+      },
+      "C": {
+        "tp": 23,
+        "fp": 0,
+        "fn": 3,
+        "tn": 0,
+        "f1": 0.9387755102040817,
+        "recall": 0.8846153846153846,
+        "small_hits": 23,
+        "small_total": 26
+      }
+    },
+    "real_near_infrared": {
+      "pure_055": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 6,
+        "f1": null,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "highest": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 6,
+        "f1": null,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "light": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 6,
+        "f1": null,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "A": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 6,
+        "f1": null,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "C": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 6,
+        "f1": null,
+        "recall": null,
+        "small_hits": 0,
+        "small_total": 0
+      }
+    },
+    "visible_colour": {
+      "pure_055": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "tn": 0,
+        "f1": 0.8,
+        "recall": 1.0,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "highest": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "tn": 0,
+        "f1": 0.8,
+        "recall": 1.0,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "light": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "tn": 0,
+        "f1": 0.8,
+        "recall": 1.0,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "A": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "tn": 0,
+        "f1": 0.8,
+        "recall": 1.0,
+        "small_hits": 0,
+        "small_total": 0
+      },
+      "C": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "tn": 0,
+        "f1": 0.8,
+        "recall": 1.0,
+        "small_hits": 0,
+        "small_total": 0
+      }
+    }
+  },
+  "uncertain_images": 0,
+  "rescued_fire": 2,
+  "rescued_fire_by_event": [
+    {
+      "group": "FLAME-T-prescribed-burn",
+      "images": 2
+    }
+  ],
+  "rescued_small_fire": 2,
+  "putback_light": 0,
+  "putback_light_denominator": 0,
+  "putback_light_rate": null,
+  "putback_by_source_camera": [],
+  "other_restored_false_alarm": 0,
+  "mechanism_multiple_events": false,
+  "C_above_highest_f1": true,
+  "highest_small_fire_lost": [],
+  "A_available": true
+}

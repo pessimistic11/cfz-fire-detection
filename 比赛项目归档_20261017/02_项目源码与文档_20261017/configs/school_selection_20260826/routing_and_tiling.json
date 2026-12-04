@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "image_threshold": 0.03267567345,
+  "seeds": [20260721, 20260722, 20260723],
+  "routing": {
+    "threshold_margin": 0.025,
+    "seed_spread_min": 0.12,
+    "small_box_area_ratio_max": 0.01
+  },
+  "tiling": {
+    "layout": "2x2",
+    "overlap_fraction_of_full_axis": 0.1,
+    "imgsz": 640,
+    "minimum_saved_confidence": 0.001,
+    "nms_iou": 0.55,
+    "tile_score_discount": 0.9,
+    "combined_score": "max(global_ensemble_score, tile_ensemble_score * tile_score_discount)"
+  },
+  "pilot": {
+    "member_count": 24,
+    "selection": "highest mechanical uncertainty priority without true_label",
+    "selection_order": ["vote_disagreement", "threshold_distance", "seed_spread", "file_name"]
+  }
+}
+

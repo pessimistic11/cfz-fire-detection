@@ -1,0 +1,89 @@
+schema_version: 1
+rules_version: "1.0.0"
+inputs:
+  files:
+    - configs/MODEL_FLEET.yaml
+    - configs/candidates_val.yaml
+    - configs/candidates_cloud_retrain_2sub_20260722.yaml
+    - configs/candidates_local_retrain_2sub_20260723.yaml
+    - configs/candidates_ultralytics84104_retrain_2sub_20260723.yaml
+    - configs/candidates_b_layer_20260726.yaml
+    - configs/candidates_yolo_orphan_clearance_20260726.yaml
+  globs:
+    - configs/frozen_candidates/*.yaml
+    - configs/prototypes/two_stage_*.yaml
+orphan_root: F:/AI/fire_project/runs
+fixed_official_dev_root: F:/AI/fire_project/datasets/fire_yolo/images/val
+forbidden_segments:
+  - blind_val_v1
+  - blind_val_v2
+  - blind_val_v2_lockbox
+  - stress_blind_v1
+  - lockbox
+  - openfire
+dfire_control:
+  status: not_available
+  root: null
+  manifest: null
+  allowed_components: []
+  evidence_ref: docs/coordination/项目当前状态.md
+indoor_holdout:
+  status: not_available
+  reason: indoor_holdout_not_built
+source_family_rules: []
+plan_tier_rules: []
+status_rules:
+  statuses:
+    - eligible_engineering_dev
+    - dev_contaminated
+    - independent_eval_only
+    - provenance_unknown
+selection_provenance_overrides:
+  - candidate_selector: risk_aware_slicecomp_conf014
+    value: dev_derived
+    evidence_ref: docs/coordination/reports/yolo/yolo_09745_forensic_audit_20260723.md
+    evidence_sha256: 52cc2986c7fa82285b591de0f5359cc94c54cf51032fb27c3e3c77df7c98bb13
+  - candidate_selector: b_yolo26n_img640_seed20260628_lr003
+    value: dev_derived
+    evidence_ref: docs/coordination/项目执行计划.md
+    evidence_sha256: 0109bdf0bf74fa75defe36862a531c88d23385dea2106225da6e25177526d80a
+    evidence_section: "7.2"
+    evidence_note: "yolo26n_img640_seed20260628_lr003 历史 dev-tuned F1=0.9448 (171/18/2/29)；threshold=0.14 是同 dev 搜索结果"
+  - candidate_selector: b_yolo11n_img768_seed20260626
+    value: unknown
+    evidence_ref: docs/coordination/reports/yolo/yolo_b_layer_eligibility_20260726.md
+    evidence_sha256: cad32e618be1823fb5ce58db13ac24d57b4d226a3fe54203f4844ddc06479549
+    evidence_section: "8"
+    evidence_note: "Step 1.5B Leader 复核：threshold=0.14 找不到早于 2026-07-26 的非循环证据"
+  - candidate_selector: b_yolo11s_img640_seed20260626
+    value: unknown
+    evidence_ref: docs/coordination/reports/yolo/yolo_b_layer_eligibility_20260726.md
+    evidence_sha256: cad32e618be1823fb5ce58db13ac24d57b4d226a3fe54203f4844ddc06479549
+    evidence_section: "8"
+    evidence_note: "Step 1.5B Leader 复核：threshold=0.14 找不到早于 2026-07-26 的非循环证据"
+  - candidate_selector: b_yolo11s_img768_seed20260626
+    value: unknown
+    evidence_ref: docs/coordination/reports/yolo/yolo_b_layer_eligibility_20260726.md
+    evidence_sha256: cad32e618be1823fb5ce58db13ac24d57b4d226a3fe54203f4844ddc06479549
+    evidence_section: "8"
+    evidence_note: "Step 1.5B Leader 复核：threshold=0.14 找不到早于 2026-07-26 的非循环证据"
+  - candidate_selector: b_yolo11s_img896_seed20260628_batch4_overnight
+    value: unknown
+    evidence_ref: docs/coordination/reports/yolo/yolo_b_layer_eligibility_20260726.md
+    evidence_sha256: cad32e618be1823fb5ce58db13ac24d57b4d226a3fe54203f4844ddc06479549
+    evidence_section: "8"
+    evidence_note: "Step 1.5B Leader 复核：threshold=0.14 找不到早于 2026-07-26 的非循环证据"
+  - candidate_selector: b_yolo11m_img640_seed20260628_batch4_overnight
+    value: unknown
+    evidence_ref: docs/coordination/reports/yolo/yolo_b_layer_eligibility_20260726.md
+    evidence_sha256: cad32e618be1823fb5ce58db13ac24d57b4d226a3fe54203f4844ddc06479549
+    evidence_section: "8"
+    evidence_note: "Step 1.5B Leader 复核：threshold=0.14 找不到早于 2026-07-26 的非循环证据"
+dhash:
+  enabled: true
+  algorithm: project_dhash64_9x8_luma
+  bits: 64
+  hamming_threshold: 4
+outputs:
+  base_root: F:/AI/fire_project/audits/yolo_lineage
+output_schema_version: 1

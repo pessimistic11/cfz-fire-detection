@@ -1,0 +1,10 @@
+{
+  "pass": true,
+  "phase_eligible": "VERIFIED",
+  "task": "FINAL_VISUAL",
+  "audit_rows": 24,
+  "rgb_replayed": true,
+  "max_rgb_replay_logit_difference": 0.0,
+  "last_sha256": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54",
+  "binding_sha256": "28a18662b84c8144121e4ee5156e9d80257945915dc276752540e0d0bca57fb1"
+}

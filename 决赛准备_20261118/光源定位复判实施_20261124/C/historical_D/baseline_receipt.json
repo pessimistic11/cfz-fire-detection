@@ -1,0 +1,75 @@
+{
+  "scope": "historical D diagnostics",
+  "image_root": "F:\\AI\\离线火情规则研究_1200张_20261123",
+  "members": 284,
+  "triggered": 95,
+  "nontriggered_true_fire": [
+    "D021",
+    "D028",
+    "D032",
+    "D462",
+    "D768"
+  ],
+  "metrics": {
+    "visual": {
+      "unweighted": {
+        "tp": 52,
+        "fp": 43,
+        "fn": 5,
+        "tn": 184,
+        "precision": 0.5473684210526316,
+        "recall": 0.9122807017543859,
+        "f1": 0.6842105263157895
+      },
+      "weighted": {
+        "tp": 52.0,
+        "fp": 66.22727272727273,
+        "fn": 5.0,
+        "tn": 671.7727272727273,
+        "precision": 0.4398308342945021,
+        "recall": 0.9122807017543859,
+        "f1": 0.593514915693904
+      },
+      "small_hits": 24,
+      "small_total": 27,
+      "uncertain": 0
+    },
+    "hsv": {
+      "unweighted": {
+        "tp": 52,
+        "fp": 21,
+        "fn": 5,
+        "tn": 206,
+        "precision": 0.7123287671232876,
+        "recall": 0.9122807017543859,
+        "f1": 0.8
+      },
+      "weighted": {
+        "tp": 52.0,
+        "fp": 44.22727272727273,
+        "fn": 5.0,
+        "tn": 693.7727272727273,
+        "precision": 0.5403873405762872,
+        "recall": 0.9122807017543859,
+        "f1": 0.6787303470780184
+      },
+      "small_hits": 24,
+      "small_total": 27,
+      "uncertain": 0
+    }
+  },
+  "inputs": {
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_共享输入_D组标签_20261123.json": "837a6be7e7816b8bfaac825b1a7f20af306ffce8d1f81200ebf8a36e022025b8",
+    "F:\\AI\\决赛准备_20261118\\多尺度视图复核_20261124\\A_视图分数\\out\\A_21视图分数_20261124.jsonl": "3a7a6492acd3fae982cdefe74f1c51b797f3e76b6fa7db1ff45c444092111cec",
+    "F:\\AI\\离线火情规则研究_1200张_20261123\\标注样本清单_1200张_20261123.json": "e0bc919cf69d9acaceeb63b36da3bda940582dcf4a32f3b00f912ba74e653109",
+    "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\01-代码\\decision_rule_20261124.py": "66bba3ca917c46f9ba80f5a96f0b664fcdb1db9f0d840525f21c47f54c889317",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\protocol_20261124.json": "1a3648f92e60cb57f8ae2d862400c635c1b46703419ca7f1f95cf4ac44600fde",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\C_指标复算_20261124.py": "92f8546244ccbd0c3f09e4837c5f682efdc999f326865cb8f35f010708ccaac4"
+  },
+  "outputs": {
+    "controls.jsonl": "c4aa48adf1581cc091ce31b975ec064e4e61fe481bea0111a48d6ba423d721f9",
+    "manifest_blind.jsonl": "908197f2a5db8916465df49b3739798d1ec8e392494f0b1d7ced5c20643213e6",
+    "private_labels\\labels.jsonl": "cfeadc462c4036bbd86e174545e9305f2ceddc11ebabad881880721e6eef0c7f"
+  },
+  "seconds": 5.483767800003989
+}

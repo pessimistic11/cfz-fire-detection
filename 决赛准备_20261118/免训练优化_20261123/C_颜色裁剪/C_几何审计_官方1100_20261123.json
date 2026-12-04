@@ -1,0 +1,105 @@
+{
+ "module_sha256": "e47289e4b02ab50e3140e0652ca717ea115822c9848bb08ae4a418aa26cc5d99",
+ "geometry": {
+  "version": "C_H2_geometry_20261123",
+  "hsv_warm": {
+   "h_max": 32,
+   "h_min_high": 250,
+   "s_min": 64,
+   "v_min": 96
+  },
+  "min_region_pixels": 4,
+  "connectivity": 8,
+  "crop_side_multiplier": 4,
+  "crop_side_short_min_ratio": {
+   "numerator": 8,
+   "denominator": 100
+  },
+  "crop_side_short_max_ratio": {
+   "numerator": 28,
+   "denominator": 100
+  },
+  "iou_skip_threshold": 0.65,
+  "max_crops": 2,
+  "image_decode": "PIL exif_transpose then convert('RGB'); HSV from convert('HSV') 0-255 scale"
+ },
+ "small_fire_area_fraction_below": 0.0025,
+ "min_coverage": 0.8,
+ "candidate_rule": "max 2 crops per image, frozen constants",
+ "images": 1100,
+ "exif_transposed": 1,
+ "sha_mismatch": 0,
+ "size_mismatch_coco": [],
+ "small_fire_coverage_by_source": {
+  "20250526_firesmoke": {
+   "small_boxes": 25,
+   "images": 24,
+   "top1_ge_80pct": 8,
+   "top2_ge_80pct": 10,
+   "no_candidate_images": 0,
+   "median_coverage_top1": 0.0,
+   "median_coverage_top2": 0.0
+  },
+  "20260116_fs_sjt": {
+   "small_boxes": 241,
+   "images": 228,
+   "top1_ge_80pct": 58,
+   "top2_ge_80pct": 77,
+   "no_candidate_images": 13,
+   "median_coverage_top1": 0.0,
+   "median_coverage_top2": 0.0
+  },
+  "20260320_sjt_fs": {
+   "small_boxes": 159,
+   "images": 143,
+   "top1_ge_80pct": 21,
+   "top2_ge_80pct": 25,
+   "no_candidate_images": 0,
+   "median_coverage_top1": 0.0,
+   "median_coverage_top2": 0.0
+  },
+  "raw_fire_relabel_dp": {
+   "small_boxes": 301,
+   "images": 106,
+   "top1_ge_80pct": 42,
+   "top2_ge_80pct": 58,
+   "no_candidate_images": 0,
+   "median_coverage_top1": 0.0,
+   "median_coverage_top2": 0.0
+  }
+ },
+ "no_fire_candidates": {
+  "images": 236,
+  "with_candidates": 194,
+  "with_two_candidates": 185,
+  "candidate_count_histogram": {
+   "0": 42,
+   "1": 9,
+   "2": 185
+  }
+ },
+ "fire_candidates": {
+  "images": 864,
+  "with_candidates": 832,
+  "with_two_candidates": 827,
+  "candidate_count_histogram": {
+   "0": 32,
+   "1": 5,
+   "2": 827
+  }
+ },
+ "all_image_candidate_counts": {
+  "0": 74,
+  "1": 14,
+  "2": 1012
+ },
+ "downscale": {
+  "crops": 2038,
+  "median_crop_side_px": 270.5,
+  "median_original_pixels_per_model_pixel": 0.7044270833333334,
+  "crop_side_px_min": 20,
+  "crop_side_px_max": 948
+ },
+ "seconds": 164.0,
+ "jsonl": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\C_颜色裁剪\\C_候选裁剪_官方1100_20261123.jsonl"
+}

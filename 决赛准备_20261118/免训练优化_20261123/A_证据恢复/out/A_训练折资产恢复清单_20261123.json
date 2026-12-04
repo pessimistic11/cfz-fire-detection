@@ -1,0 +1,2441 @@
+{
+  "script": "a04_restore_list_20261123.py",
+  "restore_status": "PERMANENTLY_UNAVAILABLE",
+  "restore_status_evidence": {
+    "confirmation": "队长 2026-11-24 确认：网盘内容已全部下载到本地，F 盘文件夹内没有即不存在",
+    "full_depth_scan": "find F:/AI -type f (role_scores_20261007.json | eval_20261007.json | predictions_20261007.csv | acceptance_eval_20261007.json) -> 0 hits",
+    "adapted_scan": "find F:/AI -type d -name '*_adapted' -> 0 hits; find F:/AI -type f -name last.pt -> only the two production V_official copies (H0 pack and archive copy)"
+  },
+  "meaning": "this file is now a loss record, not an action list: it documents exactly what was needed, its size and SHA-256 from the archive manifest, so the gap is auditable. Nothing more can be restored locally or from the netdisk.",
+  "finding": "local archive is a partial download; 03_历史 is absent (archive receipt: 321259 files / 130.97 GB logical; local tree: 4814 files)",
+  "manifest_used": {
+    "path": "F:\\AI\\比赛项目归档_20261017\\05_版本与清单_20261017\\文件校验与原路径清单_20261017.jsonl",
+    "sha256": "756e7684b5e86c27a7b77a566ed55ac7a75eaa178208d6be586baa7b4a113185"
+  },
+  "tiers": {
+    "tier1_small_files": 261,
+    "tier1_mb": 23.395,
+    "tier2_adapted_weights": 15,
+    "tier2_gb": 5.207
+  },
+  "tier1_small_files": [
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/bench2_receipt_20261007.json",
+      "relative": "bench2_receipt_20261007.json",
+      "bytes": 1049552,
+      "sha256": "7672e5718f979d43aad12cab586e5aac50a6e14e76940ad524f16c047735c553",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\bench2_receipt_20261007.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/bench3_receipt_20261007.json",
+      "relative": "bench3_receipt_20261007.json",
+      "bytes": 165309,
+      "sha256": "872453bf83603f37bed7221d4a3d877385b6a580a43a34771b3f09619fc0e869",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\bench3_receipt_20261007.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/bench_receipt_20261007.json",
+      "relative": "bench_receipt_20261007.json",
+      "bytes": 1049540,
+      "sha256": "efefc042ded80d3066da78b7ccb83c5c5284f84263e44296ce0dce29085c2b8c",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\bench_receipt_20261007.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/cache/manifest.json",
+      "relative": "cache/manifest.json",
+      "bytes": 1634638,
+      "sha256": "ba8a5dcb0932091035aa7491009468493ac14c4c02a66c3036984c84ba308b04",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\cache\\manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/download_log_20261007.txt",
+      "relative": "download_log_20261007.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\download_log_20261007.txt"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/download_log_parallel_20261007.txt",
+      "relative": "download_log_parallel_20261007.txt",
+      "bytes": 1712,
+      "sha256": "5f112614a4b6511a42ff6ee312aafa3b957565c9bee412f94d43a7f812f96201",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\download_log_parallel_20261007.txt"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/download_log_parallel_verify_20261007.txt",
+      "relative": "download_log_parallel_verify_20261007.txt",
+      "bytes": 535,
+      "sha256": "6ff18479833045a11cd4773dda43805ed83a9388fb42d654af2139e0eac6f8e8",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\download_log_parallel_verify_20261007.txt"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/manifest.json",
+      "relative": "engineering_attempt1/cache_probes/manifest.json",
+      "bytes": 32800,
+      "sha256": "ed4104f798c38bed4282a335274da833a87c3da7f6efe4470a29be7a35218343",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\engineering_attempt1\\cache_probes\\manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/environment_20261007.json",
+      "relative": "engineering_attempt1/environment_20261007.json",
+      "bytes": 454,
+      "sha256": "bbdf68e7f3afd849f235f16e9e82b5299720f1bc533498b06b8da30673ae3422",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\engineering_attempt1\\environment_20261007.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/pip_check_20261007.json",
+      "relative": "engineering_attempt1/pip_check_20261007.json",
+      "bytes": 83,
+      "sha256": "b697ee74c8b174969262ec3708c784238a89499be1280280f249b771e4710251",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\engineering_attempt1\\pip_check_20261007.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/prepared/data_manifest.json",
+      "relative": "engineering_attempt1/prepared/data_manifest.json",
+      "bytes": 3264738,
+      "sha256": "8c7430f8f0ebb2bcbc31d53aa5ab623308dcc447b5118dc0bbefcfe29410d0b7",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\engineering_attempt1\\prepared\\data_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/probe_names_20261007.json",
+      "relative": "engineering_attempt1/probe_names_20261007.json",
+      "bytes": 714,
+      "sha256": "372465bccb73059cbc1d4b35cbd3a7d14d9228c2bcd2e28acc1beef38cf61ee1",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\engineering_attempt1\\probe_names_20261007.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/receipt_20261007.json",
+      "relative": "engineering_attempt1/receipt_20261007.json",
+      "bytes": 60763,
+      "sha256": "11a549d61ff9c9e1de1b0de56bdec8aa634f9cd733a2ddc677ce53e560076ff4",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\engineering_attempt1\\receipt_20261007.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/source_snapshot_20261007.json",
+      "relative": "engineering_attempt1/source_snapshot_20261007.json",
+      "bytes": 1916,
+      "sha256": "b5f9cec51d9b063742c60bf958dca9b70fbae9d97ac22f54978c7937c73a4889",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\engineering_attempt1\\source_snapshot_20261007.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/eval_full/acceptance_eval_20261007.json",
+      "relative": "eval_full/acceptance_eval_20261007.json",
+      "bytes": 716,
+      "sha256": "c27350fe1d72bb79007128a16258b9f67185f08d8924cfe883548f2c38d13e6c",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\eval_full\\acceptance_eval_20261007.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/eval_full/eval_20261007.json",
+      "relative": "eval_full/eval_20261007.json",
+      "bytes": 30840,
+      "sha256": "fa608b29da7665a9df74786f957e4f21c29cdb3c8c730b311e7ac8f3adc14523",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\eval_full\\eval_20261007.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/eval_full/predictions_20261007.csv",
+      "relative": "eval_full/predictions_20261007.csv",
+      "bytes": 480822,
+      "sha256": "5318eded54ce5e0dc20aabfe314969ed25e1d9127ba2426f38e3ccebcdf4a792",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\eval_full\\predictions_20261007.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/eval_full/role_scores_20261007.json",
+      "relative": "eval_full/role_scores_20261007.json",
+      "bytes": 958988,
+      "sha256": "e06bad7b72bdd67429eff46a3e7f0a9829cb11b381319bc8996cb7cbd7815ea8",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\eval_full\\role_scores_20261007.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/eval_pilot/acceptance_eval_20261007.json",
+      "relative": "eval_pilot/acceptance_eval_20261007.json",
+      "bytes": 1064,
+      "sha256": "572c923122be72d385d8cddbdd939e0301d7e903ed16fea2a7df4e548f1643e1",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\eval_pilot\\acceptance_eval_20261007.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/eval_pilot/eval_20261007.json",
+      "relative": "eval_pilot/eval_20261007.json",
+      "bytes": 9151,
+      "sha256": "3154a405bd7336ce896e842d241cc2e637a8066d72dedac38390c3186795eaa5",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\eval_pilot\\eval_20261007.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/eval_pilot/predictions_20261007.csv",
+      "relative": "eval_pilot/predictions_20261007.csv",
+      "bytes": 208551,
+      "sha256": "68db7328c7d863b3aaf8952168f7aac3404496d2817f6468050168b6fa0dd475",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\eval_pilot\\predictions_20261007.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/eval_pilot/role_scores_20261007.json",
+      "relative": "eval_pilot/role_scores_20261007.json",
+      "bytes": 522375,
+      "sha256": "a9d618d841d285615321b9ecff43b6b7256cfc445cc5b8360bea2a4bbeebaf55",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\eval_pilot\\role_scores_20261007.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/execution_seal_20261007.json",
+      "relative": "execution_seal_20261007.json",
+      "bytes": 4024,
+      "sha256": "62509e26758d4660ba01ba2832794f1b4934a407436a94bcba8b5f78e1f61c0e",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\execution_seal_20261007.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D01_adapted/acceptance_attempt1.json",
+      "relative": "fits/D01_adapted/acceptance_attempt1.json",
+      "bytes": 347,
+      "sha256": "35e76d1ea0eede58352b78c882c81b443451ad363c6bd90ada66cf539c121a96",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D01_adapted\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D01_adapted/optimizer_steps.csv",
+      "relative": "fits/D01_adapted/optimizer_steps.csv",
+      "bytes": 292628,
+      "sha256": "836300d5b826377c13b453c740ecf115c912af33afd22bd5fa201c19fcbfedec",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D01_adapted\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D01_adapted/scoring_attempt1/scores.json",
+      "relative": "fits/D01_adapted/scoring_attempt1/scores.json",
+      "bytes": 50050,
+      "sha256": "5255c16dc0ed57ab84ec95c6ab3e6997a3e5b8c1ff98905ca7ad398c28f26ef7",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D01_adapted\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D01_adapted/state.json",
+      "relative": "fits/D01_adapted/state.json",
+      "bytes": 5037,
+      "sha256": "ac938d8324c8604f127cb0410f7b5a5eda1a4501e8bb6d0e2d5e267e254b1d49",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D01_adapted\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D01_adapted/train_manifest.json",
+      "relative": "fits/D01_adapted/train_manifest.json",
+      "bytes": 41024,
+      "sha256": "0133a663a8c2a66396dbfd62ffad52d8ee8b27358d69b3e8b45ff031ee4eca14",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D01_adapted\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D01_adapted/training_receipt.json",
+      "relative": "fits/D01_adapted/training_receipt.json",
+      "bytes": 18695,
+      "sha256": "6b18526266f842ff47c955dd9ff9f1716d071f7e891d29e32049975eeb69bc26",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D01_adapted\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D01_frozen/acceptance_attempt1.json",
+      "relative": "fits/D01_frozen/acceptance_attempt1.json",
+      "bytes": 346,
+      "sha256": "99cece86d671623432a3fd4bfb72bc08b048221932ff3a341f19bf9defb0a37d",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D01_frozen\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D01_frozen/optimizer_steps.csv",
+      "relative": "fits/D01_frozen/optimizer_steps.csv",
+      "bytes": 242345,
+      "sha256": "22feefdad9ac9d0ea7bd61bb4b2464460611b5e32907f7443462dcd95360d54d",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D01_frozen\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D01_frozen/scoring_attempt1/scores.json",
+      "relative": "fits/D01_frozen/scoring_attempt1/scores.json",
+      "bytes": 54595,
+      "sha256": "708a927c4ec22ea785c45189260654ba72532f7859814ca11767180ec33ae855",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D01_frozen\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D01_frozen/state.json",
+      "relative": "fits/D01_frozen/state.json",
+      "bytes": 5036,
+      "sha256": "c7645cc74e03bb80673c89ff04623382a72564c5dde3068fba3afa4d97f24671",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D01_frozen\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D01_frozen/train_manifest.json",
+      "relative": "fits/D01_frozen/train_manifest.json",
+      "bytes": 41023,
+      "sha256": "c60257d8b9c0c78b0f52f111dee381d267fd31368f50ae23d35c5554fda4b08e",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D01_frozen\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D01_frozen/training_receipt.json",
+      "relative": "fits/D01_frozen/training_receipt.json",
+      "bytes": 14455,
+      "sha256": "12dd411a873f5685f037fad03b9a27134afef35f1d6e7913b84917147eefab13",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D01_frozen\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D02_adapted/acceptance_attempt1.json",
+      "relative": "fits/D02_adapted/acceptance_attempt1.json",
+      "bytes": 348,
+      "sha256": "aed5bb76c681e3ee06a19e3d3251c1df022d232427ebe992d62d05e41fd53655",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D02_adapted\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D02_adapted/optimizer_steps.csv",
+      "relative": "fits/D02_adapted/optimizer_steps.csv",
+      "bytes": 173351,
+      "sha256": "9283cc1415e0d7533bba67a8436402c461874f14495effd2a5e898c356a792df",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D02_adapted\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D02_adapted/scoring_attempt1/scores.json",
+      "relative": "fits/D02_adapted/scoring_attempt1/scores.json",
+      "bytes": 265237,
+      "sha256": "082d89d9a0db03d6e11283912bd9019ec8db4c8873c8d811a4febd7ae9b7aa57",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D02_adapted\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D02_adapted/state.json",
+      "relative": "fits/D02_adapted/state.json",
+      "bytes": 5037,
+      "sha256": "77b2482efa60c50425543d40ca3952840b3141caa70314a8e080123f0a50f486",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D02_adapted\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D02_adapted/train_manifest.json",
+      "relative": "fits/D02_adapted/train_manifest.json",
+      "bytes": 27129,
+      "sha256": "09ef5beac698758694f4f67d515ad651a56270d2b0e48a765c19357285acb6af",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D02_adapted\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D02_adapted/training_receipt.json",
+      "relative": "fits/D02_adapted/training_receipt.json",
+      "bytes": 18695,
+      "sha256": "fd01a62b9e4a93117290932939ac6416fbb7a7ffd35b259602a3f561895aab94",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D02_adapted\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D02_frozen/acceptance_attempt1.json",
+      "relative": "fits/D02_frozen/acceptance_attempt1.json",
+      "bytes": 347,
+      "sha256": "f0196140bd6e340dd1aab86260bfd192ac2a0b42418f996d8514fea7ea4d92e1",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D02_frozen\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D02_frozen/optimizer_steps.csv",
+      "relative": "fits/D02_frozen/optimizer_steps.csv",
+      "bytes": 144919,
+      "sha256": "26f4028a5cec335464ddbe19883f6181bb1f2740f49a67043851914ce8800179",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D02_frozen\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D02_frozen/scoring_attempt1/scores.json",
+      "relative": "fits/D02_frozen/scoring_attempt1/scores.json",
+      "bytes": 274336,
+      "sha256": "23ec4694609dc72ffb012d8bde63e23fc39b32c4f4d85cc18914ca730cc17a28",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D02_frozen\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D02_frozen/state.json",
+      "relative": "fits/D02_frozen/state.json",
+      "bytes": 5036,
+      "sha256": "f296a4290987b8044b87eec7c5eace7f5e4b87c3b8fbbb3058a71926e4ef1f09",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D02_frozen\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D02_frozen/train_manifest.json",
+      "relative": "fits/D02_frozen/train_manifest.json",
+      "bytes": 27128,
+      "sha256": "91bd68d4f55f2cdcbca15c239e5f11c0304dbac4953fc0d4ca1f3f435df61fff",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D02_frozen\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D02_frozen/training_receipt.json",
+      "relative": "fits/D02_frozen/training_receipt.json",
+      "bytes": 14458,
+      "sha256": "89f459658d951e01bf2fefcad30835923e1b8f054e4eb330af4801c19812a3d0",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D02_frozen\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D03_adapted/acceptance_attempt1.json",
+      "relative": "fits/D03_adapted/acceptance_attempt1.json",
+      "bytes": 348,
+      "sha256": "88ad0e748c1b706454931c4ee61261ebf4d163c53ba5295024d6f81ed1b4dc92",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D03_adapted\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D03_adapted/optimizer_steps.csv",
+      "relative": "fits/D03_adapted/optimizer_steps.csv",
+      "bytes": 262064,
+      "sha256": "75eef8bb3f4d79bafa902edc230df8b8de9c5dd70eee19f94c057b663a07b59e",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D03_adapted\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D03_adapted/scoring_attempt1/scores.json",
+      "relative": "fits/D03_adapted/scoring_attempt1/scores.json",
+      "bytes": 102125,
+      "sha256": "5d110f0beab8bd64a6bf04e83a6a26f4fc2fe8eb4ba8eeed315856ff8a687ba1",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D03_adapted\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D03_adapted/state.json",
+      "relative": "fits/D03_adapted/state.json",
+      "bytes": 5037,
+      "sha256": "fc99264933e56fc6c520327f040e6064c91a665d966f4f9edd4f2b6b9bcdeb15",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D03_adapted\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D03_adapted/train_manifest.json",
+      "relative": "fits/D03_adapted/train_manifest.json",
+      "bytes": 37781,
+      "sha256": "da7f490c58d9dd047144830c65f09b87c2945c04f30361c4accd5ea38cd9e2c2",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D03_adapted\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D03_adapted/training_receipt.json",
+      "relative": "fits/D03_adapted/training_receipt.json",
+      "bytes": 18695,
+      "sha256": "73b1c7c74cfbecc3f51e2520c98da6540a5f457f06310642a2a4452f7659fbef",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D03_adapted\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D03_frozen/acceptance_attempt1.json",
+      "relative": "fits/D03_frozen/acceptance_attempt1.json",
+      "bytes": 347,
+      "sha256": "c90bfd6a902596f18ade9795a61f05133496dd657b50f1387963186ff2cddfe2",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D03_frozen\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D03_frozen/optimizer_steps.csv",
+      "relative": "fits/D03_frozen/optimizer_steps.csv",
+      "bytes": 217261,
+      "sha256": "2dbfca39cf12eca8e719b4a5bc1557a0e35d3f0b9094263c262336bc71018b42",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D03_frozen\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D03_frozen/scoring_attempt1/scores.json",
+      "relative": "fits/D03_frozen/scoring_attempt1/scores.json",
+      "bytes": 123308,
+      "sha256": "31d0053ac0a7584951e471e2b7c56a8d0633216f2dd6507c6603856563aba899",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D03_frozen\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D03_frozen/state.json",
+      "relative": "fits/D03_frozen/state.json",
+      "bytes": 5036,
+      "sha256": "3d1d92252fbf80b83a20a2c81d41d73d8dbb371bf58daf2bfe6f15bd9c9ce306",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D03_frozen\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D03_frozen/train_manifest.json",
+      "relative": "fits/D03_frozen/train_manifest.json",
+      "bytes": 37780,
+      "sha256": "3830c67ecd00816e3d48a0232f1ec34b18485210e9edf7eaebc5b5ab92a10438",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D03_frozen\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D03_frozen/training_receipt.json",
+      "relative": "fits/D03_frozen/training_receipt.json",
+      "bytes": 14486,
+      "sha256": "5c8ec07bcb5cd141d681e015b0039b37b65347072f7a60b154b56bf2656eb788",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D03_frozen\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D04_adapted/acceptance_attempt1.json",
+      "relative": "fits/D04_adapted/acceptance_attempt1.json",
+      "bytes": 348,
+      "sha256": "9696df504b125c7319a78b8d3a5e18e16ff0c206f9fca6bd7e7a624bff44f0cd",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D04_adapted\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D04_adapted/optimizer_steps.csv",
+      "relative": "fits/D04_adapted/optimizer_steps.csv",
+      "bytes": 218017,
+      "sha256": "6cd587c77024b31e91714b1ad36bb384c6098bb3b377c96b78d12c2df867d821",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D04_adapted\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D04_adapted/scoring_attempt1/scores.json",
+      "relative": "fits/D04_adapted/scoring_attempt1/scores.json",
+      "bytes": 187519,
+      "sha256": "8ad4a16b5c963ac420b646740359e607018460589bc944cb6a1553ac4a56f29d",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D04_adapted\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D04_adapted/state.json",
+      "relative": "fits/D04_adapted/state.json",
+      "bytes": 5037,
+      "sha256": "089f685d37f8838b26957529856854027c50a299469873bf82b8462be2349229",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D04_adapted\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D04_adapted/train_manifest.json",
+      "relative": "fits/D04_adapted/train_manifest.json",
+      "bytes": 30995,
+      "sha256": "d1fb4b77270d8ced75d075788ead282d042141e3b03ed41ad020ea71dd60d1cb",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D04_adapted\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D04_adapted/training_receipt.json",
+      "relative": "fits/D04_adapted/training_receipt.json",
+      "bytes": 18695,
+      "sha256": "0eafd344929e68bc526e2ac553a40ed8ba9a8e47d31280cc00704e87dabb7d9c",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D04_adapted\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D04_frozen/acceptance_attempt1.json",
+      "relative": "fits/D04_frozen/acceptance_attempt1.json",
+      "bytes": 347,
+      "sha256": "d9c3622a19a12c3c340df420f6bfdf54a6c8843289474de9458ef59a0e599a54",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D04_frozen\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D04_frozen/optimizer_steps.csv",
+      "relative": "fits/D04_frozen/optimizer_steps.csv",
+      "bytes": 180705,
+      "sha256": "fb28142978cb00ffe371cb4fe99e01392646d77ce95a77f4692fb59d337fdc80",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D04_frozen\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D04_frozen/scoring_attempt1/scores.json",
+      "relative": "fits/D04_frozen/scoring_attempt1/scores.json",
+      "bytes": 198329,
+      "sha256": "cc72914031cf1c02bb41fdd9104af16b04132457712636926fd41a4c14015b73",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D04_frozen\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D04_frozen/state.json",
+      "relative": "fits/D04_frozen/state.json",
+      "bytes": 5036,
+      "sha256": "19b9cfa0c6c10a37e4caa6fef0db5934265e552ef31ca187caa710145f3bbc4a",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D04_frozen\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D04_frozen/train_manifest.json",
+      "relative": "fits/D04_frozen/train_manifest.json",
+      "bytes": 30994,
+      "sha256": "a98059465d419d5b7efb4e8d7ec691cc0d5f2036492734ac3981fe16ee3c9d4a",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D04_frozen\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D04_frozen/training_receipt.json",
+      "relative": "fits/D04_frozen/training_receipt.json",
+      "bytes": 14485,
+      "sha256": "e68a10d97e284261ff10f53cb486f6662eeb662b9dedc3506169d1cf35c766b5",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D04_frozen\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D12_adapted/acceptance_attempt1.json",
+      "relative": "fits/D12_adapted/acceptance_attempt1.json",
+      "bytes": 348,
+      "sha256": "30b178c672270708fd80653bf864143083ee416622cc6eb5f7372b8ae4db2b49",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D12_adapted\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D12_adapted/optimizer_steps.csv",
+      "relative": "fits/D12_adapted/optimizer_steps.csv",
+      "bytes": 152174,
+      "sha256": "39ed68c25e775f8d8b35a1044ad723f89201818a181365c7b614235bb0145b45",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D12_adapted\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D12_adapted/scoring_attempt1/scores.json",
+      "relative": "fits/D12_adapted/scoring_attempt1/scores.json",
+      "bytes": 313309,
+      "sha256": "43de4db6626fb51cc31c73d1d4c5f2cf1ff37b6f13fe8ee895669ceb5c1e73b3",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D12_adapted\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D12_adapted/state.json",
+      "relative": "fits/D12_adapted/state.json",
+      "bytes": 5037,
+      "sha256": "2ad7f4576d59535eb00a629e06fdb68149f169ed29b6693b064a02f3dac8b3db",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D12_adapted\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D12_adapted/train_manifest.json",
+      "relative": "fits/D12_adapted/train_manifest.json",
+      "bytes": 24429,
+      "sha256": "3d8f6cfc8643b0c1cb94e2a3eb75dcec6c35cad5265865fa06b038f53f5a7aa6",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D12_adapted\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D12_adapted/training_receipt.json",
+      "relative": "fits/D12_adapted/training_receipt.json",
+      "bytes": 18695,
+      "sha256": "7d82adc5f56a6f90c9d8a027344b7df52b0b74830bb8cb59f07564bef374190d",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D12_adapted\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D12_frozen/acceptance_attempt1.json",
+      "relative": "fits/D12_frozen/acceptance_attempt1.json",
+      "bytes": 347,
+      "sha256": "8ecb2fdc56fff4cb34b6231766b8807fab9d97f1fc9d12aa6713413c8afa4f9a",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D12_frozen\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D12_frozen/optimizer_steps.csv",
+      "relative": "fits/D12_frozen/optimizer_steps.csv",
+      "bytes": 127761,
+      "sha256": "04a2bd9d396d295489258ddeff91c83aef57939871fbbff107f3e7ab0db218ee",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D12_frozen\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D12_frozen/scoring_attempt1/scores.json",
+      "relative": "fits/D12_frozen/scoring_attempt1/scores.json",
+      "bytes": 314972,
+      "sha256": "1469b76f3871b69f995416769160e1c83aed4fa10f967ce49e0b09cc9e35fa9a",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D12_frozen\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D12_frozen/state.json",
+      "relative": "fits/D12_frozen/state.json",
+      "bytes": 5036,
+      "sha256": "e50fcc93f0c197b6a0f7b75c8b009ce98ba46eb3389ce6dcdb68888b6444f202",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D12_frozen\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D12_frozen/train_manifest.json",
+      "relative": "fits/D12_frozen/train_manifest.json",
+      "bytes": 24428,
+      "sha256": "923a6c0239e3b84fb6040f7e1e541faccba66be72cb4f5d09b76a920b9c6664f",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D12_frozen\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D12_frozen/training_receipt.json",
+      "relative": "fits/D12_frozen/training_receipt.json",
+      "bytes": 14485,
+      "sha256": "99e8742ceb7891bc63c2ebe93db9b222ea0bfdd7f8bfa5e3568ac4a6e34c4ada",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D12_frozen\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D13_adapted/acceptance_attempt1.json",
+      "relative": "fits/D13_adapted/acceptance_attempt1.json",
+      "bytes": 348,
+      "sha256": "3d2efe407695b63b8d87995d983fa8e690539421573dc0ab5b8bbc64e00ef617",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D13_adapted\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D13_adapted/optimizer_steps.csv",
+      "relative": "fits/D13_adapted/optimizer_steps.csv",
+      "bytes": 238755,
+      "sha256": "69b78e9308069e94ec22237a81c58e287af31a18cdb172a1d2d59f7e09c93765",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D13_adapted\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D13_adapted/scoring_attempt1/scores.json",
+      "relative": "fits/D13_adapted/scoring_attempt1/scores.json",
+      "bytes": 146718,
+      "sha256": "59a937b52cbea294f63064df4ddd79334fbcb1546c6d3008fb62f56be9d1d36c",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D13_adapted\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D13_adapted/state.json",
+      "relative": "fits/D13_adapted/state.json",
+      "bytes": 5037,
+      "sha256": "d9f15cc08764000fb4800d59b620859536de4664e3ecf2d3766e17a0f59c8be7",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D13_adapted\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D13_adapted/train_manifest.json",
+      "relative": "fits/D13_adapted/train_manifest.json",
+      "bytes": 35081,
+      "sha256": "6ae9819cb0343186a8b22c1438f98f0b205be66da06b3525a251fcd3d5cf28a3",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D13_adapted\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D13_adapted/training_receipt.json",
+      "relative": "fits/D13_adapted/training_receipt.json",
+      "bytes": 18695,
+      "sha256": "c70e6692004e05fbc88bad9278a74b22e60b610a3f7e4e9723677e62da275d95",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D13_adapted\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D13_frozen/acceptance_attempt1.json",
+      "relative": "fits/D13_frozen/acceptance_attempt1.json",
+      "bytes": 347,
+      "sha256": "d0e281b32daad53aa8742cac2110909fdbca784a0c3e8f0f5575fd28e41ba0ed",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D13_frozen\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D13_frozen/optimizer_steps.csv",
+      "relative": "fits/D13_frozen/optimizer_steps.csv",
+      "bytes": 197909,
+      "sha256": "ed2ab432656f02ca7dd3590ff08f1be9840fbda8bf131781baf8e5cdab166a83",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D13_frozen\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D13_frozen/scoring_attempt1/scores.json",
+      "relative": "fits/D13_frozen/scoring_attempt1/scores.json",
+      "bytes": 165776,
+      "sha256": "196638f80e03fc4793cde1b13d4a18bb58e764f415f35b4cc81b5cf0277999c5",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D13_frozen\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D13_frozen/state.json",
+      "relative": "fits/D13_frozen/state.json",
+      "bytes": 5036,
+      "sha256": "9400e1408ecb5e489e333024ace098c57fbd2e428dca0973653147413d9fadbe",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D13_frozen\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D13_frozen/train_manifest.json",
+      "relative": "fits/D13_frozen/train_manifest.json",
+      "bytes": 35080,
+      "sha256": "d98dc3cec435aa0ef7944bc5ecc3bf6da600abb8d42bdee55908b2befd74059b",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D13_frozen\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D13_frozen/training_receipt.json",
+      "relative": "fits/D13_frozen/training_receipt.json",
+      "bytes": 14486,
+      "sha256": "befc26e70841d991d18d043923994d76643d9fc1a7ea7c08632ab6f28ab2a591",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D13_frozen\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D14_adapted/acceptance_attempt1.json",
+      "relative": "fits/D14_adapted/acceptance_attempt1.json",
+      "bytes": 348,
+      "sha256": "120f30d935aaf98d651e1e3bb758ef16320a8988694de5cd9bf4b5786c020779",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D14_adapted\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D14_adapted/optimizer_steps.csv",
+      "relative": "fits/D14_adapted/optimizer_steps.csv",
+      "bytes": 196839,
+      "sha256": "935f6c779b7116d3c0f16bae8d7bc652bb4f4af2ba4b5b7547be601df25bc3f5",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D14_adapted\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D14_adapted/scoring_attempt1/scores.json",
+      "relative": "fits/D14_adapted/scoring_attempt1/scores.json",
+      "bytes": 227664,
+      "sha256": "63a4587f6f8cb5ce8244ea45cb8db4871b24170572d7ad08ecf587eb31632ad1",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D14_adapted\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D14_adapted/state.json",
+      "relative": "fits/D14_adapted/state.json",
+      "bytes": 5037,
+      "sha256": "8021de5c0ea4a1d7b8ffc63b4e735763c80f485568ce0b84fbf775bd568c128a",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D14_adapted\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D14_adapted/train_manifest.json",
+      "relative": "fits/D14_adapted/train_manifest.json",
+      "bytes": 28295,
+      "sha256": "23dbd520c6edba5d04474e4170105863fc8e7f8a77dd3fe7a97f1a60eb39ade1",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D14_adapted\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D14_adapted/training_receipt.json",
+      "relative": "fits/D14_adapted/training_receipt.json",
+      "bytes": 18695,
+      "sha256": "74b27eaf0866041c4ddb5760913d1aa6d326a471359113d6586a3d8b95270695",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D14_adapted\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D14_frozen/acceptance_attempt1.json",
+      "relative": "fits/D14_frozen/acceptance_attempt1.json",
+      "bytes": 347,
+      "sha256": "16976852430daa2fa85e36ed5f69d9c5618075b1fbbdb9ad4f303279a7fb6892",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D14_frozen\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D14_frozen/optimizer_steps.csv",
+      "relative": "fits/D14_frozen/optimizer_steps.csv",
+      "bytes": 163399,
+      "sha256": "255f83d17f010cb73fb84cfff6282049b16fc4223b8aaf55f17b90f31e3da12d",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D14_frozen\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D14_frozen/scoring_attempt1/scores.json",
+      "relative": "fits/D14_frozen/scoring_attempt1/scores.json",
+      "bytes": 240740,
+      "sha256": "bc9ab2027b1396920634323dac8502d0c25150fdb651cbc57c19fb08079980b1",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D14_frozen\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D14_frozen/state.json",
+      "relative": "fits/D14_frozen/state.json",
+      "bytes": 5036,
+      "sha256": "834b3e88f762f2797f61616c0787c4c8bfbe09c83896ce341234554d52023f1b",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D14_frozen\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D14_frozen/train_manifest.json",
+      "relative": "fits/D14_frozen/train_manifest.json",
+      "bytes": 28294,
+      "sha256": "49452e6c7e208f154b97b022516c614c9a43723ace3979a02dbb95d3805938c2",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D14_frozen\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D14_frozen/training_receipt.json",
+      "relative": "fits/D14_frozen/training_receipt.json",
+      "bytes": 14485,
+      "sha256": "9baf86dc5a059b911b7c26967224413afb52c88e40159c7f3e32d2bea2f727cb",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D14_frozen\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D23_adapted/acceptance_attempt1.json",
+      "relative": "fits/D23_adapted/acceptance_attempt1.json",
+      "bytes": 348,
+      "sha256": "94ce94416df0ce858a22780154481359cc47661fa7239c550edeedf21daa7b0e",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D23_adapted\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D23_adapted/optimizer_steps.csv",
+      "relative": "fits/D23_adapted/optimizer_steps.csv",
+      "bytes": 122492,
+      "sha256": "7057b8a6e582ed21237cceaaf440e1e9761d82d0b8cf2948e112347b74fb1c8d",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D23_adapted\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D23_adapted/scoring_attempt1/scores.json",
+      "relative": "fits/D23_adapted/scoring_attempt1/scores.json",
+      "bytes": 373357,
+      "sha256": "18d53c563248ec0ff295fac0e39a28e1a343fa69f287fe23b136afd2487da2be",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D23_adapted\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D23_adapted/state.json",
+      "relative": "fits/D23_adapted/state.json",
+      "bytes": 5037,
+      "sha256": "803f981693594da3fd70ca6c820162682492f26946f5bded9cc01902c9bd9e50",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D23_adapted\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D23_adapted/train_manifest.json",
+      "relative": "fits/D23_adapted/train_manifest.json",
+      "bytes": 21186,
+      "sha256": "c34516429578825658eb25c79c0f59023f42082da0c3cb394372bb27ffd77dc2",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D23_adapted\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D23_adapted/training_receipt.json",
+      "relative": "fits/D23_adapted/training_receipt.json",
+      "bytes": 18694,
+      "sha256": "e41256c4b1ab44bfe3db202069f3f97e28e272ba4ec787641681fac5d27823a1",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D23_adapted\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D23_frozen/acceptance_attempt1.json",
+      "relative": "fits/D23_frozen/acceptance_attempt1.json",
+      "bytes": 347,
+      "sha256": "a5a41738eb898430178be9195e0b681dd5cf1acc5a7829a8a50b6a67887f617d",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D23_frozen\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D23_frozen/optimizer_steps.csv",
+      "relative": "fits/D23_frozen/optimizer_steps.csv",
+      "bytes": 102608,
+      "sha256": "9fe141471d108397f9800394d6cd9c97c8f96eddf6d2123b583f5b509fe128de",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D23_frozen\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D23_frozen/scoring_attempt1/scores.json",
+      "relative": "fits/D23_frozen/scoring_attempt1/scores.json",
+      "bytes": 385528,
+      "sha256": "67b1d09134be0e13e0a93389f00fc2bff83ad7f67d590d26da75c34c042e0ae1",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D23_frozen\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D23_frozen/state.json",
+      "relative": "fits/D23_frozen/state.json",
+      "bytes": 5036,
+      "sha256": "abc4600a2f99a147b1e626d1d842943282bb0d93a3763098d5f76187f766dc58",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D23_frozen\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D23_frozen/train_manifest.json",
+      "relative": "fits/D23_frozen/train_manifest.json",
+      "bytes": 21185,
+      "sha256": "548b0b2ec408fedf45b4f2511a37f35fd48c543a0c4d5da0bc0ea6151cc79948",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D23_frozen\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D23_frozen/training_receipt.json",
+      "relative": "fits/D23_frozen/training_receipt.json",
+      "bytes": 14485,
+      "sha256": "c4f4705cb974dcc257f3d5f82efad294c756b82919b7582e9ad26718160349a7",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D23_frozen\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D24_adapted/acceptance_attempt1.json",
+      "relative": "fits/D24_adapted/acceptance_attempt1.json",
+      "bytes": 348,
+      "sha256": "6ea68b7e9ac1f555ebbe509f156875abf5ef68c88e5196bed089d0cc12cc49d9",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D24_adapted\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D24_adapted/optimizer_steps.csv",
+      "relative": "fits/D24_adapted/optimizer_steps.csv",
+      "bytes": 78680,
+      "sha256": "1853252dc69cde26d16f418d2c0cfeb4d99f33ed6ef60c65fbff2ecee64e4be9",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D24_adapted\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D24_adapted/scoring_attempt1/scores.json",
+      "relative": "fits/D24_adapted/scoring_attempt1/scores.json",
+      "bytes": 483863,
+      "sha256": "c0ea2b9edf13270f48c248ba3f16c9ebe82f7bbe5998358f1b6377f7586f5dc3",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D24_adapted\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D24_adapted/state.json",
+      "relative": "fits/D24_adapted/state.json",
+      "bytes": 5037,
+      "sha256": "aef409cb3ee31e6c3a9b79c38905f9ad55b9072728ba72b5c2747a64b7d92257",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D24_adapted\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D24_adapted/train_manifest.json",
+      "relative": "fits/D24_adapted/train_manifest.json",
+      "bytes": 14401,
+      "sha256": "a679b1c0818f6c66c1b2aa50e0bd147fd62fce3ecd9765ba3fbf57fa03963c04",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D24_adapted\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D24_adapted/training_receipt.json",
+      "relative": "fits/D24_adapted/training_receipt.json",
+      "bytes": 18693,
+      "sha256": "28723eff76c224a077390440179343115b1662ee5ea97defc2493e18232ecaf9",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D24_adapted\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D24_frozen/acceptance_attempt1.json",
+      "relative": "fits/D24_frozen/acceptance_attempt1.json",
+      "bytes": 347,
+      "sha256": "07a9485ba6c4b3c723d3211dc3be2033a972598161fbe6b6db44b0fa4e6d0ca7",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D24_frozen\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D24_frozen/optimizer_steps.csv",
+      "relative": "fits/D24_frozen/optimizer_steps.csv",
+      "bytes": 66335,
+      "sha256": "c8d2a87301d23cd37fcd1964da411fdeed6d5eb4955e3bf25e7280ebf436c669",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D24_frozen\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D24_frozen/scoring_attempt1/scores.json",
+      "relative": "fits/D24_frozen/scoring_attempt1/scores.json",
+      "bytes": 458339,
+      "sha256": "e2ab81abfbbdc8d2f921af564d8a4f1d2e0fca42180c1dadbd5895bcac21260a",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D24_frozen\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D24_frozen/state.json",
+      "relative": "fits/D24_frozen/state.json",
+      "bytes": 5036,
+      "sha256": "a9a77d0860cfd7d128a7f698bb296fe9c2b596b9803a5f4547d68603353b0146",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D24_frozen\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D24_frozen/train_manifest.json",
+      "relative": "fits/D24_frozen/train_manifest.json",
+      "bytes": 14400,
+      "sha256": "e0c618248883f14f7c121ef21e7b53e61b6175d66c5033391a2a178d1cf88e5a",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D24_frozen\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D24_frozen/training_receipt.json",
+      "relative": "fits/D24_frozen/training_receipt.json",
+      "bytes": 14485,
+      "sha256": "02a966d9102d3d1dc65e37aa271fd7fdce5a2dc112370df627acf0e46d7535ff",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D24_frozen\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D34_adapted/acceptance_attempt1.json",
+      "relative": "fits/D34_adapted/acceptance_attempt1.json",
+      "bytes": 348,
+      "sha256": "7dbd645822572df5975ffa61e29ddd78d6a0d491a60d8ef589f59562b29d42ba",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D34_adapted\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D34_adapted/optimizer_steps.csv",
+      "relative": "fits/D34_adapted/optimizer_steps.csv",
+      "bytes": 164450,
+      "sha256": "c55c46d6ea0505717d379295e6d9794392fb3bcc6d154871345482ee08f25b37",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D34_adapted\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D34_adapted/scoring_attempt1/scores.json",
+      "relative": "fits/D34_adapted/scoring_attempt1/scores.json",
+      "bytes": 283460,
+      "sha256": "d7c7ed092f0b404c7c343f28fca51b468444629c5f911d106152d2e5802498f8",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D34_adapted\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D34_adapted/state.json",
+      "relative": "fits/D34_adapted/state.json",
+      "bytes": 5037,
+      "sha256": "e5ce141afc98c4fc9f9fb071c6592d832872be2ea8bb060c7e84bf58f2be9ae2",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D34_adapted\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D34_adapted/train_manifest.json",
+      "relative": "fits/D34_adapted/train_manifest.json",
+      "bytes": 25053,
+      "sha256": "0a2eba869a3b85fdc5a480733f92d2f12993b52fe68820bbf58c3be2bccb44fc",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D34_adapted\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D34_adapted/training_receipt.json",
+      "relative": "fits/D34_adapted/training_receipt.json",
+      "bytes": 18695,
+      "sha256": "eb9115a084aab30324f460b5d195ad7aa40f005802ccc78c29a5fc32fd3cc782",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D34_adapted\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D34_frozen/acceptance_attempt1.json",
+      "relative": "fits/D34_frozen/acceptance_attempt1.json",
+      "bytes": 347,
+      "sha256": "44c20df4581e75b0d68dd25a2213374e8266fcd98e1f9157a7302143062f7b78",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D34_frozen\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D34_frozen/optimizer_steps.csv",
+      "relative": "fits/D34_frozen/optimizer_steps.csv",
+      "bytes": 136680,
+      "sha256": "d95a91df9a17fe733c53d1f0b7dd9c48e3a3c61b10559722cffb43f5652cc4bf",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D34_frozen\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D34_frozen/scoring_attempt1/scores.json",
+      "relative": "fits/D34_frozen/scoring_attempt1/scores.json",
+      "bytes": 308044,
+      "sha256": "426955eef349f5a81f7e85d56160b455e67f072caeffd74eeec83cbf0f6cbc2b",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D34_frozen\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D34_frozen/state.json",
+      "relative": "fits/D34_frozen/state.json",
+      "bytes": 5036,
+      "sha256": "9163473a36e4f513e09b971f5f1a3fba060cf648b4a1ab32d8f94abe5a251521",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D34_frozen\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D34_frozen/train_manifest.json",
+      "relative": "fits/D34_frozen/train_manifest.json",
+      "bytes": 25052,
+      "sha256": "4ab0cb3213da7184462ec2e77eaa904341ccaa67d2b418558755c5aa4c611b8b",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D34_frozen\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D34_frozen/training_receipt.json",
+      "relative": "fits/D34_frozen/training_receipt.json",
+      "bytes": 14484,
+      "sha256": "4c38b19fdbb065ab7b80ce57b76eb16a527e0193dc6af0fc15a4a102d6e34c34",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D34_frozen\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E0_adapted/acceptance_attempt1.json",
+      "relative": "fits/E0_adapted/acceptance_attempt1.json",
+      "bytes": 345,
+      "sha256": "73b04579bd28edc5efb1eb2f28cec08c53ac4ad907529a5171ee4b0b79f235cc",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E0_adapted\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E0_adapted/optimizer_steps.csv",
+      "relative": "fits/E0_adapted/optimizer_steps.csv",
+      "bytes": 316145,
+      "sha256": "1d347962fdb0eea69a7288af822f8be8960d3ac5b8ef0c84d4339334b31641a7",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E0_adapted\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E0_adapted/scoring_attempt1/scores.json",
+      "relative": "fits/E0_adapted/scoring_attempt1/scores.json",
+      "bytes": 7337,
+      "sha256": "e91600d96f5c1c31a48beecfdcc565d15920f5c215893e8f4c52f3411cfd2496",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E0_adapted\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E0_adapted/state.json",
+      "relative": "fits/E0_adapted/state.json",
+      "bytes": 5036,
+      "sha256": "a38dee3d5b9a70b83296c0ba2d0985803b24dc11f28f229aadfb6e1176b721c5",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E0_adapted\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E0_adapted/train_manifest.json",
+      "relative": "fits/E0_adapted/train_manifest.json",
+      "bytes": 44130,
+      "sha256": "3210c65a07785fc62a513d35351a2183dfab910e7cbfdcd98eb37eb86b0a23f5",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E0_adapted\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E0_adapted/training_receipt.json",
+      "relative": "fits/E0_adapted/training_receipt.json",
+      "bytes": 18694,
+      "sha256": "ebe62021585080399d624f256b0326b2c071bc038ed64ccc15efe22bc7094dbc",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E0_adapted\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E0_frozen/acceptance_attempt1.json",
+      "relative": "fits/E0_frozen/acceptance_attempt1.json",
+      "bytes": 344,
+      "sha256": "abeafa42847ce4969b18d01f5c2ffa5d0ebafd71d0c9697d9839ec0fe300e439",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E0_frozen\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E0_frozen/optimizer_steps.csv",
+      "relative": "fits/E0_frozen/optimizer_steps.csv",
+      "bytes": 261479,
+      "sha256": "a204dfc4613ffe51256d76020fa714873cea849d35c28f6c948942b30e740483",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E0_frozen\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E0_frozen/scoring_attempt1/scores.json",
+      "relative": "fits/E0_frozen/scoring_attempt1/scores.json",
+      "bytes": 7635,
+      "sha256": "8514b77a7749c0d42cd56cc05dc17b8489a23b6ce62a77290bc223aeeda25987",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E0_frozen\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E0_frozen/state.json",
+      "relative": "fits/E0_frozen/state.json",
+      "bytes": 5035,
+      "sha256": "4e82c37006fa7263529d1f8b4932ada95c46d994cc2b7ac5ba0efae0ba16aee1",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E0_frozen\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E0_frozen/train_manifest.json",
+      "relative": "fits/E0_frozen/train_manifest.json",
+      "bytes": 44129,
+      "sha256": "a60837340af04377fca2fc8903ceec008cf4e40060f378a3ab3c524cf7f4ac41",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E0_frozen\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E0_frozen/training_receipt.json",
+      "relative": "fits/E0_frozen/training_receipt.json",
+      "bytes": 14485,
+      "sha256": "14a52fd09642da687bae84843fdc035c38491be0f9795d8f547e4de94b7446b6",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E0_frozen\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E1_adapted/acceptance_attempt1.json",
+      "relative": "fits/E1_adapted/acceptance_attempt1.json",
+      "bytes": 346,
+      "sha256": "5a0a365da77323e2f240c1fb4d03a70fde68cc2612be6ef55094c006b6200974",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E1_adapted\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E1_adapted/optimizer_steps.csv",
+      "relative": "fits/E1_adapted/optimizer_steps.csv",
+      "bytes": 293371,
+      "sha256": "e3330911b70a5b8099eca740fe96c56958f776a17ef2edb395ef0ddd351bab0a",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E1_adapted\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E1_adapted/scoring_attempt1/scores.json",
+      "relative": "fits/E1_adapted/scoring_attempt1/scores.json",
+      "bytes": 46808,
+      "sha256": "946f81a71a8ff4113a7f0c1dab523826ab4064773e9b03829870dc9342aeb114",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E1_adapted\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E1_adapted/state.json",
+      "relative": "fits/E1_adapted/state.json",
+      "bytes": 5036,
+      "sha256": "220602eee650e7cfb825cbb41f5960a8652129bdcd4f5d957458c8428cf0320f",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E1_adapted\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E1_adapted/train_manifest.json",
+      "relative": "fits/E1_adapted/train_manifest.json",
+      "bytes": 41430,
+      "sha256": "83ef5addbb40f69d1f8df3ff2db9bca2df1fa31004092d643467bf057a797f0c",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E1_adapted\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E1_adapted/training_receipt.json",
+      "relative": "fits/E1_adapted/training_receipt.json",
+      "bytes": 18694,
+      "sha256": "dde92396b3e0f47c8a9adf1caedf718ded71f4c3d0bb6c1e89cfe442e464963a",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E1_adapted\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E1_frozen/acceptance_attempt1.json",
+      "relative": "fits/E1_frozen/acceptance_attempt1.json",
+      "bytes": 345,
+      "sha256": "62c6db50fd5429a3f9c53e77502ad9471c94b9f85398fff8f2860ee30f017c56",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E1_frozen\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E1_frozen/optimizer_steps.csv",
+      "relative": "fits/E1_frozen/optimizer_steps.csv",
+      "bytes": 243199,
+      "sha256": "75dec0572490f3ec37c229209f4058d15a3db671a36b1ccebac8ecd7dc380813",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E1_frozen\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E1_frozen/scoring_attempt1/scores.json",
+      "relative": "fits/E1_frozen/scoring_attempt1/scores.json",
+      "bytes": 50154,
+      "sha256": "179720fc44bdb276d59e521a4aaafa61c6228d9ae44baa8b50959069a7519db2",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E1_frozen\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E1_frozen/state.json",
+      "relative": "fits/E1_frozen/state.json",
+      "bytes": 5035,
+      "sha256": "e1d0e387399c0c7d850761ab54dd54f95828989914de819b364a1dbd5e3167f3",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E1_frozen\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E1_frozen/train_manifest.json",
+      "relative": "fits/E1_frozen/train_manifest.json",
+      "bytes": 41429,
+      "sha256": "ee4bb3deec0de8621796a7dd22c234f8e7eed084e77937c10da0b29853ced181",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E1_frozen\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E1_frozen/training_receipt.json",
+      "relative": "fits/E1_frozen/training_receipt.json",
+      "bytes": 14454,
+      "sha256": "d0e6e20ab9ba90c626a02def14b45aaca57f20ffb8d8bae203d897f9b2ea23af",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E1_frozen\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E2_adapted/acceptance_attempt1.json",
+      "relative": "fits/E2_adapted/acceptance_attempt1.json",
+      "bytes": 347,
+      "sha256": "eb255e4cd70fcefda9f08a175d4b73e5c19bd7225c1961db760f1ca4431d7071",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E2_adapted\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E2_adapted/optimizer_steps.csv",
+      "relative": "fits/E2_adapted/optimizer_steps.csv",
+      "bytes": 175894,
+      "sha256": "11158ef46e522328ae477448959b1eca634d5a847fecaaf8301c09b8e0f42a9e",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E2_adapted\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E2_adapted/scoring_attempt1/scores.json",
+      "relative": "fits/E2_adapted/scoring_attempt1/scores.json",
+      "bytes": 259279,
+      "sha256": "83f48138f9b5908190dd21ac582661c540b240c77f3c3aa76e912922e4b340a0",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E2_adapted\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E2_adapted/state.json",
+      "relative": "fits/E2_adapted/state.json",
+      "bytes": 5036,
+      "sha256": "eecc9e3532f1804be33699e2122132d8494a49a242c3dc24fd2eda40e95b20e3",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E2_adapted\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E2_adapted/train_manifest.json",
+      "relative": "fits/E2_adapted/train_manifest.json",
+      "bytes": 27535,
+      "sha256": "e76c914b710ab121160fc60b9898a661af868e1732c9ae2aa82187d28629a581",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E2_adapted\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E2_adapted/training_receipt.json",
+      "relative": "fits/E2_adapted/training_receipt.json",
+      "bytes": 18693,
+      "sha256": "3c7e65ecbacf75d7a6e617806ea822fa61a189b6786e4a6991613d025c753555",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E2_adapted\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E2_frozen/acceptance_attempt1.json",
+      "relative": "fits/E2_frozen/acceptance_attempt1.json",
+      "bytes": 346,
+      "sha256": "bc98a9c69fde1b23c7532c0e18b280dd9f4b29eb3569f3d0349d61eb051641cf",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E2_frozen\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E2_frozen/optimizer_steps.csv",
+      "relative": "fits/E2_frozen/optimizer_steps.csv",
+      "bytes": 146828,
+      "sha256": "bbfb6d64b243384d76167d319ea7ad442d7abec6d78143e303e04df43ad26360",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E2_frozen\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E2_frozen/scoring_attempt1/scores.json",
+      "relative": "fits/E2_frozen/scoring_attempt1/scores.json",
+      "bytes": 270573,
+      "sha256": "b0a4141a337077ff3fdbe9e467e01d3dd1d5e5fb0f2449e4e47a8a6aaeb0ba64",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E2_frozen\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E2_frozen/state.json",
+      "relative": "fits/E2_frozen/state.json",
+      "bytes": 5035,
+      "sha256": "f8db4941fd6b3d3c87d937b70233397ddb440f3816ba33d843b26968b22b1141",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E2_frozen\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E2_frozen/train_manifest.json",
+      "relative": "fits/E2_frozen/train_manifest.json",
+      "bytes": 27534,
+      "sha256": "ccd8348e399438c9b36d16ff2ffcc4fb22801549fe3e06b0cbdfbdafa5bf2e4f",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E2_frozen\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E2_frozen/training_receipt.json",
+      "relative": "fits/E2_frozen/training_receipt.json",
+      "bytes": 14484,
+      "sha256": "1de559fc205e13bd13b771d80d4c9053ffdd009ec85452f6bb7e48e9e92c6fa8",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E2_frozen\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E3_adapted/acceptance_attempt1.json",
+      "relative": "fits/E3_adapted/acceptance_attempt1.json",
+      "bytes": 347,
+      "sha256": "a3ef02ee42480067d6f290e503750f30e4e4bd926478573d37d154e1b57c0e1a",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E3_adapted\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E3_adapted/optimizer_steps.csv",
+      "relative": "fits/E3_adapted/optimizer_steps.csv",
+      "bytes": 265106,
+      "sha256": "a7670f3c87eb4c933672c104e0688ff47609447b8dacdc889668585cf6b16aba",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E3_adapted\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E3_adapted/scoring_attempt1/scores.json",
+      "relative": "fits/E3_adapted/scoring_attempt1/scores.json",
+      "bytes": 102441,
+      "sha256": "fdd68ae1b28f4afbb7e5c8e2d47a63e869fe85d9f275885f819a1a78cb2263d0",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E3_adapted\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E3_adapted/state.json",
+      "relative": "fits/E3_adapted/state.json",
+      "bytes": 5036,
+      "sha256": "8af0bf201381ed350a9ab8af80d686dd1e02df4359603ea7fd2d18c2431f1a3c",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E3_adapted\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E3_adapted/train_manifest.json",
+      "relative": "fits/E3_adapted/train_manifest.json",
+      "bytes": 38187,
+      "sha256": "ebb14bd6512ca26a68110b44e0e11dbddf9a2efd984133711748d4d4c16c1fdf",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E3_adapted\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E3_adapted/training_receipt.json",
+      "relative": "fits/E3_adapted/training_receipt.json",
+      "bytes": 18693,
+      "sha256": "f6f91076e418c8a6af2e5071527ba682aef9c764394091ea266c91f098d86200",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E3_adapted\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E3_frozen/acceptance_attempt1.json",
+      "relative": "fits/E3_frozen/acceptance_attempt1.json",
+      "bytes": 346,
+      "sha256": "4646a97cdd84b4e63dfbe37ac1ff106f55ce23d854c0e13faf17aa5fcb43dd59",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E3_frozen\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E3_frozen/optimizer_steps.csv",
+      "relative": "fits/E3_frozen/optimizer_steps.csv",
+      "bytes": 219019,
+      "sha256": "4016e573c2e0cdf70f0c4425777a421ffd0b756aac27673ca9f6adef7e5562a2",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E3_frozen\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E3_frozen/scoring_attempt1/scores.json",
+      "relative": "fits/E3_frozen/scoring_attempt1/scores.json",
+      "bytes": 118826,
+      "sha256": "e25640814d6989c4d5c127490e195c3d898dc64d2286d20f5d69297ddde6258c",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E3_frozen\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E3_frozen/state.json",
+      "relative": "fits/E3_frozen/state.json",
+      "bytes": 5035,
+      "sha256": "82485bb6dd259b751f31c2d37d05836082117c4775852fcb1f0f2818f5585d0e",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E3_frozen\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E3_frozen/train_manifest.json",
+      "relative": "fits/E3_frozen/train_manifest.json",
+      "bytes": 38186,
+      "sha256": "2c839ea08fdebb1fe23ec0a279a4e7aef940a66810c858cfc06dedb89bda7359",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E3_frozen\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E3_frozen/training_receipt.json",
+      "relative": "fits/E3_frozen/training_receipt.json",
+      "bytes": 14485,
+      "sha256": "15d9749337b31742318f416c4ea7836a90943abf169f8301199cda56a61f68be",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E3_frozen\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E4_adapted/acceptance_attempt1.json",
+      "relative": "fits/E4_adapted/acceptance_attempt1.json",
+      "bytes": 347,
+      "sha256": "67a1c7523f8d4aae8906aa7cd474b2e95874ccb4b69e562bf2c2344043d31704",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E4_adapted\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E4_adapted/optimizer_steps.csv",
+      "relative": "fits/E4_adapted/optimizer_steps.csv",
+      "bytes": 220036,
+      "sha256": "d9b321cf7e9de71f2f22c72ddb05e530ea9099fe526cd2b2219a4f8c445cfcda",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E4_adapted\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E4_adapted/scoring_attempt1/scores.json",
+      "relative": "fits/E4_adapted/scoring_attempt1/scores.json",
+      "bytes": 183061,
+      "sha256": "4e1fb817f778704ff5bd202b1143806948417f36f225190fbf94b1cc319ed580",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E4_adapted\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E4_adapted/state.json",
+      "relative": "fits/E4_adapted/state.json",
+      "bytes": 5036,
+      "sha256": "24a4ebefeea6c2f5c74a684aba27c181de35aea06ff8e1f9d0a0684c9163c580",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E4_adapted\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E4_adapted/train_manifest.json",
+      "relative": "fits/E4_adapted/train_manifest.json",
+      "bytes": 31401,
+      "sha256": "56bc058a53d1c0235dc5b5eb158893d2ab6f7232cdbc6a4e04983a54e919a075",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E4_adapted\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E4_adapted/training_receipt.json",
+      "relative": "fits/E4_adapted/training_receipt.json",
+      "bytes": 18694,
+      "sha256": "cdb631a36c72fc096757aa34f4786a02b94b4ab6d81463a9625b9aae351220f5",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E4_adapted\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E4_frozen/acceptance_attempt1.json",
+      "relative": "fits/E4_frozen/acceptance_attempt1.json",
+      "bytes": 346,
+      "sha256": "31904da9da1bd5a92f458eebb11979a2c78c9b963b982d3cbbb93c213c18c2da",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E4_frozen\\acceptance_attempt1.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E4_frozen/optimizer_steps.csv",
+      "relative": "fits/E4_frozen/optimizer_steps.csv",
+      "bytes": 182116,
+      "sha256": "ee011a99c7290626056223a43c914328130b3d4269c8d2fa89b806592e85673e",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E4_frozen\\optimizer_steps.csv"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E4_frozen/scoring_attempt1/scores.json",
+      "relative": "fits/E4_frozen/scoring_attempt1/scores.json",
+      "bytes": 194044,
+      "sha256": "c1af8ddb9ce0c1987144d77b8c063289e8f1ca4c63d2d57a2a0880acf304d2b6",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E4_frozen\\scoring_attempt1\\scores.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E4_frozen/state.json",
+      "relative": "fits/E4_frozen/state.json",
+      "bytes": 5035,
+      "sha256": "06c3ffb0440acc481889de416b4597d56f886bc21f41b8e4c2c70814e58480bf",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E4_frozen\\state.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E4_frozen/train_manifest.json",
+      "relative": "fits/E4_frozen/train_manifest.json",
+      "bytes": 31400,
+      "sha256": "bd0f080fc82e5eea3ea5f2392e57715c1c889261f1ed43f1c8e8aa7f3aa4dfd9",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E4_frozen\\train_manifest.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E4_frozen/training_receipt.json",
+      "relative": "fits/E4_frozen/training_receipt.json",
+      "bytes": 14484,
+      "sha256": "0274b06f64e3b54ea0da7ab0b43ce7206bc3c44229553a4038ca8676c5a18ead",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E4_frozen\\training_receipt.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/gpu_budget.json",
+      "relative": "gpu_budget.json",
+      "bytes": 1690,
+      "sha256": "7d3ec0203d9d12b9109ddc7feab84ce4a0b07e043a77f567df9c5412b160f703",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\gpu_budget.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/gpu_budget_closed_20261007.json",
+      "relative": "gpu_budget_closed_20261007.json",
+      "bytes": 2235,
+      "sha256": "1255d0d06f0ef0566a6840c93df02d6b75fe878df7343d50d6be8fe61a61c33d",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\gpu_budget_closed_20261007.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_D01_adapted.log",
+      "relative": "logs/fit_D01_adapted.log",
+      "bytes": 1176,
+      "sha256": "3a07b270c976d6796e3de893d22807578dcdd85fc4a44dd2a8776c64595c36d4",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_D01_adapted.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_D01_frozen.log",
+      "relative": "logs/fit_D01_frozen.log",
+      "bytes": 1154,
+      "sha256": "9bdd26a501e9a16716f049373a5425948093bc65c56e1368080298c975f9a78c",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_D01_frozen.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_D02_adapted.log",
+      "relative": "logs/fit_D02_adapted.log",
+      "bytes": 1169,
+      "sha256": "bbbd044631a85146b2663bb85d8e8785884a3d390ef5c360740d33fbe9602523",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_D02_adapted.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_D02_frozen.log",
+      "relative": "logs/fit_D02_frozen.log",
+      "bytes": 1147,
+      "sha256": "2002bf7de9c65c749fd56d4b4fa265cc481cf8821b7d42426a490f80f14039cf",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_D02_frozen.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_D03_adapted.log",
+      "relative": "logs/fit_D03_adapted.log",
+      "bytes": 1175,
+      "sha256": "9a55a67489d8cee556d6b173a5c24f82ab142f099162c7d945d6c25ad6e3bb2a",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_D03_adapted.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_D03_frozen.log",
+      "relative": "logs/fit_D03_frozen.log",
+      "bytes": 1160,
+      "sha256": "881d1b2b1309e430a0647a7d8a5fc793594294b7706bded79d570efb17006316",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_D03_frozen.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_D04_adapted.log",
+      "relative": "logs/fit_D04_adapted.log",
+      "bytes": 1179,
+      "sha256": "ffe9eed03112788df744533df2442bc950a7c71a35df27d9901f16e0a8e98984",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_D04_adapted.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_D04_frozen.log",
+      "relative": "logs/fit_D04_frozen.log",
+      "bytes": 1157,
+      "sha256": "0ea44d55856e98777493c8ddd407935c6594a6f38e13db81509d138a13a4b6b5",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_D04_frozen.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_D12_adapted.log",
+      "relative": "logs/fit_D12_adapted.log",
+      "bytes": 1168,
+      "sha256": "da2f84570677b25af66b1e9e9650542d4047b0157e0379b4982eb4f3cdc15dc9",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_D12_adapted.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_D12_frozen.log",
+      "relative": "logs/fit_D12_frozen.log",
+      "bytes": 1146,
+      "sha256": "3e1b475f75e7589c023b31780deb1545d68ec78b4a3841c1f9cf117757fc03cd",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_D12_frozen.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_D13_adapted.log",
+      "relative": "logs/fit_D13_adapted.log",
+      "bytes": 1181,
+      "sha256": "a6d3e7ebc9c090ec0ec161339a1e3da4ca2b855b31546f8158df23fd1feb5e01",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_D13_adapted.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_D13_frozen.log",
+      "relative": "logs/fit_D13_frozen.log",
+      "bytes": 1159,
+      "sha256": "884ba5255f0907f5788adc105ecc8734efe6457e5841e01479718b65eb7d6f28",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_D13_frozen.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_D14_adapted.log",
+      "relative": "logs/fit_D14_adapted.log",
+      "bytes": 1178,
+      "sha256": "783371720a832ea152668a474c7319ac8dfc1108deacebad1440862d319d23a6",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_D14_adapted.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_D14_frozen.log",
+      "relative": "logs/fit_D14_frozen.log",
+      "bytes": 1155,
+      "sha256": "1b44dd0a915c32bff9a08e07b660a754fb51ea65a1a280e904eab487173e2c0c",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_D14_frozen.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_D23_adapted.log",
+      "relative": "logs/fit_D23_adapted.log",
+      "bytes": 1164,
+      "sha256": "0b8fb55c0acafeec336ebecc485acf934243dffbc741e7430f4b245b6785f1d5",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_D23_adapted.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_D23_frozen.log",
+      "relative": "logs/fit_D23_frozen.log",
+      "bytes": 1142,
+      "sha256": "01d04e857247ee376e56b937fff3f9ef4b358701944b6d65629ed23eedcff56e",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_D23_frozen.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_D24_adapted.log",
+      "relative": "logs/fit_D24_adapted.log",
+      "bytes": 1161,
+      "sha256": "e1da14b4b6e430d17494ddfa8fed1c0a3a5af121f347e8d795aa5592bf0adf74",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_D24_adapted.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_D24_frozen.log",
+      "relative": "logs/fit_D24_frozen.log",
+      "bytes": 1139,
+      "sha256": "d9106c7648d7ccfb4157c8386cd19fc7e207c57afe6bf3861a230c66ee155829",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_D24_frozen.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_D34_adapted.log",
+      "relative": "logs/fit_D34_adapted.log",
+      "bytes": 1176,
+      "sha256": "2f933b60a3deab3f0296377518fcc5f4d6ff48841ebe6c71102aa55f27c30766",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_D34_adapted.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_D34_frozen.log",
+      "relative": "logs/fit_D34_frozen.log",
+      "bytes": 1154,
+      "sha256": "bb57db28404e6c6a6b8e30f72c1ce0422475b17ad6be74c2592c1aeb8930332b",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_D34_frozen.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_E0_adapted.log",
+      "relative": "logs/fit_E0_adapted.log",
+      "bytes": 1161,
+      "sha256": "84a4b5d39254089df539848fa40f9e31ff7b905ad4c572ce1cadb8ff470469f4",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_E0_adapted.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_E0_frozen.log",
+      "relative": "logs/fit_E0_frozen.log",
+      "bytes": 1139,
+      "sha256": "07d226f7818b01e85c952e7e605b2f10bf08869a9a06bcb2214108e90113d896",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_E0_frozen.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_E1_adapted.log",
+      "relative": "logs/fit_E1_adapted.log",
+      "bytes": 1158,
+      "sha256": "d236d5d48824526967deb8a5898b3ec1109681a6869cdab712882f5f66e8a01b",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_E1_adapted.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_E1_frozen.log",
+      "relative": "logs/fit_E1_frozen.log",
+      "bytes": 1139,
+      "sha256": "8e47ea9987eba1fc21a3607a4992c3028c7e095aaa58fda3b9390d655bfbf823",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_E1_frozen.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_E2_adapted.log",
+      "relative": "logs/fit_E2_adapted.log",
+      "bytes": 1148,
+      "sha256": "902076361d5739cfad27cb42ca97e9720eb2eb95da950df615768a28e70663d3",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_E2_adapted.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_E2_frozen.log",
+      "relative": "logs/fit_E2_frozen.log",
+      "bytes": 1126,
+      "sha256": "dd3c995f8a684e99c1d542a898aadc8dba83d786560ee9933299f83d78f6a926",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_E2_frozen.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_E3_adapted.log",
+      "relative": "logs/fit_E3_adapted.log",
+      "bytes": 1160,
+      "sha256": "98c501ff461286747a07db1238420325d726261dff21b6b108f3ee0662e04740",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_E3_adapted.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_E3_frozen.log",
+      "relative": "logs/fit_E3_frozen.log",
+      "bytes": 1138,
+      "sha256": "e6872abc7592b233865c395409ea8b7ea730674081efd82fe282fbee78d1c549",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_E3_frozen.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_E4_adapted.log",
+      "relative": "logs/fit_E4_adapted.log",
+      "bytes": 1156,
+      "sha256": "7bfe3e6a75b24c203c9f7b4d6dc11acc147f5e586dfd69302fd53d57d5426a97",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_E4_adapted.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/fit_E4_frozen.log",
+      "relative": "logs/fit_E4_frozen.log",
+      "bytes": 1134,
+      "sha256": "51d8ce81d8469eb04e8dc989a84a2dc1d3ead8fcc30af5bd78a807d9a3556472",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\fit_E4_frozen.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/logs/pipeline.log",
+      "relative": "logs/pipeline.log",
+      "bytes": 6423,
+      "sha256": "194636a08366c1ed88c68c505579c21fee1c4b98893299e3be0864f515e7616a",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\logs\\pipeline.log"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/monitoring_log_20261007.md",
+      "relative": "monitoring_log_20261007.md",
+      "bytes": 51889,
+      "sha256": "768dd687c802e32d1cdfebb803effddd4e27f3847e277d48a3d9b98aa1cc4c43",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\monitoring_log_20261007.md"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/ops/init_ledger.py",
+      "relative": "ops/init_ledger.py",
+      "bytes": 2804,
+      "sha256": "287aa169b162287caba37ccbbf8085646acadf252bf1160bb19668b29dcb5d34",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\ops\\init_ledger.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/ops/pipeline.sh",
+      "relative": "ops/pipeline.sh",
+      "bytes": 2279,
+      "sha256": "f0e8f5e82eb294bd848e136c0f4de5dfd13a7a33bb6440509a01ad30c9b52501",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\ops\\pipeline.sh"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/ops/pipeline_prepare.py",
+      "relative": "ops/pipeline_prepare.py",
+      "bytes": 2974,
+      "sha256": "745237762f09193563d34d08e8f8e2fb55c870f49c8b7a169b47dba43de97570",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\ops\\pipeline_prepare.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/ops/run_fits.py",
+      "relative": "ops/run_fits.py",
+      "bytes": 4030,
+      "sha256": "7abe80d162be75b705fc5683f969a9e02b691590ef49224d9c3fe41443274167",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\ops\\run_fits.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/ops/status.py",
+      "relative": "ops/status.py",
+      "bytes": 1870,
+      "sha256": "c40c39c1f8b49b97c480c5de28ff2f355d8a750cd96ee3cfe6967b462c578d4b",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\ops\\status.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/ops/verify_and_unpack.py",
+      "relative": "ops/verify_and_unpack.py",
+      "bytes": 1208,
+      "sha256": "8ab0ec18a331cf6101c9192bd8088eff68ff075b09188fbbcf2263d761c286a1",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\ops\\verify_and_unpack.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_20261006/__init__.py",
+      "relative": "project/scripts/local_visual_adaptation_20261006/__init__.py",
+      "bytes": 78,
+      "sha256": "c5daf64cd4cf7bb741ba124b71e68f11eb1563bdcb78696c37abb387ba186967",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_20261006\\__init__.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_20261006/data.py",
+      "relative": "project/scripts/local_visual_adaptation_20261006/data.py",
+      "bytes": 5507,
+      "sha256": "85554895385e9710d14baf85af3e796819af0b277ee43f5ebcabe0957854fa85",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_20261006\\data.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_20261006/model.py",
+      "relative": "project/scripts/local_visual_adaptation_20261006/model.py",
+      "bytes": 1899,
+      "sha256": "b4d84ecdf6a20191fa54074b4be53c27379c5b9f19f1312efa3955ecb16b49c5",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_20261006\\model.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_rev2_20261007/__init__.py",
+      "relative": "project/scripts/local_visual_adaptation_rev2_20261007/__init__.py",
+      "bytes": 91,
+      "sha256": "ed9d0d512523d2e9392c16c2183acf42637cbce4239cb502f0a0717b392f1f60",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_rev2_20261007\\__init__.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_rev2_20261007/acceptance.py",
+      "relative": "project/scripts/local_visual_adaptation_rev2_20261007/acceptance.py",
+      "bytes": 23233,
+      "sha256": "4bca1f80f37ebc8f29bdf4ab54b12c6812e0b39d9f65370bdf2abc0cb2a4fcbf",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_rev2_20261007\\acceptance.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_rev2_20261007/cache.py",
+      "relative": "project/scripts/local_visual_adaptation_rev2_20261007/cache.py",
+      "bytes": 8258,
+      "sha256": "5bf76d4ca6c7c4ca84db47e729ed0020ab63fb98f7dfbd8b3867c025f484d331",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_rev2_20261007\\cache.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_rev2_20261007/common.py",
+      "relative": "project/scripts/local_visual_adaptation_rev2_20261007/common.py",
+      "bytes": 12592,
+      "sha256": "cb4ef77bff207d228b5d457647153cbeb38f6219b5fd3f5b2a32c621477a2fcd",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_rev2_20261007\\common.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_rev2_20261007/engineering.py",
+      "relative": "project/scripts/local_visual_adaptation_rev2_20261007/engineering.py",
+      "bytes": 11344,
+      "sha256": "f83e524d4cde3f3bf9b7e85f8195547e49983bb38257ff500eb61aa4a9902d0f",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_rev2_20261007\\engineering.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_rev2_20261007/evaluate.py",
+      "relative": "project/scripts/local_visual_adaptation_rev2_20261007/evaluate.py",
+      "bytes": 15141,
+      "sha256": "747281d5e5e1684eaa6988dceb6da4df17ca32a03ad1b4f6bc6c85d66c837d20",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_rev2_20261007\\evaluate.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_rev2_20261007/model.py",
+      "relative": "project/scripts/local_visual_adaptation_rev2_20261007/model.py",
+      "bytes": 3263,
+      "sha256": "38d888f0c22ca876620f8c7d8d7a83b2e7ad70f23e2ff908d72005498525f433",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_rev2_20261007\\model.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_rev2_20261007/pack.py",
+      "relative": "project/scripts/local_visual_adaptation_rev2_20261007/pack.py",
+      "bytes": 8969,
+      "sha256": "ed323b61caca37387b1975b4fcde6660ed7f1b92d917a047c53575d754d3dff7",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_rev2_20261007\\pack.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_rev2_20261007/seal.py",
+      "relative": "project/scripts/local_visual_adaptation_rev2_20261007/seal.py",
+      "bytes": 2492,
+      "sha256": "3e937036a620c44ebed39b6323944cbad5a7f0d6d8e6386c96d526aeeca91665",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_rev2_20261007\\seal.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_rev2_20261007/train.py",
+      "relative": "project/scripts/local_visual_adaptation_rev2_20261007/train.py",
+      "bytes": 14578,
+      "sha256": "8eac455da165715fa085158a870a30bf5ee63a223cbd910194288eb3ece83431",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_rev2_20261007\\train.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/metric_advancement_execution_20261007/__init__.py",
+      "relative": "project/scripts/metric_advancement_execution_20261007/__init__.py",
+      "bytes": 86,
+      "sha256": "ac0c000da1d9d0db323840f6369c2c9c10ca1f2407eb64125faac309e9ecd38a",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\metric_advancement_execution_20261007\\__init__.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/metric_advancement_execution_20261007/budget.py",
+      "relative": "project/scripts/metric_advancement_execution_20261007/budget.py",
+      "bytes": 9850,
+      "sha256": "1d838de4660b8b3120f91e63d76261feb539ea9653849945fdc9b844baf1ff4c",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\metric_advancement_execution_20261007\\budget.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/metric_advancement_execution_20261007/protect.py",
+      "relative": "project/scripts/metric_advancement_execution_20261007/protect.py",
+      "bytes": 5037,
+      "sha256": "c300b0366fa91113690d1314488737e49622c03690d14cfbd1a434d034b4895d",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\metric_advancement_execution_20261007\\protect.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/results_index.json",
+      "relative": "results_index.json",
+      "bytes": 85008,
+      "sha256": "743ce869c10bc08d148d030f1847f859afc2947bdb56e5cfa8aa2e5303062e01",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\results_index.json"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/stage_authorization.json",
+      "relative": "stage_authorization.json",
+      "bytes": 844,
+      "sha256": "dd57871816c284382162ac1b86b469636de82bff083ad92a85acfcd1f211bf96",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\stage_authorization.json"
+    }
+  ],
+  "tier2_adapted_weights": [
+    {
+      "task": "E0",
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E0_adapted/last.pt",
+      "bytes": 372763283,
+      "sha256": "6c567e7bb76b40313fb18b151a69985ed55a90447c7344e23a7c6ecd42f5175f",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E0_adapted\\last.pt"
+    },
+    {
+      "task": "E1",
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E1_adapted/last.pt",
+      "bytes": 372763283,
+      "sha256": "3e513f2b62c64847476b3f774abae214c1bcd02d730954df5d19121290759cef",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E1_adapted\\last.pt"
+    },
+    {
+      "task": "E2",
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E2_adapted/last.pt",
+      "bytes": 372763283,
+      "sha256": "f6749e6ad24c9fa7c39cf8c367834cfe79ec7cc491246aaf80a1d62100c964c2",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E2_adapted\\last.pt"
+    },
+    {
+      "task": "E3",
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E3_adapted/last.pt",
+      "bytes": 372763283,
+      "sha256": "9794b97e2c97ecd18cd825d0d9c2787b9bb98dd0a16b9d36e835d4dfeeb4cf1d",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E3_adapted\\last.pt"
+    },
+    {
+      "task": "E4",
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E4_adapted/last.pt",
+      "bytes": 372763283,
+      "sha256": "5e642d69781730f28e73e78385a7b3a76a1048b88f5adbf9f0ec9fd58e3ebd0e",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\E4_adapted\\last.pt"
+    },
+    {
+      "task": "D01",
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D01_adapted/last.pt",
+      "bytes": 372763283,
+      "sha256": "4c588f99d6fc74cc89afbcc520d7a2778bb86c66208ad2b9bfab9c301ad032be",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D01_adapted\\last.pt"
+    },
+    {
+      "task": "D02",
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D02_adapted/last.pt",
+      "bytes": 372763283,
+      "sha256": "25ea58d8d0b658eeb78488b6b498960b17cd113c46762953e731aa4a3b111cff",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D02_adapted\\last.pt"
+    },
+    {
+      "task": "D03",
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D03_adapted/last.pt",
+      "bytes": 372763283,
+      "sha256": "801b968806748020bed02bd538b6a381c5539330dceeaf37055e4b856156b2fc",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D03_adapted\\last.pt"
+    },
+    {
+      "task": "D04",
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D04_adapted/last.pt",
+      "bytes": 372763283,
+      "sha256": "1679895c5397815a0e74d965cdb59765f4699bc8a1de720779184715fe2b412f",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D04_adapted\\last.pt"
+    },
+    {
+      "task": "D12",
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D12_adapted/last.pt",
+      "bytes": 372763283,
+      "sha256": "4cabff4ab0d35c4193f502b3b747c88a9eb2afd2c7c140550ad1a704476a116b",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D12_adapted\\last.pt"
+    },
+    {
+      "task": "D13",
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D13_adapted/last.pt",
+      "bytes": 372763283,
+      "sha256": "be979ba6bd3f90f6423cd469796bebf3be8845c2489ce847e7d1ccb08720bb9c",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D13_adapted\\last.pt"
+    },
+    {
+      "task": "D14",
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D14_adapted/last.pt",
+      "bytes": 372763283,
+      "sha256": "1b90df7339d506a654e770a8e6ff64b6beef29aa7e4f4eaa31bdbeaa64966455",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D14_adapted\\last.pt"
+    },
+    {
+      "task": "D23",
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D23_adapted/last.pt",
+      "bytes": 372763283,
+      "sha256": "e4d4cf097d7ad04ca92cd9960e14dbcf18207dbef286d75e9e5a59afe8f29060",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D23_adapted\\last.pt"
+    },
+    {
+      "task": "D24",
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D24_adapted/last.pt",
+      "bytes": 372763283,
+      "sha256": "78c9431f7873ebd63ec330483ea8c8756978ff29bf9320c02ac4aa786b12cf22",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D24_adapted\\last.pt"
+    },
+    {
+      "task": "D34",
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D34_adapted/last.pt",
+      "bytes": 372763283,
+      "sha256": "086f713aa1dc88a7f0c6aa6b97ce563438bda79e18e80bcbeb7894d411db1208",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\fits\\D34_adapted\\last.pt"
+    }
+  ],
+  "rev2_source_pinned": [
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_rev2_20261007/__init__.py",
+      "relative": "project/scripts/local_visual_adaptation_rev2_20261007/__init__.py",
+      "bytes": 91,
+      "sha256": "ed9d0d512523d2e9392c16c2183acf42637cbce4239cb502f0a0717b392f1f60",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_rev2_20261007\\__init__.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_rev2_20261007/acceptance.py",
+      "relative": "project/scripts/local_visual_adaptation_rev2_20261007/acceptance.py",
+      "bytes": 23233,
+      "sha256": "4bca1f80f37ebc8f29bdf4ab54b12c6812e0b39d9f65370bdf2abc0cb2a4fcbf",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_rev2_20261007\\acceptance.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_rev2_20261007/cache.py",
+      "relative": "project/scripts/local_visual_adaptation_rev2_20261007/cache.py",
+      "bytes": 8258,
+      "sha256": "5bf76d4ca6c7c4ca84db47e729ed0020ab63fb98f7dfbd8b3867c025f484d331",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_rev2_20261007\\cache.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_rev2_20261007/common.py",
+      "relative": "project/scripts/local_visual_adaptation_rev2_20261007/common.py",
+      "bytes": 12592,
+      "sha256": "cb4ef77bff207d228b5d457647153cbeb38f6219b5fd3f5b2a32c621477a2fcd",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_rev2_20261007\\common.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_rev2_20261007/engineering.py",
+      "relative": "project/scripts/local_visual_adaptation_rev2_20261007/engineering.py",
+      "bytes": 11344,
+      "sha256": "f83e524d4cde3f3bf9b7e85f8195547e49983bb38257ff500eb61aa4a9902d0f",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_rev2_20261007\\engineering.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_rev2_20261007/evaluate.py",
+      "relative": "project/scripts/local_visual_adaptation_rev2_20261007/evaluate.py",
+      "bytes": 15141,
+      "sha256": "747281d5e5e1684eaa6988dceb6da4df17ca32a03ad1b4f6bc6c85d66c837d20",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_rev2_20261007\\evaluate.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_rev2_20261007/model.py",
+      "relative": "project/scripts/local_visual_adaptation_rev2_20261007/model.py",
+      "bytes": 3263,
+      "sha256": "38d888f0c22ca876620f8c7d8d7a83b2e7ad70f23e2ff908d72005498525f433",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_rev2_20261007\\model.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_rev2_20261007/pack.py",
+      "relative": "project/scripts/local_visual_adaptation_rev2_20261007/pack.py",
+      "bytes": 8969,
+      "sha256": "ed323b61caca37387b1975b4fcde6660ed7f1b92d917a047c53575d754d3dff7",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_rev2_20261007\\pack.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_rev2_20261007/seal.py",
+      "relative": "project/scripts/local_visual_adaptation_rev2_20261007/seal.py",
+      "bytes": 2492,
+      "sha256": "3e937036a620c44ebed39b6323944cbad5a7f0d6d8e6386c96d526aeeca91665",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_rev2_20261007\\seal.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/local_visual_adaptation_rev2_20261007/train.py",
+      "relative": "project/scripts/local_visual_adaptation_rev2_20261007/train.py",
+      "bytes": 14578,
+      "sha256": "8eac455da165715fa085158a870a30bf5ee63a223cbd910194288eb3ece83431",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\local_visual_adaptation_rev2_20261007\\train.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/metric_advancement_execution_20261007/__init__.py",
+      "relative": "project/scripts/metric_advancement_execution_20261007/__init__.py",
+      "bytes": 86,
+      "sha256": "ac0c000da1d9d0db323840f6369c2c9c10ca1f2407eb64125faac309e9ecd38a",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\metric_advancement_execution_20261007\\__init__.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/metric_advancement_execution_20261007/budget.py",
+      "relative": "project/scripts/metric_advancement_execution_20261007/budget.py",
+      "bytes": 9850,
+      "sha256": "1d838de4660b8b3120f91e63d76261feb539ea9653849945fdc9b844baf1ff4c",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\metric_advancement_execution_20261007\\budget.py"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/project/scripts/metric_advancement_execution_20261007/protect.py",
+      "relative": "project/scripts/metric_advancement_execution_20261007/protect.py",
+      "bytes": 5037,
+      "sha256": "c300b0366fa91113690d1314488737e49622c03690d14cfbd1a434d034b4895d",
+      "original_path": "F:\\AI\\fire_project\\runs\\local_visual_adaptation_rev2_20261007_cloud_20261007\\project\\scripts\\metric_advancement_execution_20261007\\protect.py"
+    }
+  ],
+  "excluded": [
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/0ceaac62c19eb77b75d3d34475d3615e_07500.jpg.prefix.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/0ceaac62c19eb77b75d3d34475d3615e_07500.jpg.roi_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/0ceaac62c19eb77b75d3d34475d3615e_07500.jpg.select_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/0ceaac62c19eb77b75d3d34475d3615e_07500.jpg.single_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/0ceaac62c19eb77b75d3d34475d3615e_07580.jpg.prefix.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/0ceaac62c19eb77b75d3d34475d3615e_07580.jpg.roi_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/0ceaac62c19eb77b75d3d34475d3615e_07580.jpg.select_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/0ceaac62c19eb77b75d3d34475d3615e_07580.jpg.single_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/0ceaac62c19eb77b75d3d34475d3615e_07690.jpg.prefix.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/0ceaac62c19eb77b75d3d34475d3615e_07690.jpg.roi_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/0ceaac62c19eb77b75d3d34475d3615e_07690.jpg.select_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/0ceaac62c19eb77b75d3d34475d3615e_07690.jpg.single_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/0ceaac62c19eb77b75d3d34475d3615e_07695.jpg.prefix.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/0ceaac62c19eb77b75d3d34475d3615e_07695.jpg.roi_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/0ceaac62c19eb77b75d3d34475d3615e_07695.jpg.select_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/0ceaac62c19eb77b75d3d34475d3615e_07695.jpg.single_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20250526_firesmoke_00019.jpg.prefix.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20250526_firesmoke_00019.jpg.roi_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20250526_firesmoke_00019.jpg.select_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20250526_firesmoke_00019.jpg.single_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20250526_firesmoke_00021.jpg.prefix.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20250526_firesmoke_00021.jpg.roi_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20250526_firesmoke_00021.jpg.select_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20250526_firesmoke_00021.jpg.single_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20250526_firesmoke_00038.jpg.prefix.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20250526_firesmoke_00038.jpg.roi_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20250526_firesmoke_00038.jpg.select_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20250526_firesmoke_00038.jpg.single_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20250526_firesmoke_00062.jpg.prefix.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20250526_firesmoke_00062.jpg.roi_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20250526_firesmoke_00062.jpg.select_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20250526_firesmoke_00062.jpg.single_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260116_fs_sjt_00000.jpg.prefix.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260116_fs_sjt_00000.jpg.roi_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260116_fs_sjt_00000.jpg.select_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260116_fs_sjt_00000.jpg.single_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260116_fs_sjt_00002.jpg.prefix.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260116_fs_sjt_00002.jpg.roi_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260116_fs_sjt_00002.jpg.select_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260116_fs_sjt_00002.jpg.single_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260116_fs_sjt_00004.jpg.prefix.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260116_fs_sjt_00004.jpg.roi_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260116_fs_sjt_00004.jpg.select_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260116_fs_sjt_00004.jpg.single_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260116_fs_sjt_00018.jpg.prefix.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260116_fs_sjt_00018.jpg.roi_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260116_fs_sjt_00018.jpg.select_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260116_fs_sjt_00018.jpg.single_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260320_sjt_fs_1299.jpg.prefix.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260320_sjt_fs_1299.jpg.roi_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260320_sjt_fs_1299.jpg.select_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260320_sjt_fs_1299.jpg.single_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260320_sjt_fs_1300.jpg.prefix.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260320_sjt_fs_1300.jpg.roi_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260320_sjt_fs_1300.jpg.select_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260320_sjt_fs_1300.jpg.single_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260320_sjt_fs_1546.jpg.prefix.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260320_sjt_fs_1546.jpg.roi_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260320_sjt_fs_1546.jpg.select_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260320_sjt_fs_1546.jpg.single_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260320_sjt_fs_1552.jpg.prefix.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260320_sjt_fs_1552.jpg.roi_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260320_sjt_fs_1552.jpg.select_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/20260320_sjt_fs_1552.jpg.single_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/raw_fire_relabel_dp_20327.jpg.prefix.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/raw_fire_relabel_dp_20327.jpg.roi_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/raw_fire_relabel_dp_20327.jpg.select_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/raw_fire_relabel_dp_20327.jpg.single_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/raw_fire_relabel_dp_20328.jpg.prefix.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/raw_fire_relabel_dp_20328.jpg.roi_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/raw_fire_relabel_dp_20328.jpg.select_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/raw_fire_relabel_dp_20328.jpg.single_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/raw_fire_relabel_dp_20333.jpg.prefix.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/raw_fire_relabel_dp_20333.jpg.roi_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/raw_fire_relabel_dp_20333.jpg.select_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/raw_fire_relabel_dp_20333.jpg.single_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/raw_fire_relabel_dp_20367.jpg.prefix.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/raw_fire_relabel_dp_20367.jpg.roi_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/raw_fire_relabel_dp_20367.jpg.select_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/engineering_attempt1/cache_probes/raw_fire_relabel_dp_20367.jpg.single_features.npy",
+      "reason": "cache probe / large non-weight artifact"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D01_frozen/last.pt",
+      "reason": "frozen weight, not needed"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D02_frozen/last.pt",
+      "reason": "frozen weight, not needed"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D03_frozen/last.pt",
+      "reason": "frozen weight, not needed"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D04_frozen/last.pt",
+      "reason": "frozen weight, not needed"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D12_frozen/last.pt",
+      "reason": "frozen weight, not needed"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D13_frozen/last.pt",
+      "reason": "frozen weight, not needed"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D14_frozen/last.pt",
+      "reason": "frozen weight, not needed"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D23_frozen/last.pt",
+      "reason": "frozen weight, not needed"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D24_frozen/last.pt",
+      "reason": "frozen weight, not needed"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/D34_frozen/last.pt",
+      "reason": "frozen weight, not needed"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E0_frozen/last.pt",
+      "reason": "frozen weight, not needed"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E1_frozen/last.pt",
+      "reason": "frozen weight, not needed"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E2_frozen/last.pt",
+      "reason": "frozen weight, not needed"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E3_frozen/last.pt",
+      "reason": "frozen weight, not needed"
+    },
+    {
+      "archive_destination": "03_历史/runs/local_visual_adaptation_rev2_20261007_cloud_20261007/fits/E4_frozen/last.pt",
+      "reason": "frozen weight, not needed"
+    }
+  ],
+  "role_protocol_reference": {
+    "outer_folds": 5,
+    "inner_folds_per_outer": 4,
+    "expected_outer_records": 1100,
+    "expected_inner_records": 4400,
+    "note": "outer o scored by Eo_adapted; inner i scored by Dij_adapted excluding both outer o and inner i",
+    "historical_reference_f1": 0.923257,
+    "role_scores_branch": "visual.adapted"
+  }
+}

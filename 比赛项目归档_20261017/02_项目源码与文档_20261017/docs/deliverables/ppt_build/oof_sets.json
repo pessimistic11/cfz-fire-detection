@@ -1,0 +1,180 @@
+{
+ "wall_hi": {
+  "names": [
+   "20260116_fs_sjt_01038.jpg",
+   "20260116_fs_sjt_01029.jpg",
+   "20260116_fs_sjt_01092.jpg",
+   "20260116_fs_sjt_00705.jpg",
+   "20260116_fs_sjt_00168.jpg",
+   "raw_fire_relabel_dp_20468.jpg",
+   "raw_fire_relabel_dp_20486.jpg",
+   "20260320_sjt_fs_1308.jpg",
+   "raw_fire_relabel_dp_20668.png"
+  ],
+  "span": [
+   0.722,
+   0.892
+  ]
+ },
+ "wall_lo": {
+  "names": [
+   "20260320_sjt_fs_1310.jpg",
+   "20260116_fs_sjt_00101.jpg",
+   "20260320_sjt_fs_1836.jpg",
+   "20260116_fs_sjt_00685.jpg",
+   "raw_fire_relabel_dp_20631.jpg",
+   "20260320_sjt_fs_2102.jpg",
+   "20260320_sjt_fs_1486.jpg",
+   "20250526_firesmoke_00645.jpg",
+   "raw_fire_relabel_dp_20477.jpg"
+  ],
+  "span": [
+   0.08,
+   0.45
+  ]
+ },
+ "fp_hi": {
+  "names": [
+   "raw_fire_relabel_dp_20537.jpg",
+   "20260116_fs_sjt_00900.jpg",
+   "20260320_sjt_fs_1546.jpg",
+   "20260116_fs_sjt_00373.jpg",
+   "20260116_fs_sjt_00325.jpg",
+   "raw_fire_relabel_dp_20435.jpg",
+   "raw_fire_relabel_dp_20436.jpg",
+   "raw_fire_relabel_dp_20474.jpg"
+  ],
+  "span": [
+   0.301,
+   0.875
+  ]
+ },
+ "fp_lo": {
+  "names": [
+   "20260116_fs_sjt_00576.jpg",
+   "20250526_firesmoke_00120.jpg",
+   "0ceaac62c19eb77b75d3d34475d3615e_07705.jpg",
+   "20250526_firesmoke_00062.jpg",
+   "20260116_fs_sjt_00383.jpg",
+   "20260116_fs_sjt_00425.jpg",
+   "20260116_fs_sjt_00300.jpg",
+   "20260116_fs_sjt_00304.jpg"
+  ],
+  "span": [
+   0.033,
+   0.298
+  ],
+  "low_span": [
+   0.033,
+   0.035
+  ],
+  "mid_span": [
+   0.145,
+   0.298
+  ]
+ },
+ "dis": {
+  "names": [
+   "20260320_sjt_fs_1746.jpg",
+   "raw_fire_relabel_dp_20407.jpg",
+   "20250526_firesmoke_00800.jpg",
+   "raw_fire_relabel_dp_20611.jpg"
+  ],
+  "span": [
+   0.135,
+   0.334
+  ],
+  "spread_span": [
+   0.396,
+   0.399
+  ]
+ },
+ "gal": {
+  "names": [
+   "0ceaac62c19eb77b75d3d34475d3615e_07705.jpg",
+   "20250526_firesmoke_00141.jpg",
+   "20250526_firesmoke_00969.jpg",
+   "20260116_fs_sjt_00312.jpg",
+   "20260116_fs_sjt_00325.jpg",
+   "20260116_fs_sjt_00902.jpg",
+   "20260320_sjt_fs_1546.jpg",
+   "raw_fire_relabel_dp_20435.jpg",
+   "raw_fire_relabel_dp_20436.jpg",
+   "raw_fire_relabel_dp_20449.jpg",
+   "raw_fire_relabel_dp_20474.jpg",
+   "raw_fire_relabel_dp_20661.jpg"
+  ],
+  "span": [
+   0.034,
+   0.875
+  ]
+ },
+ "montage16": {
+  "names": [
+   "20250526_firesmoke_00805.jpg",
+   "20250526_firesmoke_01208.jpg",
+   "20260116_fs_sjt_00119.jpg",
+   "20260116_fs_sjt_00166.jpg",
+   "20260116_fs_sjt_00560.jpg",
+   "20260116_fs_sjt_00693.jpg",
+   "20260116_fs_sjt_00739.jpg",
+   "20260116_fs_sjt_00903.jpg",
+   "20260116_fs_sjt_00974.jpg",
+   "20260320_sjt_fs_1920.jpg",
+   "20260320_sjt_fs_2110.jpg",
+   "raw_fire_relabel_dp_20354.jpg",
+   "raw_fire_relabel_dp_20565.jpg",
+   "raw_fire_relabel_dp_20566.jpg",
+   "raw_fire_relabel_dp_20662.jpg",
+   "raw_fire_relabel_dp_20681.jpg"
+  ],
+  "tp_span": [
+   0.381,
+   0.899
+  ],
+  "fp_span": [
+   0.095,
+   0.883
+  ]
+ },
+ "need_inference": [
+  "0ceaac62c19eb77b75d3d34475d3615e_07705.jpg",
+  "20250526_firesmoke_00062.jpg",
+  "20250526_firesmoke_00120.jpg",
+  "20250526_firesmoke_00645.jpg",
+  "20250526_firesmoke_00800.jpg",
+  "20260116_fs_sjt_00101.jpg",
+  "20260116_fs_sjt_00168.jpg",
+  "20260116_fs_sjt_00300.jpg",
+  "20260116_fs_sjt_00304.jpg",
+  "20260116_fs_sjt_00325.jpg",
+  "20260116_fs_sjt_00373.jpg",
+  "20260116_fs_sjt_00383.jpg",
+  "20260116_fs_sjt_00425.jpg",
+  "20260116_fs_sjt_00576.jpg",
+  "20260116_fs_sjt_00685.jpg",
+  "20260116_fs_sjt_00705.jpg",
+  "20260116_fs_sjt_00900.jpg",
+  "20260116_fs_sjt_01029.jpg",
+  "20260116_fs_sjt_01038.jpg",
+  "20260116_fs_sjt_01092.jpg",
+  "20260320_sjt_fs_1308.jpg",
+  "20260320_sjt_fs_1310.jpg",
+  "20260320_sjt_fs_1486.jpg",
+  "20260320_sjt_fs_1546.jpg",
+  "20260320_sjt_fs_1746.jpg",
+  "20260320_sjt_fs_1836.jpg",
+  "20260320_sjt_fs_2102.jpg",
+  "raw_fire_relabel_dp_20407.jpg",
+  "raw_fire_relabel_dp_20435.jpg",
+  "raw_fire_relabel_dp_20436.jpg",
+  "raw_fire_relabel_dp_20468.jpg",
+  "raw_fire_relabel_dp_20474.jpg",
+  "raw_fire_relabel_dp_20477.jpg",
+  "raw_fire_relabel_dp_20486.jpg",
+  "raw_fire_relabel_dp_20537.jpg",
+  "raw_fire_relabel_dp_20611.jpg",
+  "raw_fire_relabel_dp_20631.jpg",
+  "raw_fire_relabel_dp_20668.png"
+ ]
+}

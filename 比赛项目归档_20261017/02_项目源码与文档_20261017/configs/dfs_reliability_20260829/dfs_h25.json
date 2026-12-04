@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "protocol": "dfs_h25_source_isolated_single_seed_oof_20260829",
+  "candidate": "DFS.H25",
+  "parent_protocol": "n3_yolo11n_official1100_source_family_oof_then_full_train",
+  "architecture": "yolo11n",
+  "seed": 20260723,
+  "folds": 5,
+  "training": {
+    "imgsz": 640,
+    "epochs": 50,
+    "batch": 16,
+    "optimizer": "auto",
+    "lr0": 0.01,
+    "mosaic": 1.0,
+    "close_mosaic": 10,
+    "mixup": 0.0,
+    "patience": 0,
+    "deterministic": true,
+    "workers": 4,
+    "device": 0
+  },
+  "inference": {
+    "imgsz": 640,
+    "minimum_saved_confidence": 0.001,
+    "image_score": "maximum fire bounding-box confidence; zero when no box",
+    "ensemble_score": "arithmetic mean of the three fixed seed scores"
+  },
+  "calibration": {
+    "primary": "maximum pooled OOF image-level F1",
+    "tie_break_1": "maximum Recall",
+    "tie_break_2": "widest score-free threshold plateau",
+    "tie_break_3": "closest to historical threshold 0.11",
+    "weight_search": false
+  },
+  "only_change": "add deterministic component-diverse DFS negative images to each official training fold",
+  "dfs_sampling": {
+    "maximum_ratio_to_official_train": 0.25,
+    "selection_seed": 20260829,
+    "selection_unit": "one representative per pHash component",
+    "stratification": "proportional by negative_subtype using largest remainder",
+    "stress_set_available_to_training": false
+  },
+  "single_seed_baseline": {
+    "threshold": 0.0061644616,
+    "tp": 843,
+    "fp": 205,
+    "fn": 21,
+    "tn": 31,
+    "f1": 0.881799,
+    "recall": 0.975694
+  },
+  "single_seed_promotion_gates": {
+    "f1_minimum": 0.884799,
+    "recall_minimum": 0.94,
+    "fp_maximum": 197,
+    "tp_minimum": 840,
+    "all_1100_oof_predictions_required": true
+  },
+  "stress_gate_after_oof_qualification": {
+    "absolute_false_positive_rate_reduction_minimum": 0.1,
+    "relative_false_positive_rate_reduction_minimum": 0.2,
+    "smoke_only_must_not_worsen": true,
+    "other_only_must_not_worsen": true
+  }
+}

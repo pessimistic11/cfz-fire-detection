@@ -1,0 +1,195 @@
+{
+  "protocol_id": "CFZ_light_source_recheck_20261124",
+  "revision": 1,
+  "task_sha256": "6dcceb9fc48a22aa5f7abe4e1338280c2bc56aea91ecfbb39b32f5b5213bfe4f",
+  "visual": {
+    "model": "V_official",
+    "exif_transpose": true,
+    "color": "RGB",
+    "size": 384,
+    "letterbox_value": 128,
+    "views": 21,
+    "full_index": 0,
+    "scales": [
+      {
+        "ratio": 0.6,
+        "per_axis": 2
+      },
+      {
+        "ratio": 0.3,
+        "per_axis": 4
+      }
+    ],
+    "batches": [
+      8,
+      8,
+      5
+    ],
+    "autocast": "bfloat16",
+    "attention": "eager",
+    "tf32_matmul": false,
+    "tf32_cudnn": true,
+    "reduction": "stable_sigmoid_of_max_logit",
+    "tiebreak": "earliest_view_index",
+    "fire_p_min_inclusive": 0.55
+  },
+  "hsv_control": {
+    "space": "COLOR_RGB2HSV",
+    "hue_max_inclusive": 10,
+    "hue_min_inclusive": 170,
+    "saturation_min_inclusive": 80,
+    "value_min_inclusive": 80,
+    "min_pixels": 1
+  },
+  "bright": {
+    "space": "COLOR_RGB2GRAY",
+    "quantile": 99,
+    "quantile_method": "higher",
+    "min_y_inclusive": 200,
+    "connectivity": 8,
+    "algorithm": "SAUF",
+    "min_component_pixels_inclusive": 4,
+    "weight": "sum(Y - 199)",
+    "weight_offset": 199,
+    "tiebreak": [
+      "top",
+      "left",
+      "component_label"
+    ],
+    "relative_weight_min_inclusive_ratio": [
+      1,
+      4
+    ],
+    "max_significant_components_inclusive": 3,
+    "max_component_view_area_inclusive_ratio": [
+      2,
+      5
+    ],
+    "pixel_center_offset": 0.5,
+    "rle": "absolute_y_x_start_x_end_exclusive_sorted"
+  },
+  "detector": {
+    "model": "IDEA-Research/grounding-dino-tiny",
+    "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "license": "Apache-2.0",
+    "source": "https://huggingface.co/IDEA-Research/grounding-dino-tiny/tree/a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "weights": {
+      "file": "model.safetensors",
+      "bytes": 689359096,
+      "sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3"
+    },
+    "processor_tokenizer_files": [
+      "config.json",
+      "preprocessor_config.json",
+      "added_tokens.json",
+      "special_tokens_map.json",
+      "tokenizer.json",
+      "tokenizer_config.json",
+      "vocab.txt"
+    ],
+    "prompt": "lamp. light bulb. vehicle headlight. window. doorway. flame.",
+    "color": "RGB",
+    "views": [
+      "whole",
+      "context"
+    ],
+    "context_scale_ratio": [
+      3,
+      2
+    ],
+    "context_clip": "floor_top_left_ceil_bottom_right_then_clip",
+    "deduplicate_whole_context": true,
+    "short_edge": 640,
+    "long_edge_max": 1024,
+    "batch": 1,
+    "precision": "float32",
+    "eval": true,
+    "gradients": false,
+    "tf32_matmul": false,
+    "tf32_cudnn": false,
+    "tf32_scope": "detector_only",
+    "disable_custom_kernels": true,
+    "transformers": "4.57.6",
+    "postprocess": "post_process_grounded_object_detection",
+    "threshold": 0.25,
+    "text_threshold": 0.25,
+    "target_sizes": "input_height_width",
+    "label_field": "text_labels",
+    "label_normalization": "lowercase_strip_outer_spaces_and_periods",
+    "light_labels": [
+      "lamp",
+      "light bulb",
+      "vehicle headlight",
+      "headlight",
+      "window",
+      "doorway"
+    ],
+    "light_min_score_inclusive": 0.4,
+    "light_box_image_area_max_inclusive_ratio": [
+      3,
+      10
+    ],
+    "flame_label": "flame",
+    "flame_score_policy": "keep_all_postprocessed_flame_boxes",
+    "clip_boxes_to_original": true,
+    "use_safetensors": true,
+    "local_files_only": true,
+    "trust_remote_code": false
+  },
+  "matching": {
+    "coordinates": "EXIF-corrected original image, half-open XYXY",
+    "light_requires_centroid_inside": true,
+    "light_min_component_pixel_coverage_inclusive_ratio": [
+      7,
+      10
+    ],
+    "must_match_all_significant_components": true,
+    "protect_flame_detection": true,
+    "protect_unassociated_nonwhole_high_score_views": true,
+    "nonwhole_identification": "geometry_differs_from_full_image"
+  },
+  "reference_environment": {
+    "python": "3.11",
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "opencv_python": "4.13.0.92"
+  },
+  "historical_d": {
+    "manual_binary_members": 284,
+    "triggered_members": 95,
+    "prior_weighted_f1": 0.6787303471,
+    "old_blocked_fp": 22,
+    "old_remaining_fp": 21,
+    "controls": {
+      "visual": {
+        "tp": 52,
+        "fp": 43,
+        "fn": 5,
+        "tn": 184
+      },
+      "visual_hsv": {
+        "tp": 52,
+        "fp": 21,
+        "fn": 5,
+        "tn": 206
+      }
+    },
+    "rule": "strict_weighted_and_unweighted_f1_increase_no_new_confirmed_small_fire_misses"
+  },
+  "handoff": {
+    "join_keys": [
+      "image_id",
+      "image_sha256"
+    ],
+    "detect_status": [
+      "ok",
+      "not_triggered",
+      "error"
+    ],
+    "detect_layout": "one row per image and input view; empty successful view uses detections=[]; not_triggered is optional as a sentinel for trigger-only runs",
+    "nonfinite": "reject",
+    "failed": "reject",
+    "duplicate_or_missing_members": "reject",
+    "scope": "D historical diagnostics after R0 approval"
+  }
+}

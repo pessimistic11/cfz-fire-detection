@@ -1,0 +1,5677 @@
+{
+  "scope": "retrospective diagnostic; no deployment selection",
+  "active_prompt": "lamp. light bulb. vehicle headlight. window. doorway.",
+  "saved_prompt": "lamp. light bulb. vehicle headlight. window. doorway. flame.",
+  "model_binding": {
+    "model": "IDEA-Research/grounding-dino-tiny",
+    "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "license": "Apache-2.0",
+    "source": "https://huggingface.co/IDEA-Research/grounding-dino-tiny/tree/a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "download_endpoint": "https://hf-mirror.com (官方仓库镜像，内容以 SHA-256 校验)",
+    "local_files_only": true,
+    "trust_remote_code": false,
+    "use_safetensors": true,
+    "files": {
+      "config.json": {
+        "bytes": 1644,
+        "sha256": "eec82c5ab66e16df12a9a212e68ac011779927c2536cf9078658e35d85f0c67a"
+      },
+      "preprocessor_config.json": {
+        "bytes": 457,
+        "sha256": "8454179ba95e2ad22947835aad7b45862a601fc0055ab88bf1ee70892d3aea60"
+      },
+      "added_tokens.json": {
+        "bytes": 82,
+        "sha256": "909e96cb32d92ce728a01bc99850cbba26196d74115c17ebeb019275412588f2"
+      },
+      "special_tokens_map.json": {
+        "bytes": 125,
+        "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3"
+      },
+      "tokenizer.json": {
+        "bytes": 711396,
+        "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+      },
+      "tokenizer_config.json": {
+        "bytes": 1237,
+        "sha256": "d40ab645b68211910b9170d22433d43186a6ec8ee6fd10ba170524b25bf4fb56"
+      },
+      "vocab.txt": {
+        "bytes": 231508,
+        "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      },
+      "model.safetensors": {
+        "bytes": 689359096,
+        "sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3"
+      },
+      "README.md": {
+        "bytes": 2580,
+        "sha256": "cf46f74c7b6850f1d5cbe406028324d8798148726016d46a69a365b4a2d3e89f"
+      }
+    },
+    "weight_check": {
+      "file": "model.safetensors",
+      "expected_bytes": 689359096,
+      "expected_sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3",
+      "actual_bytes": 689359096,
+      "actual_sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3",
+      "match": true
+    },
+    "runtime_overrides": {
+      "processor_size": {
+        "reason": "仓库 preprocessor_config.json 为 800/1333，协议锁定 640/1024",
+        "value": {
+          "shortest_edge": 640,
+          "longest_edge": 1024
+        }
+      },
+      "disable_custom_kernels": true,
+      "precision": "float32",
+      "batch": 1,
+      "tf32_matmul": false,
+      "tf32_cudnn": false,
+      "tf32_scope": "detector_only"
+    },
+    "prompt": "lamp. light bulb. vehicle headlight. window. doorway. flame."
+  },
+  "groups": {
+    "historical_D": {
+      "members": 284,
+      "fresh_detector_views": 121,
+      "resumed_detector_views": 58,
+      "detector_views_total": 179,
+      "inputs": {
+        "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\R1_b_handoff_01\\A_D284_recheck.jsonl": "13cc5cc7f142919b5dadbad0a621e484df6fab1542627f708488da836a403d9b",
+        "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\B\\03_D组95\\B_D组95检测框_20261124.jsonl": "9b8180fdb973db822b0b7df09de390750bdfbcc553b979fa654101b7f5f2330e",
+        "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\historical_D\\private_labels\\labels.jsonl": "cfeadc462c4036bbd86e174545e9305f2ceddc11ebabad881880721e6eef0c7f"
+      },
+      "metrics": {
+        "visual": {
+          "tp": 52,
+          "fn": 5,
+          "fp": 43,
+          "tn": 184,
+          "f1": 0.6842105263157895,
+          "weighted_f1": 0.593514915693904,
+          "small_hits": 24
+        },
+        "hsv": {
+          "tp": 52,
+          "fn": 5,
+          "fp": 21,
+          "tn": 206,
+          "f1": 0.8,
+          "weighted_f1": 0.6787303470780184,
+          "small_hits": 24
+        },
+        "joint": {
+          "tp": 50,
+          "fn": 7,
+          "fp": 43,
+          "tn": 184,
+          "f1": 0.6666666666666666,
+          "weighted_f1": 0.5772763054316452,
+          "small_hits": 22
+        },
+        "ignore_saved_flame": {
+          "tp": 41,
+          "fn": 16,
+          "fp": 38,
+          "tn": 189,
+          "f1": 0.6029411764705882,
+          "weighted_f1": 0.514987153868113,
+          "small_hits": 18
+        },
+        "light_only_prompt": {
+          "tp": 38,
+          "fn": 19,
+          "fp": 36,
+          "tn": 191,
+          "f1": 0.5801526717557252,
+          "weighted_f1": 0.49277925139994105,
+          "small_hits": 17
+        }
+      },
+      "changed_from_visual": {
+        "hsv": [
+          "D053",
+          "D059",
+          "D063",
+          "D224",
+          "D411",
+          "D414",
+          "D424",
+          "D454",
+          "D489",
+          "D500",
+          "D540",
+          "D558",
+          "D562",
+          "D576",
+          "D579",
+          "D621",
+          "D641",
+          "D675",
+          "D685",
+          "D701",
+          "D724",
+          "D741"
+        ],
+        "joint": [
+          "D319",
+          "D514"
+        ],
+        "ignore_saved_flame": [
+          "D070",
+          "D189",
+          "D195",
+          "D319",
+          "D338",
+          "D376",
+          "D411",
+          "D432",
+          "D448",
+          "D474",
+          "D514",
+          "D558",
+          "D568",
+          "D576",
+          "D589",
+          "D724"
+        ],
+        "light_only_prompt": [
+          "D070",
+          "D189",
+          "D195",
+          "D319",
+          "D338",
+          "D369",
+          "D376",
+          "D411",
+          "D424",
+          "D432",
+          "D448",
+          "D474",
+          "D491",
+          "D500",
+          "D514",
+          "D558",
+          "D568",
+          "D589",
+          "D605",
+          "D607",
+          "D724"
+        ]
+      },
+      "rows": {
+        "D003": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D009": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D017": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D019": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D021": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D023": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D028": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D029": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D031": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D032": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D033": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D035": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D051": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D052": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D053": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D055": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D057": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D059": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D060": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D063": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D070": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "D072": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D075": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component"
+          ]
+        },
+        "D076": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D084": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D085": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D087": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D088": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D091": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D093": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D100": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D101": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D102": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D107": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D112": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D115": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D117": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D119": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D124": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D129": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component"
+          ]
+        },
+        "D132": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D134": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D136": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D139": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D142": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D143": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D147": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D149": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D150": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D153": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D157": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D158": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D159": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D163": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D166": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D170": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D171": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D172": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D173": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D177": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D183": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D184": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D189": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "D192": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D194": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D195": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "D197": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D199": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D200": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D201": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D202": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D203": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D205": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D206": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D207": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D210": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D212": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D215": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component"
+          ]
+        },
+        "D216": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D217": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D224": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component"
+          ]
+        },
+        "D226": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D229": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D232": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D236": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D240": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D243": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D244": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D248": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D255": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D257": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D259": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D261": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D269": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D271": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D277": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D278": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D284": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D285": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D287": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D289": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D296": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D297": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D298": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D304": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D309": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D311": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D316": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D319": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "D320": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D321": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D324": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D328": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D329": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D330": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D331": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D334": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D338": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "D341": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D342": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D348": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component"
+          ]
+        },
+        "D349": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D350": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D354": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D362": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D369": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "D370": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D376": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "D381": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D382": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D399": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D402": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D403": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D406": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D409": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D411": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "D413": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D414": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D418": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D422": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D424": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "D427": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D429": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D430": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D431": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D432": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "D435": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D437": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D440": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D444": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D446": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D448": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "D449": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D454": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D460": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D462": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D474": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": "uncertain",
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "D476": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D485": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D488": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D489": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D491": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "D493": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D495": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D497": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D500": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "D505": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D509": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D511": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D514": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "D516": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D517": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D521": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D523": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D524": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D525": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D527": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D528": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D529": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D530": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D534": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D538": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D540": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D541": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D542": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D545": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D548": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D550": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D551": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D553": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D557": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D558": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "D559": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D561": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D562": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D563": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D564": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D565": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D568": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "D569": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D571": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D576": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D577": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D579": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D585": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D587": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D589": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "D590": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D593": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D597": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D600": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D603": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D605": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "D607": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "D608": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D612": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D614": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D615": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D617": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D618": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D621": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D622": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D623": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D627": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D630": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D632": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D633": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D635": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D637": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D638": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component"
+          ]
+        },
+        "D641": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D642": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D647": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D650": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D651": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D652": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D657": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D661": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D662": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D664": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D665": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D666": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D667": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D671": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D673": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D675": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D679": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D681": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D683": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D685": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D686": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D687": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D688": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D689": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D691": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D692": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D695": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D700": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D701": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D703": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D705": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D707": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D708": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D710": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component"
+          ]
+        },
+        "D712": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D713": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D716": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D724": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "D726": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D728": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D736": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D739": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "D741": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component"
+          ]
+        },
+        "D745": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D751": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D755": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D756": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D758": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component"
+          ]
+        },
+        "D765": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D768": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D785": {
+          "truth": 0,
+          "weight": [
+            577,
+            66
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D786": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "D787": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "D794": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        }
+      }
+    },
+    "independent_49": {
+      "members": 49,
+      "fresh_detector_views": 56,
+      "resumed_detector_views": 0,
+      "detector_views_total": 56,
+      "inputs": {
+        "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\R1_b_handoff_01\\A_C49_recheck.jsonl": "20cd4b6f56f518479fb7fa566415031411e8c08d2b2e27f9db2f7707ddeacb07",
+        "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\B\\04_独立验证49\\B_清单前向检测框_20261124.jsonl": "f1b20584623d900a073eb1db505ad0d7dd7c28a93867742f720f019b2d025586",
+        "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\independent_01\\private_labels\\labels.jsonl": "86b02ef7783eb5fba6c777b178c0f3016aaceaac3391ae56ec98ac4a297e6969"
+      },
+      "metrics": {
+        "visual": {
+          "tp": 24,
+          "fn": 0,
+          "fp": 8,
+          "tn": 17,
+          "f1": 0.8571428571428571,
+          "weighted_f1": 0.8571428571428571,
+          "small_hits": 6
+        },
+        "hsv": {
+          "tp": 19,
+          "fn": 5,
+          "fp": 7,
+          "tn": 18,
+          "f1": 0.76,
+          "weighted_f1": 0.76,
+          "small_hits": 1
+        },
+        "joint": {
+          "tp": 24,
+          "fn": 0,
+          "fp": 8,
+          "tn": 17,
+          "f1": 0.8571428571428571,
+          "weighted_f1": 0.8571428571428571,
+          "small_hits": 6
+        },
+        "ignore_saved_flame": {
+          "tp": 22,
+          "fn": 2,
+          "fp": 8,
+          "tn": 17,
+          "f1": 0.8148148148148148,
+          "weighted_f1": 0.8148148148148148,
+          "small_hits": 4
+        },
+        "light_only_prompt": {
+          "tp": 20,
+          "fn": 4,
+          "fp": 8,
+          "tn": 17,
+          "f1": 0.7692307692307693,
+          "weighted_f1": 0.7692307692307693,
+          "small_hits": 2
+        }
+      },
+      "changed_from_visual": {
+        "hsv": [
+          "C0016",
+          "C0017",
+          "C0019",
+          "C0021",
+          "C0034",
+          "C0045"
+        ],
+        "joint": [],
+        "ignore_saved_flame": [
+          "C0019",
+          "C0034"
+        ],
+        "light_only_prompt": [
+          "C0017",
+          "C0019",
+          "C0021",
+          "C0034"
+        ]
+      },
+      "rows": {
+        "C0001": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "C0002": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "C0003": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "C0004": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "C0005": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "C0006": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "C0007": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "C0008": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "C0009": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "C0010": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "C0011": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "C0012": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "C0013": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "C0014": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "C0015": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "C0016": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "C0017": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "C0018": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "C0019": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "C0020": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "C0021": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "C0022": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "C0023": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "C0024": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "C0025": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "C0026": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "no_valid_bright_component"
+          ]
+        },
+        "C0027": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "C0028": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "C0029": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "C0030": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "C0031": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "C0032": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "C0033": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "C0034": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "all_bright_components_match_light"
+          ]
+        },
+        "C0035": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "C0036": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "C0037": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "C0038": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "no_valid_bright_component"
+          ]
+        },
+        "C0039": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": null,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "C0040": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "C0041": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "C0042": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "no_valid_bright_component"
+          ]
+        },
+        "C0043": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "C0044": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "C0045": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 0,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "unmatched_bright_component",
+            "high_score_view_separate_from_matched_light"
+          ]
+        },
+        "C0046": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        },
+        "C0047": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "C0048": {
+          "truth": 0,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 0,
+          "visual": 0,
+          "hsv": 0,
+          "joint": 0,
+          "ignore_saved_flame": 0,
+          "light_only_prompt": 0,
+          "light_only_reasons": [
+            "visual_below_threshold"
+          ]
+        },
+        "C0049": {
+          "truth": 1,
+          "weight": [
+            1,
+            1
+          ],
+          "small": 1,
+          "visual": 1,
+          "hsv": 1,
+          "joint": 1,
+          "ignore_saved_flame": 1,
+          "light_only_prompt": 1,
+          "light_only_reasons": [
+            "too_many_significant_components"
+          ]
+        }
+      }
+    }
+  },
+  "seconds": 52.648395600001095
+}

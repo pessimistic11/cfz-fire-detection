@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "scope": "c2_roi05_20261011",
+  "date": "2026-10-11",
+  "plan": "docs/coordination/V_external交付后F1持续推进计划_20261011.md",
+  "plan_section": "6",
+  "intervention": "single new intervention: the official-stage ROI auxiliary loss weight changes 0.25 -> 0.50. The external initialization (reused, never re-run), official members/labels, head initialization, seed, epochs, effective batch, learning rates, optimizer, frozen layers, precision, TF32, 21 views, max pooling and the stable ROI rotation/normalization all stay at the sealed v2 values.",
+  "single_intervention_diff_keys": [
+    "scope",
+    "roi_loss_weight",
+    "c2"
+  ],
+  "single_intervention_note": "roi_loss_weight is the only functional change; scope is the identity label and c2 is the provenance record. The engineering battery recomputes this diff at run time.",
+  "contract_sha256": {
+    "base_v2": "2a379c5dd240c0e83b41125de03003d8c2cd1aef9b925be4beac63b8db90584e",
+    "c2": "dcfaf13ef7b3076689860e189819e5692bf00b8c39ff9de1e96e8ad3bd27668c"
+  },
+  "training_recipe": {
+    "official_epochs": 20,
+    "microbatch": 8,
+    "accumulation": "per-image gradient recomputation; the last short group normalises by its real size",
+    "roi_loss_weight": 0.5,
+    "base_roi_loss_weight": 0.25,
+    "roi_sampling": "one ROI per positive image per epoch, rotating over the stable author order ((epoch-1) mod len(rois)); read only from the fit's own training-side official fire boxes",
+    "seed": 20261006,
+    "head_lr": 0.001,
+    "backbone_lr": 1e-05,
+    "warmup_fraction": 0.05,
+    "autocast": "bfloat16",
+    "tf32": {
+      "matmul": false,
+      "cudnn": false
+    },
+    "views": 21,
+    "image_size": 384,
+    "official_all_updates": 2760,
+    "official_all_image_passes": 22000,
+    "search_policy": "no search over weight values other than the single 0.50 intervention, member count, epochs, learning rate, seed, views or checkpoint selection"
+  },
+  "tasks": {
+    "pilot": [
+      "D02",
+      "D12",
+      "D23",
+      "D24",
+      "E2"
+    ],
+    "pilot_updates": 6180,
+    "pilot_image_passes": 49120,
+    "rest": [
+      "D01",
+      "D03",
+      "D04",
+      "D13",
+      "D14",
+      "D34",
+      "E0",
+      "E1",
+      "E3",
+      "E4"
+    ],
+    "production": "ALL_official1100",
+    "roles": "Dij serves inner_o{j}_i{i} (fold i) and inner_o{i}_i{j} (fold j); E2 serves outer_2"
+  },
+  "gates": {
+    "pilot_outer": 2,
+    "pilot_gate_f1_strict": 0.912850812407681,
+    "pilot_gate_rule": "the C2 outer-2 V_external F1 must strictly exceed the original V_external outer-2 F1 0.912850812407681; ROC-AUC is explanatory only and never crosses this F1 gate",
+    "pilot_stop_rule": "if the pilot F1 does not exceed the gate, C2 expansion stops and the negative evidence is sealed; no post-hoc C1/C2 weight scan",
+    "continuation_rule": "F1 above the gate plus independent acceptance sends the pilot to the reviewing session; only its review releases the remaining ten fits",
+    "production_rule": "only a winning full result plus independent review starts the single ALL_official1100 C2 production fit; the original V_external pack and threshold stay untouched",
+    "replacement_reference": "the delivered V_external production candidate (production weight 4673f828deeab61f3467d95b78d5b14b46f274399b37b0c303950d5a0b7142dc, threshold 0.009277916047722101) is the fallback and is never modified by C2. 6828497b is the external initialization, not the delivered checkpoint (erratum per the 2026-10-11 independent engineering review). If C2 reaches a full matrix, the comparison reference is the accepted C1 delivery (F1 0.9353348729792148); the fixed outer-2 pilot gate 0.912850812407681 itself is not changed (per the 2026-10-11 S3a acceptance review)"
+  },
+  "anchors": {
+    "anchor_task": "D02",
+    "anchor_steps": 20,
+    "reference_csv": "runs/attempt1/fits/D02/optimizer_steps.csv",
+    "reference_csv_sha256": "615c0a2fa982de71016d29ac06a75f8d222a56aaa9d064f3b82d2276a9d9e50c",
+    "reference_rule": "with the weight set back to 0.25 the C2 training path must reproduce the sealed v2 D02 fit's loss, grad_norm, learning rates and group membership for the first 20 steps; at 0.50 the loss difference must equal 0.25 x the independently recomputed ROI BCE term with the forward-captured logits",
+    "failure_rule": "an anchor failure stops the engineering work; no tolerance widening, precision swap, batch change or retraining control is accepted as a substitute"
+  },
+  "engineering": {
+    "cpu_tests": [
+      "single-intervention contract diff is exactly {scope, roi_loss_weight, c2}",
+      "train.py is byte-identical to the sealed v2 module",
+      "cache/data/model/accept shims re-export the sealed v2 modules",
+      "ROI isolation: only the record's own official fire boxes, negatives carry none, crops contain their box, annotation ids unique per record",
+      "task membership resolves from the prepared manifest for every pilot/rest/production task"
+    ],
+    "gpu_tests": [
+      "platform anchor: first 20 D02 steps at 0.25 vs the sealed v2 optimizer_steps.csv",
+      "single-intervention delta: loss(0.50) - loss(0.25) == 0.25 x independently recomputed ROI BCE term",
+      "direct before/after evidence around the 0.50 update itself: the actual weight 0.50, parameter movement, frozen prefix identity unchanged, finite captured gradients, no gradient on frozen tensors, and the paired forward logits bit-identical between the two weights",
+      "routing: cached selection equals original-RGB recompute on the fixed coverage sample (both labels, every source family and orientation of the fit's training members, smallest-ROI positives), with the per-image rows recorded",
+      "reload: saved/reloaded state reproduces scores"
+    ],
+    "binding_rules": [
+      "the engineering receipt records the exact input SHAs (weights, config, prepared, cache manifest, external initialization, reference head, anchor CSV and anchor state) and the seal refuses any receipt whose inputs differ from the seal-time files or from the frozen protocol inputs_lock, or whose GPU battery/anchor is missing, short or failed",
+      "the pilot evaluation verifies every fit before scoring: VERIFIED phase, the C2 contract (ROI 0.50), the current source identity, the seal's own binding including its engineering-input binding, the train manifest against the state binding and against the frozen task membership (train/held members and counts), and every recorded artifact byte; a fit trained with another ROI weight, sources, initialization or membership is refused",
+      "the C2 evaluation writes its own identity receipt and the C2 continuation gate reads only the outer-2 V_external F1 from it; the old v2 F1-or-AUC gate is never a C2 conclusion"
+    ],
+    "cache_rule": "the first-ten-layer prefix cache may be reused only with per-member hash and dependency verification (image sha, roi ids, prefix parameter identity); old tail/ROI features are never treated as new-model features",
+    "dual_path_rule": "current concurrency limit is a single slot (per the 2026-10-11 independent engineering review); the measured 2.292 GiB allocation does not stand in for dual-path gradient/scoring equivalence or throughput acceptance, so a dual path needs its own equivalence battery and review before use, and OOM preserves the failure site and never auto-reduces the batch"
+  },
+  "inputs_lock": {
+    "weights_sha256": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215",
+    "config_sha256": "b1b2481aa448d0cd29001bcf5244e72fa8f916dd8348bd18abf9e5533105b96c",
+    "official_prepared_copy_sha256": "8c7430f8f0ebb2bcbc31d53aa5ab623308dcc447b5118dc0bbefcfe29410d0b7",
+    "reference_head_file_sha256": "d15885bb5baf2288badd9100f5d1d7a30915f0391e2ea712554567ba77cf7a26",
+    "reference_head_initial_sha256": "60ef16b5fcd65778d6f08f320df0e120d2c263760abbc722cea85c7a6a455c0e",
+    "reference_head_note": "the file SHA is what every seal and fit binding records (assets/reference_head_20261009.pt); the initial identity is the head-initialization digest of that file",
+    "external_encoder_sha256": "6828497bff54b0cace602a8b97680684498846da77ed81e477e428475efd1d18",
+    "external_encoder_note": "the VERIFIED external 2000 initialization of the delivered V_external candidate; reused byte-identically and never re-run. It is the external initialization, not the delivered production checkpoint (the V_external production weight is 4673f828deeab61f3467d95b78d5b14b46f274399b37b0c303950d5a0b7142dc; erratum per the 2026-10-11 independent engineering review)",
+    "official_cache_manifest_sha256": "ba8a5dcb0932091035aa7491009468493ac14c4c02a66c3036984c84ba308b04",
+    "official_cache_note": "the prefix-only official cache used by the sealed v2 fits (per-member hash and dependency verification at open); old tail/ROI features are never reused as new-model features",
+    "v2_anchor_csv_sha256": "615c0a2fa982de71016d29ac06a75f8d222a56aaa9d064f3b82d2276a9d9e50c",
+    "v2_anchor_state_note": "the anchor CSV is the sealed v2 D02 fit's optimizer_steps.csv; its state.json must be VERIFIED with roi_loss_weight 0.25 (checked in the engineering battery and again at seal time)"
+  },
+  "budget": {
+    "proposed_c2_gpu_cap_yuan": 25,
+    "authorized": false,
+    "note": "the 25 yuan C2 envelope is proposed in the 2026-10-11 plan and is not yet authorized; the engineering battery runs without a paid range and the five pilot fits start only after the reviewing session's engineering review and the owner's new fee confirmation",
+    "planning_rate_cny_per_hour": 1.88,
+    "actual_rate_rule": "each paid range is measured and confirmed with the actual instance price before it is used"
+  },
+  "review_boundaries": [
+    "engineering review (reviewing session)",
+    "pilot gate (reviewing session)",
+    "production (reviewing session)"
+  ],
+  "scope_note": "all numbers are source-isolated internal validation over repeatedly studied data; not an independent blind test and not the official score"
+}

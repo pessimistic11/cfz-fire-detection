@@ -1,0 +1,20 @@
+{"kind":"deck","id":"pr/ay7dks","name":"Deck"}
+{"kind":"layout","id":"ly/7ul8zax4","editable":false,"name":"Master","type":"master"}
+{"kind":"layout","id":"ly/mdczaxc7","editable":false,"name":"Title Slide","type":"title","placeholders":[{"name":"title","type":"title"},{"name":"subtitle","type":"subtitle"}]}
+{"kind":"layout","id":"ly/2h8ry18b","editable":false,"name":"Section Header","type":"sectionHeader","placeholders":[{"name":"title","type":"title"}]}
+{"kind":"layout","id":"ly/kza9svyt","editable":false,"name":"Title and Body","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/29gridc7","editable":false,"name":"Title and Two Column","type":"twoColTx","placeholders":[{"name":"title","type":"title"},{"name":"Left column","type":"body"},{"name":"Right column","type":"body"}]}
+{"kind":"layout","id":"ly/5cvqlgni","editable":false,"name":"Title and One Column","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/8vmh0ze1","editable":false,"name":"Blank","type":"blank"}
+{"kind":"slide","id":"sl/lgz80q","slideIndex":0,"layout":{"id":"ly/8vmh0ze1","name":"Blank"},"title":"小火命中","textShapes":7,"backgroundColor":"rgba(255,255,255,1)"}
+{"kind":"shape","id":"sh/25obut83","slideIndex":0,"position":{"left":64,"top":173,"width":3,"height":36},"name":"小火命中强调线","geometry":"rect","fillColor":"#17646D","lineWidth":0}
+{"kind":"textbox","id":"sh/p8fu587e","slideIndex":0,"position":{"left":77,"top":166,"width":147,"height":46},"name":"小火命中标题","text":"小火命中","geometry":"rect","lineWidth":0,"style":{"fontSize":27,"typeface":"Microsoft YaHei","color":"#17646D","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/476tw3q9","slideIndex":0,"position":{"left":197,"top":181,"width":153,"height":25},"name":"小火分母","text":"共 40 张小火","geometry":"rect","lineWidth":0,"style":{"fontSize":16,"typeface":"Microsoft YaHei","color":"#385C6B","alignment":"left"}}
+{"kind":"textbox","id":"sh/ruxc7ipk","slideIndex":0,"position":{"left":375,"top":181,"width":117,"height":25},"name":"小火命中增量口径","text":"21 视图较整图","geometry":"rect","lineWidth":0,"style":{"fontSize":15,"typeface":"Microsoft YaHei","color":"#385C6B","alignment":"right"}}
+{"kind":"textbox","id":"sh/q9obyd8z","slideIndex":0,"position":{"left":498,"top":162,"width":118,"height":47},"name":"小火命中增量焦点","text":"+23 张","geometry":"rect","lineWidth":0,"style":{"fontSize":29,"typeface":"Microsoft YaHei","color":"#17646D","bold":true,"alignment":"right"}}
+{"kind":"shape","id":"sh/dwzu9s7q","slideIndex":0,"position":{"left":664,"top":173,"width":3,"height":36},"name":"误报张数强调线","geometry":"rect","fillColor":"#A3472D","lineWidth":0}
+{"kind":"textbox","id":"sh/cvqd0nq5","slideIndex":0,"position":{"left":677,"top":166,"width":147,"height":46},"name":"误报张数标题","text":"误报张数","geometry":"rect","lineWidth":0,"style":{"fontSize":27,"typeface":"Microsoft YaHei","color":"#A3472D","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/zyhcbipw","slideIndex":0,"position":{"left":975,"top":181,"width":117,"height":25},"name":"误报张数增量口径","text":"21 视图较整图","geometry":"rect","lineWidth":0,"style":{"fontSize":15,"typeface":"Microsoft YaHei","color":"#385C6B","alignment":"right"}}
+{"kind":"textbox","id":"sh/ex8v2x8b","slideIndex":0,"position":{"left":1098,"top":162,"width":118,"height":47},"name":"误报张数增量焦点","text":"+136 张","geometry":"rect","lineWidth":0,"style":{"fontSize":29,"typeface":"Microsoft YaHei","color":"#A3472D","bold":true,"alignment":"right"}}
+{"kind":"shape","id":"sh/4nel8re9","slideIndex":0,"position":{"left":64,"top":426,"width":1152,"height":1},"name":"趋势图与实拍的分隔","geometry":"rect","fillColor":"#B7CFD4","lineWidth":0}
+{"kind":"notes","id":"nt/lgz80q","slideIndex":0,"text":""}

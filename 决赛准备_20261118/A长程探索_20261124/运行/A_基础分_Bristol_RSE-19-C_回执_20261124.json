@@ -1,0 +1,34 @@
+{
+  "script": "a44_score_dir_20261124.py",
+  "source": "Bristol-RSE-19-C-night",
+  "directory": "数据\\Bristol\\RSE-19-C",
+  "images": 13,
+  "seconds": 11.354,
+  "peak_cuda_reserved_mib": 888.0,
+  "code_sha256": "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283",
+  "weights": {
+    "last.pt": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54",
+    "model.safetensors": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215"
+  },
+  "environment": {
+    "python": "3.11.0",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "output": {
+    "path": "缓存\\A_基础分_Bristol_RSE-19-C_20261124.jsonl",
+    "sha256": "cdd94047b21a471e8268a03ef926d73f900c930d762f38d23db87b0b84ccb3ce"
+  },
+  "summary": {
+    "source": "Bristol-RSE-19-C-night",
+    "images": 13,
+    "p_ge_055": 0,
+    "p_ge_090": 0,
+    "low_chroma_ge_098": 1,
+    "entry_a1": 0,
+    "entry_a1_ids": [],
+    "p_max": 0.005730246514992079,
+    "p_median": 0.0034834241930806675
+  }
+}

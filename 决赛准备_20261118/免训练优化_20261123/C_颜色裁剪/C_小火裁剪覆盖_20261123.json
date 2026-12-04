@@ -1,0 +1,82 @@
+{
+ "small_fire_threshold_area_fraction": 0.0025,
+ "coverage_target": 0.8,
+ "coverage_unit": "image; the annotated box used is the largest on that image",
+ "overall": {
+  "small_images": 418,
+  "top1_ge80": 93,
+  "top2_ge80": 117,
+  "median_top1": 0.0,
+  "median_top2": 0.0,
+  "no_candidate": 13,
+  "coverage_top1_buckets": {
+   "0": 316,
+   "(0,0.2]": 2,
+   "(0.2,0.4]": 1,
+   "(0.4,0.6]": 2,
+   "(0.6,0.8]": 4,
+   "(0.8,1]": 93
+  },
+  "coverage_top2_buckets": {
+   "0": 287,
+   "(0,0.2]": 3,
+   "(0.2,0.4]": 3,
+   "(0.4,0.6]": 2,
+   "(0.6,0.8]": 6,
+   "(0.8,1]": 117
+  }
+ },
+ "by_source": {
+  "20250526_firesmoke": {
+   "images": 24,
+   "top1_ge80": 8,
+   "top2_ge80": 10,
+   "no_candidate": 0,
+   "median_top1": 0.0,
+   "median_top2": 0.0
+  },
+  "20260116_fs_sjt": {
+   "images": 221,
+   "top1_ge80": 55,
+   "top2_ge80": 71,
+   "no_candidate": 13,
+   "median_top1": 0.0,
+   "median_top2": 0.0
+  },
+  "20260320_sjt_fs": {
+   "images": 136,
+   "top1_ge80": 21,
+   "top2_ge80": 25,
+   "no_candidate": 0,
+   "median_top1": 0.0,
+   "median_top2": 0.0
+  },
+  "raw_fire_relabel_dp": {
+   "images": 37,
+   "top1_ge80": 9,
+   "top2_ge80": 11,
+   "no_candidate": 0,
+   "median_top1": 0.0,
+   "median_top2": 0.0
+  }
+ },
+ "candidates": {
+  "no_fire_images": 236,
+  "no_fire_with_candidates": 194,
+  "no_fire_two_candidates": 185,
+  "fire_images": 864,
+  "fire_with_candidates": 832,
+  "all_candidate_histogram": {
+   "0": 74,
+   "1": 14,
+   "2": 1012
+  }
+ },
+ "downscale": {
+  "crops": 2038,
+  "median_side_over_short": 0.28055555555555556,
+  "median_pixels_per_model_pixel": 0.7044270833333334,
+  "upscaled_fraction": 0.9793915603532876
+ },
+ "exif_note": "one official image (20250526_firesmoke_00845.jpg) has EXIF orientation 8; COCO width/height match the exif-transposed frame, so crop and box coordinates share one frame"
+}

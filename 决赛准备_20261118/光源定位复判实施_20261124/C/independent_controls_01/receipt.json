@@ -1,0 +1,32 @@
+{
+  "members": 49,
+  "triggered": 32,
+  "expected_b_views": 56,
+  "inputs": {
+    "independent_01\\manifest_blind.jsonl": "7f0e0e8f50b5db2ccb052084f5338bb00a5ecc4f6d5d7df25b7ddbc888c399a4",
+    "independent_01\\lock_receipt.json": "38d0a2776be23871b74ad689d61739d0c2dd47763eacbdf776d603aad65039d9",
+    "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\03-运行说明\\SHA256SUMS_20261118.txt": "6bc7a63cfa0e87bc524a98a0bcbbe7c7e70d4dfc852d0b4e25d55749e572ae7f",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\protocol_20261124.json": "1a3648f92e60cb57f8ae2d862400c635c1b46703419ca7f1f95cf4ac44600fde",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\light_recheck.py": "250044ad2f54ab8b899fafc9e217dc431c97e7fe4a3b640606298cac2c4bef91",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\C_外部图对照准备_20261124.py": "2d3f35152acff258bccfe00e057870d02572fe88af7ebe493af5767aa391c04f",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\C_指标复算_20261124.py": "92f8546244ccbd0c3f09e4837c5f682efdc999f326865cb8f35f010708ccaac4",
+    "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\01-代码\\visual_inference_20261118.py": "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283",
+    "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\01-代码\\decision_rule_20261124.py": "66bba3ca917c46f9ba80f5a96f0b664fcdb1db9f0d840525f21c47f54c889317",
+    "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\02-权重\\models\\FINAL_VISUAL\\last.pt": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54",
+    "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\02-权重\\vision_weights\\model.safetensors": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215",
+    "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\02-权重\\pack_config.json": "394f43d016c0e55bd80366bc4451ff7fb80a5bc929373766c256e785f81b9c9e",
+    "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\02-权重\\vision_weights\\config.json": "b1b2481aa448d0cd29001bcf5244e72fa8f916dd8348bd18abf9e5533105b96c"
+  },
+  "image_root": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\independent_01",
+  "input_manifest_sha256": "7f0e0e8f50b5db2ccb052084f5338bb00a5ecc4f6d5d7df25b7ddbc888c399a4",
+  "protocol_sha256": "1a3648f92e60cb57f8ae2d862400c635c1b46703419ca7f1f95cf4ac44600fde",
+  "outputs": {
+    "controls.jsonl": "bbec4527656aa848fee98725b89cbe9fb32769814d979c1d2f573126fe8d7672",
+    "detector_manifest_blind.jsonl": "02d507c751aed20fa75332b2b3f3e11f43ce8eb75df9197095e3e4792d117df1",
+    "evidence.jsonl": "d5db2785b26b3bc5749bc4499ddb9734b10d202b7eb174d1bede9af4dfe5db58"
+  },
+  "torch": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "peak_reserved_MiB": 888.0,
+  "seconds": 55.491274700005306
+}

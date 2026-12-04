@@ -1,0 +1,42 @@
+{
+  "stage": "labels_locked_before_candidate_predictions",
+  "locked_at": "2026-11-24T10:51:25.112608+08:00",
+  "frozen_protocol_sha256": "1a3648f92e60cb57f8ae2d862400c635c1b46703419ca7f1f95cf4ac44600fde",
+  "source_licenses_file": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\C_来源与许可_20261124.md",
+  "scope": "independent external research validation; report source strata",
+  "eligible_for_official_package_review": "pending D/team scope decision",
+  "total": 49,
+  "binary_labels": {
+    "0": 25,
+    "1": 24
+  },
+  "by_dataset": {
+    "NIRPed": 17,
+    "FIRESENSE": 13,
+    "BlueFlame-RGBT": 14,
+    "FLAME-T": 5
+  },
+  "acquisition_components": 26,
+  "true_ir_or_bw": 16,
+  "true_small_fire": 6,
+  "visible_light_and_fire": 1,
+  "fire_and_nonflame_heater": 2,
+  "annotations_and_audits": {
+    "manifest_blind.jsonl": "7f0e0e8f50b5db2ccb052084f5338bb00a5ecc4f6d5d7df25b7ddbc888c399a4",
+    "private_labels/duplicate_audit.json": "de4aaa0c0ee0f1f539fbc0b0e56ddff0f3487df1964de56bf40bfdbb69571612",
+    "private_labels/labels.jsonl": "86b02ef7783eb5fba6c777b178c0f3016aaceaac3391ae56ec98ac4a297e6969"
+  },
+  "inputs": {
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\C_锁定外部复核_20261124.py": "3af632e3ce4008c3f9a472070ab8b150361856d759df436015e0cf4518023804",
+    "F:\\AI\\离线火情规则研究_1200张_20261123\\标注样本清单_1200张_20261123.json": "e0bc919cf69d9acaceeb63b36da3bda940582dcf4a32f3b00f912ba74e653109",
+    "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\04-自测数据与结果\\自测图片清单_20261118.json": "95be5db4653167e5e69abf081a7acc6c0130395a0072e8566ae07ef22371a706",
+    "F:\\AI\\比赛项目归档_20261017\\01_最终模型与复现_20261017\\data\\official1100\\official1100_grouped_folds.csv": "30b9510b4b0f81cf6a1bcdbf41cdc71374090a78d6965c4cbc24c0c7e6b3a55d",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\work\\sources\\metadata.zip": "ff6f6f2704d9f25a731a32f7babf9b97263556489cd654d1b5f1319138dfbcb3",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\work\\sources\\FLAME-T.zip": "7eab507af95ce0d0d485dd9f021c8f92fcc34b52cbb7395483709d7d8f474d22",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\work\\sources\\BlueFlame_LICENSE.txt": "f4f7eb67b6e12224ced1d2f184814b6f9cea87db7091c995eaf7b26ce4660ccc",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\work\\sources\\blue\\sources.json": "da225ff7b2ad3f6a05d842197114939923be107474e0e1e17e876ea50422e247",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\work\\sources\\nir\\sources.json": "1ec8aeb296579eb3e9e49ae14d96a6d31258211d97f53c9cb1bce2c36ff97132",
+    "work\\review_firesense.json": "4dcc7f09aefc31c16ad8b1abd777c42e5e21bf06b83d959fdff1b53a2e96fbab"
+  },
+  "seconds": 5.546
+}

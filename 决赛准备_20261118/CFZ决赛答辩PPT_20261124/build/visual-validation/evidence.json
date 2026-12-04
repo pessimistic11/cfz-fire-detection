@@ -1,0 +1,19 @@
+{
+  "tp": 788,
+  "fp": 55,
+  "fn": 76,
+  "tn": 181,
+  "f1": 0.9232571763327475,
+  "recall": 0.9120370370370371,
+  "total": 1100,
+  "fold_sizes": [
+    8,
+    82,
+    486,
+    187,
+    337
+  ],
+  "threshold": 0.014730332884937525,
+  "source": "F:\\AI\\比赛项目归档_20261017\\02_项目源码与文档_20261017\\docs\\coordination\\reports\\metric_advancement\\达标候选B阶段生产交付与V_official后验登记_20261008.md",
+  "fold_csv": "F:\\AI\\比赛项目归档_20261017\\01_最终模型与复现_20261017\\data\\official1100\\official1100_grouped_folds.csv"
+}

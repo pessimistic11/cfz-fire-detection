@@ -1,0 +1,30 @@
+{
+ "image_id": "D070",
+ "seeds": {
+  "20260721": {
+   "boxes": 7,
+   "max_conf": 0.4626455307006836,
+   "all_class_0": true,
+   "upscaled_boxes": 7,
+   "scale_max_abs_deviation_px": 0.3226318359375,
+   "scale_pass": true
+  },
+  "20260722": {
+   "boxes": 5,
+   "max_conf": 0.5517868399620056,
+   "all_class_0": true,
+   "upscaled_boxes": 5,
+   "scale_max_abs_deviation_px": 0.4024658203125,
+   "scale_pass": true
+  },
+  "20260723": {
+   "boxes": 7,
+   "max_conf": 0.4452809989452362,
+   "all_class_0": true,
+   "upscaled_boxes": 7,
+   "scale_max_abs_deviation_px": 0.2999267578125,
+   "scale_pass": true
+  }
+ },
+ "pass": true
+}

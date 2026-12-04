@@ -1,0 +1,49 @@
+{
+ "tag": "run01",
+ "manifest": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\out\\C_N3输入清单_20261124.jsonl",
+ "manifest_sha256": "41c357d4cd64737ea73406018c58746fd59be26950a8a02144a7d716010b509b",
+ "images": 25,
+ "seeds": [
+  20260721,
+  20260722,
+  20260723
+ ],
+ "weights": [
+  {
+   "seed": 20260721,
+   "sha256": "b055b0b008f2331f376061adc10f8c65594787d085ab93bf6a3ebc2372c3745b"
+  },
+  {
+   "seed": 20260722,
+   "sha256": "842b084d6a443e437df45c304eed903327a59001af84426c426de6a104ef8b59"
+  },
+  {
+   "seed": 20260723,
+   "sha256": "957b9c5a4c4584029ee6f0b0ba0f9b50f12490e0c802a63ae494743b4aff14d9"
+  }
+ ],
+ "environment": {
+  "python": "3.11.0",
+  "torch": "2.11.0+cu128",
+  "ultralytics": "8.4.78",
+  "cuda_device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "cudnn": 91900,
+  "tf32_matmul": false,
+  "tf32_cudnn": false,
+  "imgsz": 640,
+  "rect": false,
+  "half": false,
+  "conf": 0.001,
+  "iou": 0.7,
+  "max_det": 300,
+  "classes": [
+   0
+  ],
+  "class_name": "fire"
+ },
+ "elapsed_seconds": 0.0,
+ "deliverable": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\out\\C_N3三种子火焰框_20261124.jsonl",
+ "deliverable_sha256": "3c533fbec98ce4805c7daf9b2b4157b6acbd17cb042afaf6c3c630df430dbd85",
+ "deliverable_contains_timings": false,
+ "labels_read": false
+}

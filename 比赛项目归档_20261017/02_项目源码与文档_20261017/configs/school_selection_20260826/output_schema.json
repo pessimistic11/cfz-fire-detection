@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": 1,
+  "type": "object",
+  "required": ["file_name", "fold", "global_seed_scores", "global_ensemble_score", "uncertainty_reason", "tile_triggered", "qwen_triggered", "final_label", "latency_ms"],
+  "properties": {
+    "file_name": {"type": "string"},
+    "fold": {"type": "integer", "minimum": 0, "maximum": 4},
+    "global_seed_scores": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "number", "minimum": 0, "maximum": 1}},
+    "global_ensemble_score": {"type": "number", "minimum": 0, "maximum": 1},
+    "uncertainty_reason": {"type": "array", "items": {"type": "string"}},
+    "tile_triggered": {"type": "boolean"},
+    "tile_max_score": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "qwen_triggered": {"type": "boolean"},
+    "qwen_visible_flame": {"type": ["integer", "null"], "minimum": 0, "maximum": 1},
+    "qwen_evidence_type": {"type": ["string", "null"]},
+    "final_label": {"type": "integer", "minimum": 0, "maximum": 1},
+    "latency_ms": {"type": "object"}
+  },
+  "additionalProperties": true
+}
+

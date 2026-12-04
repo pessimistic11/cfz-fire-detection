@@ -1,0 +1,59 @@
+schema_version: 1
+updated_at: '2026-07-15'
+
+policy:
+  blind_val_v2_minimum_images: 320
+  blind_val_v2_target_images: 480
+  dev_ratio: 0.60
+  lockbox_ratio: 0.40
+  minimum_independent_sources: 6
+  exact_duplicate_policy: reject
+  near_duplicate_policy: manual_review
+  lockbox_model_ranked_selection_allowed: false
+  lockbox_labels_custodian_only: true
+
+# exclude_from_blind=true 的来源会进入全局排除索引。路径模式允许使用通配符。
+sources:
+  - id: official_competition_train
+    role: train_seen
+    exclude_from_blind: true
+    path_patterns:
+      - C:/Users/34756/Desktop/人工智能挑战赛/train
+      - F:/AI/fire_project/datasets/fire_yolo
+    notes: 官方训练数据及其规范化副本，禁止进入任何独立验证集。
+
+  - id: dfire_archive
+    role: train_and_eval_seen
+    exclude_from_blind: true
+    path_patterns:
+      - F:/AI/archive/data
+    notes: 已用于外部训练、旧盲测、压力样本挖掘和模型筛选，整体视为已见来源。
+
+  - id: project_training_derivatives
+    role: train_seen_derivatives
+    exclude_from_blind: true
+    path_patterns:
+      - F:/AI/fire_project/datasets/fire_yolo_*
+      - F:/AI/fire_project/datasets/familyk*
+      - F:/AI/fire_project/datasets/qwen2vl_lora_*
+      - F:/AI/fire_project/datasets/npu_smoke
+    notes: 项目历次训练、微调、伪标签、困难样本和交叉验证衍生数据。
+
+  - id: historical_blind_val_v1
+    role: eval_seen
+    exclude_from_blind: true
+    path_patterns:
+      - F:/AI/fire_project/datasets/blind_val_v1
+    notes: 结果已用于模型与规则决策，不能再次充当未知裁判。
+
+  - id: historical_stress_blind_v1
+    role: eval_seen_or_reserved
+    exclude_from_blind: true
+    path_patterns:
+      - F:/AI/fire_project/datasets/stress_blind_v1
+    notes: 压力集框架及其后续晋级样本只服务于压力开发，不进入 blind_val_v2。
+
+# 新来源只有在调研、许可证和来源独立性审核通过后，才能在这里新增记录。
+# 新来源应使用 role=blind_v2_candidate、exclude_from_blind=false，并指定
+# validation_assignment=dev、lockbox 或 flexible。锁箱专用来源不得先运行模型排序。
+new_source_intake: []

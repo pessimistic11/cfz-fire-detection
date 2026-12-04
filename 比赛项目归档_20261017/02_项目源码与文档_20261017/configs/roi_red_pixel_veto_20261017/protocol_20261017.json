@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "scope": "roi_red_pixel_veto_20261017",
+  "date": "2026-10-17",
+  "status": "FROZEN_BEFORE_NEW_VIEW_EXTRACTION",
+  "rule": "((H<=10)|(H>=170))&(S>=80)&(V>=80); keep if count>=1",
+  "threshold": 0.55,
+  "replay_abs_tolerance": 0.000001,
+  "selected_view": "21 logits first argmax, including full-image index 0",
+  "geometry": "original oriented RGB view crop; no resize for color counting",
+  "precision": "unchanged original score_visual: BF16, chunks 8+8+5; no TF32 override",
+  "local_window_is_detection_box": false,
+  "cloud_or_training_or_upload": false,
+  "baseline": {
+    "path": "F:/AI/fire_project/runs/visual_threshold_candidates_20261016/attempt1_20261016/submission_ready_20261016/V_official_T055_20261016.json",
+    "sha256": "e8d8ceadac0ad71b0a563ce599ada409c5e53ba5c3fcf5f614ecde4a550a8970"
+  },
+  "manifest": {
+    "path": "F:/AI/fire_project/runs/official_test_release_20261014/attempt1_20261014/test_manifest_20261014.json",
+    "sha256": "733ca129ac78a682fb3d32b1a284a96859e4990e03f449709c71e5ca1f5198b7"
+  },
+  "images_root": "F:/AI/火灾/数据集/算法1  测试集及结果提交说明/火情测试集图像",
+  "scores": {
+    "path": "F:/AI/fire_project/runs/competition_day_20261014/B_inference/formal_attempt1_20261014/final/predictions_20261014.csv",
+    "sha256": "f2506df15b016a51393cb181d09dac58e041ba6ea3f699c19789800faa4012d9"
+  },
+  "whole_pixels": {
+    "path": "F:/AI/fire_project/runs/red_pixel_veto_20261017/attempt1_20261017/positive_pixels_20261017.csv",
+    "sha256": "5754130af98592166eb0bb746ff640d01dc1ee209f662ca7f79ff55c6a6a4551"
+  },
+  "pack": {
+    "path": "F:/AI/fire_project/dist/f1_candidate_delivery_20261007/cloud_results_20261008/recovered/runs/f1_candidate_delivery_20261007/accept/packs/V_official",
+    "logical_sha256": "8d635cd4400ade37c3637e660cf74d1e9f29391e0413c93b2ce56c78bd8f354a",
+    "manifest_sha256": "b218d3b39a4981edc917ae60f783c85a9ec2121967b034cecd17a2732761d61d"
+  },
+  "smoke_plan": {
+    "path": "F:/AI/fire_project/runs/competition_day_20261014/A_engineering/chunk_plan_31_20261014.json",
+    "sha256": "625b7805289fe36d8992094a9b0082a5cc427ccd81b2c3438fc6e9e05dceb818"
+  },
+  "smoke_scores": {
+    "path": "F:/AI/fire_project/runs/competition_day_20261014/B_inference/attempt4_20261014/merged31/predictions_20261014.csv",
+    "sha256": "de7ab71dda036339959b627184b3055324f43d2eb2ba86e526f8903880583bec"
+  },
+  "smoke_selection": "first 12 members of fixed A31 shard order, training images only",
+  "counts": {"total": 5313, "baseline_positive": 1199, "baseline_negative": 4114, "whole_image_zero_red_skip": 106, "forward": 1093},
+  "manual_test_labels": false,
+  "automatic_submission": false
+}

@@ -1,0 +1,42 @@
+{
+  "script": "a11_score_views_20261124.py",
+  "purpose": "expose score_views and extract 21 raw view logits with original-image boxes",
+  "sealed_package": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\D_复核交付\\H0_封存技术包",
+  "forward": "frozen H0 path: EXIF transpose, RGB, view_boxes, 384 letterbox pad=128, BF16 autocast, batch 8/8/5, CUDA, tf32 matmul off, cudnn tf32 on",
+  "view_index_map": {
+    "0": "full image",
+    "1-4": "60% views",
+    "5-20": "30% views"
+  },
+  "threshold": 0.014730332884937525,
+  "code": {
+    "01-代码/visual_inference_20261118.py": "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283",
+    "01-代码/predict_20261118.py": "77a54d0ed4905c434075dfb97e055150bee50af98d85a21ac8eea10e03eec764",
+    "a11_score_views_20261124.py": "6516c2be1c3330823a327b5569083984f360c118753b0656d6fdeead962d9116"
+  },
+  "weights": {
+    "02-权重/pack_config.json": "394f43d016c0e55bd80366bc4451ff7fb80a5bc929373766c256e785f81b9c9e",
+    "02-权重/models/FINAL_VISUAL/last.pt": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54",
+    "02-权重/vision_weights/model.safetensors": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215",
+    "02-权重/vision_weights/config.json": "b1b2481aa448d0cd29001bcf5244e72fa8f916dd8348bd18abf9e5533105b96c"
+  },
+  "dependencies": {
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "PIL": "12.2.0",
+    "numpy": "2.4.4",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.22.2",
+    "huggingface_hub": "0.36.2",
+    "accelerate": "unavailable: No module named 'accelerate'"
+  },
+  "python": "3.11.0",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "images": 12,
+  "init_seconds": 8.438,
+  "forward_seconds_sum": 7.516,
+  "forward_seconds_mean": 0.6264,
+  "views_per_image": 21,
+  "predicted_fire_at_t0": 10,
+  "peak_cuda_reserved_mib": 888.0
+}

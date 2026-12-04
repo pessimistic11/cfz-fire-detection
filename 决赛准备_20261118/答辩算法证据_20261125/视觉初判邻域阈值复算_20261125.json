@@ -1,0 +1,163 @@
+{
+  "source": "答辩算法证据_20261124\\视觉视图数量对照_20261124.json",
+  "sha256": "ba78ce3f83855ef34fd8aa50d9b16d59aecf5aa7ea11fc5bc4bb299f209ea357",
+  "scope": "Retrospective sensitivity for visual-only 21-view decisions. No new selection or A/C recomputation.",
+  "groups": {
+    "historical_D": [
+      {
+        "t": 0.4,
+        "tp": 52,
+        "fp": 44,
+        "fn": 5,
+        "tn": 183,
+        "f1": 0.6797385620915033,
+        "small_hits": 24,
+        "small_total": 27
+      },
+      {
+        "t": 0.5,
+        "tp": 52,
+        "fp": 44,
+        "fn": 5,
+        "tn": 183,
+        "f1": 0.6797385620915033,
+        "small_hits": 24,
+        "small_total": 27
+      },
+      {
+        "t": 0.55,
+        "tp": 52,
+        "fp": 43,
+        "fn": 5,
+        "tn": 184,
+        "f1": 0.6842105263157895,
+        "small_hits": 24,
+        "small_total": 27
+      },
+      {
+        "t": 0.6,
+        "tp": 52,
+        "fp": 43,
+        "fn": 5,
+        "tn": 184,
+        "f1": 0.6842105263157895,
+        "small_hits": 24,
+        "small_total": 27
+      },
+      {
+        "t": 0.65,
+        "tp": 52,
+        "fp": 42,
+        "fn": 5,
+        "tn": 185,
+        "f1": 0.6887417218543046,
+        "small_hits": 24,
+        "small_total": 27
+      }
+    ],
+    "external_review_49": [
+      {
+        "t": 0.4,
+        "tp": 24,
+        "fp": 8,
+        "fn": 0,
+        "tn": 17,
+        "f1": 0.8571428571428571,
+        "small_hits": 6,
+        "small_total": 6
+      },
+      {
+        "t": 0.5,
+        "tp": 24,
+        "fp": 8,
+        "fn": 0,
+        "tn": 17,
+        "f1": 0.8571428571428571,
+        "small_hits": 6,
+        "small_total": 6
+      },
+      {
+        "t": 0.55,
+        "tp": 24,
+        "fp": 8,
+        "fn": 0,
+        "tn": 17,
+        "f1": 0.8571428571428571,
+        "small_hits": 6,
+        "small_total": 6
+      },
+      {
+        "t": 0.6,
+        "tp": 24,
+        "fp": 8,
+        "fn": 0,
+        "tn": 17,
+        "f1": 0.8571428571428571,
+        "small_hits": 6,
+        "small_total": 6
+      },
+      {
+        "t": 0.65,
+        "tp": 24,
+        "fp": 7,
+        "fn": 0,
+        "tn": 18,
+        "f1": 0.8727272727272727,
+        "small_hits": 6,
+        "small_total": 6
+      }
+    ],
+    "diagnostic_35": [
+      {
+        "t": 0.4,
+        "tp": 26,
+        "fp": 1,
+        "fn": 2,
+        "tn": 6,
+        "f1": 0.9454545454545454,
+        "small_hits": 24,
+        "small_total": 26
+      },
+      {
+        "t": 0.5,
+        "tp": 26,
+        "fp": 1,
+        "fn": 2,
+        "tn": 6,
+        "f1": 0.9454545454545454,
+        "small_hits": 24,
+        "small_total": 26
+      },
+      {
+        "t": 0.55,
+        "tp": 26,
+        "fp": 1,
+        "fn": 2,
+        "tn": 6,
+        "f1": 0.9454545454545454,
+        "small_hits": 24,
+        "small_total": 26
+      },
+      {
+        "t": 0.6,
+        "tp": 26,
+        "fp": 1,
+        "fn": 2,
+        "tn": 6,
+        "f1": 0.9454545454545454,
+        "small_hits": 24,
+        "small_total": 26
+      },
+      {
+        "t": 0.65,
+        "tp": 26,
+        "fp": 1,
+        "fn": 2,
+        "tn": 6,
+        "f1": 0.9454545454545454,
+        "small_hits": 24,
+        "small_total": 26
+      }
+    ]
+  }
+}

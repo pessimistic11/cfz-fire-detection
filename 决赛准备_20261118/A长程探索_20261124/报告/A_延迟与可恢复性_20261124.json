@@ -1,0 +1,328 @@
+{
+  "script": "a47_latency_20261124.py",
+  "members": 32,
+  "classes": {
+    "triggered": 12,
+    "grey_fire": 4,
+    "low_score": 15,
+    "extreme_aspect": 1
+  },
+  "single_forward_seconds": {
+    "p50": 0.622,
+    "p95": 1.016,
+    "min": 0.497,
+    "max": 1.506,
+    "directory_total": 21.765
+  },
+  "trigger_extra_seconds": 1.563,
+  "trigger_extra_note": "one tonemap + two forwards (original and compressed) on D063",
+  "peak_cuda_reserved_mib": 888.0,
+  "order_reversal_identical": true,
+  "rerun_identical": true,
+  "order_checks": [
+    {
+      "member": "D004",
+      "same": true
+    },
+    {
+      "member": "D003",
+      "same": true
+    },
+    {
+      "member": "D002",
+      "same": true
+    },
+    {
+      "member": "D001",
+      "same": true
+    },
+    {
+      "member": "D424",
+      "same": true
+    },
+    {
+      "member": "D375",
+      "same": true
+    },
+    {
+      "member": "D373",
+      "same": true
+    },
+    {
+      "member": "D063",
+      "same": true
+    }
+  ],
+  "rerun_checks": [
+    {
+      "member": "D063",
+      "same": true
+    },
+    {
+      "member": "D373",
+      "same": true
+    },
+    {
+      "member": "D375",
+      "same": true
+    }
+  ],
+  "rows": [
+    {
+      "member": "D063",
+      "class": "triggered",
+      "width": 2304,
+      "height": 1296,
+      "p": 0.9496693674025232,
+      "seconds": 1.506
+    },
+    {
+      "member": "D373",
+      "class": "triggered",
+      "width": 2560,
+      "height": 1440,
+      "p": 0.9956684979794361,
+      "seconds": 0.725
+    },
+    {
+      "member": "D375",
+      "class": "triggered",
+      "width": 2304,
+      "height": 1296,
+      "p": 0.9921841112107114,
+      "seconds": 0.675
+    },
+    {
+      "member": "D424",
+      "class": "triggered",
+      "width": 1280,
+      "height": 720,
+      "p": 0.9940889311437562,
+      "seconds": 0.611
+    },
+    {
+      "member": "D562",
+      "class": "triggered",
+      "width": 1280,
+      "height": 720,
+      "p": 0.9752018398044143,
+      "seconds": 0.669
+    },
+    {
+      "member": "D680",
+      "class": "triggered",
+      "width": 1280,
+      "height": 720,
+      "p": 0.9046505351008906,
+      "seconds": 0.497
+    },
+    {
+      "member": "D685",
+      "class": "triggered",
+      "width": 2560,
+      "height": 1440,
+      "p": 0.9496693674025232,
+      "seconds": 0.774
+    },
+    {
+      "member": "D701",
+      "class": "triggered",
+      "width": 1920,
+      "height": 1080,
+      "p": 0.9905874104123901,
+      "seconds": 0.6
+    },
+    {
+      "member": "R036",
+      "class": "triggered",
+      "width": 1920,
+      "height": 1080,
+      "p": 0.9967269350293284,
+      "seconds": 0.769
+    },
+    {
+      "member": "R077",
+      "class": "triggered",
+      "width": 1920,
+      "height": 1080,
+      "p": 0.9916842215225259,
+      "seconds": 0.622
+    },
+    {
+      "member": "R131",
+      "class": "triggered",
+      "width": 1280,
+      "height": 720,
+      "p": 0.9615338079816756,
+      "seconds": 0.555
+    },
+    {
+      "member": "D057",
+      "class": "triggered",
+      "width": 1920,
+      "height": 1080,
+      "p": 0.998498817743263,
+      "seconds": 0.796
+    },
+    {
+      "member": "D001",
+      "class": "low_score",
+      "width": 1920,
+      "height": 1080,
+      "p": 0.0034834241930806675,
+      "seconds": 0.602
+    },
+    {
+      "member": "D002",
+      "class": "low_score",
+      "width": 1280,
+      "height": 720,
+      "p": 0.0034834241930806675,
+      "seconds": 0.784
+    },
+    {
+      "member": "D003",
+      "class": "low_score",
+      "width": 2560,
+      "height": 1440,
+      "p": 0.0032730649706716308,
+      "seconds": 0.73
+    },
+    {
+      "member": "D004",
+      "class": "low_score",
+      "width": 1920,
+      "height": 1080,
+      "p": 0.0031726828424851893,
+      "seconds": 0.594
+    },
+    {
+      "member": "D005",
+      "class": "low_score",
+      "width": 2560,
+      "height": 1440,
+      "p": 0.0030753698500482337,
+      "seconds": 0.679
+    },
+    {
+      "member": "D006",
+      "class": "low_score",
+      "width": 1280,
+      "height": 720,
+      "p": 0.0034834241930806675,
+      "seconds": 0.514
+    },
+    {
+      "member": "D007",
+      "class": "low_score",
+      "width": 1920,
+      "height": 1080,
+      "p": 0.0031726828424851893,
+      "seconds": 0.736
+    },
+    {
+      "member": "D008",
+      "class": "low_score",
+      "width": 1280,
+      "height": 720,
+      "p": 0.0032730649706716308,
+      "seconds": 0.501
+    },
+    {
+      "member": "D009",
+      "class": "low_score",
+      "width": 2560,
+      "height": 1440,
+      "p": 0.0034834241930806675,
+      "seconds": 0.814
+    },
+    {
+      "member": "D010",
+      "class": "low_score",
+      "width": 3840,
+      "height": 2160,
+      "p": 0.0030753698500482337,
+      "seconds": 1.016
+    },
+    {
+      "member": "D011",
+      "class": "low_score",
+      "width": 1920,
+      "height": 1080,
+      "p": 0.0032730649706716308,
+      "seconds": 0.618
+    },
+    {
+      "member": "D012",
+      "class": "low_score",
+      "width": 1280,
+      "height": 720,
+      "p": 0.0033766123817395013,
+      "seconds": 0.513
+    },
+    {
+      "member": "R392",
+      "class": "extreme_aspect",
+      "width": 2304,
+      "height": 1280,
+      "p": 0.0031726828424851893,
+      "seconds": 0.744
+    },
+    {
+      "member": "D001",
+      "class": "low_score",
+      "width": 1920,
+      "height": 1080,
+      "p": 0.0034834241930806675,
+      "seconds": 0.614
+    },
+    {
+      "member": "D002",
+      "class": "low_score",
+      "width": 1280,
+      "height": 720,
+      "p": 0.0034834241930806675,
+      "seconds": 0.553
+    },
+    {
+      "member": "D003",
+      "class": "low_score",
+      "width": 2560,
+      "height": 1440,
+      "p": 0.0032730649706716308,
+      "seconds": 0.743
+    },
+    {
+      "member": "M05",
+      "class": "grey_fire",
+      "width": 336,
+      "height": 256,
+      "p": 0.9294404038127071,
+      "seconds": 0.507
+    },
+    {
+      "member": "M06",
+      "class": "grey_fire",
+      "width": 336,
+      "height": 256,
+      "p": 0.9983515170581486,
+      "seconds": 0.583
+    },
+    {
+      "member": "M07",
+      "class": "grey_fire",
+      "width": 336,
+      "height": 256,
+      "p": 0.998451238905712,
+      "seconds": 0.609
+    },
+    {
+      "member": "M08",
+      "class": "grey_fire",
+      "width": 336,
+      "height": 256,
+      "p": 0.9955316157335089,
+      "seconds": 0.512
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "protocol": "school_selection_20260826_b0_b4",
+  "formal_scope": 1100,
+  "pilot_scope": 24,
+  "experiments": [
+    {"id": "B0", "global_yolo": true, "tiling": "off", "qwen": "off"},
+    {"id": "B1", "global_yolo": true, "tiling": "all", "qwen": "off"},
+    {"id": "B2", "global_yolo": true, "tiling": "uncertain_only", "qwen": "off"},
+    {"id": "B3", "global_yolo": true, "tiling": "off", "qwen": "uncertain_only"},
+    {"id": "B4", "global_yolo": true, "tiling": "uncertain_only", "qwen": "uncertain_only"}
+  ],
+  "promotion_gate": {"f1_min": 0.89413, "recall_min": 0.94},
+  "labels_visible_to_routing": false,
+  "formal_runs_per_module": 1
+}
+

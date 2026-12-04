@@ -1,0 +1,154 @@
+{"kind":"deck","id":"pr/notw58","name":"Deck"}
+{"kind":"layout","layoutId":"8c965925-0367-4b8c-9b12-60b4f5605494","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"59be56eb-4db7-4da3-b488-76368d1d69cf","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/nl22ny","slide":1,"title":"火灾视觉预警系统","textShapes":4}
+{"kind":"shape","id":"sh/cja18bit","slide":1,"name":"shape","bbox":[626,0,84,720]}
+{"kind":"shape","id":"sh/dk32hgzy","slide":1,"name":"shape","bbox":[72,92,82,6]}
+{"kind":"textbox","id":"sh/2dsj2h0b","slide":1,"name":"cover-title","text":"火灾视觉预警系统","textPreview":"火灾视觉预警系统","textChars":8,"textLines":1,"bbox":[72,142,540,150]}
+{"kind":"textbox","id":"sh/3e10bmhw","slide":1,"name":"cover-subtitle","text":"把图像级明火识别，做成\n可验证、可部署的预警闭环","textPreview":"把图像级明火识别，做成 | 可验证、可部署的预警闭环","textChars":24,"textLines":2,"bbox":[72,316,520,106]}
+{"kind":"textbox","id":"sh/ofa14rih","slide":1,"name":"cover-kicker","text":"三 seed YOLO · 来源隔离 OOF · 错误图谱 · 视频状态机","textPreview":"三 seed YOLO · 来源隔离 OOF · 错误图谱 · 视频状态机","textChars":37,"textLines":1,"bbox":[72,492,530,48]}
+{"kind":"textbox","id":"sh/pgjidwz2","slide":1,"name":"cover-task","text":"监控场景火情识别算法设计和实现","textPreview":"监控场景火情识别算法设计和实现","textChars":15,"textLines":1,"bbox":[72,616,500,32]}
+{"kind":"image","id":"im/i9c7qhcv","slide":1,"name":"","geometry":"rect","alt":"真实单图检测界面","bbox":[660,0,620,720]}
+{"kind":"notes","id":"nt/nl22ny","slide":1,"text":"各位老师好，我们的项目是火灾视觉预警系统。我们没有把目标停留在训练一个检测器，而是围绕可见明火这一比赛口径，建立了从可靠评估、错误诊断、消融验证到视频预警和结果导出的完整闭环。\n\nSources:\n- local:docs/deliverables/校赛技术报告_20260830.md\n- local:docs/coordination/reports/school_selection/evidence/ui_optimize_20260829/isa101_single_positive_fire.png"}
+{"kind":"slide","id":"sl/6e2ds1","slide":2,"title":"真正难点不是“看到火”，而是只对可见明火报警","textShapes":13}
+{"kind":"textbox","id":"sh/7ud432xc","slide":2,"name":"slide-title","text":"真正难点不是“看到火”，而是只对可见明火报警","textPreview":"真正难点不是“看到火”，而是只对可见明火报警","textChars":22,"textLines":1,"bbox":[72,46,1136,78]}
+{"kind":"shape","id":"sh/sv65c7ex","slide":2,"name":"shape","bbox":[72,132,76,5]}
+{"kind":"textbox","id":"sh/twfm5cfi","slide":2,"name":"task-subtitle","text":"官方任务是图像级 0/1 判定：纯烟、灯光、夕阳和反光都必须归为无火。","textPreview":"官方任务是图像级 0/1 判定：纯烟、灯光、夕阳和反光都必须归为无火。","textChars":35,"textLines":1,"bbox":[72,152,1110,48]}
+{"kind":"textbox","id":"sh/j6d4zixg","slide":2,"name":"task-big-0","text":"1198","textPreview":"1198","textChars":4,"textLines":1,"bbox":[76,228,150,48]}
+{"kind":"textbox","id":"sh/k7m58ne1","slide":2,"name":"task-small-0","text":"张隐藏测试图","textPreview":"张隐藏测试图","textChars":6,"textLines":1,"bbox":[226,231,210,42]}
+{"kind":"textbox","id":"sh/58vm1sfm","slide":2,"name":"task-big-1","text":"F1","textPreview":"F1","textChars":2,"textLines":1,"bbox":[76,314,150,48]}
+{"kind":"textbox","id":"sh/21onihwf","slide":2,"name":"task-small-1","text":"主排名指标","textPreview":"主排名指标","textChars":5,"textLines":1,"bbox":[226,317,210,42]}
+{"kind":"textbox","id":"sh/32x4bmdk","slide":2,"name":"task-big-2","text":"Recall","textPreview":"Recall","textChars":6,"textLines":1,"bbox":[76,400,150,48]}
+{"kind":"textbox","id":"sh/3mlcrixg","slide":2,"name":"task-small-2","text":"同分时优先","textPreview":"同分时优先","textChars":5,"textLines":1,"bbox":[226,403,210,42]}
+{"kind":"textbox","id":"sh/2lsbidwv","slide":2,"name":"task-big-3","text":"JSON","textPreview":"JSON","textChars":4,"textLines":1,"bbox":[76,486,150,48]}
+{"kind":"textbox","id":"sh/p83ut8f6","slide":2,"name":"task-small-3","text":"文件名 → 0/1","textPreview":"文件名 → 0/1","textChars":9,"textLines":1,"bbox":[226,489,210,42]}
+{"kind":"shape","id":"sh/4nutknel","slide":2,"name":"shape","bbox":[72,592,1136,52]}
+{"kind":"textbox","id":"sh/ralcvixc","slide":2,"name":"task-takeaway","text":"评价口径决定了系统必须同时控制漏检与误报；“纯烟不报警”是业务边界，不是附加功能。","textPreview":"评价口径决定了系统必须同时控制漏检与误报；“纯烟不报警”是业务边界，不是附加功能。","textChars":41,"textLines":1,"bbox":[94,598,1090,40]}
+{"kind":"textbox","id":"sh/q9cbmdwr","slide":2,"name":"footer-2","text":"校赛展示  ·  2026.09","textPreview":"校赛展示  ·  2026.09","textChars":16,"textLines":1,"bbox":[72,672,300,22]}
+{"kind":"textbox","id":"sh/dc3uxsfi","slide":2,"name":"page-2","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1180,672,40,22]}
+{"kind":"image","id":"im/z2h0b2hg","slide":2,"name":"","geometry":"roundRect","alt":"官方样本与干扰样本对照","bbox":[474,222,734,368]}
+{"kind":"notes","id":"nt/6e2ds1","slide":2,"text":"比赛最终不是检测框比赛，而是每张图片输出零或一。测试集共一千一百九十八张，以 F1 排名，F1 相同时比较 Recall。更关键的是，只有可见明火算正类，纯烟雾必须判零。因此模型既要尽量不漏掉真实火焰，也要压住灯光、夕阳、反光和烟雾造成的误报。\n\nSources:\n- local:docs/deliverables/校赛技术报告_20260830.md#1-任务与评价口径\n- local:docs/deliverables/ppt_build/dataset_montage.png"}
+{"kind":"slide","id":"sl/ywlira","slide":3,"title":"N3 是来源隔离后冻结的稳健基线，而不是一次幸运训练","textShapes":22}
+{"kind":"textbox","id":"sh/gju1k3uh","slide":3,"name":"slide-title","text":"N3 是来源隔离后冻结的稳健基线，而不是一次幸运训练","textPreview":"N3 是来源隔离后冻结的稳健基线，而不是一次幸运训练","textChars":26,"textLines":1,"bbox":[72,46,1136,78]}
+{"kind":"shape","id":"sh/fi10rytw","slide":3,"name":"shape","bbox":[72,132,76,5]}
+{"kind":"textbox","id":"sh/exsjitcr","slide":3,"name":"baseline-subtitle","text":"YOLO11n 三个独立 seed 等权平均；阈值只在来源隔离 OOF 上确定一次。","textPreview":"YOLO11n 三个独立 seed 等权平均；阈值只在来源隔离 OOF 上确定一次。","textChars":42,"textLines":1,"bbox":[72,152,1120,46]}
+{"kind":"shape","id":"sh/po3ix8be","slide":3,"name":"metric-0","bbox":[72,226,220,142]}
+{"kind":"textbox","id":"sh/onu1onut","slide":3,"name":"metric-value-0","text":"0.8891","textPreview":"0.8891","textChars":6,"textLines":1,"bbox":[92,244,180,64]}
+{"kind":"textbox","id":"sh/3ml0vit8","slide":3,"name":"metric-label-0","text":"F1","textPreview":"F1","textChars":2,"textLines":1,"bbox":[92,312,180,30]}
+{"kind":"shape","id":"sh/2lcjmdcn","slide":3,"name":"metric-1","bbox":[324,226,220,142]}
+{"kind":"textbox","id":"sh/5sjilovu","slide":3,"name":"metric-value-1","text":"0.9468","textPreview":"0.9468","textChars":6,"textLines":1,"bbox":[344,244,180,64]}
+{"kind":"textbox","id":"sh/krq1cju9","slide":3,"name":"metric-label-1","text":"Recall","textPreview":"Recall","textChars":6,"textLines":1,"bbox":[344,312,180,30]}
+{"kind":"shape","id":"sh/qp8ba1g7","slide":3,"name":"metric-2","bbox":[576,226,220,142]}
+{"kind":"textbox","id":"sh/rqhs36hs","slide":3,"name":"metric-value-2","text":"0.8381","textPreview":"0.8381","textChars":6,"textLines":1,"bbox":[596,244,180,64]}
+{"kind":"textbox","id":"sh/srqtcbyd","slide":3,"name":"metric-label-2","text":"Precision","textPreview":"Precision","textChars":9,"textLines":1,"bbox":[596,312,180,30]}
+{"kind":"textbox","id":"sh/dsja5gzi","slide":3,"name":"oof-title","text":"来源隔离 5 折 OOF","textPreview":"来源隔离 5 折 OOF","textChars":12,"textLines":1,"bbox":[72,414,300,34]}
+{"kind":"textbox","id":"sh/etsbelg3","slide":3,"name":"oof-body","text":"按拍摄来源族分折，避免相似场景同时出现在训练与验证中。旧随机 dev 的 0.9402 与此口径不可直接比较。","textPreview":"按拍摄来源族分折，避免相似场景同时出现在训练与验证中。旧随机 dev 的 0.9402 与此口径不可直接比较。","textChars":55,"textLines":1,"bbox":[72,454,684,90]}
+{"kind":"shape","id":"sh/fu1s7qho","slide":3,"name":"shape","bbox":[72,568,684,54]}
+{"kind":"textbox","id":"sh/0vatgvy9","slide":3,"name":"threshold","text":"冻结阈值  0.03267567345","textPreview":"冻结阈值  0.03267567345","textChars":19,"textLines":1,"bbox":[92,575,640,40]}
+{"kind":"textbox","id":"sh/1wja90zu","slide":3,"name":"tp","text":"818","textPreview":"818","textChars":3,"textLines":1,"bbox":[842,236,140,52]}
+{"kind":"textbox","id":"sh/2xsbilgf","slide":3,"name":"tp-label","text":"TP","textPreview":"TP","textChars":2,"textLines":1,"bbox":[842,286,140,26]}
+{"kind":"textbox","id":"sh/ny1sbqh0","slide":3,"name":"fp","text":"158","textPreview":"158","textChars":3,"textLines":1,"bbox":[1034,236,140,52]}
+{"kind":"textbox","id":"sh/jmlszads","slide":3,"name":"fp-label","text":"FP","textPreview":"FP","textChars":2,"textLines":1,"bbox":[1034,286,140,26]}
+{"kind":"textbox","id":"sh/y1cr65wn","slide":3,"name":"fn","text":"46","textPreview":"46","textChars":2,"textLines":1,"bbox":[842,386,140,52]}
+{"kind":"textbox","id":"sh/lo3a10vy","slide":3,"name":"fn-label","text":"FN","textPreview":"FN","textChars":2,"textLines":1,"bbox":[842,436,140,26]}
+{"kind":"textbox","id":"sh/knu98ved","slide":3,"name":"tn","text":"78","textPreview":"78","textChars":2,"textLines":1,"bbox":[1034,386,140,52]}
+{"kind":"textbox","id":"sh/by1svqdw","slide":3,"name":"tn-label","text":"TN","textPreview":"TN","textChars":2,"textLines":1,"bbox":[1034,436,140,26]}
+{"kind":"textbox","id":"sh/axsr2lwb","slide":3,"name":"cm-caption","text":"1100 张官方训练池的逐图留出预测","textPreview":"1100 张官方训练池的逐图留出预测","textChars":18,"textLines":1,"bbox":[820,516,376,56]}
+{"kind":"textbox","id":"sh/x03ax0v2","slide":3,"name":"footer-3","text":"校赛展示  ·  2026.09","textPreview":"校赛展示  ·  2026.09","textChars":16,"textLines":1,"bbox":[72,672,300,22]}
+{"kind":"textbox","id":"sh/wzu94veh","slide":3,"name":"page-3","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1180,672,40,22]}
+{"kind":"notes","id":"nt/ywlira","slide":3,"text":"我们的正式基线叫 N3，由三个独立随机种子的 YOLO11n 等权集成。评估采用按来源族隔离的五折 OOF，每张图都由没有见过其来源族的模型预测。冻结结果是 F1 零点八八九一、Recall 零点九四六八、Precision 零点八三八一，对应八百一十八个 TP、一百五十八个 FP、四十六个 FN 和七十八个 TN。这个结果比随机切分更保守，但更接近未知测试集。\n\nSources:\n- local:docs/coordination/N3提交基线冻结书_20260830.md\n- local:configs/frozen_candidates/20260830_n3_submission_baseline.json\n- local:docs/deliverables/校赛技术报告_20260830.md#3-主结果"}
+{"kind":"slide","id":"sl/80to42","slide":4,"title":"高 F1 背后，可靠性短板集中在暖色高亮干扰","textShapes":11}
+{"kind":"textbox","id":"sh/re1gzud0","slide":4,"name":"slide-title","text":"高 F1 背后，可靠性短板集中在暖色高亮干扰","textPreview":"高 F1 背后，可靠性短板集中在暖色高亮干扰","textChars":22,"textLines":1,"bbox":[72,46,1136,78]}
+{"kind":"shape","id":"sh/cfah8zel","slide":4,"name":"shape","bbox":[72,132,76,5]}
+{"kind":"textbox","id":"sh/dgjy14v6","slide":4,"name":"gap-subtitle","text":"我们把 158 个 FP 与 46 个 FN 做成逐图错误图谱，再用独立压力集验证。","textPreview":"我们把 158 个 FP 与 46 个 FN 做成逐图错误图谱，再用独立压力集验证。","textChars":42,"textLines":1,"bbox":[72,152,1120,44]}
+{"kind":"shape","id":"sh/z21g3udc","slide":4,"name":"gap-panel","bbox":[894,218,314,396]}
+{"kind":"textbox","id":"sh/03ahczex","slide":4,"name":"fp-count","text":"158","textPreview":"158","textChars":3,"textLines":1,"bbox":[924,248,112,60]}
+{"kind":"textbox","id":"sh/l43i54vi","slide":4,"name":"fp-caption","text":"官方 OOF 误报","textPreview":"官方 OOF 误报","textChars":9,"textLines":1,"bbox":[1030,260,150,38]}
+{"kind":"textbox","id":"sh/m5cze9wn","slide":4,"name":"fn-count","text":"46","textPreview":"46","textChars":2,"textLines":1,"bbox":[924,330,112,60]}
+{"kind":"textbox","id":"sh/n6l07ed8","slide":4,"name":"fn-caption","text":"官方 OOF 漏检","textPreview":"官方 OOF 漏检","textChars":9,"textLines":1,"bbox":[1030,342,150,38]}
+{"kind":"shape","id":"sh/fyl8rupc","slide":4,"name":"shape","bbox":[924,420,254,2]}
+{"kind":"textbox","id":"sh/excryp8r","slide":4,"name":"stress-rate","text":"92.68%","textPreview":"92.68%","textChars":6,"textLines":1,"bbox":[924,446,240,50]}
+{"kind":"textbox","id":"sh/10nqt47i","slide":4,"name":"stress-caption","text":"328 张独立困难负样本\n按冻结阈值的误报率","textPreview":"328 张独立困难负样本 | 按冻结阈值的误报率","textChars":22,"textLines":2,"bbox":[924,500,240,64]}
+{"kind":"textbox","id":"sh/0zu90zqx","slide":4,"name":"gap-takeaway","text":"结论：分数可分性不足，模型把“暖色高亮”当成了火焰捷径。","textPreview":"结论：分数可分性不足，模型把“暖色高亮”当成了火焰捷径。","textChars":28,"textLines":1,"bbox":[72,626,1136,36]}
+{"kind":"textbox","id":"sh/rul8nap0","slide":4,"name":"footer-4","text":"校赛展示  ·  2026.09","textPreview":"校赛展示  ·  2026.09","textChars":16,"textLines":1,"bbox":[72,672,300,22]}
+{"kind":"textbox","id":"sh/qtc7up8v","slide":4,"name":"page-4","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1180,672,40,22]}
+{"kind":"image","id":"im/zy5gvehk","slide":4,"name":"","geometry":"roundRect","alt":"误报图谱：灯光、反光、烟雾与红橙物体","bbox":[72,218,792,396]}
+{"kind":"notes","id":"nt/80to42","slide":4,"text":"高 F1 并不等于可靠。我们把一百五十八个误报和四十六个漏检逐图分类，发现误报高度集中在灯、太阳、红橙物体、反光和烟雾。随后在完全独立的三百二十八张困难负样本上做压力测试，冻结阈值下误报三百零四张，误报率达到百分之九十二点六八。它说明当前瓶颈不是推理速度，而是模型把暖色高亮当成了火焰的视觉捷径。\n\nSources:\n- local:docs/coordination/reports/data/N4错误图谱语义预审核事实报告_20260827.md\n- local:docs/coordination/reports/yolo/DFS压力测试与H25清单准备事实报告_20260829.md\n- local:docs/deliverables/ppt_build/fp_gallery12.png"}
+{"kind":"slide","id":"sl/27z22l","slide":5,"title":"十条预注册路线把瓶颈定位到“特征表示”","textShapes":17}
+{"kind":"textbox","id":"sh/5sfilcr6","slide":5,"name":"slide-title","text":"十条预注册路线把瓶颈定位到“特征表示”","textPreview":"十条预注册路线把瓶颈定位到“特征表示”","textChars":19,"textLines":1,"bbox":[72,46,1136,78]}
+{"kind":"shape","id":"sh/ipozahsf","slide":5,"name":"shape","bbox":[72,132,76,5]}
+{"kind":"textbox","id":"sh/jqx0j290","slide":5,"name":"ablation-subtitle","text":"每条路线先冻结变量与门槛，再训练、再由机器裁决；失败结果同样进入证据链。","textPreview":"每条路线先冻结变量与门槛，再训练、再由机器裁决；失败结果同样进入证据链。","textChars":36,"textLines":1,"bbox":[72,152,1120,44]}
+{"kind":"shape","id":"sh/sfq1grax","slide":5,"name":"shape","bbox":[72,222,8,58]}
+{"kind":"textbox","id":"sh/tgzipwr2","slide":5,"name":"row-key-0","text":"训练数据","textPreview":"训练数据","textChars":4,"textLines":1,"bbox":[102,222,178,58]}
+{"kind":"textbox","id":"sh/6t8jehsr","slide":5,"name":"row-method-0","text":"困难负样本 / 类别平衡 / 日常负样本","textPreview":"困难负样本 / 类别平衡 / 日常负样本","textChars":20,"textLines":1,"bbox":[292,222,492,58]}
+{"kind":"textbox","id":"sh/reh0nm9c","slide":5,"name":"row-result-0","text":"收益收敛或恶化","textPreview":"收益收敛或恶化","textChars":7,"textLines":1,"bbox":[814,222,394,58]}
+{"kind":"shape","id":"sh/gjq1krqt","slide":5,"name":"shape","bbox":[102,292,1106,1]}
+{"kind":"shape","id":"sh/1kjitwre","slide":5,"name":"shape","bbox":[72,306,8,58]}
+{"kind":"textbox","id":"sh/tgni14v6","slide":5,"name":"row-key-1","text":"模型与融合","textPreview":"模型与融合","textChars":5,"textLines":1,"bbox":[102,306,178,58]}
+{"kind":"textbox","id":"sh/sfe1sjel","slide":5,"name":"row-method-1","text":"960 分辨率 / 九模型委员会","textPreview":"960 分辨率 / 九模型委员会","textChars":16,"textLines":1,"bbox":[292,306,492,58]}
+{"kind":"textbox","id":"sh/7e50zedg","slide":5,"name":"row-result-1","text":"最好 F1 0.8905，未过线","textPreview":"最好 F1 0.8905，未过线","textChars":16,"textLines":1,"bbox":[814,306,394,58]}
+{"kind":"shape","id":"sh/6twjq9wv","slide":5,"name":"shape","bbox":[102,376,1106,1]}
+{"kind":"shape","id":"sh/hk725ovi","slide":5,"name":"shape","bbox":[72,390,8,58]}
+{"kind":"textbox","id":"sh/gje1wjex","slide":5,"name":"row-key-2","text":"二阶段复核","textPreview":"二阶段复核","textChars":5,"textLines":1,"bbox":[102,390,178,58]}
+{"kind":"textbox","id":"sh/fi503edc","slide":5,"name":"row-method-2","text":"MobileNetV3 / Qwen2-VL","textPreview":"MobileNetV3 / Qwen2-VL","textChars":22,"textLines":1,"bbox":[292,390,492,58]}
+{"kind":"textbox","id":"sh/uhwju9wr","slide":5,"name":"row-result-2","text":"消 32 FP，却误杀 36 TP","textPreview":"消 32 FP，却误杀 36 TP","textChars":17,"textLines":1,"bbox":[814,390,394,58]}
+{"kind":"shape","id":"sh/xo3itkfy","slide":5,"name":"shape","bbox":[102,460,1106,1]}
+{"kind":"shape","id":"sh/wnu1kzet","slide":5,"name":"shape","bbox":[72,474,8,58]}
+{"kind":"textbox","id":"sh/o7y1gzm9","slide":5,"name":"row-key-3","text":"外部对照","textPreview":"外部对照","textChars":4,"textLines":1,"bbox":[102,474,178,58]}
+{"kind":"textbox","id":"sh/987i94nu","slide":5,"name":"row-method-3","text":"3 个社区 D-Fire 权重","textPreview":"3 个社区 D-Fire 权重","textChars":15,"textLines":1,"bbox":[292,474,492,58]}
+{"kind":"textbox","id":"sh/m5wjep4j","slide":5,"name":"row-result-3","text":"最好 F1 0.8820","textPreview":"最好 F1 0.8820","textChars":12,"textLines":1,"bbox":[814,474,394,58]}
+{"kind":"shape","id":"sh/n6p07u54","slide":5,"name":"shape","bbox":[72,574,1136,70]}
+{"kind":"textbox","id":"sh/wvy1kzml","slide":5,"name":"ablation-takeaway","text":"可辩护的创新不是“叠更多模型”，而是用可复现实验排除伪改进，定位真正瓶颈。","textPreview":"可辩护的创新不是“叠更多模型”，而是用可复现实验排除伪改进，定位真正瓶颈。","textChars":37,"textLines":1,"bbox":[104,586,1072,46]}
+{"kind":"textbox","id":"sh/xw72d4n6","slide":5,"name":"footer-5","text":"校赛展示  ·  2026.09","textPreview":"校赛展示  ·  2026.09","textChars":16,"textLines":1,"bbox":[72,672,300,22]}
+{"kind":"textbox","id":"sh/a9gjip4f","slide":5,"name":"page-5","text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1180,672,40,22]}
+{"kind":"notes","id":"nt/27z22l","slide":5,"text":"我们没有在看到结果后反复调参，而是先冻结门槛，再完成十条路线。困难负样本、类别平衡和日常负样本没有稳定收益；九模型融合最高也只有零点八九零五；MobileNet 复核器纠正三十二个误报，却误杀三十六个真火；Qwen 资格实验也没有过线；三个社区模型全部弱于 N3。多组互相独立的失败证据共同把搜索空间收敛到一个结论：瓶颈是特征表示，而不是数据配比、阈值或模型数量。\n\nSources:\n- local:docs/deliverables/校赛消融总表_20260830.md\n- local:docs/coordination/reports/yolo/N6F九模型融合事实报告_20260830.md\n- local:docs/coordination/reports/school_selection/N8基座VLM零样本否决器事实报告_20260830.md"}
+{"kind":"slide","id":"sl/qgkskk","slide":6,"title":"数据不是越多越好：先审计、再隔离、最后才允许训练","textShapes":18}
+{"kind":"textbox","id":"sh/itgbi9k3","slide":6,"name":"slide-title","text":"数据不是越多越好：先审计、再隔离、最后才允许训练","textPreview":"数据不是越多越好：先审计、再隔离、最后才允许训练","textChars":24,"textLines":1,"bbox":[72,46,1136,78]}
+{"kind":"shape","id":"sh/5g7ud4ju","slide":6,"name":"shape","bbox":[72,132,76,5]}
+{"kind":"textbox","id":"sh/kfydkz29","slide":6,"name":"data-subtitle","text":"DFS 外部数据经过精确去重、近重复隔离和 1235 张逐图语义复核。","textPreview":"DFS 外部数据经过精确去重、近重复隔离和 1235 张逐图语义复核。","textChars":35,"textLines":1,"bbox":[72,152,1120,44]}
+{"kind":"textbox","id":"sh/6hgvm9kf","slide":6,"name":"flow-value-0","text":"9,462","textPreview":"9,462","textChars":5,"textLines":1,"bbox":[84,220,132,42]}
+{"kind":"shape","id":"sh/tkruhojq","slide":6,"name":"flow-dot-0","bbox":[238,230,10,10]}
+{"kind":"shape","id":"sh/sjydoj2l","slide":6,"name":"shape","bbox":[242,244,2,54]}
+{"kind":"textbox","id":"sh/fm9cjy1w","slide":6,"name":"flow-label-0","text":"原始图片","textPreview":"原始图片","textChars":4,"textLines":1,"bbox":[270,220,210,42]}
+{"kind":"textbox","id":"sh/ul0vqtkb","slide":6,"name":"flow-value-1","text":"8,939","textPreview":"8,939","textChars":5,"textLines":1,"bbox":[84,290,132,42]}
+{"kind":"shape","id":"sh/c3ydcvi9","slide":6,"name":"flow-dot-1","bbox":[238,300,10,10]}
+{"kind":"shape","id":"sh/x47u50ju","slide":6,"name":"shape","bbox":[242,314,2,54]}
+{"kind":"textbox","id":"sh/a1gva50j","slide":6,"name":"flow-label-1","text":"精确唯一","textPreview":"精确唯一","textChars":4,"textLines":1,"bbox":[270,290,210,42]}
+{"kind":"textbox","id":"sh/b2pc3a14","slide":6,"name":"flow-value-2","text":"1,235","textPreview":"1,235","textChars":5,"textLines":1,"bbox":[84,360,132,42]}
+{"kind":"shape","id":"sh/k7idgfil","slide":6,"name":"flow-dot-2","bbox":[238,370,10,10]}
+{"kind":"shape","id":"sh/l8ru9kj6","slide":6,"name":"shape","bbox":[242,384,2,54]}
+{"kind":"textbox","id":"sh/y50ve50f","slide":6,"name":"flow-label-2","text":"人工复核","textPreview":"人工复核","textChars":4,"textLines":1,"bbox":[270,360,210,42]}
+{"kind":"textbox","id":"sh/z69c7a10","slide":6,"name":"flow-value-3","text":"1,114","textPreview":"1,114","textChars":5,"textLines":1,"bbox":[84,430,132,42]}
+{"kind":"shape","id":"sh/8bidkfih","slide":6,"name":"flow-dot-3","bbox":[238,440,10,10]}
+{"kind":"shape","id":"sh/9crudkj2","slide":6,"name":"shape","bbox":[242,454,2,54]}
+{"kind":"textbox","id":"sh/hgnmh0na","slide":6,"name":"flow-label-3","text":"批准使用","textPreview":"批准使用","textChars":4,"textLines":1,"bbox":[270,430,210,42]}
+{"kind":"textbox","id":"sh/wfel8v6p","slide":6,"name":"flow-value-4","text":"328","textPreview":"328","textChars":3,"textLines":1,"bbox":[84,500,132,42]}
+{"kind":"shape","id":"sh/ve54fqp4","slide":6,"name":"flow-dot-4","bbox":[238,510,10,10]}
+{"kind":"textbox","id":"sh/udc36loj","slide":6,"name":"flow-label-4","text":"独立压力集","textPreview":"独立压力集","textChars":5,"textLines":1,"bbox":[270,500,210,42]}
+{"kind":"shape","id":"sh/5knml0n6","slide":6,"name":"shape","bbox":[494,226,178,230]}
+{"kind":"textbox","id":"sh/4jelcv6l","slide":6,"name":"data-zero","text":"0","textPreview":"0","textChars":1,"textLines":1,"bbox":[520,244,126,52]}
+{"kind":"textbox","id":"sh/ji54jq50","slide":6,"name":"data-zero-caption","text":"训练 / 压力集\nSHA 与近重复交叉","textPreview":"训练 / 压力集 | SHA 与近重复交叉","textChars":19,"textLines":2,"bbox":[512,306,142,70]}
+{"kind":"textbox","id":"sh/ihw3alof","slide":6,"name":"data-overlap","text":"47 张官方近重复\n已从外部数据隔离","textPreview":"47 张官方近重复 | 已从外部数据隔离","textChars":18,"textLines":2,"bbox":[512,382,142,58]}
+{"kind":"shape","id":"sh/lo329g72","slide":6,"name":"shape","bbox":[72,574,1136,70]}
+{"kind":"textbox","id":"sh/knul0b6h","slide":6,"name":"data-takeaway","text":"H25 最终失败也有价值：它证明“加更多负样本”不能替代更好的表征。","textPreview":"H25 最终失败也有价值：它证明“加更多负样本”不能替代更好的表征。","textChars":34,"textLines":1,"bbox":[96,586,1088,46]}
+{"kind":"textbox","id":"sh/at8jah4f","slide":6,"name":"footer-6","text":"校赛展示  ·  2026.09","textPreview":"校赛展示  ·  2026.09","textChars":16,"textLines":1,"bbox":[72,672,300,22]}
+{"kind":"textbox","id":"sh/buh0j25k","slide":6,"name":"page-6","text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1180,672,40,22]}
+{"kind":"image","id":"im/m5gv2h83","slide":6,"name":"","geometry":"roundRect","alt":"独立困难负样本联系表","bbox":[720,218,488,322]}
+{"kind":"notes","id":"nt/qgkskk","slide":6,"text":"在外部数据上，我们先审计九千四百六十二张图片，精确去重后剩八千九百三十九张；从中筛出一千二百三十五张候选逐图复核，最终一千一百一十四张获准使用，并单独保留三百二十八张压力集。训练与压力集之间的哈希和近重复交叉都是零。虽然 H25 训练没有提升，但这次失败排除了‘只要继续加负样本就能解决误报’这一假设。\n\nSources:\n- local:docs/coordination/reports/data/DFS负样本语义复核与训练白名单事实报告_20260829.md\n- local:docs/coordination/reports/yolo/DFS困难负样本单seed五折事实报告_20260829.md\n- local:runs/dfs_reliability_20260829/baseline_stress/contact_sheets/n3_seed23_stress_top_fp_001.jpg"}
+{"kind":"slide","id":"sl/tatl8h","slide":7,"title":"最终交付不是一个权重，而是一套能跑、能解释、能回溯的系统","textShapes":12}
+{"kind":"textbox","id":"sh/fut0by5s","slide":7,"name":"slide-title","text":"最终交付不是一个权重，而是一套能跑、能解释、能回溯的系统","textPreview":"最终交付不是一个权重，而是一套能跑、能解释、能回溯的系统","textChars":28,"textLines":1,"bbox":[72,46,1136,78]}
+{"kind":"shape","id":"sh/gv21436d","slide":7,"name":"shape","bbox":[72,132,76,5]}
+{"kind":"textbox","id":"sh/3yd0fy54","slide":7,"name":"deploy-left-label","text":"单图判定 + 官方 JSON","textPreview":"单图判定 + 官方 JSON","textChars":14,"textLines":1,"bbox":[92,516,508,34]}
+{"kind":"textbox","id":"sh/ozm1836p","slide":7,"name":"deploy-right-label","text":"视频逐帧 + 3/5 报警状态机","textPreview":"视频逐帧 + 3/5 报警状态机","textChars":16,"textLines":1,"bbox":[680,516,508,34]}
+{"kind":"textbox","id":"sh/p0vih8nu","slide":7,"name":"deploy-value-0","text":"12.54 ms","textPreview":"12.54 ms","textChars":8,"textLines":1,"bbox":[72,576,180,40]}
+{"kind":"textbox","id":"sh/q14jadof","slide":7,"name":"deploy-label-0","text":"单 seed TensorRT FP16 延迟","textPreview":"单 seed TensorRT FP16 延迟","textChars":23,"textLines":1,"bbox":[254,578,190,38]}
+{"kind":"textbox","id":"sh/b2d0ji50","slide":7,"name":"deploy-value-1","text":"72.87 img/s","textPreview":"72.87 img/s","textChars":11,"textLines":1,"bbox":[452,576,180,40]}
+{"kind":"textbox","id":"sh/vy5ovyh8","slide":7,"name":"deploy-label-1","text":"单 seed吞吐","textPreview":"单 seed吞吐","textChars":8,"textLines":1,"bbox":[634,578,190,38]}
+{"kind":"textbox","id":"sh/axwnmtg3","slide":7,"name":"deploy-value-2","text":"H.264","textPreview":"H.264","textChars":5,"textLines":1,"bbox":[832,576,180,40]}
+{"kind":"textbox","id":"sh/x0n6x8ze","slide":7,"name":"deploy-label-2","text":"浏览器可播放结果视频","textPreview":"浏览器可播放结果视频","textChars":10,"textLines":1,"bbox":[1014,578,190,38]}
+{"kind":"textbox","id":"sh/wze5o3yt","slide":7,"name":"close-takeaway","text":"排名端冻结 N3；部署端用 B6 做时序稳定。下一阶段优先改变视觉表征，而不是继续堆配方。","textPreview":"排名端冻结 N3；部署端用 B6 做时序稳定。下一阶段优先改变视觉表征，而不是继续堆配方。","textChars":45,"textLines":1,"bbox":[72,634,1136,36]}
+{"kind":"textbox","id":"sh/nuloryhc","slide":7,"name":"footer-7","text":"校赛展示  ·  2026.09","textPreview":"校赛展示  ·  2026.09","textChars":16,"textLines":1,"bbox":[72,672,300,22]}
+{"kind":"textbox","id":"sh/mtcnit0r","slide":7,"name":"page-7","text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1180,672,40,22]}
+{"kind":"image","id":"im/kr69wjmh","slide":7,"name":"","geometry":"roundRect","alt":"单图检测与三seed证据","bbox":[72,170,548,330]}
+{"kind":"image","id":"im/7uxs7y5s","slide":7,"name":"","geometry":"roundRect","alt":"B6视频逐帧标注与报警摘要","bbox":[660,170,548,330]}
+{"kind":"notes","id":"nt/tatl8h","slide":7,"text":"最终我们交付的不只是一个权重。单图页面同时给出三个 seed 的框、分数、投票和官方 JSON；视频端逐帧调用同一判定入口，用最近五帧至少三帧为正进入报警，连续五帧为负才解除，并固定导出 H.264。单 seed TensorRT FP16 的平均延迟是十二点五四毫秒，吞吐七十二点八七张每秒。我们的结论是：排名端继续冻结 N3，部署端由 B6 提供时序稳定；下一阶段优先改变视觉表征，而不是继续堆训练配方。谢谢各位老师。\n\nSources:\n- local:docs/coordination/reports/school_selection/B6视频报警状态机实现与冒烟报告_20260827.md\n- local:docs/coordination/reports/school_selection/B6视频结果不显示修复事实报告_20260827.md\n- local:docs/coordination/reports/deployment/N0_TensorRT_FP16部署事实报告_20260823.md\n- local:docs/coordination/reports/school_selection/evidence/ui_optimize_20260829/isa101_single_positive_fire.png\n- local:docs/coordination/reports/school_selection/evidence/b6_fix_20260827/after_real.png"}

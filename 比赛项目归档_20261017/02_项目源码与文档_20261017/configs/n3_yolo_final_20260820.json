@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "protocol": "n3_yolo11n_official1100_source_family_oof_then_full_train",
+  "architecture": "yolo11n",
+  "seeds": [20260721, 20260722, 20260723],
+  "folds": 5,
+  "ensemble_weights": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333],
+  "training": {
+    "imgsz": 640,
+    "epochs": 50,
+    "batch": 16,
+    "optimizer": "auto",
+    "lr0": 0.01,
+    "mosaic": 1.0,
+    "close_mosaic": 10,
+    "mixup": 0.0,
+    "patience": 0,
+    "deterministic": true,
+    "workers": 4,
+    "device": 0
+  },
+  "inference": {
+    "imgsz": 640,
+    "minimum_saved_confidence": 0.001,
+    "image_score": "maximum fire bounding-box confidence; zero when no box",
+    "ensemble_score": "arithmetic mean of the three fixed seed scores"
+  },
+  "calibration": {
+    "primary": "maximum pooled OOF image-level F1",
+    "tie_break_1": "maximum Recall",
+    "tie_break_2": "widest score-free threshold plateau",
+    "tie_break_3": "closest to historical threshold 0.11",
+    "weight_search": false
+  },
+  "final_training": {
+    "members": 3,
+    "uses_all_official_images": 1100,
+    "weight_artifact": "last.pt from exactly 50 epochs",
+    "validation_during_final_training": false,
+    "self_evaluation_as_generalization_claim": false
+  }
+}

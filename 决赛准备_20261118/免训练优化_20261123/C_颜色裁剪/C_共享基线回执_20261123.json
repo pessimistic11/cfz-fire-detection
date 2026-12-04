@@ -1,0 +1,19 @@
+{
+ "source": "A_证据恢复/out/journal_H0_1200_20261123.jsonl",
+ "source_sha256": "9752b6999e57e8fae2c6aea88ddac6f7cbb7fe27c632b02e19cb371608215b67",
+ "a_consistency_receipt_sha256": "1d6db7c078165727731f509280a5ec2f73b9c7210f07d0eea955809f64aea148",
+ "labels_manifest_sha256": "9a130a020dbf7c8a6b0dcf0720f3f971852833f7fd9e0c2a6b8cbf6bcd5433dd",
+ "adopted_records": 1200,
+ "identity_checks": "id/split/path/SHA-256 against the merged manifest: all pass",
+ "independent_cross_check": {
+  "images": 33,
+  "all_max_logit_equal": true,
+  "all_score_equal": true,
+  "all_label_equal": true,
+  "note": "C ran its own H0 forward port on these images before stopping the duplicate GPU job; the values are bit-identical to A's."
+ },
+ "threshold_t0": 0.014730332884937525,
+ "output": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\C_颜色裁剪\\C_共享基线分数_20261123.jsonl",
+ "output_sha256": "0d464a25ab8e527efbc6ae1f280b17757744bcdf0b27ede64a9d9027b951905c",
+ "predicted_fire": 322
+}

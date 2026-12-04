@@ -1,0 +1,10 @@
+{
+  "torch-2.11.0+cu128-cp311-cp311-win_amd64.whl": [
+    2753148611,
+    "90ef0c2454e5296a9fb021ddd42252e4ce1abe2c0a4988a173ef90a6cded0bf5"
+  ],
+  "torchvision-0.26.0+cu128-cp311-cp311-win_amd64.whl": [
+    9313819,
+    "d26091b15cd6e3c74c148d9b68c9a901ad6fb9b0f66fa3ea3ab09f04132a07d3"
+  ]
+}

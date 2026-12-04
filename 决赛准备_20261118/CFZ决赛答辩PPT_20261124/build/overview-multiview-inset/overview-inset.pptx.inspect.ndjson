@@ -1,0 +1,23 @@
+{"kind":"deck","id":"pr/ap7zhd","name":"Deck"}
+{"kind":"layout","id":"ly/yxwb61sn","editable":false,"name":"Master","type":"master"}
+{"kind":"layout","id":"ly/zqdszi10","editable":false,"name":"Title Slide","type":"title","placeholders":[{"name":"title","type":"title"},{"name":"subtitle","type":"subtitle"}]}
+{"kind":"layout","id":"ly/4zadwbql","editable":false,"name":"Section Header","type":"sectionHeader","placeholders":[{"name":"title","type":"title"}]}
+{"kind":"layout","id":"ly/8nytwbmx","editable":false,"name":"Title and Body","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/fapsbulk","editable":false,"name":"Title and Two Column","type":"twoColTx","placeholders":[{"name":"title","type":"title"},{"name":"Left column","type":"body"},{"name":"Right column","type":"body"}]}
+{"kind":"layout","id":"ly/2hg7etc7","editable":false,"name":"Title and One Column","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/hkzmpcn6","editable":false,"name":"Blank","type":"blank"}
+{"kind":"slide","id":"sl/bmqr93","slideIndex":0,"layout":{"id":"ly/hkzmpcn6","name":"Blank"},"title":"整图","textShapes":3,"backgroundColor":"rgba(255,255,255,1)"}
+{"kind":"shape","id":"sh/f6h4f6dw","slideIndex":0,"position":{"left":74,"top":294,"width":112,"height":63.06},"name":"整图边框","geometry":"rect","lineColor":"#77959B","lineWidth":1}
+{"kind":"textbox","id":"sh/u58361cb","slideIndex":0,"position":{"left":74,"top":272,"width":112,"height":20},"name":"整图标签","text":"整图","geometry":"rect","lineWidth":0,"style":{"fontSize":15,"typeface":"Microsoft YaHei","color":"#112F3D","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/t4zmdwvq","slideIndex":0,"position":{"left":186,"top":282.79,"width":22,"height":38.41},"name":"60% 局部引线","geometry":"custom","lineColor":"#68D7D8","lineWidth":1.65}
+{"kind":"shape","id":"sh/s3ql4bu5","slideIndex":0,"position":{"left":118.8,"top":319.2,"width":67.2,"height":37.86},"name":"60% 局部原图窗口","geometry":"rect","lineColor":"#68D7D8","lineWidth":2}
+{"kind":"shape","id":"sh/618321cf","slideIndex":0,"position":{"left":208,"top":258,"width":88,"height":49.57},"name":"60% 局部放大图边框","geometry":"rect","lineColor":"#68D7D8","lineWidth":2}
+{"kind":"textbox","id":"sh/50z29wvu","slideIndex":0,"position":{"left":208,"top":309.57,"width":88,"height":18},"name":"60% 局部标签","text":"60% 局部","geometry":"rect","lineWidth":0,"style":{"fontSize":15,"typeface":"Microsoft YaHei","color":"#12616A","bold":true,"alignment":"left"}}
+{"kind":"shape","id":"sh/kzql0ru9","slideIndex":0,"position":{"left":186,"top":346.13,"width":22,"height":6.66},"name":"30% 局部引线","geometry":"custom","lineColor":"#FFD47D","lineWidth":1.65}
+{"kind":"shape","id":"sh/m1wz2d0z","slideIndex":0,"position":{"left":152.4,"top":338.13,"width":33.6,"height":18.93},"name":"30% 局部原图窗口","geometry":"rect","lineColor":"#FFD47D","lineWidth":2}
+{"kind":"shape","id":"sh/o3eh4ni5","slideIndex":0,"position":{"left":208,"top":328,"width":88,"height":49.57},"name":"30% 局部放大图边框","geometry":"rect","lineColor":"#FFD47D","lineWidth":2}
+{"kind":"textbox","id":"sh/94nixsjq","slideIndex":0,"position":{"left":208,"top":379.57,"width":88,"height":18},"name":"30% 局部标签","text":"30% 局部","geometry":"rect","lineWidth":0,"style":{"fontSize":15,"typeface":"Microsoft YaHei","color":"#7E531E","bold":true,"alignment":"left"}}
+{"kind":"image","id":"im/ls3m9wbm","slideIndex":0,"position":{"left":74,"top":294,"width":112,"height":63.06},"name":"","alt":"整张监控示意图"}
+{"kind":"image","id":"im/6tc32hc7","slideIndex":0,"position":{"left":208,"top":258,"width":88,"height":49.57},"crop":{"left":0.4,"top":0.3996447602131439,"right":0,"bottom":0},"name":"","alt":"60% 局部，裁自同一监控示意图"}
+{"kind":"image","id":"im/47etsril","slideIndex":0,"position":{"left":208,"top":328,"width":88,"height":49.57},"crop":{"left":0.7,"top":0.6998223801065719,"right":0,"bottom":0},"name":"","alt":"30% 局部，裁自同一监控示意图"}
+{"kind":"notes","id":"nt/bmqr93","slideIndex":0,"text":""}

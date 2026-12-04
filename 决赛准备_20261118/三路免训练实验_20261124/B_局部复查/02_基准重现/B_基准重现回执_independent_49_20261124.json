@@ -1,0 +1,29 @@
+{
+  "script": "b_reproduce_baseline_20261124.py",
+  "group": "independent_49",
+  "inputs": {
+    "view_cache_sha256": "3a7a6492acd3fae982cdefe74f1c51b797f3e76b6fa7db1ff45c444092111cec",
+    "light_only_result_sha256": "89479e5dc56b15a045084019c58682a2cae90b3bdb469cd3ea2c9e1f89e3933b",
+    "light_only_jsonl_sha256": "2a84d802c19bdc6b5ca890c8d542fdafc79bdb8b63a3f11ee46d09d48aa3eba9",
+    "manifest_sha256": "7f0e0e8f50b5db2ccb052084f5338bb00a5ecc4f6d5d7df25b7ddbc888c399a4",
+    "light_recheck_sha256": "250044ad2f54ab8b899fafc9e217dc431c97e7fe4a3b640606298cac2c4bef91",
+    "protocol_sha256": "1a3648f92e60cb57f8ae2d862400c635c1b46703419ca7f1f95cf4ac44600fde"
+  },
+  "members": 49,
+  "reproduced_mismatches": 0,
+  "mismatch_detail": [],
+  "start_set_count": 4,
+  "start_set_true_fire": 4,
+  "start_set_false_alarm": 0,
+  "frozen_metrics_light_only": {
+    "tp": 20,
+    "fn": 4,
+    "fp": 8,
+    "tn": 17,
+    "f1": 0.7692307692307693,
+    "weighted_f1": 0.7692307692307693,
+    "small_hits": 2
+  },
+  "journal": "02_基准重现\\B_基准重现_independent_49_20261124.jsonl",
+  "journal_sha256": "cf7c4f5bced235db40c2e30899e9bf6893451dd1984eba02a37601125719b648"
+}

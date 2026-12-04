@@ -1,0 +1,129 @@
+{
+  "script": "b_local_geometry_tests_20261124.py",
+  "protocol": {
+    "protocol_id": "CFZ_local_recheck_20261124",
+    "revision": 1,
+    "start_set": "纯0.55=1 且 只查光源=0",
+    "matched_component_rect": "已匹配显著亮斑包围框的合并外接矩形",
+    "workspace": "最高分视图 1.5 倍上下文；只跑整图时取整图",
+    "crops": {
+      "order": [
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ],
+      "left": "[L,T,l,B]",
+      "right": "[r,T,R,B]",
+      "top": "[L,T,R,t]",
+      "bottom": "[L,b,R,B]",
+      "side_min_pixels_inclusive": 48,
+      "area_min_workspace_ratio": [
+        1,
+        20
+      ],
+      "dedupe": "按左、右、上、下顺序对裁剪几何去重",
+      "max_crops": 4,
+      "resample": "原图 RGB，保留原色"
+    },
+    "local_scoring": {
+      "model": "V_official 冻结权重",
+      "views": 21,
+      "preprocess": "384 letterbox pad=128，BF16 autocast，8+8+5",
+      "fire_p_min_inclusive": 0.55
+    },
+    "decision": {
+      "any_local_ge": "恢复原主模型告警",
+      "otherwise": "维持上轮撤回",
+      "no_valid_crop": "保留原主模型告警，单列 local_insufficient，不计入定位找回真火"
+    }
+  },
+  "tests": {
+    "merge": {
+      "ok": true
+    },
+    "workspace": {
+      "ok": true
+    },
+    "four_crops": {
+      "kept": [
+        {
+          "side": "left",
+          "box": [
+            0,
+            0,
+            100,
+            600
+          ]
+        },
+        {
+          "side": "right",
+          "box": [
+            300,
+            0,
+            400,
+            600
+          ]
+        },
+        {
+          "side": "top",
+          "box": [
+            0,
+            0,
+            400,
+            200
+          ]
+        },
+        {
+          "side": "bottom",
+          "box": [
+            0,
+            500,
+            400,
+            600
+          ]
+        }
+      ]
+    },
+    "side_boundary": {
+      "kept_sides": [
+        "bottom",
+        "left",
+        "top"
+      ]
+    },
+    "area_boundary": {
+      "boundary_kept": [
+        0,
+        0,
+        50,
+        1000
+      ],
+      "below_dropped": true
+    },
+    "dedupe_and_clip": {
+      "sides": [
+        "top",
+        "bottom"
+      ],
+      "clipped": [
+        [
+          10,
+          0,
+          1000,
+          800
+        ],
+        [
+          0,
+          10,
+          1000,
+          800
+        ]
+      ]
+    },
+    "decision": {
+      "ok": true
+    }
+  },
+  "all_passed": true
+}

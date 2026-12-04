@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "protocol": "qwen_fold1_source_isolated_balanced_qualification",
+  "outer_fold": 1,
+  "seed": 20260826,
+  "model": "/root/work/models/Qwen2-VL-2B-Instruct-ms",
+  "official1100_finetuned_base": false,
+  "training": {
+    "members": 256,
+    "positive": 128,
+    "negative": 128,
+    "epochs": 1,
+    "batch_size": 1,
+    "gradient_accumulation": 4,
+    "learning_rate": 0.00002,
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "max_pixels": 51200,
+    "use_4bit": true,
+    "neftune_noise_alpha": 5.0
+  },
+  "evaluation": {
+    "members": 82,
+    "positive": 57,
+    "negative": 25,
+    "heldout_source_family": "20250526_firesmoke"
+  },
+  "qualification_gate": {
+    "all_eval_members_once": true,
+    "both_prediction_classes_required": true,
+    "minimum_f1": 0.8,
+    "minimum_recall": 0.85,
+    "minimum_specificity": 0.4,
+    "minimum_f1_gain_over_base": 0.005
+  },
+  "formal_five_fold_unlocked_by_this_run": false
+}

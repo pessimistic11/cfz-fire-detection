@@ -1,0 +1,87 @@
+{
+  "model": "IDEA-Research/grounding-dino-tiny",
+  "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+  "license": "Apache-2.0",
+  "source": "https://huggingface.co/IDEA-Research/grounding-dino-tiny/tree/a2bb814dd30d776dcf7e30523b00659f4f141c71",
+  "download_endpoint": "https://hf-mirror.com (官方仓库镜像，内容以 SHA-256 校验)",
+  "local_files_only": true,
+  "trust_remote_code": false,
+  "use_safetensors": true,
+  "files": {
+    "config.json": {
+      "bytes": 1644,
+      "sha256": "eec82c5ab66e16df12a9a212e68ac011779927c2536cf9078658e35d85f0c67a"
+    },
+    "preprocessor_config.json": {
+      "bytes": 457,
+      "sha256": "8454179ba95e2ad22947835aad7b45862a601fc0055ab88bf1ee70892d3aea60"
+    },
+    "added_tokens.json": {
+      "bytes": 82,
+      "sha256": "909e96cb32d92ce728a01bc99850cbba26196d74115c17ebeb019275412588f2"
+    },
+    "special_tokens_map.json": {
+      "bytes": 125,
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3"
+    },
+    "tokenizer.json": {
+      "bytes": 711396,
+      "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+    },
+    "tokenizer_config.json": {
+      "bytes": 1237,
+      "sha256": "d40ab645b68211910b9170d22433d43186a6ec8ee6fd10ba170524b25bf4fb56"
+    },
+    "vocab.txt": {
+      "bytes": 231508,
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    "model.safetensors": {
+      "bytes": 689359096,
+      "sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3"
+    },
+    "README.md": {
+      "bytes": 2580,
+      "sha256": "cf46f74c7b6850f1d5cbe406028324d8798148726016d46a69a365b4a2d3e89f"
+    }
+  },
+  "weight_check": {
+    "file": "model.safetensors",
+    "expected_bytes": 689359096,
+    "expected_sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3",
+    "actual_bytes": 689359096,
+    "actual_sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3",
+    "match": true
+  },
+  "runtime_overrides": {
+    "processor_size": {
+      "reason": "仓库 preprocessor_config.json 为 800/1333，协议锁定 640/1024",
+      "value": {
+        "shortest_edge": 640,
+        "longest_edge": 1024
+      }
+    },
+    "disable_custom_kernels": true,
+    "precision": "float32",
+    "batch": 1,
+    "tf32_matmul": false,
+    "tf32_cudnn": false,
+    "tf32_scope": "detector_only"
+  },
+  "prompt": "lamp. light bulb. vehicle headlight. window. doorway. flame.",
+  "environment": {
+    "python": "3.11.0",
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "cuda": "12.8",
+    "cuda_available": true,
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "device_total_mib": 8187.5
+  },
+  "load_seconds": 2.388,
+  "load_peak_reserved_mib": 672.0,
+  "processor_resolved_size": {
+    "shortest_edge": 640,
+    "longest_edge": 1024
+  }
+}

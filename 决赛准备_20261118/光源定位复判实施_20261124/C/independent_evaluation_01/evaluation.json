@@ -1,0 +1,5269 @@
+{
+  "metrics": {
+    "visual": {
+      "unweighted": {
+        "tp": 24,
+        "fp": 8,
+        "fn": 0,
+        "tn": 17,
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571428571428571
+      },
+      "weighted": {
+        "tp": 24.0,
+        "fp": 8.0,
+        "fn": 0,
+        "tn": 17.0,
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571428571428571
+      },
+      "small_hits": 6,
+      "small_total": 6,
+      "uncertain": 0
+    },
+    "hsv": {
+      "unweighted": {
+        "tp": 19,
+        "fp": 7,
+        "fn": 5,
+        "tn": 18,
+        "precision": 0.7307692307692307,
+        "recall": 0.7916666666666666,
+        "f1": 0.76
+      },
+      "weighted": {
+        "tp": 19.0,
+        "fp": 7.0,
+        "fn": 5.0,
+        "tn": 18.0,
+        "precision": 0.7307692307692307,
+        "recall": 0.7916666666666666,
+        "f1": 0.76
+      },
+      "small_hits": 1,
+      "small_total": 6,
+      "uncertain": 0
+    },
+    "candidate": {
+      "unweighted": {
+        "tp": 24,
+        "fp": 8,
+        "fn": 0,
+        "tn": 17,
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571428571428571
+      },
+      "weighted": {
+        "tp": 24.0,
+        "fp": 8.0,
+        "fn": 0,
+        "tn": 17.0,
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571428571428571
+      },
+      "small_hits": 6,
+      "small_total": 6,
+      "uncertain": 0
+    }
+  },
+  "breakdown": {
+    "attribution_certainty=None": {
+      "visual": {
+        "unweighted": {
+          "tp": 24,
+          "fp": 8,
+          "fn": 0,
+          "tn": 17,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "weighted": {
+          "tp": 24.0,
+          "fp": 8.0,
+          "fn": 0,
+          "tn": 17.0,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "small_hits": 6,
+        "small_total": 6,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 19,
+          "fp": 7,
+          "fn": 5,
+          "tn": 18,
+          "precision": 0.7307692307692307,
+          "recall": 0.7916666666666666,
+          "f1": 0.76
+        },
+        "weighted": {
+          "tp": 19.0,
+          "fp": 7.0,
+          "fn": 5.0,
+          "tn": 18.0,
+          "precision": 0.7307692307692307,
+          "recall": 0.7916666666666666,
+          "f1": 0.76
+        },
+        "small_hits": 1,
+        "small_total": 6,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 24,
+          "fp": 8,
+          "fn": 0,
+          "tn": 17,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "weighted": {
+          "tp": 24.0,
+          "fp": 8.0,
+          "fn": 0,
+          "tn": 17.0,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "small_hits": 6,
+        "small_total": 6,
+        "uncertain": 0
+      }
+    },
+    "color_group=None": {
+      "visual": {
+        "unweighted": {
+          "tp": 24,
+          "fp": 8,
+          "fn": 0,
+          "tn": 17,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "weighted": {
+          "tp": 24.0,
+          "fp": 8.0,
+          "fn": 0,
+          "tn": 17.0,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "small_hits": 6,
+        "small_total": 6,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 19,
+          "fp": 7,
+          "fn": 5,
+          "tn": 18,
+          "precision": 0.7307692307692307,
+          "recall": 0.7916666666666666,
+          "f1": 0.76
+        },
+        "weighted": {
+          "tp": 19.0,
+          "fp": 7.0,
+          "fn": 5.0,
+          "tn": 18.0,
+          "precision": 0.7307692307692307,
+          "recall": 0.7916666666666666,
+          "f1": 0.76
+        },
+        "small_hits": 1,
+        "small_total": 6,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 24,
+          "fp": 8,
+          "fn": 0,
+          "tn": 17,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "weighted": {
+          "tp": 24.0,
+          "fp": 8.0,
+          "fn": 0,
+          "tn": 17.0,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "small_hits": 6,
+        "small_total": 6,
+        "uncertain": 0
+      }
+    },
+    "dataset=BlueFlame-RGBT": {
+      "visual": {
+        "unweighted": {
+          "tp": 11,
+          "fp": 3,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.7857142857142857,
+          "recall": 1.0,
+          "f1": 0.88
+        },
+        "weighted": {
+          "tp": 11.0,
+          "fp": 3.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.7857142857142857,
+          "recall": 1.0,
+          "f1": 0.88
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 11,
+          "fp": 3,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.7857142857142857,
+          "recall": 1.0,
+          "f1": 0.88
+        },
+        "weighted": {
+          "tp": 11.0,
+          "fp": 3.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.7857142857142857,
+          "recall": 1.0,
+          "f1": 0.88
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 11,
+          "fp": 3,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.7857142857142857,
+          "recall": 1.0,
+          "f1": 0.88
+        },
+        "weighted": {
+          "tp": 11.0,
+          "fp": 3.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.7857142857142857,
+          "recall": 1.0,
+          "f1": 0.88
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "dataset=FIRESENSE": {
+      "visual": {
+        "unweighted": {
+          "tp": 8,
+          "fp": 4,
+          "fn": 0,
+          "tn": 1,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "weighted": {
+          "tp": 8.0,
+          "fp": 4.0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "small_hits": 1,
+        "small_total": 1,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 8,
+          "fp": 4,
+          "fn": 0,
+          "tn": 1,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "weighted": {
+          "tp": 8.0,
+          "fp": 4.0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "small_hits": 1,
+        "small_total": 1,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 8,
+          "fp": 4,
+          "fn": 0,
+          "tn": 1,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "weighted": {
+          "tp": 8.0,
+          "fp": 4.0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "small_hits": 1,
+        "small_total": 1,
+        "uncertain": 0
+      }
+    },
+    "dataset=FLAME-T": {
+      "visual": {
+        "unweighted": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 5.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 5,
+        "small_total": 5,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "tn": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 5.0,
+          "tn": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 5,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 5.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 5,
+        "small_total": 5,
+        "uncertain": 0
+      }
+    },
+    "dataset=NIRPed": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 16,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 16.0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 17,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 17.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 16,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 16.0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "fire_with_heater=False": {
+      "visual": {
+        "unweighted": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "weighted": {
+          "tp": 9.0,
+          "fp": 3.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "weighted": {
+          "tp": 9.0,
+          "fp": 3.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 9,
+          "fp": 3,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "weighted": {
+          "tp": 9.0,
+          "fp": 3.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "fire_with_heater=None": {
+      "visual": {
+        "unweighted": {
+          "tp": 13,
+          "fp": 5,
+          "fn": 0,
+          "tn": 17,
+          "precision": 0.7222222222222222,
+          "recall": 1.0,
+          "f1": 0.8387096774193549
+        },
+        "weighted": {
+          "tp": 13.0,
+          "fp": 5.0,
+          "fn": 0,
+          "tn": 17.0,
+          "precision": 0.7222222222222222,
+          "recall": 1.0,
+          "f1": 0.8387096774193549
+        },
+        "small_hits": 6,
+        "small_total": 6,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 8,
+          "fp": 4,
+          "fn": 5,
+          "tn": 18,
+          "precision": 0.6666666666666666,
+          "recall": 0.6153846153846154,
+          "f1": 0.64
+        },
+        "weighted": {
+          "tp": 8.0,
+          "fp": 4.0,
+          "fn": 5.0,
+          "tn": 18.0,
+          "precision": 0.6666666666666666,
+          "recall": 0.6153846153846154,
+          "f1": 0.64
+        },
+        "small_hits": 1,
+        "small_total": 6,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 13,
+          "fp": 5,
+          "fn": 0,
+          "tn": 17,
+          "precision": 0.7222222222222222,
+          "recall": 1.0,
+          "f1": 0.8387096774193549
+        },
+        "weighted": {
+          "tp": 13.0,
+          "fp": 5.0,
+          "fn": 0,
+          "tn": 17.0,
+          "precision": 0.7222222222222222,
+          "recall": 1.0,
+          "f1": 0.8387096774193549
+        },
+        "small_hits": 6,
+        "small_total": 6,
+        "uncertain": 0
+      }
+    },
+    "fire_with_heater=True": {
+      "visual": {
+        "unweighted": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 2.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 2.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 2.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "fire_with_light=False": {
+      "visual": {
+        "unweighted": {
+          "tp": 23,
+          "fp": 8,
+          "fn": 0,
+          "tn": 17,
+          "precision": 0.7419354838709677,
+          "recall": 1.0,
+          "f1": 0.8518518518518519
+        },
+        "weighted": {
+          "tp": 23.0,
+          "fp": 8.0,
+          "fn": 0,
+          "tn": 17.0,
+          "precision": 0.7419354838709677,
+          "recall": 1.0,
+          "f1": 0.8518518518518519
+        },
+        "small_hits": 6,
+        "small_total": 6,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 18,
+          "fp": 7,
+          "fn": 5,
+          "tn": 18,
+          "precision": 0.72,
+          "recall": 0.782608695652174,
+          "f1": 0.75
+        },
+        "weighted": {
+          "tp": 18.0,
+          "fp": 7.0,
+          "fn": 5.0,
+          "tn": 18.0,
+          "precision": 0.72,
+          "recall": 0.782608695652174,
+          "f1": 0.75
+        },
+        "small_hits": 1,
+        "small_total": 6,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 23,
+          "fp": 8,
+          "fn": 0,
+          "tn": 17,
+          "precision": 0.7419354838709677,
+          "recall": 1.0,
+          "f1": 0.8518518518518519
+        },
+        "weighted": {
+          "tp": 23.0,
+          "fp": 8.0,
+          "fn": 0,
+          "tn": 17.0,
+          "precision": 0.7419354838709677,
+          "recall": 1.0,
+          "f1": 0.8518518518518519
+        },
+        "small_hits": 6,
+        "small_total": 6,
+        "uncertain": 0
+      }
+    },
+    "fire_with_light=True": {
+      "visual": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=colored_lights_and_reflection": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=defocused_lights": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=distant_small_flame": {
+      "visual": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 1,
+        "small_total": 1,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 1,
+        "small_total": 1,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 1,
+        "small_total": 1,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=distant_streetlights": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=electric_heater": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=flame_and_bright_wall": {
+      "visual": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=flame_and_bright_window": {
+      "visual": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=flame_and_heater": {
+      "visual": {
+        "unweighted": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 2.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 2.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 2.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=flame_and_hot_object_unclear": {
+      "visual": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=headlight_and_reflection": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=headlight_and_streetlamp": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=headlight_lens_flare": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=headlights_and_bright_sign": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=headlights_and_streetlamp": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=hot_torch_no_flame": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=prescribed_burn": {
+      "visual": {
+        "unweighted": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 5.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 5,
+        "small_total": 5,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "tn": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 5.0,
+          "tn": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 5,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 5.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 5,
+        "small_total": 5,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=road_illumination": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=saturated_flame_core": {
+      "visual": {
+        "unweighted": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 3.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 3.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 3.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=streetlamp": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=streetlamp_and_wet_road": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=streetlamp_lens_flare": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=structure_flame": {
+      "visual": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=sunlight_and_reflection": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=surface_flame": {
+      "visual": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=thermal_flame": {
+      "visual": {
+        "unweighted": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 8.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 8.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 8.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=thermal_hot_object": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=train_headlights": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=vehicle_headlight": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 3.0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 3.0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 3.0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=vehicle_headlights_and_window": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=vehicle_light": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=wall_reflection": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=wet_road_reflection": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "natural_bw_or_ir=False": {
+      "visual": {
+        "unweighted": {
+          "tp": 8,
+          "fp": 4,
+          "fn": 0,
+          "tn": 1,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "weighted": {
+          "tp": 8.0,
+          "fp": 4.0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "small_hits": 1,
+        "small_total": 1,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 8,
+          "fp": 4,
+          "fn": 0,
+          "tn": 1,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "weighted": {
+          "tp": 8.0,
+          "fp": 4.0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "small_hits": 1,
+        "small_total": 1,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 8,
+          "fp": 4,
+          "fn": 0,
+          "tn": 1,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "weighted": {
+          "tp": 8.0,
+          "fp": 4.0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "small_hits": 1,
+        "small_total": 1,
+        "uncertain": 0
+      }
+    },
+    "natural_bw_or_ir=True": {
+      "visual": {
+        "unweighted": {
+          "tp": 16,
+          "fp": 4,
+          "fn": 0,
+          "tn": 16,
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.8888888888888888
+        },
+        "weighted": {
+          "tp": 16.0,
+          "fp": 4.0,
+          "fn": 0,
+          "tn": 16.0,
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.8888888888888888
+        },
+        "small_hits": 5,
+        "small_total": 5,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 11,
+          "fp": 3,
+          "fn": 5,
+          "tn": 17,
+          "precision": 0.7857142857142857,
+          "recall": 0.6875,
+          "f1": 0.7333333333333333
+        },
+        "weighted": {
+          "tp": 11.0,
+          "fp": 3.0,
+          "fn": 5.0,
+          "tn": 17.0,
+          "precision": 0.7857142857142857,
+          "recall": 0.6875,
+          "f1": 0.7333333333333333
+        },
+        "small_hits": 0,
+        "small_total": 5,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 16,
+          "fp": 4,
+          "fn": 0,
+          "tn": 16,
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.8888888888888888
+        },
+        "weighted": {
+          "tp": 16.0,
+          "fp": 4.0,
+          "fn": 0,
+          "tn": 16.0,
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.8888888888888888
+        },
+        "small_hits": 5,
+        "small_total": 5,
+        "uncertain": 0
+      }
+    },
+    "overexposed_flame_visual=False": {
+      "visual": {
+        "unweighted": {
+          "tp": 21,
+          "fp": 8,
+          "fn": 0,
+          "tn": 17,
+          "precision": 0.7241379310344828,
+          "recall": 1.0,
+          "f1": 0.84
+        },
+        "weighted": {
+          "tp": 21.0,
+          "fp": 8.0,
+          "fn": 0,
+          "tn": 17.0,
+          "precision": 0.7241379310344828,
+          "recall": 1.0,
+          "f1": 0.84
+        },
+        "small_hits": 6,
+        "small_total": 6,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 16,
+          "fp": 7,
+          "fn": 5,
+          "tn": 18,
+          "precision": 0.6956521739130435,
+          "recall": 0.7619047619047619,
+          "f1": 0.7272727272727273
+        },
+        "weighted": {
+          "tp": 16.0,
+          "fp": 7.0,
+          "fn": 5.0,
+          "tn": 18.0,
+          "precision": 0.6956521739130435,
+          "recall": 0.7619047619047619,
+          "f1": 0.7272727272727273
+        },
+        "small_hits": 1,
+        "small_total": 6,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 21,
+          "fp": 8,
+          "fn": 0,
+          "tn": 17,
+          "precision": 0.7241379310344828,
+          "recall": 1.0,
+          "f1": 0.84
+        },
+        "weighted": {
+          "tp": 21.0,
+          "fp": 8.0,
+          "fn": 0,
+          "tn": 17.0,
+          "precision": 0.7241379310344828,
+          "recall": 1.0,
+          "f1": 0.84
+        },
+        "small_hits": 6,
+        "small_total": 6,
+        "uncertain": 0
+      }
+    },
+    "overexposed_flame_visual=True": {
+      "visual": {
+        "unweighted": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 3.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 3.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 3.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G001": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G002": {
+      "visual": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G003": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G004": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G005": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G006": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 3.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G008": {
+      "visual": {
+        "unweighted": {
+          "tp": 11,
+          "fp": 2,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.8461538461538461,
+          "recall": 1.0,
+          "f1": 0.9166666666666666
+        },
+        "weighted": {
+          "tp": 11.0,
+          "fp": 2.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.8461538461538461,
+          "recall": 1.0,
+          "f1": 0.9166666666666666
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 11,
+          "fp": 2,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.8461538461538461,
+          "recall": 1.0,
+          "f1": 0.9166666666666666
+        },
+        "weighted": {
+          "tp": 11.0,
+          "fp": 2.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.8461538461538461,
+          "recall": 1.0,
+          "f1": 0.9166666666666666
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 11,
+          "fp": 2,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.8461538461538461,
+          "recall": 1.0,
+          "f1": 0.9166666666666666
+        },
+        "weighted": {
+          "tp": 11.0,
+          "fp": 2.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.8461538461538461,
+          "recall": 1.0,
+          "f1": 0.9166666666666666
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G009": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G010": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G011": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G012": {
+      "visual": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G015": {
+      "visual": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G016": {
+      "visual": {
+        "unweighted": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 5.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 5,
+        "small_total": 5,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "tn": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 5.0,
+          "tn": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 5,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 5.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 5,
+        "small_total": 5,
+        "uncertain": 0
+      }
+    },
+    "source_group=G018": {
+      "visual": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G020": {
+      "visual": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G025": {
+      "visual": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G032": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G033": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G035": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 1,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 1,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G037": {
+      "visual": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G040": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G042": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G044": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G046": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G047": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "source_group=G049": {
+      "visual": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 1,
+        "small_total": 1,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 1,
+        "small_total": 1,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "weighted": {
+          "tp": 1.0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "small_hits": 1,
+        "small_total": 1,
+        "uncertain": 0
+      }
+    }
+  },
+  "old_blocked_fp_total": 1,
+  "old_blocked_fp_still_suppressed": [],
+  "old_blocked_fp_p_ge_0_99": [],
+  "old_remaining_fp_total": 7,
+  "old_remaining_fp_now_suppressed": [],
+  "additional_true_fire_missed_vs_hsv": [],
+  "additional_small_fire_missed_vs_hsv": [],
+  "additional_true_fire_missed_vs_visual": [],
+  "frozen_detection_fp_eligible_ignoring_flame_only": [],
+  "below_visual_threshold_fire": [],
+  "overlays": 13
+}

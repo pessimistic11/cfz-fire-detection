@@ -1,0 +1,353 @@
+{
+  "scope": "Staged diagnostic batch quick audit, perceptual matches not adjudicated",
+  "cutoff": 4,
+  "references": {
+    "training": 1100,
+    "historical_1200": 1200,
+    "selftest_fingerprints_only": 400,
+    "external_49": 49,
+    "previous_9": 9
+  },
+  "inputs": [
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\诊断暂存35_01\\adapter_blind\\manifest_blind_20261124.jsonl",
+      "sha256": "14b98e9e118b8f4853998f2c833b4dda7b453ee267bebd519ddfb4e3b90056e2"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\数据\\private_labels_20261124.jsonl",
+      "sha256": "8b41eb5d2a6f9dc38fcba9b280310a4757cb2f7f5d5497e044b92afb4218cb43"
+    },
+    {
+      "path": "F:\\AI\\离线火情规则研究_1200张_20261123\\标注样本清单_1200张_20261123.json",
+      "sha256": "e0bc919cf69d9acaceeb63b36da3bda940582dcf4a32f3b00f912ba74e653109"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\04-自测数据与结果\\自测图片清单_20261118.json",
+      "sha256": "95be5db4653167e5e69abf081a7acc6c0130395a0072e8566ae07ef22371a706"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\independent_01\\private_labels\\labels.jsonl",
+      "sha256": "86b02ef7783eb5fba6c777b178c0f3016aaceaac3391ae56ec98ac4a297e6969"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\A_高光压缩\\new_source\\manifest_blind.jsonl",
+      "sha256": "f49a7c2c1d1e310f4b6420941043579dd392de57cbda4f5bcb1dc4ffba9424c8"
+    },
+    {
+      "path": "F:\\AI\\比赛项目归档_20261017\\01_最终模型与复现_20261017\\data\\official1100\\official1100_grouped_folds.csv",
+      "sha256": "30b9510b4b0f81cf6a1bcdbf41cdc71374090a78d6965c4cbc24c0c7e6b3a55d"
+    }
+  ],
+  "findings": {
+    "training": [],
+    "historical_1200": [],
+    "selftest_fingerprints_only": [],
+    "external_49": [],
+    "previous_9": [
+      {
+        "candidate": "T033",
+        "reference": "N007",
+        "exact": true,
+        "dhash_distance": 0,
+        "phash_distance": 0
+      },
+      {
+        "candidate": "T034",
+        "reference": "N008",
+        "exact": true,
+        "dhash_distance": 0,
+        "phash_distance": 0
+      },
+      {
+        "candidate": "T035",
+        "reference": "N009",
+        "exact": true,
+        "dhash_distance": 0,
+        "phash_distance": 0
+      }
+    ],
+    "within_batch": [
+      {
+        "candidate": "T001",
+        "reference": "T002",
+        "exact": false,
+        "dhash_distance": 1,
+        "phash_distance": 2
+      },
+      {
+        "candidate": "T003",
+        "reference": "T004",
+        "exact": false,
+        "dhash_distance": 4,
+        "phash_distance": 0
+      },
+      {
+        "candidate": "T005",
+        "reference": "T006",
+        "exact": false,
+        "dhash_distance": 2,
+        "phash_distance": 2
+      },
+      {
+        "candidate": "T011",
+        "reference": "T012",
+        "exact": false,
+        "dhash_distance": 1,
+        "phash_distance": 2
+      },
+      {
+        "candidate": "T013",
+        "reference": "T014",
+        "exact": false,
+        "dhash_distance": 3,
+        "phash_distance": 2
+      },
+      {
+        "candidate": "T017",
+        "reference": "T018",
+        "exact": false,
+        "dhash_distance": 4,
+        "phash_distance": 0
+      },
+      {
+        "candidate": "T019",
+        "reference": "T020",
+        "exact": false,
+        "dhash_distance": 3,
+        "phash_distance": 2
+      },
+      {
+        "candidate": "T021",
+        "reference": "T022",
+        "exact": false,
+        "dhash_distance": 3,
+        "phash_distance": 2
+      },
+      {
+        "candidate": "T023",
+        "reference": "T024",
+        "exact": false,
+        "dhash_distance": 1,
+        "phash_distance": 0
+      },
+      {
+        "candidate": "T025",
+        "reference": "T026",
+        "exact": false,
+        "dhash_distance": 2,
+        "phash_distance": 2
+      }
+    ]
+  },
+  "thermal_author_label_crosscheck": [
+    {
+      "image_id": "T001",
+      "source_member": "FLAME-T/Point A/images/A35_19.jpeg",
+      "author_label_member": "FLAME-T/Point A/labels/A35_19.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.00043139648437499835,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T002",
+      "source_member": "FLAME-T/Point A/images/A35_20.jpeg",
+      "author_label_member": "FLAME-T/Point A/labels/A35_20.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.00043139648437499835,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T003",
+      "source_member": "FLAME-T/Point A/images/Lepton_83.jpeg",
+      "author_label_member": "FLAME-T/Point A/labels/Lepton_83.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.0007188906249999996,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T004",
+      "source_member": "FLAME-T/Point A/images/Lepton_85.jpeg",
+      "author_label_member": "FLAME-T/Point A/labels/Lepton_85.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.0007188906249999996,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T005",
+      "source_member": "FLAME-T/Point B/images/A35_168.jpeg",
+      "author_label_member": "FLAME-T/Point B/labels/A35_168.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.0003588867187499983,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T006",
+      "source_member": "FLAME-T/Point B/images/A35_169.jpeg",
+      "author_label_member": "FLAME-T/Point B/labels/A35_169.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.0003588867187499983,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T007",
+      "source_member": "FLAME-T/Point B/images/Lepton_147.jpeg",
+      "author_label_member": "FLAME-T/Point B/labels/Lepton_147.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.0007812499999999999,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T008",
+      "source_member": "FLAME-T/Point B/images/Lepton_165.jpeg",
+      "author_label_member": "FLAME-T/Point B/labels/Lepton_165.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.0008333333333333334,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T009",
+      "source_member": "FLAME-T/Point C/images/A35_350.jpeg",
+      "author_label_member": "FLAME-T/Point C/labels/A35_350.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.00036108398437500235,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T010",
+      "source_member": "FLAME-T/Point C/images/A35_401.jpeg",
+      "author_label_member": "FLAME-T/Point C/labels/A35_401.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.00033398437500000095,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T011",
+      "source_member": "FLAME-T/Point C/images/Lepton_389.jpeg",
+      "author_label_member": "FLAME-T/Point C/labels/Lepton_389.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.0008749999999999992,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T012",
+      "source_member": "FLAME-T/Point C/images/Lepton_390.jpeg",
+      "author_label_member": "FLAME-T/Point C/labels/Lepton_390.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.0008749999999999992,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T013",
+      "source_member": "FLAME-T/Point D/images/A35_482.jpeg",
+      "author_label_member": "FLAME-T/Point D/labels/A35_482.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.0010703283691406195,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T014",
+      "source_member": "FLAME-T/Point D/images/A35_483.jpeg",
+      "author_label_member": "FLAME-T/Point D/labels/A35_483.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.0010703283691406195,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T015",
+      "source_member": "FLAME-T/Point D/images/Lepton_453.jpeg",
+      "author_label_member": "FLAME-T/Point D/labels/Lepton_453.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.0008286458333333361,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T016",
+      "source_member": "FLAME-T/Point D/images/Lepton_482.jpeg",
+      "author_label_member": "FLAME-T/Point D/labels/Lepton_482.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.0012833333333333336,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T017",
+      "source_member": "FLAME-T/Point E/images/A35_626.jpeg",
+      "author_label_member": "FLAME-T/Point E/labels/A35_626.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.00022048950195312426,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T018",
+      "source_member": "FLAME-T/Point E/images/A35_640.jpeg",
+      "author_label_member": "FLAME-T/Point E/labels/A35_640.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.00022048950195312426,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T019",
+      "source_member": "FLAME-T/Point E/images/Lepton_542.jpeg",
+      "author_label_member": "FLAME-T/Point E/labels/Lepton_542.txt",
+      "author_boxes": 0,
+      "max_fire_box_image_fraction": null,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T020",
+      "source_member": "FLAME-T/Point E/images/Lepton_556.jpeg",
+      "author_label_member": "FLAME-T/Point E/labels/Lepton_556.txt",
+      "author_boxes": 0,
+      "max_fire_box_image_fraction": null,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T021",
+      "source_member": "FLAME-T/Point E/images/Tau_618.jpeg",
+      "author_label_member": "FLAME-T/Point E/labels/Tau_618.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.0046672200520833295,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T022",
+      "source_member": "FLAME-T/Point E/images/Tau_605.jpeg",
+      "author_label_member": "FLAME-T/Point E/labels/Tau_605.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.0046672200520833295,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T023",
+      "source_member": "FLAME-T/Point F/images/A35_693.jpeg",
+      "author_label_member": "FLAME-T/Point F/labels/A35_693.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.000275390625,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T024",
+      "source_member": "FLAME-T/Point F/images/A35_694.jpeg",
+      "author_label_member": "FLAME-T/Point F/labels/A35_694.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.000275390625,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T025",
+      "source_member": "FLAME-T/Point F/images/Lepton_849.jpeg",
+      "author_label_member": "FLAME-T/Point F/labels/Lepton_849.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.0008333333333333334,
+      "staged_small_fire_label": 1
+    },
+    {
+      "image_id": "T026",
+      "source_member": "FLAME-T/Point F/images/Lepton_850.jpeg",
+      "author_label_member": "FLAME-T/Point F/labels/Lepton_850.txt",
+      "author_boxes": 1,
+      "max_fire_box_image_fraction": 0.0008333333333333334,
+      "staged_small_fire_label": 1
+    }
+  ],
+  "selftest_pixels_opened": false
+}

@@ -1,0 +1,247 @@
+# B 层候选工厂配置（Step 1.5B 修正版 2026-07-26）
+#
+# 目的：把六个仍属于 Step 1.5「未登记 orphan」的 B 层目标显式登记到 lineage
+# 审计管道，使它们的 selection_provenance / source_eligibility 变成政策型输入，
+# 取代单纯依赖 orphan scan 的观察结论。
+#
+# 六个目标：
+#   - yolo26n_img640_seed20260628_lr003      (B-1)
+#   - yolo11n_img768_seed20260626            (B-2)
+#   - yolo11s_img640_seed20260626            (B-3)
+#   - yolo11s_img768_seed20260626            (B-4)
+#   - yolo11s_img896_seed20260628_batch4_overnight  (B-5)
+#   - yolo11m_img640_seed20260628_batch4_overnight  (B-6)
+#
+# 共同事实（来自磁盘 args.yaml）：
+#   - args.data = F:/AI/fire_project/datasets/fire_yolo/data.yaml
+#   - data.yaml.train = images/train  →  固定 880/220 split (seed 20260626 val_ratio 0.2)
+#   - 已用 SHA-256 校验 train880 ∩ val220 = ∅（不属于 dev_overlap_contaminated）
+#   - 所有 6 个 args.yaml 均声明 `val: true, split: val`，意味着 best.pt 形成时
+#     用了官方 220 验证指标（这是训练过程的 dev 使用，不是阈值/融合权重的 dev 搜索）。
+#
+# 阈值/规则 provenance 校正（Step 1.5B）：
+#   - B-1 的 threshold=0.14 在历史上是同 dev 搜得（PLAN §7.2 "yolo26n640 历史
+#     dev-tuned F1=0.9448"），改为 selection_provenance: dev_derived，
+#     evidence 指向 docs/coordination/项目执行计划.md §7.2（已 commit）。
+#     推论：应裁决为 independent_eval_only，不得进入 Step 2 官方 220 复评。
+#   - B-2..B-6 的 threshold=0.14 找不到早于 2026-07-26 的非循环证据，
+#     固定为 selection_provenance: unknown，
+#     推论：provenance_unknown，不评测。
+
+images_dir: F:/AI/fire_project/datasets/fire_yolo/images/val
+output_dir: F:/AI/fire_project/runs/b_layer_v2_eval
+device: "0"
+expected_count: 220
+
+outputs:
+  history_path: F:/AI/fire_project/runs/submissions_history.jsonl
+
+candidates:
+
+  # B-1: yolo26n_img640_seed20260628_lr003
+  # 阈值 0.14 来自同 dev 搜索（§7.2），不可声明 train_derived
+  - name: b_yolo26n_img640_seed20260628_lr003
+    candidate_id: b_yolo26n_img640_seed20260628_lr003
+    mode: single
+    threshold: 0.14
+    tag: b_layer
+    purpose: yolo26n_640_baseline_for_step1_5_reeval
+    version: v1
+    data_version: fire_yolo
+    source_eligibility: eligible
+    selection_provenance: dev_derived
+    model: F:/AI/fire_project/runs/yolo26n_img640_seed20260628_lr003/weights/best.pt
+    models:
+      - path: F:/AI/fire_project/runs/yolo26n_img640_seed20260628_lr003/weights/best.pt
+        weight: 1.0
+        source_eligibility: eligible
+        selection_provenance: dev_derived
+        member_id: yolo26n_img640_seed20260628_lr003
+        promotion_eligible: false
+    threshold_provenance:
+      value: 0.14
+      evidence_ref: docs/coordination/项目执行计划.md
+      evidence_section: "7.2"
+      evidence_note: "yolo26n_img640_seed20260628_lr003 历史 dev-tuned F1=0.9448 (171/18/2/29)；threshold=0.14 是同 dev 搜索结果，selection_provenance=dev_derived"
+    training_member_set:
+      evidence_ref: F:/AI/fire_project/audits/yolo_lineage/lineage_members/fire_yolo_train880_sha256.json
+      evidence_sha256: 2b3c4cd85000d41ed17c71da682c2cedb662b47a1af4a9d387139a34cb906045
+      seed_declared: 20260628
+      imgsz_declared: 640
+      base_model_declared: yolo26n.pt
+      data_version: fire_yolo_seed20260626_split
+      overlap_with_fixed_220_dev: 0
+      val_metrics_used_during_training: true
+      val_metrics_used_during_threshold_search: true
+
+  # B-2..B-6: threshold=0.14 找不到早于 2026-07-26 的非循环证据 → unknown
+  - name: b_yolo11n_img768_seed20260626
+    candidate_id: b_yolo11n_img768_seed20260626
+    mode: single
+    threshold: 0.14
+    tag: b_layer
+    purpose: yolo11n_768_resume_cleanup_for_step1_5_reeval
+    version: v1
+    data_version: fire_yolo
+    source_eligibility: eligible
+    selection_provenance: unknown
+    model: F:/AI/fire_project/runs/yolo11n_img768_seed20260626/weights/best.pt
+    models:
+      - path: F:/AI/fire_project/runs/yolo11n_img768_seed20260626/weights/best.pt
+        weight: 1.0
+        source_eligibility: eligible
+        selection_provenance: unknown
+        member_id: yolo11n_img768_seed20260626
+        promotion_eligible: false
+    threshold_provenance:
+      value: 0.14
+      evidence_ref: docs/coordination/reports/yolo/yolo_b_layer_eligibility_20260726.md
+      evidence_section: "8"
+      evidence_note: "Step 1.5B Leader 复核：threshold=0.14 找不到早于 2026-07-26 的非循环证据；固定为 unknown"
+    training_member_set:
+      evidence_ref: F:/AI/fire_project/audits/yolo_lineage/lineage_members/fire_yolo_train880_sha256.json
+      evidence_sha256: 2b3c4cd85000d41ed17c71da682c2cedb662b47a1af4a9d387139a34cb906045
+      seed_declared: 20260626
+      imgsz_declared: 768
+      base_model_declared: yolo11n_img768_seed20260626/weights/last.pt
+      data_version: fire_yolo_seed20260626_split
+      overlap_with_fixed_220_dev: 0
+      val_metrics_used_during_training: true
+      val_metrics_used_during_threshold_search: unknown
+
+  - name: b_yolo11s_img640_seed20260626
+    candidate_id: b_yolo11s_img640_seed20260626
+    mode: single
+    threshold: 0.14
+    tag: b_layer
+    purpose: yolo11s_640_baseline_for_step1_5_reeval
+    version: v1
+    data_version: fire_yolo
+    source_eligibility: eligible
+    selection_provenance: unknown
+    model: F:/AI/fire_project/runs/yolo11s_img640_seed20260626/weights/best.pt
+    models:
+      - path: F:/AI/fire_project/runs/yolo11s_img640_seed20260626/weights/best.pt
+        weight: 1.0
+        source_eligibility: eligible
+        selection_provenance: unknown
+        member_id: yolo11s_img640_seed20260626
+        promotion_eligible: false
+    threshold_provenance:
+      value: 0.14
+      evidence_ref: docs/coordination/reports/yolo/yolo_b_layer_eligibility_20260726.md
+      evidence_section: "8"
+      evidence_note: "Step 1.5B Leader 复核：threshold=0.14 找不到早于 2026-07-26 的非循环证据；固定为 unknown"
+    training_member_set:
+      evidence_ref: F:/AI/fire_project/audits/yolo_lineage/lineage_members/fire_yolo_train880_sha256.json
+      evidence_sha256: 2b3c4cd85000d41ed17c71da682c2cedb662b47a1af4a9d387139a34cb906045
+      seed_declared: 20260626
+      imgsz_declared: 640
+      base_model_declared: yolo11s.pt
+      data_version: fire_yolo_seed20260626_split
+      overlap_with_fixed_220_dev: 0
+      val_metrics_used_during_training: true
+      val_metrics_used_during_threshold_search: unknown
+
+  - name: b_yolo11s_img768_seed20260626
+    candidate_id: b_yolo11s_img768_seed20260626
+    mode: single
+    threshold: 0.14
+    tag: b_layer
+    purpose: yolo11s_768_baseline_for_step1_5_reeval
+    version: v1
+    data_version: fire_yolo
+    source_eligibility: eligible
+    selection_provenance: unknown
+    model: F:/AI/fire_project/runs/yolo11s_img768_seed20260626/weights/best.pt
+    models:
+      - path: F:/AI/fire_project/runs/yolo11s_img768_seed20260626/weights/best.pt
+        weight: 1.0
+        source_eligibility: eligible
+        selection_provenance: unknown
+        member_id: yolo11s_img768_seed20260626
+        promotion_eligible: false
+    threshold_provenance:
+      value: 0.14
+      evidence_ref: docs/coordination/reports/yolo/yolo_b_layer_eligibility_20260726.md
+      evidence_section: "8"
+      evidence_note: "Step 1.5B Leader 复核：threshold=0.14 找不到早于 2026-07-26 的非循环证据；固定为 unknown"
+    training_member_set:
+      evidence_ref: F:/AI/fire_project/audits/yolo_lineage/lineage_members/fire_yolo_train880_sha256.json
+      evidence_sha256: 2b3c4cd85000d41ed17c71da682c2cedb662b47a1af4a9d387139a34cb906045
+      seed_declared: 0
+      imgsz_declared: 768
+      base_model_declared: yolo11s.pt
+      data_version: fire_yolo_seed20260626_split
+      overlap_with_fixed_220_dev: 0
+      val_metrics_used_during_training: true
+      val_metrics_used_during_threshold_search: unknown
+    lineage_completeness: complete
+
+  - name: b_yolo11s_img896_seed20260628_batch4_overnight
+    candidate_id: b_yolo11s_img896_seed20260628_batch4_overnight
+    mode: single
+    threshold: 0.14
+    tag: b_layer
+    purpose: yolo11s_896_overnight_for_step1_5_reeval
+    version: v1
+    data_version: fire_yolo
+    source_eligibility: eligible
+    selection_provenance: unknown
+    model: F:/AI/fire_project/runs/yolo11s_img896_seed20260628_batch4_overnight/weights/best.pt
+    models:
+      - path: F:/AI/fire_project/runs/yolo11s_img896_seed20260628_batch4_overnight/weights/best.pt
+        weight: 1.0
+        source_eligibility: eligible
+        selection_provenance: unknown
+        member_id: yolo11s_img896_seed20260628_batch4_overnight
+        promotion_eligible: false
+    threshold_provenance:
+      value: 0.14
+      evidence_ref: docs/coordination/reports/yolo/yolo_b_layer_eligibility_20260726.md
+      evidence_section: "8"
+      evidence_note: "Step 1.5B Leader 复核：threshold=0.14 找不到早于 2026-07-26 的非循环证据；固定为 unknown"
+    training_member_set:
+      evidence_ref: F:/AI/fire_project/audits/yolo_lineage/lineage_members/fire_yolo_train880_sha256.json
+      evidence_sha256: 2b3c4cd85000d41ed17c71da682c2cedb662b47a1af4a9d387139a34cb906045
+      seed_declared: 20260628
+      imgsz_declared: 896
+      base_model_declared: yolo11s.pt
+      data_version: fire_yolo_seed20260626_split
+      overlap_with_fixed_220_dev: 0
+      val_metrics_used_during_training: true
+      val_metrics_used_during_threshold_search: unknown
+
+  - name: b_yolo11m_img640_seed20260628_batch4_overnight
+    candidate_id: b_yolo11m_img640_seed20260628_batch4_overnight
+    mode: single
+    threshold: 0.14
+    tag: b_layer
+    purpose: yolo11m_640_overnight_for_step1_5_reeval
+    version: v1
+    data_version: fire_yolo
+    source_eligibility: eligible
+    selection_provenance: unknown
+    model: F:/AI/fire_project/runs/yolo11m_img640_seed20260628_batch4_overnight/weights/best.pt
+    models:
+      - path: F:/AI/fire_project/runs/yolo11m_img640_seed20260628_batch4_overnight/weights/best.pt
+        weight: 1.0
+        source_eligibility: eligible
+        selection_provenance: unknown
+        member_id: yolo11m_img640_seed20260628_batch4_overnight
+        promotion_eligible: false
+    threshold_provenance:
+      value: 0.14
+      evidence_ref: docs/coordination/reports/yolo/yolo_b_layer_eligibility_20260726.md
+      evidence_section: "8"
+      evidence_note: "Step 1.5B Leader 复核：threshold=0.14 找不到早于 2026-07-26 的非循环证据；固定为 unknown"
+    training_member_set:
+      evidence_ref: F:/AI/fire_project/audits/yolo_lineage/lineage_members/fire_yolo_train880_sha256.json
+      evidence_sha256: 2b3c4cd85000d41ed17c71da682c2cedb662b47a1af4a9d387139a34cb906045
+      seed_declared: 20260628
+      imgsz_declared: 640
+      base_model_declared: F:/AI/models/yolo11m.pt
+      data_version: fire_yolo_seed20260626_split
+      overlap_with_fixed_220_dev: 0
+      val_metrics_used_during_training: true
+      val_metrics_used_during_threshold_search: unknown

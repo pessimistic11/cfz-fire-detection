@@ -1,0 +1,211 @@
+{
+  "script": "a06_evidence_inventory_20261123.py",
+  "role": "technical A: leaderboard-study shared inputs, H0 baseline scores, time-boxed training-fold recovery",
+  "status": {
+    "leaderboard_scores": "SCORES_READY (1,200/1,200)",
+    "training_fold_scores": "NOT_FOUND_PERMANENT",
+    "training_fold_weights": "NOT_FOUND_PERMANENT"
+  },
+  "baseline_scores": {
+    "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_H0基础分数_1200张_20261123.json",
+    "sha256": "1cf3cb91a29f1cc45cd9dc5f5d8f8ec08381026c28faa7f215d550540f4e9b4f",
+    "model_identity": "V_official (visual max-view sigmoid), frozen H0",
+    "threshold": 0.014730332884937525,
+    "recipe": "21 views, 384 preprocessing, BF16 autocast, batch 8, per-image independent",
+    "code": {
+      "visual_inference_20261118.py": "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283",
+      "predict_20261118.py": "77a54d0ed4905c434075dfb97e055150bee50af98d85a21ac8eea10e03eec764",
+      "a02_score_h0_20261123.py": "a97b044a0c0a27fef3fbd891b6f96bfca6daff107ad42b260df6bfa62ace374d"
+    },
+    "weights": {
+      "pack_config.json": "394f43d016c0e55bd80366bc4451ff7fb80a5bc929373766c256e785f81b9c9e",
+      "models/FINAL_VISUAL/last.pt": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54",
+      "vision_weights/model.safetensors": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215",
+      "vision_weights/config.json": "b1b2481aa448d0cd29001bcf5244e72fa8f916dd8348bd18abf9e5533105b96c"
+    },
+    "environment": {
+      "python": "3.11.0",
+      "torch": "2.11.0+cu128",
+      "transformers": "4.57.6",
+      "cuda": "12.8",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+    },
+    "images": 1200,
+    "forward_seconds_sum": 693.365,
+    "forward_seconds_mean": 0.5778,
+    "init_seconds": 7.75,
+    "fire_at_t0": 322,
+    "fire_by_split": {
+      "调参": 217,
+      "留出": 105
+    },
+    "primary_signal": "max_logit (raw max over 21 views); score = sigmoid(max_logit) reproduced with the frozen expression"
+  },
+  "baseline_metrics_view": {
+    "note": "descriptive H0 numbers on the frozen groups; D owns candidate evaluation",
+    "tuning_D": {
+      "human_weighted": {
+        "tp": 54.0,
+        "fp": 100.71212121212122,
+        "fn": 3.0,
+        "tn": 637.2878787878792,
+        "precision": 0.34903535402996766,
+        "recall": 0.9473684210526315,
+        "f1": 0.5101266728691047,
+        "records": 284
+      },
+      "mixed_equal_weight": {
+        "tp": 54,
+        "fp": 159,
+        "fn": 3,
+        "tn": 579,
+        "precision": 0.2535211267605634,
+        "recall": 0.9473684210526315,
+        "f1": 0.4,
+        "records": 795
+      }
+    },
+    "holdout_R": {
+      "human_weighted": {
+        "tp": 34.5,
+        "fp": 78.5,
+        "fn": 11.5,
+        "tn": 270.5,
+        "precision": 0.3053097345132743,
+        "recall": 0.75,
+        "f1": 0.4339622641509434,
+        "records": 106
+      },
+      "mixed_equal_weight": {
+        "tp": 26,
+        "fp": 75,
+        "fn": 3,
+        "tn": 291,
+        "precision": 0.25742574257425743,
+        "recall": 0.896551724137931,
+        "f1": 0.4,
+        "records": 395
+      }
+    }
+  },
+  "input_integrity": {
+    "manifest": {
+      "path": "F:\\AI\\离线火情规则研究_1200张_20261123\\打榜策略对照_20261123\\打榜研究合并标签_1200张_20261123.json",
+      "sha256": "9a130a020dbf7c8a6b0dcf0720f3f971852833f7fd9e0c2a6b8cbf6bcd5433dd"
+    },
+    "images_sha256_verified": "1200/1200",
+    "duplicate_ids_paths_hashes": 0,
+    "overlap_with_200_reproduction_images": 0,
+    "overlap_with_official_1100_training_images": 0,
+    "consistency": "24-image subset: labels identical to the official entry point, scores bit-identical parent/child and across rename+directory+order changes"
+  },
+  "artifacts": [
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_输入核验_20261123.json",
+      "bytes": 444889,
+      "sha256": "a46879077b7ad16faa1d9a60ccc353583b32f2084ba83b16ff5acbbe903a0c69"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_一致性回执_20261123.json",
+      "bytes": 19418,
+      "sha256": "1d6db7c078165727731f509280a5ec2f73b9c7210f07d0eea955809f64aea148"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_H0基础分数_1200张_20261123.json",
+      "bytes": 427448,
+      "sha256": "1cf3cb91a29f1cc45cd9dc5f5d8f8ec08381026c28faa7f215d550540f4e9b4f"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_共享输入_D组标签_20261123.json",
+      "bytes": 292153,
+      "sha256": "837a6be7e7816b8bfaac825b1a7f20af306ffce8d1f81200ebf8a36e022025b8"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_共享输入_全量基础分数_20261123.csv",
+      "bytes": 120118,
+      "sha256": "b9f6cd7343cdb4b5457ca8b9a6dc80680b6fb393429a07cc6943f41ce89664c8"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_H0基线_D组指标_20261123.json",
+      "bytes": 1661,
+      "sha256": "48b35c518e7ac0d1978ed8a88709249de9b967d107eeb96f6460043cf805c8a2"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_复现图与打榜图重合核验_20261123.json",
+      "bytes": 92,
+      "sha256": "6a1f07b27051bf2c1526fa5249a3410a083e78a8b99bd8ce1f6e9bf6eb233413"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_打榜图与官方1100重合核验_20261123.json",
+      "bytes": 93,
+      "sha256": "51491a080507928f73152c7ecda8462bfcf3576d08a3532db7cd3d914d97c166"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_训练折资产恢复清单_20261123.json",
+      "bytes": 159908,
+      "sha256": "a4d4d717d5524bf4f2572c05431c8b940d05716322af1d27cc4e350f2aa963ea"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_标签来源链核验_20261123.json",
+      "bytes": 1977,
+      "sha256": "55f3daa450395f3e66104eb3e71d23aa059c905b2eecc1b31531961f694bf534"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_官方1100输入核验_20261123.json",
+      "bytes": 2170,
+      "sha256": "6a5323a3451c238d1ccaa42765a9a79b8e4bf61d5c385416fa664fc777b6ac8b"
+    }
+  ],
+  "scripts": [
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\scripts\\a01_verify_inputs_20261123.py",
+      "bytes": 5506,
+      "sha256": "bffdf44ea1a40a4e761d37c7e1389865304307f973e8c243f8dcc7fe49db7df7"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\scripts\\a02_score_h0_20261123.py",
+      "bytes": 8907,
+      "sha256": "a97b044a0c0a27fef3fbd891b6f96bfca6daff107ad42b260df6bfa62ace374d"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\scripts\\a03a_stage_consistency_subset_20261123.py",
+      "bytes": 3932,
+      "sha256": "71c624a606d9a6dea90ec462bc5ad62f3a0f2e3e0bfff7592e3ead9697f46e81"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\scripts\\a03b_consistency_receipt_20261123.py",
+      "bytes": 7044,
+      "sha256": "f9a854d5ae0f01b872862f6b1f8a04ec532fce1579848fa56607dfcb10a32b65"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\scripts\\a04_restore_list_20261123.py",
+      "bytes": 6078,
+      "sha256": "880d8f8350091679c5871feb35b3e6636bbf45b286eacb5da971d82e86dd94ae"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\scripts\\a05_export_shared_inputs_20261123.py",
+      "bytes": 7504,
+      "sha256": "7552de2a75acb5954a02888a2245122d8bf4caee4cbe5df64a922df03c7aad80"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\scripts\\a06_evidence_inventory_20261123.py",
+      "bytes": 16043,
+      "sha256": "6bad4c571ac82aeeeb1a1a29bd49bb97aa7077c9a894083e2d89b01a523d2e72"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\scripts\\a07_verify_official1100_20261123.py",
+      "bytes": 5597,
+      "sha256": "a49484f664cd072b171524e1185b371a561b1ed7fd747103dc47082f46f81cb6"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\scripts\\a08_provenance_chain_20261123.py",
+      "bytes": 2724,
+      "sha256": "8964ee6ef73f9d7e1a2f334f4728bcd0be4efd6895de3754fecdbb09ad0049ea"
+    },
+    {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\scripts\\a09_handoff_selfcheck_20261123.py",
+      "bytes": 4795,
+      "sha256": "2e9fd1d0ec8bb15dd69bb9c63f025fcc8d6370691fd8a7d6463d5093632e8fea"
+    }
+  ]
+}

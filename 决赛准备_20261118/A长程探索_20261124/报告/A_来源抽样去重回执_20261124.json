@@ -1,0 +1,134 @@
+{
+  "script": "manual aggregate 20261124",
+  "source": "Bristol Streetcare, Zenodo 17781192 (part 1/2)",
+  "license": "CC BY 4.0, open access",
+  "sampling": {
+    "node": "RSE-19-C",
+    "rule": "CSV daynight == 1, evenly spaced ranks over the chronological night sequence",
+    "night_rows_available": 12502,
+    "planned": 10,
+    "downloaded": 10,
+    "fetch_seconds": 952.458,
+    "first_night": "2021-06-27 22:03:20",
+    "last_night": "2025-07-14 03:10:27"
+  },
+  "dedup": {
+    "checked_against": [
+      "batch12",
+      "historical_1200",
+      "ind49",
+      "new35",
+      "probe01"
+    ],
+    "frames": 13,
+    "duplicates": []
+  },
+  "funnel_all": {
+    "frames": 13,
+    "p_ge_055": 0,
+    "p_ge_090": 0,
+    "low_chroma_ge_098": 1,
+    "entry_a1": 0,
+    "p_max": 0.005730246514992079
+  },
+  "funnel_night": {
+    "frames": 10,
+    "p_ge_055": 0,
+    "p_ge_090": 0,
+    "low_chroma_ge_098": 0,
+    "entry_a1": 0,
+    "p_max": 0.0037072528743862213
+  },
+  "decision": "control source only; dark green lamp-head views, the model sits at its floor and per-pixel noise keeps the 98% low-chroma gate unreachable",
+  "files": {
+    "csv_sha256": "60801e0a234261be3b0f55d4a388b6d5b6bcfff0c5df263cca7cefeb74b61a8b",
+    "night_names_sha256": "12c2d709d60eb191b3141c9c551aba5e9cd386fb44065487020b0fb4b2b15e31",
+    "selection_sha256": "59bb923f3dce36907661855617574ac959db6b3f36a9c402917f3c54c217c6ca",
+    "fetch_receipt_sha256": "1476fd14b3cfab8f592f6df1476e521f634c515da4f4b8e9fbd65b04499dae8c",
+    "cache_sha256": "cdd94047b21a471e8268a03ef926d73f900c930d762f38d23db87b0b84ccb3ce",
+    "base_receipt_sha256": "dd66fb1f1a9f5369e82e2fc8ffb65fba987065e655a849ac505580370645b6bb",
+    "csv_bytes": 99498460,
+    "csv_rows": 588011
+  },
+  "frames": [
+    {
+      "file": "1f94f38987269c36972c711e574ce642.jpg",
+      "sha256": "f146e8b49da9fb38169632b9be4dc40404ef205886e80dc8d154fa14f7bdf184",
+      "night": true,
+      "overlap": []
+    },
+    {
+      "file": "27d5d53049e47ab48f95c2a3adc4b969.jpg",
+      "sha256": "5956a5a05f084374098f28c6fa36e636a57cdc9924567ff9c7e81b42f697263a",
+      "night": true,
+      "overlap": []
+    },
+    {
+      "file": "29b48d1b2c4187ed15497a5116886eda.jpg",
+      "sha256": "f96e12ae663bfee14fa515fa5f91534067fde42cdf3be4afedc5b8e55cbb554d",
+      "night": true,
+      "overlap": []
+    },
+    {
+      "file": "45a44040a6be188baffd2b46eda7e53c.jpg",
+      "sha256": "667c915cb8a46362305f9139fefcb1452b60d71bd0cbe5d6e8f9d5a338722502",
+      "night": false,
+      "overlap": []
+    },
+    {
+      "file": "6209ef8a1142387f629332a4c38ccbec.jpg",
+      "sha256": "44fa4ca9b01fedf8ac4a120d0e86d57f4e4f25f1e717a9bc90ec9d2d2b868f73",
+      "night": false,
+      "overlap": []
+    },
+    {
+      "file": "759942d2a89316dd9fcce309ded6e6e6.jpg",
+      "sha256": "859075f28685bc8818466c7f1d3c5957cf546f91e589170ead2aa304a0c0c5fb",
+      "night": true,
+      "overlap": []
+    },
+    {
+      "file": "7de4da923a440bf261691447f7ff557b.jpg",
+      "sha256": "36411ccbc94aee755acae81bf64686a20c2b20292cdf361e41660687ddf36cdf",
+      "night": true,
+      "overlap": []
+    },
+    {
+      "file": "a636510087891f332f5dcfe40fae28f4.jpg",
+      "sha256": "bc8e745e25ca80bbca50d7890478ee40691ad342ee0ea9166bd2436be0346628",
+      "night": true,
+      "overlap": []
+    },
+    {
+      "file": "aa2c79e01cb0485428946ffc5561be4c.jpg",
+      "sha256": "9ec388822fd7f6cdc71fe7e0f5752b668dbd85dede5d7ca24bf3a8acdd30f22b",
+      "night": true,
+      "overlap": []
+    },
+    {
+      "file": "d856ecdab091aad040df0f863bb21f4b.jpg",
+      "sha256": "6c71e1e3947e659a7668236d80c311a6d3c128c35ac01da894058abf8850926b",
+      "night": false,
+      "overlap": []
+    },
+    {
+      "file": "da2bda3521a633501050cdbbb83c598d.jpg",
+      "sha256": "3a8212972d95aaf5ae8f320af9fb2da7aba98a6ed25605c788123c73485841af",
+      "night": true,
+      "overlap": []
+    },
+    {
+      "file": "f54ccf3909d1627aa41f79e1b166b4ee.jpg",
+      "sha256": "8827c401bba10a7677dfb61d65c859b5d0900f4448f6088e0d86831b7741ec2e",
+      "night": true,
+      "overlap": []
+    },
+    {
+      "file": "f7c579d3c67c5d49a188eb2c9850c160.jpg",
+      "sha256": "0e15b4eab0862a79a1d45baf6cca73862fdc318015acf4e87010e266c39afc59",
+      "night": true,
+      "overlap": []
+    }
+  ],
+  "metadata_pitfall": "red/green/blue are not per-image channel means: every night row carries the constant 240,242,239, and fault_detected does not mark glare"
+}

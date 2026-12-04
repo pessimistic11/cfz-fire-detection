@@ -1,0 +1,85 @@
+{
+  "script": "a34_r0_r1_20261124.py",
+  "manifest_sha": "015ba1387f6a6ed57c3f4121366bd0e9dfea8db87b79cbd9a905c6aea69ca64e",
+  "labels_sha": "8b41eb5d2a6f9dc38fcba9b280310a4757cb2f7f5d5497e044b92afb4218cb43",
+  "schemes": {
+    "pure_055": "p_original >= 0.55",
+    "highest_055": "p_original >= 0.55 and frozen HSV red screen",
+    "a_highlight": "fixed compression rule; other images keep pure 0.55"
+  },
+  "note_light_only_and_n3": "C's columns (只查光源, N3 protection) are not computed here",
+  "coverage": {
+    "batch_rows": 35,
+    "a_rejudgeable": {
+      "total": 23,
+      "by_imaging_and_truth": {
+        "real_grey_thermal|truth=1": 23
+      },
+      "small_fire": 23,
+      "fire_with_lit_light": 0,
+      "fire_events": [
+        "FLAME-T-prescribed-burn"
+      ],
+      "light_sources": []
+    },
+    "near_gray_but_below_trigger": [
+      {
+        "image_id": "T009",
+        "p": 0.018833,
+        "low_chroma_fraction": 1.0
+      },
+      {
+        "image_id": "T010",
+        "p": 0.006098,
+        "low_chroma_fraction": 1.0
+      },
+      {
+        "image_id": "T017",
+        "p": 0.826712,
+        "low_chroma_fraction": 1.0
+      }
+    ],
+    "high_score_but_colourful": [
+      {
+        "image_id": "T033",
+        "p": 0.998633,
+        "low_chroma_fraction": 0.1137
+      },
+      {
+        "image_id": "T034",
+        "p": 0.998633,
+        "low_chroma_fraction": 0.0681
+      },
+      {
+        "image_id": "T035",
+        "p": 0.998245,
+        "low_chroma_fraction": 0.0808
+      }
+    ],
+    "categories_present": {
+      "real_grey_thermal_fire": 26,
+      "grey_light_no_fire": 6,
+      "fire_with_lit_light": 0,
+      "colour_fire": 2,
+      "colour_no_fire": 1
+    },
+    "can_test": [
+      "recall safety on real grey thermal fire (23 triggered, all true fire)"
+    ],
+    "cannot_test": [
+      "false-positive suppression: no near-grey light scene reaches p>=0.90 in this batch",
+      "fire together with a lit lamp: no such frame available"
+    ],
+    "independent_events": {
+      "fire": [
+        "FLAME-T-prescribed-burn",
+        "FS-pos9"
+      ],
+      "light": [
+        "NIRPed-night-20200630",
+        "NIRPed-night-20210120",
+        "NIRPed-night-20210315"
+      ]
+    }
+  }
+}

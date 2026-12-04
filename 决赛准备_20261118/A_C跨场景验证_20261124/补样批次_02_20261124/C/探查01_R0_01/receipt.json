@@ -1,0 +1,79 @@
+{
+  "status": "ok",
+  "stage": "batch02_r0",
+  "adapter": {
+    "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\c_cross_scene.py",
+    "sha256": "9b67b7bb44b3db7258608689bc0fe83cfa3ae47d02ee27b770bb23d5b6a41325"
+  },
+  "cohort": "challenge",
+  "members": 9,
+  "clearance": "pending_review",
+  "inputs": {
+    "manifest": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\数据\\探查01\\manifest_blind_20261124.jsonl",
+      "sha256": "55647a08b2115373c6b7afe041b4e80f81988181d35403a6ca2352e418a930f2"
+    },
+    "labels": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\数据\\探查01\\private_labels_20261124.jsonl",
+      "sha256": "f0b4dbeb663ef5869258567364dee95a277cf9f0448929fd1be0f57d1db41cd1"
+    },
+    "visual": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\A\\探查01\\A_基础缓存_20261124.jsonl",
+      "sha256": "00751f91283ce61956bffa9b2815f8348fddf0ead71ec5188c316c738f1513ef"
+    },
+    "dedup": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\数据\\探查01\\去重回执_20261124.json",
+      "sha256": "4a00a0e80a9fb7e41eb0355d381b5f753a68eed91bb194c2389fdc2edbee9df5"
+    },
+    "sampling": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\数据\\探查01\\来源和抽样锁_20261124.json",
+      "sha256": "aed278f7cc2c322d24fca2cec38013a7625ffaee59b6d7cca5b6fb92e2432f7a"
+    },
+    "task": {
+      "path": "F:\\AI\\决赛准备_20261118\\A压高光与C保护跨场景验证任务书_20261124.md",
+      "sha256": "95fbc659bfb5242242cdb34600d5c1b93677815ebcdeeedc2e9b78625cd90ef9"
+    }
+  },
+  "light_receipt": {
+    "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\C\\探查01_R0_01\\light\\receipt.json",
+    "sha256": "fb52ec44b9e3e556c2cd35fa921b861170608b02f3c9002483344b979d367a52"
+  },
+  "coverage_receipt": {
+    "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\C\\探查01_R0_01\\coverage\\receipt.json",
+    "sha256": "d8d11507e8c108232e9a26bdebba583ee0e3c1b3493c5b62b4003e4126c241e5"
+  },
+  "outputs": {
+    "C_实际撤回.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\C\\探查01_R0_01\\C_实际撤回.jsonl",
+      "sha256": "cf3760d6cb231a2878e484dff04fe8d0dbef2a8357a5dcd48b68aac97fdfbf11"
+    },
+    "coverage\\coverage.json": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\C\\探查01_R0_01\\coverage\\coverage.json",
+      "sha256": "4d6c6b0bbb25c1754ceda83f03e9b1a8728fde11bc3a33825972f9c67fbe0c93"
+    },
+    "labels_20261124.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\C\\探查01_R0_01\\labels_20261124.jsonl",
+      "sha256": "569fe0006eca5899265250f49d0dacfb4c8380cae82aa4efd1ba446be9c59adb"
+    },
+    "light\\light.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\C\\探查01_R0_01\\light\\light.jsonl",
+      "sha256": "26045ed2ef0170a0ab8ae436f0939176a685916cf349b51e454fc43baf745152"
+    },
+    "light\\light_boxes.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\C\\探查01_R0_01\\light\\light_boxes.jsonl",
+      "sha256": "15ccecd98e690e906155f535b221b5d2dbb4a2c12ce5bd39dbc29922f14a9375"
+    },
+    "manifest_blind_20261124.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\C\\探查01_R0_01\\manifest_blind_20261124.jsonl",
+      "sha256": "55647a08b2115373c6b7afe041b4e80f81988181d35403a6ca2352e418a930f2"
+    },
+    "R0_触发覆盖_20261124.md": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\C\\探查01_R0_01\\R0_触发覆盖_20261124.md",
+      "sha256": "32900525ebfdc6d482c44bce67fc1587c765649cd5360ebf75bb062c23b06231"
+    },
+    "逐图触发.tsv": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\C\\探查01_R0_01\\逐图触发.tsv",
+      "sha256": "560f5b25f578d2acc908569771e75229cf3dcd242d6fd2f4fd49f8ce78c58452"
+    }
+  }
+}

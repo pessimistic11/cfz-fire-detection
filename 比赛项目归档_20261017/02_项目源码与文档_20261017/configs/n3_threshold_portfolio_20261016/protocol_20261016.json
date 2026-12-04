@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "scope": "N3_three_fixed_thresholds_official_inference_20261016",
+  "status": "PLAN_ONLY_REQUIRES_ENGINEERING_RELEASE",
+  "user_requested": "N3跑几个不同阈值的版本，先写执行计划交其他agent",
+  "created_date_cst": "2026-10-16",
+  "new_training": false,
+  "modify_original_N3_freeze": false,
+  "cloud_start_or_paid_execution_authorized_by_this_file": false,
+  "threshold_selection_uses_official_N3_scores": false,
+  "thresholds": [
+    {"id": "N3_BASE", "value_decimal": "0.03267567345", "multiplier": "1", "submission_priority": 1},
+    {"id": "N3_LOW", "value_decimal": "0.016337836725", "multiplier": "0.5", "submission_priority": 2},
+    {"id": "N3_HIGH", "value_decimal": "0.06535134690", "multiplier": "2", "submission_priority": 3}
+  ],
+  "decision_rule": "int(unrounded_ensemble_score >= float(value_decimal))",
+  "seed_order": [20260721, 20260722, 20260723],
+  "models": [
+    {"path": "C:/Users/34756/Desktop/人工智能挑战赛/models/n3_final/seed20260721.pt", "sha256": "b055b0b008f2331f376061adc10f8c65594787d085ab93bf6a3ebc2372c3745b"},
+    {"path": "C:/Users/34756/Desktop/人工智能挑战赛/models/n3_final/seed20260722.pt", "sha256": "842b084d6a443e437df45c304eed903327a59001af84426c426de6a104ef8b59"},
+    {"path": "C:/Users/34756/Desktop/人工智能挑战赛/models/n3_final/seed20260723.pt", "sha256": "957b9c5a4c4584029ee6f0b0ba0f9b50f12490e0c802a63ae494743b4aff14d9"}
+  ],
+  "score": {
+    "class_mapping": {"0": "fire"},
+    "per_seed": "max confidence of retained fire boxes, or 0 when none",
+    "ensemble": "math.fsum(seed_scores_in_frozen_order) / 3.0",
+    "round_scores_before_comparison": false,
+    "missing_or_failed_image_score": "ERROR_NEVER_ZERO_IMPUTE"
+  },
+  "predict": {
+    "imgsz": 640,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "half": false,
+    "augment": false,
+    "agnostic_nms": false,
+    "rect": true,
+    "same_shapes_scope": "all decoded input members, fixed across microbatches",
+    "letterbox": "original Ultralytics 8.4.78 semantics, with global same_shapes",
+    "image_loader": "original string-list autocast_list semantics including EXIF/RGB/BGR",
+    "device_default": "0",
+    "microbatch_default": 16,
+    "microbatch_alternative": 8,
+    "microbatch_alternative_requires_prior_anchor_pass": true,
+    "mixed_configured_microbatch_caches_forbidden": true,
+    "cache_identity_fields": ["source_sha256", "protocol_sha256", "environment_sha256", "model_sha256", "input_members_sha256", "configured_microbatch", "global_same_shapes", "precision_profile"],
+    "output_shard_members": 512,
+    "models_run_serially": true,
+    "matmul_allow_tf32": false,
+    "cudnn_allow_tf32": false,
+    "precision_scope": "current-platform FP32 profile; not a claim of historical platform identity"
+  },
+  "reference_sources": {
+    "C:/Users/34756/Desktop/人工智能挑战赛/scripts/school_selection/unified_infer.py": "f236f314965b1b8a4fd23680039465963914332f8664f6a36a61352eee67c781",
+    "C:/Users/34756/Desktop/人工智能挑战赛/scripts/school_selection/core.py": "0da3a6a1c9433263440f5c1150dd743bce766a1a21ee5f3648d45a2aa347c363",
+    "C:/Users/34756/Desktop/人工智能挑战赛/scripts/school_selection/official_json.py": "11964f0bf94f7ae30fdf942164759dd5225d92eb6419cec9cb23e1d8e075b632",
+    "C:/Users/34756/Desktop/人工智能挑战赛/configs/n3_yolo_final_20260820.json": "3e65bca5a1c3e30ff36625f0f7ddcf0704854bff271ad4fa12b15bde1143354c",
+    "C:/Users/34756/Desktop/人工智能挑战赛/configs/school_selection_20260826/deployment_b0.json": "357924028877d050014bcb5e4c5a252286039060455720b471adf0f2add9b599",
+    "C:/Users/34756/Desktop/人工智能挑战赛/configs/frozen_candidates/20260830_n3_submission_baseline.json": "15c1f598a9b8d34140e1c0aacbd7c45c6e1cf38c32c586a7892b2440b872ef87",
+    "C:/Users/34756/Desktop/人工智能挑战赛/data/n3_20260820/official1100_grouped_folds.csv": "30b9510b4b0f81cf6a1bcdbf41cdc71374090a78d6965c4cbc24c0c7e6b3a55d"
+  },
+  "inputs": {
+    "test_count": 5313,
+    "test_images": "F:/AI/火灾/数据集/算法1  测试集及结果提交说明/火情测试集图像",
+    "test_manifest": "F:/AI/fire_project/runs/official_test_release_20261014/attempt1_20261014/test_manifest_20261014.json",
+    "test_manifest_sha256": "733ca129ac78a682fb3d32b1a284a96859e4990e03f449709c71e5ca1f5198b7",
+    "ordered_plan": "F:/AI/fire_project/runs/competition_day_20261014/A_engineering/chunk_plan_20261014.json",
+    "ordered_plan_sha256": "939eb562e6e808b423df7991659e19579666c4bc231e0fc582ab7080856f75ee",
+    "training_oof": "F:/AI/fire_project/c_drive_archive_20260830/runs/n3_20260820/recovered/extracted/n3_runs_20260820/calibration/pooled_oof_predictions.csv",
+    "training_oof_sha256": "dcecd4abb0adf8ea61d521d63317dc43d5824665a6a1baa65d5d0c2943bf88d0"
+  },
+  "acceptance": {
+    "preprocessing_pixels_exact": true,
+    "current_platform_reference_max_abs_score_error": 0.000001,
+    "three_threshold_anchor_label_differences": 0,
+    "strict_filename_count": 5313,
+    "prepare_and_merge_rehash_actual_image_bytes": true,
+    "strict_integer_binary_labels": true,
+    "independent_recompute_required": true,
+    "deduplicate_identical_label_maps": true,
+    "deduplicate_against_previously_submitted_maps": true,
+    "formal_scoring_requires_G0_release": true,
+    "submission_requires_per_candidate_G1_acceptance": true
+  },
+  "forbidden_in_this_scope": [
+    "retraining or replacing any seed model",
+    "imgsz changes, tiling, TTA, precision changes, score fusion with another model",
+    "official-label inference or manual test relabeling",
+    "choosing new thresholds from official scores or leaderboard feedback",
+    "editing original N3 config, source, freeze, or previous model packages",
+    "automatically starting paid cloud resources or external submission"
+  ]
+}

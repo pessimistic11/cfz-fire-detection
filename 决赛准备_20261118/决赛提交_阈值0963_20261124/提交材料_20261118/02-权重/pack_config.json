@@ -1,0 +1,45 @@
+{
+  "candidate": "V_official",
+  "definition": "adapted_visual_probability with an independent threshold",
+  "threshold": 0.014730332884937525,
+  "threshold_repr": "0.014730332884937525",
+  "prediction_recipe": "F_official = 0.5 * YN_3seed_mean + 0.5 * visual max-view sigmoid; V_official = visual max-view sigmoid; prediction = score >= threshold",
+  "visual_recipe": {
+    "seed": 20261006,
+    "epochs": 20,
+    "microbatch": 8,
+    "roi_loss_weight": 0.25,
+    "head_lr": 0.001,
+    "backbone_lr": 1e-05,
+    "weight_decay": 0.01,
+    "warmup_fraction": 0.05,
+    "last_blocks": 2,
+    "autocast": "bfloat16",
+    "tf32": false,
+    "attention": "eager",
+    "image_size": 384,
+    "views": 21
+  },
+  "FINAL_YN_seeds": [],
+  "yn_inference": "imgsz640 half=false conf0.001 iou0.7 max_det300 augment=false rect=false batch16; per image the max fire-box confidence, 0 without a box, float64 3-seed mean",
+  "environment_lock": {
+    "locked_python": "3.11.",
+    "locked_torch": "2.11.0+cu128",
+    "locked_transformers": "4.57.6",
+    "locked_cuda": "12.8",
+    "locked_ultralytics": "8.4.78",
+    "locked_opencv": "4.13.0.92",
+    "siglip_revision": "f775b65a79762255128c981547af89addcfe0f88"
+  },
+  "prepared_sha256": "01ce660433f9fd0898606751815a99eddf6cc4e641c357e7c730d1c0d28947d5",
+  "calibration_sha256": "184f831369959b16a43f3e47b350ad8e8cb5944609fc25b178d4394018f407cf",
+  "execution_seal_sha256": "c1ce8e96ed0c74243d2f237be2a0250c2a4c0ee9c380e66ec9cb20bb953e970c",
+  "fits": {
+    "FINAL_VISUAL": {
+      "last_sha256": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54",
+      "receipt_sha256": "43dbd6eef114ebc13a139d4ba706c0d67a3b4527106cb9cc13ee61903f1a81be"
+    }
+  },
+  "offline": "loads with HF_HUB_OFFLINE=1 / TRANSFORMERS_OFFLINE=1 and local_files_only=True",
+  "code_sources_sha256": "dd7d93514eecfadc31dc428bbaff0b4cf0f166394e558e673e7c4b887a51952f"
+}

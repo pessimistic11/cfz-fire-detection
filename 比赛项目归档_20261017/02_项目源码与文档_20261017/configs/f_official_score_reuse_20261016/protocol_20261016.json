@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "scope": "f_official_score_reuse_20261016",
+  "status": "TASKBOOK_READY_NOT_EXECUTED",
+  "date_cst": "2026-10-16",
+  "candidate": "F_official",
+  "run_root": "F:/AI/fire_project/runs/competition_six_slots_20261016/F_official/attempt1_20261016",
+  "code_directory": "scripts/f_official_score_reuse_20261016",
+  "new_training": false,
+  "cloud_paid_execution_authorized": false,
+  "agent_platform_upload_authorized": false,
+  "original_pack": {
+    "path": "F:/AI/fire_project/dist/f1_candidate_delivery_20261007/cloud_results_20261008/recovered/runs/f1_candidate_delivery_20261007/accept/packs/F_official",
+    "manifest": "pack_manifest_20261007.json",
+    "manifest_sha256": "1e4a26a8ed58cd5c71114c2a35891c7bb3429da15606e088170bf716f8e53e5e",
+    "config_sha256": "6d25cbd25373ec182f944a0c8981d63f49a6746568c8d3dbff4e724856b0dfb5",
+    "logical_pack_sha256": "4cf9928920a3ceac06c7bba13d918caa2b2e63c248fb9b0d750fee26d1e09bf1",
+    "expected_manifest_members": 28,
+    "hash_algorithm": "Original F load_pack/object_sha; do not substitute N3 compact JSON hash"
+  },
+  "models": [
+    {
+      "seed": 20260721,
+      "relative_path": "models/FINAL_YN_seed20260721/last.pt",
+      "sha256": "574fb528331906c29bac428e07863ff6cdd3117dadb28f63ae5939bdf6e19840"
+    },
+    {
+      "seed": 20260722,
+      "relative_path": "models/FINAL_YN_seed20260722/last.pt",
+      "sha256": "c4a4f587fcfaf7871b8798c34e2823e24cf5de8c444f7afb55e3c2b812abf3ec"
+    },
+    {
+      "seed": 20260723,
+      "relative_path": "models/FINAL_YN_seed20260723/last.pt",
+      "sha256": "03483e5ed11e25250a0c08277b78e34de034974aeb229c24ca96e6d9d9548326"
+    }
+  ],
+  "visual_model": {
+    "relative_path": "models/FINAL_VISUAL/last.pt",
+    "sha256": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54",
+    "vision_weights_sha256": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215",
+    "formal_GPU_recompute": false,
+    "precision_disclosure": "Reuse accepted old_visual_score exactly; old V_official receipt did not record runtime TF32. Do not claim it was observed dual-off or rewrite old metadata."
+  },
+  "visual_source": {
+    "path": "F:/AI/fire_project/runs/competition_day_20261014/B_inference/formal_attempt1_20261014/final/predictions_20261014.csv",
+    "sha256": "f2506df15b016a51393cb181d09dac58e041ba6ea3f699c19789800faa4012d9",
+    "columns": [
+      "file_name",
+      "old_visual_score",
+      "ext_visual_score",
+      "c1_score",
+      "threshold",
+      "label"
+    ],
+    "selected_column": "old_visual_score",
+    "merge_receipt": "F:/AI/fire_project/runs/competition_day_20261014/B_inference/formal_attempt1_20261014/final/merged_run_receipt_20261014.json",
+    "merge_receipt_sha256": "a520aaca166d4450d3c433d7b17f7ab75a50eb45fc9e0f051142714bcd17a36c",
+    "rows": 5313,
+    "V_official_threshold_decimal": "0.014730332884937525",
+    "V_official_expected_positive": 1530,
+    "V_official_json_sha256": "6b558cb93fcd0ea993d8093823ca31cc201a10c78bc96a04b5574492293e938b"
+  },
+  "formal_inputs": {
+    "manifest": "F:/AI/fire_project/runs/official_test_release_20261014/attempt1_20261014/test_manifest_20261014.json",
+    "manifest_sha256": "733ca129ac78a682fb3d32b1a284a96859e4990e03f449709c71e5ca1f5198b7",
+    "chunk_plan": "F:/AI/fire_project/runs/competition_day_20261014/A_engineering/chunk_plan_20261014.json",
+    "chunk_plan_sha256": "939eb562e6e808b423df7991659e19579666c4bc231e0fc582ab7080856f75ee",
+    "members_sha256": "472f3047e118341cf5a5f390f6d8ed45087dcdb4259342ddc81d8017393e7372",
+    "image_count": 5313,
+    "shard_sizes": [
+      512,
+      512,
+      512,
+      512,
+      512,
+      512,
+      512,
+      512,
+      512,
+      512,
+      193
+    ],
+    "seeds_order": [
+      20260721,
+      20260722,
+      20260723
+    ],
+    "expected_seed_shards": 33
+  },
+  "reference_sources": {
+    "code/scripts/f1_candidate_delivery_20261007/detector.py": "895d628cef988dcadcf22665e9c77959b05e99196142dddbcb60aae46a0b8c18",
+    "code/scripts/f1_candidate_delivery_20261007/predict.py": "accde9ecd853ee7d526babe0efa8aa06372b89f290f644c53a0981a05fcbdd8a",
+    "code/scripts/metric_advancement_20261002/detector_worker.py": "bf3e5f76becf430946ede4393929171acc514ea190862599016a7cfd549cc369",
+    "code/scripts/metric_advancement_20261002/protocol.py": "a6b5692cf3f290a8a4fabfae130cb19d9454658d7e7d352c92c5b50bb9a462a0"
+  },
+  "inference": {
+    "imgsz": 640,
+    "batch": 16,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "half": false,
+    "augment": false,
+    "rect": false,
+    "dtype": "float32",
+    "matmul_tf32": false,
+    "cudnn_tf32": false,
+    "cudnn_benchmark": false,
+    "loading": "Original named PIL + ImageOps.exif_transpose + filename restoration",
+    "score_rule": "Max fire=0 confidence per seed; zero only when no fire box",
+    "formal_strategy": "Call frozen score_images once per seed-shard; 33 workers/model loads, not3; shard boundaries preserve original batch groups",
+    "automatic_batch_or_precision_fallback": false
+  },
+  "arithmetic": {
+    "seed_mean": "Python built-in sum([seed21,seed22,seed23]) / 3.0",
+    "fusion": "(yn_mean + old_visual_score) / 2.0",
+    "threshold_decimal": "0.15372359783699113",
+    "comparison": ">=",
+    "rounding_before_comparison": false,
+    "alternate_thresholds_or_weights": false
+  },
+  "engineering": {
+    "A31_plan": "F:/AI/fire_project/runs/competition_day_20261014/A_engineering/chunk_plan_31_20261014.json",
+    "A31_plan_sha256": "625b7805289fe36d8992094a9b0082a5cc427ccd81b2c3438fc6e9e05dceb818",
+    "A31_visual_csv": "F:/AI/fire_project/runs/competition_day_20261014/B_inference/attempt4_20261014/merged31/predictions_20261014.csv",
+    "A31_visual_csv_sha256": "de7ab71dda036339959b627184b3055324f43d2eb2ba86e526f8903880583bec",
+    "A31_reference_batches": [
+      16,
+      15
+    ],
+    "B17_extra_official_train_images": {
+      "positive": 9,
+      "negative": 8,
+      "exclude_A31": true,
+      "ranking": "SHA256 UTF-8 of F17|file_name; cover one member per available source family within each class, then fill by rank",
+      "frozen_before_GPU": true
+    },
+    "B17_reference_batches": [
+      16,
+      1
+    ],
+    "train_folds_csv": "data/n3_20260820/official1100_grouped_folds.csv",
+    "train_folds_csv_sha256": "30b9510b4b0f81cf6a1bcdbf41cdc71374090a78d6965c4cbc24c0c7e6b3a55d",
+    "max_seed_abs_diff": 0.000001,
+    "max_YN_mean_abs_diff": 0.000001,
+    "max_visual_reuse_abs_diff": 0.000001,
+    "max_fused_abs_diff": 0.000001,
+    "threshold_label_differences": 0,
+    "pixel_fingerprints_equal": true,
+    "reference_full_F_device": "cuda",
+    "YN_worker_device": 0,
+    "old_visual_probability_bridge_required": true,
+    "review_G0_before_formal": true
+  },
+  "review": {
+    "G0_path": "release/G0_F_official_20261016.json",
+    "G1_path": "acceptance/G1_F_official_20261016.json",
+    "unsigned_draft_only_by_executor": true,
+    "source_inputs_environment_bound": true,
+    "engineering_pass_is_not_performance_claim": true,
+    "no_redundant_GPU_after_identical_package_CPU_closure": true
+  },
+  "outputs": {
+    "merged_csv": "merged/F_official_scores_20261016.csv",
+    "json": "candidates/F_official_20261016.json",
+    "columns": [
+      "file_name",
+      "image_sha256",
+      "YN_seed20260721",
+      "YN_seed20260722",
+      "YN_seed20260723",
+      "yn_mean",
+      "old_visual_score",
+      "F_score",
+      "threshold",
+      "label"
+    ],
+    "final_submission": "submission_ready_20261016/F_official_20261016.json"
+  },
+  "current_best": {
+    "candidate": "V_AND",
+    "F1_displayed": "0.5973",
+    "json_sha256": "ddf06b2193346b456afa3381ff2bc07f9bb3eaea65a9e6eb080f41fe7865cfda"
+  },
+  "submission_quality_filter": {
+    "conditional_P_upper": 1295,
+    "applies_only_if": "Same full5313 standard positive-class F1 and uploaded mappings equal frozen local maps; screenshot scores normally rounded/truncated",
+    "bound_formula": "F1 <= 2*1295/(1295 + predicted_positive)",
+    "do_not_recommend_if_positive_at_least": 3042,
+    "do_not_use_for_new_threshold_search": true,
+    "deduplicate_against_all_already_submitted": true
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "scope": "remaining_two_days_six_submission_slots_20261016",
+  "status": "PLANNED_NOT_EXECUTED",
+  "dates_cst": ["2026-10-16", "2026-10-17"],
+  "remaining_slots_user_reported": 6,
+  "daily_limit_from_saved_official_material": 3,
+  "actual_remaining_slots_must_be_confirmed_in_platform": true,
+  "new_training": false,
+  "cloud_start_or_paid_execution_authorized_by_this_file": false,
+  "current_best": {"candidate": "V_official", "F1_displayed": "0.5816"},
+  "already_submitted": [
+    {"candidate": "C1", "F1_displayed": "0.5239"},
+    {"candidate": "V_official", "F1_displayed": "0.5816"},
+    {"candidate": "V_external", "F1_displayed": "0.5204"}
+  ],
+  "N3_existing_work_order": {
+    "protocol": "C:/Users/34756/Desktop/人工智能挑战赛/configs/n3_threshold_portfolio_20261016/protocol_20261016.json",
+    "protocol_sha256": "9eb2ef3c7051508fdc9e536cb53b1fa50433d5ad1ef26f70bad1abe30b489ec1",
+    "do_not_modify": true,
+    "share_raw_scores_readonly": true,
+    "ensemble_arithmetic": "math.fsum(seed_scores) / 3.0"
+  },
+  "planned_candidates": [
+    {"id": "N3_BASE", "threshold_decimal": "0.03267567345", "formula": "int(n3_mean >= threshold)", "status": "NEEDS_N3_G0_SCORE_G1", "primary": true},
+    {"id": "N3_LOW", "threshold_decimal": "0.016337836725", "formula": "int(n3_mean >= threshold)", "status": "NEEDS_N3_G0_SCORE_G1", "primary": true},
+    {"id": "N3_HIGH", "threshold_decimal": "0.06535134690", "formula": "int(n3_mean >= threshold)", "status": "NEEDS_N3_G0_SCORE_G1", "primary": true},
+    {"id": "V_AND", "formula": "int((p_old >= 0.014730332884937525) and (p_ext >= 0.009277916047722101))", "status": "ACCEPTED_20261014", "primary": true,
+      "json_path": "F:/AI/fire_project/runs/competition_day_20261014/R_review/submission_ready_20261014/07_V_AND_20261014.json",
+      "json_sha256": "ddf06b2193346b456afa3381ff2bc07f9bb3eaea65a9e6eb080f41fe7865cfda"},
+    {"id": "F_official", "threshold_decimal": "0.15372359783699113", "formula": "int(((sum(YN_seed_scores) / 3.0) + p_old) / 2.0 >= threshold)", "status": "NEEDS_F_REUSE_ENGINEERING_SCORE_ACCEPTANCE", "primary": true},
+    {"id": "N3_VERY_HIGH", "threshold_decimal": "0.13070269380", "formula": "int(n3_mean >= threshold)", "status": "OPTIONAL_NEW_CPU_SUPPLEMENT_NOT_ACCEPTED", "primary": false,
+      "activation": "Only if shared N3 scores accepted, map distinct, CPU supplement independently accepted, slot/time available, and no technical retry pending.",
+      "no_extra_GPU": true, "does_not_change_existing_N3_protocol": true}
+  ],
+  "submission_layouts": {
+    "default": {"2026-10-16": ["N3_BASE", "N3_LOW", "N3_HIGH"], "2026-10-17": ["V_AND", "F_official", "TECHNICAL_RESERVE_OR_N3_VERY_HIGH"]},
+    "if_N3_delayed_today": {"2026-10-16": ["V_AND", "N3_BASE_IF_ACCEPTED", "N3_LOW_IF_ACCEPTED"], "2026-10-17": ["N3_HIGH_IF_ACCEPTED", "F_official_IF_ACCEPTED", "TECHNICAL_RESERVE_OR_N3_VERY_HIGH"]}
+  },
+  "F_official": {
+    "original_pack": "F:/AI/fire_project/dist/f1_candidate_delivery_20261007/cloud_results_20261008/recovered/runs/f1_candidate_delivery_20261007/accept/packs/F_official",
+    "logical_pack_sha256": "4cf9928920a3ceac06c7bba13d918caa2b2e63c248fb9b0d750fee26d1e09bf1",
+    "YN_models": [
+      {"relative_path": "models/FINAL_YN_seed20260721/last.pt", "sha256": "574fb528331906c29bac428e07863ff6cdd3117dadb28f63ae5939bdf6e19840"},
+      {"relative_path": "models/FINAL_YN_seed20260722/last.pt", "sha256": "c4a4f587fcfaf7871b8798c34e2823e24cf5de8c444f7afb55e3c2b812abf3ec"},
+      {"relative_path": "models/FINAL_YN_seed20260723/last.pt", "sha256": "03483e5ed11e25250a0c08277b78e34de034974aeb229c24ca96e6d9d9548326"}
+    ],
+    "visual_source_csv": "F:/AI/fire_project/runs/competition_day_20261014/B_inference/formal_attempt1_20261014/final/predictions_20261014.csv",
+    "visual_source_csv_sha256": "f2506df15b016a51393cb181d09dac58e041ba6ea3f699c19789800faa4012d9",
+    "visual_column": "old_visual_score",
+    "detector_original_function": "scripts.f1_candidate_delivery_20261007.detector.score_images",
+    "predict": {"imgsz": 640, "conf": 0.001, "iou": 0.7, "max_det": 300, "half": false, "augment": false, "rect": false, "batch": 16, "matmul_allow_tf32": false, "cudnn_allow_tf32": false, "cudnn_benchmark": false},
+    "do_not_substitute_N3_weights_or_fsum": true
+  },
+  "GPU_coordination": {"single_GPU_executor": true, "default_order": ["N3_engineering_and_formal", "F_engineering_and_formal"], "CPU_preparation_parallel": true},
+  "release_rules": {
+    "no_unaccepted_candidate_upload": true,
+    "deduplicate_maps_against_all_previous_submissions": true,
+    "no_fifth_N3_threshold": true,
+    "no_continuous_or_binary_search_from_official_scores": true,
+    "no_manual_test_relabeling": true,
+    "do_not_force_all_six_slots": true,
+    "external_uploads_by_user": true
+  }
+}

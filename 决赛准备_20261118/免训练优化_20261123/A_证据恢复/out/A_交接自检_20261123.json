@@ -1,0 +1,21 @@
+{
+  "script": "a09_handoff_selfcheck_20261123.py",
+  "handoff_entries_checked": 13,
+  "hash_failures": [],
+  "structural": {
+    "manifest_records": 1200,
+    "score_records": 1200,
+    "score_ids_equal_manifest_ids": true,
+    "csv_rows": 1200,
+    "csv_ids_equal_manifest_ids": true,
+    "d_label_records": 800,
+    "d_label_records_match_split": true,
+    "r_labels_absent_from_d_export": true,
+    "d_human_weighted_records": 284,
+    "d_mixed_records": 795,
+    "d_human_weighted_f1": 0.5101266728691047,
+    "d_mixed_f1": 0.4
+  },
+  "count_failures": {},
+  "pass": true
+}

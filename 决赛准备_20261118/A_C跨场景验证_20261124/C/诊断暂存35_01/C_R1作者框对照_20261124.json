@@ -1,0 +1,69 @@
+{
+  "inputs": {
+    "private_labels_20261124.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\数据\\private_labels_20261124.jsonl",
+      "sha256": "8b41eb5d2a6f9dc38fcba9b280310a4757cb2f7f5d5497e044b92afb4218cb43"
+    },
+    "FLAME-T.zip": {
+      "path": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\work\\sources\\FLAME-T.zip",
+      "sha256": "7eab507af95ce0d0d485dd9f021c8f92fcc34b52cbb7395483709d7d8f474d22"
+    },
+    "n3_boxes.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\诊断暂存35_01\\n3\\n3_boxes.jsonl",
+      "sha256": "9bc3b61bd11d05cde70489e819c502f92dbd4ea03a435411db26a17def3dfd4d"
+    },
+    "C_predictions.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\诊断暂存35_01\\n3\\C_predictions.jsonl",
+      "sha256": "5f60adb14141f137678fc3950021d62fd19b3bc1210d7e74c3098aec872293dd"
+    }
+  },
+  "author_fire_class": 1,
+  "author_class_reference": "https://github.com/AntonioIDeTIC/IFTH/blob/main/code/test_framework.py#L181-L186",
+  "images": [
+    {
+      "image_id": "T004",
+      "source_member": "FLAME-T/Point A/images/Lepton_85.jpeg",
+      "author_boxes_xyxy": [
+        [
+          58.455000000000005,
+          63.474999999999994,
+          61.765,
+          67.64500000000001
+        ]
+      ],
+      "chosen_box_max_iou_to_author": []
+    },
+    {
+      "image_id": "T013",
+      "source_member": "FLAME-T/Point D/images/A35_482.jpeg",
+      "author_boxes_xyxy": [
+        [
+          200.995,
+          144.00500000000002,
+          210.02499999999998,
+          153.715
+        ]
+      ],
+      "chosen_box_max_iou_to_author": [
+        0.33657579203769167,
+        0.3835029160150909
+      ]
+    },
+    {
+      "image_id": "T014",
+      "source_member": "FLAME-T/Point D/images/A35_483.jpeg",
+      "author_boxes_xyxy": [
+        [
+          200.995,
+          144.00500000000002,
+          210.02499999999998,
+          153.715
+        ]
+      ],
+      "chosen_box_max_iou_to_author": [
+        0.28948404835922653,
+        0.30732552909311533
+      ]
+    }
+  ]
+}

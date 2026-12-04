@@ -1,0 +1,75 @@
+{
+  "script": "a46_stress_test_20261124.py",
+  "members": 30,
+  "rows": 240,
+  "transformed_rows": 210,
+  "reference": "original decision per member; percentages are relative to that decision",
+  "factors": {
+    "exposure": {
+      "runs": 60,
+      "recovered_fp": 21,
+      "kept_fp": 1,
+      "kept_fire": 26,
+      "never_detected_fire": 4
+    },
+    "jpeg": {
+      "runs": 60,
+      "recovered_fp": 14,
+      "kept_fp": 8,
+      "kept_fire": 26,
+      "never_detected_fire": 4
+    },
+    "scale": {
+      "runs": 60,
+      "recovered_fp": 11,
+      "kept_fp": 11,
+      "kept_fire": 24,
+      "never_detected_fire": 4,
+      "lost_fire": 2
+    },
+    "gray": {
+      "runs": 30,
+      "recovered_fp": 10,
+      "kept_fp": 1,
+      "kept_fire": 13,
+      "never_detected_fire": 2
+    }
+  },
+  "exceptions": {
+    "scale": [
+      {
+        "kind": "lost_fire",
+        "member": "M09",
+        "variant": "scale_0.5",
+        "p": 0.361165
+      },
+      {
+        "kind": "lost_fire",
+        "member": "M09",
+        "variant": "scale_0.25",
+        "p": 0.178956
+      }
+    ]
+  },
+  "levels": {
+    "exposure": [
+      1.5,
+      2.0
+    ],
+    "jpeg_quality": [
+      30,
+      15
+    ],
+    "scale": [
+      0.5,
+      0.25
+    ],
+    "gray": [
+      "luma replicated to RGB"
+    ]
+  },
+  "note": "synthetic single-factor transforms, kept separate from real holdout metrics; natural grayscale originals are not listed as gray variants",
+  "files": {
+    "tsv": "0d2cdee128c59abf45079c6788536bea4e2c946bfe468842ac6bf067cf35c15a"
+  }
+}

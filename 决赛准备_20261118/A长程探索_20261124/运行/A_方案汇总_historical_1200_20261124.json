@@ -1,0 +1,171 @@
+{
+  "group": "historical_1200",
+  "members": 1200,
+  "p_ge_090": 209,
+  "schemes": {
+    "A1": {
+      "members": 1200,
+      "entered": 43,
+      "compressed": 43,
+      "no_pixels_changed": 0,
+      "dropped_below_055": 10,
+      "new_false_positive_0_to_1": 0,
+      "flips_down_ids": [
+        "D063",
+        "D373",
+        "D375",
+        "D424",
+        "D680",
+        "D685",
+        "D701",
+        "R036",
+        "R077",
+        "R131"
+      ],
+      "flips_up_ids": [],
+      "entered_by_label": {
+        "fire": 0,
+        "no_fire": 42,
+        "uncertain": 1
+      },
+      "entered_clusters": [
+        "留出",
+        "调参"
+      ],
+      "entered_cluster_count": 2,
+      "dropped_by_label": {
+        "fire": 0,
+        "no_fire": 10,
+        "small_fire": 0
+      },
+      "confusion": {
+        "TP": 78,
+        "FP": 142,
+        "FN": 8,
+        "TN": 962
+      }
+    },
+    "A2": {
+      "members": 1200,
+      "entered": 43,
+      "compressed": 43,
+      "no_pixels_changed": 0,
+      "dropped_below_055": 10,
+      "new_false_positive_0_to_1": 0,
+      "flips_down_ids": [
+        "D063",
+        "D373",
+        "D375",
+        "D562",
+        "D680",
+        "D685",
+        "D701",
+        "R036",
+        "R077",
+        "R131"
+      ],
+      "flips_up_ids": [],
+      "entered_by_label": {
+        "fire": 0,
+        "no_fire": 42,
+        "uncertain": 1
+      },
+      "entered_clusters": [
+        "留出",
+        "调参"
+      ],
+      "entered_cluster_count": 2,
+      "dropped_by_label": {
+        "fire": 0,
+        "no_fire": 10,
+        "small_fire": 0
+      },
+      "confusion": {
+        "TP": 78,
+        "FP": 142,
+        "FN": 8,
+        "TN": 962
+      }
+    },
+    "A3": {
+      "members": 1200,
+      "entered": 43,
+      "compressed": 43,
+      "no_pixels_changed": 0,
+      "dropped_below_055": 10,
+      "new_false_positive_0_to_1": 0,
+      "flips_down_ids": [
+        "D063",
+        "D373",
+        "D375",
+        "D424",
+        "D680",
+        "D685",
+        "D701",
+        "R036",
+        "R077",
+        "R131"
+      ],
+      "flips_up_ids": [],
+      "entered_by_label": {
+        "fire": 0,
+        "no_fire": 42,
+        "uncertain": 1
+      },
+      "entered_clusters": [
+        "留出",
+        "调参"
+      ],
+      "entered_cluster_count": 2,
+      "dropped_by_label": {
+        "fire": 0,
+        "no_fire": 10,
+        "small_fire": 0
+      },
+      "confusion": {
+        "TP": 78,
+        "FP": 142,
+        "FN": 8,
+        "TN": 962
+      }
+    }
+  },
+  "baseline_pure_055": {
+    "TP": 78,
+    "FP": 152,
+    "FN": 8,
+    "TN": 952
+  },
+  "receipt": {
+    "script": "a41_scheme_matrix_20261124.py",
+    "group": "historical_1200",
+    "members": 1200,
+    "forwards": 82,
+    "reused_forwards": 4,
+    "seconds": 663.06,
+    "per_forward_seconds": {
+      "mean": 0.621,
+      "p50": 0.618,
+      "p95": 0.827,
+      "max": 1.674
+    },
+    "peak_cuda_reserved_mib": 888.0,
+    "protocol_sha256": "518cb88740f15d5705cb3a730bf77ebd50dcede6f1a2d07015835089764204d6",
+    "rule_module_sha256": "ac245bff9bef5a8652afe16f0bafc9c444b7f72093da11b916eea84ed542b095",
+    "code_sha256": "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283",
+    "weights": {
+      "last.pt": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54",
+      "model.safetensors": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215"
+    },
+    "environment": {
+      "python": "3.11.0",
+      "torch": "2.11.0+cu128",
+      "cuda": "12.8",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+    },
+    "output": {
+      "path": "F:\\AI\\决赛准备_20261118\\A长程探索_20261124\\运行\\A_逐图对照_historical_1200_20261124.jsonl",
+      "sha256": "76ab258cf3941e7b22d2a1d243e118a200c34f693d0de14a642b1c3f8a3c2beb"
+    }
+  }
+}

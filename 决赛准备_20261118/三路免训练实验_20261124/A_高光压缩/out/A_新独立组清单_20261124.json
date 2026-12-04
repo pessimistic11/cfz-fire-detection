@@ -1,0 +1,226 @@
+{
+  "script": "a24_build_new_group_20261124.py",
+  "purpose": "new independent material for the highlight-compression route; selected before any score for these images was computed",
+  "images": 9,
+  "fire_events": [
+    "FS-pos9"
+  ],
+  "light_sources": [
+    "NIR-20200607",
+    "NIR-20200624",
+    "NIR-20210310"
+  ],
+  "events": {
+    "NIR-20200624": [
+      "N001",
+      "N002"
+    ],
+    "NIR-20210310": [
+      "N003",
+      "N004"
+    ],
+    "NIR-20200607": [
+      "N005",
+      "N006"
+    ],
+    "FS-pos9": [
+      "N007",
+      "N008"
+    ],
+    "FS-neg5": [
+      "N009"
+    ]
+  },
+  "coverage": {
+    "independent_fire_events": 1,
+    "independent_light_sources": 3,
+    "true_bw_or_ir_fire": 0,
+    "fire_with_light_same_frame": 0,
+    "colour_fire": 2,
+    "colour_no_fire_control": 1
+  },
+  "gaps": [
+    "no true monochrome/IR SMALL fire: the three new fire events are colour video frames",
+    "fire-with-lit-light-source in the same frame is not covered; FS-pos6 has unlit lamp posts",
+    "NIRPed contributes light scenes but no fire; it cannot test recall loss"
+  ],
+  "isolation": {
+    "exact_sha_hits": [],
+    "near_duplicate_dhash_hamming_le_6": [],
+    "dhash_against": [
+      "external_49",
+      "historical_D_284"
+    ],
+    "sha_against": [
+      "external_49",
+      "historical_D_284",
+      "official_1100",
+      "selftest_200"
+    ],
+    "note": "dHash was recomputed for both sides with one implementation, so the comparison is internally consistent"
+  },
+  "license": {
+    "NIRPed": "CC BY 4.0, github.com/XiaobiaoDai/NIRPed @5531eb0, git blob verified",
+    "FIRESENSE": "Zenodo 836749, frames extracted by C from the permissively labelled set",
+    "excluded": "posVideo10 / posVideo11 carry a third-party watermark and were not used"
+  },
+  "files": {
+    "manifest_blind": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\A_高光压缩\\new_source\\manifest_blind.jsonl",
+    "private_labels": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\A_高光压缩\\new_source\\private_labels.jsonl"
+  },
+  "records": [
+    {
+      "image_id": "N001",
+      "image_sha256": "bb1fa0c3322b2afb6cef2c4a92210e5421eb49945e6c8537750d3a3a69f8cfaa",
+      "path": "images/N001.png",
+      "width": 1280,
+      "height": 720,
+      "source_group": "NIR-20200624",
+      "dataset": "NIRPed",
+      "source_file": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\A_高光压缩\\new_source\\nir\\Data20200624202834_135478N850F12.png",
+      "fire_label": 0,
+      "small_fire_label": 0,
+      "natural_bw_or_ir": true,
+      "light_attribution": "vehicle_headlights_streetlights",
+      "review_note": "new capture night, headlights and streetlights",
+      "gray_fraction": 0.509408,
+      "dhash64": "b373f7d1c15316d2"
+    },
+    {
+      "image_id": "N002",
+      "image_sha256": "6a7b343000df5df4652f963277203dc1ea0642a2ad1ef4740abe091a9f155593",
+      "path": "images/N002.png",
+      "width": 1280,
+      "height": 720,
+      "source_group": "NIR-20200624",
+      "dataset": "NIRPed",
+      "source_file": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\A_高光压缩\\new_source\\nir\\Data20200624202932_680278N850F12.png",
+      "fire_label": 0,
+      "small_fire_label": 0,
+      "natural_bw_or_ir": true,
+      "light_attribution": "vehicle_headlights_streetlights",
+      "review_note": "new capture night, headlights and streetlights",
+      "gray_fraction": 0.725597,
+      "dhash64": "b2f0d0fff7379792"
+    },
+    {
+      "image_id": "N003",
+      "image_sha256": "f75964c9d8ab296e594ed89391ac0f606220458be2b727ddf4ed5928324c38c3",
+      "path": "images/N003.png",
+      "width": 1280,
+      "height": 720,
+      "source_group": "NIR-20210310",
+      "dataset": "NIRPed",
+      "source_file": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\A_高光压缩\\new_source\\nir\\Data20210310200714_363027N850F12.png",
+      "fire_label": 0,
+      "small_fire_label": 0,
+      "natural_bw_or_ir": true,
+      "light_attribution": "vehicle_headlights_streetlights",
+      "review_note": "new capture night, headlights and streetlights",
+      "gray_fraction": 0.819168,
+      "dhash64": "684040e0c0c0c8c0"
+    },
+    {
+      "image_id": "N004",
+      "image_sha256": "22da2762e80d53f43e0712b2510c43711113cf01356cba2a8929541243f9b14f",
+      "path": "images/N004.png",
+      "width": 1280,
+      "height": 720,
+      "source_group": "NIR-20210310",
+      "dataset": "NIRPed",
+      "source_file": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\A_高光压缩\\new_source\\nir\\Data20210310200715_429359N850F12.png",
+      "fire_label": 0,
+      "small_fire_label": 0,
+      "natural_bw_or_ir": true,
+      "light_attribution": "vehicle_headlights_streetlights",
+      "review_note": "new capture night, headlights and streetlights",
+      "gray_fraction": 0.821268,
+      "dhash64": "e8e262e0e0e0e8e0"
+    },
+    {
+      "image_id": "N005",
+      "image_sha256": "f8217003ad539ae6066f67b7cf496c80d77bbef0ac18da20d794bf8d574955df",
+      "path": "images/N005.png",
+      "width": 1280,
+      "height": 720,
+      "source_group": "NIR-20200607",
+      "dataset": "NIRPed",
+      "source_file": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\A_高光压缩\\new_source\\nir\\Data20200607194341_733215N850F12.png",
+      "fire_label": 0,
+      "small_fire_label": 0,
+      "natural_bw_or_ir": true,
+      "light_attribution": "vehicle_headlights_streetlights",
+      "review_note": "new capture night, headlights and streetlights",
+      "gray_fraction": 0.752558,
+      "dhash64": "cffbcbcb0b0f0717"
+    },
+    {
+      "image_id": "N006",
+      "image_sha256": "c08be14db4cc2b936fba0a68de2cfcdec4cf9566c3ad5c5648d0f139fa7973db",
+      "path": "images/N006.png",
+      "width": 1280,
+      "height": 720,
+      "source_group": "NIR-20200607",
+      "dataset": "NIRPed",
+      "source_file": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\A_高光压缩\\new_source\\nir\\Data20200607194342_121741N850F12.png",
+      "fire_label": 0,
+      "small_fire_label": 0,
+      "natural_bw_or_ir": true,
+      "light_attribution": "vehicle_headlights_streetlights",
+      "review_note": "new capture night, headlights and streetlights",
+      "gray_fraction": 0.763551,
+      "dhash64": "cffbcb8b0b0f0717"
+    },
+    {
+      "image_id": "N007",
+      "image_sha256": "8aa60d77212f942568a114ef0d310d1470ccde7cbaa293f0644c0f47dc55c231",
+      "path": "images/N007.png",
+      "width": 480,
+      "height": 272,
+      "source_group": "FS-pos9",
+      "dataset": "FIRESENSE",
+      "source_file": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\work\\sources\\firesense\\posVideo9.878_000145.png",
+      "fire_label": 1,
+      "small_fire_label": 0,
+      "natural_bw_or_ir": false,
+      "light_attribution": "none",
+      "review_note": "outdoor brazier fire at dusk",
+      "gray_fraction": 0.113741,
+      "dhash64": "10b13170e0c8e20e"
+    },
+    {
+      "image_id": "N008",
+      "image_sha256": "3121a4b80555c033acb520da9784cd581634d56c0412f53dd9ed8e4a0504363f",
+      "path": "images/N008.png",
+      "width": 480,
+      "height": 272,
+      "source_group": "FS-pos9",
+      "dataset": "FIRESENSE",
+      "source_file": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\work\\sources\\firesense\\posVideo9.878_000430.png",
+      "fire_label": 1,
+      "small_fire_label": 0,
+      "natural_bw_or_ir": false,
+      "light_attribution": "none",
+      "review_note": "outdoor brazier fire at dusk",
+      "gray_fraction": 0.068137,
+      "dhash64": "f0b09c9e1cde6262"
+    },
+    {
+      "image_id": "N009",
+      "image_sha256": "9671f698f124428cc642336be884f9f705b68441a37433a345761d2254d02508",
+      "path": "images/N009.png",
+      "width": 480,
+      "height": 368,
+      "source_group": "FS-neg5",
+      "dataset": "FIRESENSE",
+      "source_file": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\work\\sources\\firesense\\negsVideo5.862_000197.png",
+      "fire_label": 0,
+      "small_fire_label": 0,
+      "natural_bw_or_ir": false,
+      "light_attribution": "none",
+      "review_note": "playground, no fire, colour control",
+      "gray_fraction": 0.080848,
+      "dhash64": "3aaeeceececcc6c0"
+    }
+  ]
+}

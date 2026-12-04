@@ -1,0 +1,1657 @@
+{
+ "schemes": {
+  "historical_D": {
+   "visual": {
+    "unweighted": {
+     "tp": 52.0,
+     "fp": 43.0,
+     "fn": 5.0,
+     "tn": 184.0,
+     "f1": 0.6842105263157895,
+     "recall": 0.9122807017543859,
+     "precision": 0.5473684210526316
+    },
+    "weighted": {
+     "tp": 52.0,
+     "fp": 66.22727272727272,
+     "fn": 5.0,
+     "tn": 671.7727272727276,
+     "f1": 0.593514915693904,
+     "recall": 0.9122807017543859,
+     "precision": 0.43983083429450215
+    },
+    "small_hits": 24,
+    "small_total": 27
+   },
+   "hsv": {
+    "unweighted": {
+     "tp": 52.0,
+     "fp": 21.0,
+     "fn": 5.0,
+     "tn": 206.0,
+     "f1": 0.8,
+     "recall": 0.9122807017543859,
+     "precision": 0.7123287671232876
+    },
+    "weighted": {
+     "tp": 52.0,
+     "fp": 44.22727272727273,
+     "fn": 5.0,
+     "tn": 693.7727272727276,
+     "f1": 0.6787303470780184,
+     "recall": 0.9122807017543859,
+     "precision": 0.5403873405762872
+    },
+    "small_hits": 24,
+    "small_total": 27
+   },
+   "light": {
+    "unweighted": {
+     "tp": 38.0,
+     "fp": 36.0,
+     "fn": 19.0,
+     "tn": 191.0,
+     "f1": 0.5801526717557252,
+     "recall": 0.6666666666666666,
+     "precision": 0.5135135135135135
+    },
+    "weighted": {
+     "tp": 38.0,
+     "fp": 59.22727272727273,
+     "fn": 19.0,
+     "tn": 678.7727272727276,
+     "f1": 0.49277925139994105,
+     "recall": 0.6666666666666666,
+     "precision": 0.3908368396446938
+    },
+    "small_hits": 17,
+    "small_total": 27
+   },
+   "n3": {
+    "unweighted": {
+     "tp": 52.0,
+     "fp": 38.0,
+     "fn": 5.0,
+     "tn": 189.0,
+     "f1": 0.7074829931972789,
+     "recall": 0.9122807017543859,
+     "precision": 0.5777777777777777
+    },
+    "weighted": {
+     "tp": 52.0,
+     "fp": 61.22727272727273,
+     "fn": 5.0,
+     "tn": 676.7727272727276,
+     "f1": 0.6109479305740988,
+     "recall": 0.9122807017543859,
+     "precision": 0.45925331192292257
+    },
+    "small_hits": 24,
+    "small_total": 27
+   },
+   "n3_restored": {
+    "total": 16,
+    "true_fire": 14,
+    "false_positive": 2,
+    "uncertain": 0,
+    "small_fire": 7,
+    "cases": [
+     {
+      "image_id": "D070",
+      "truth": 1,
+      "small_fire_label": 1,
+      "color_group": "低色度",
+      "dataset": null,
+      "light_attribution": null,
+      "p_original": 0.9984021545059827,
+      "reason": "n3_two_seed_boxes",
+      "per_seed": {
+       "20260721": {
+        "boxes": 7,
+        "max_conf": 0.4626455307006836,
+        "eligible_ge_025": 1
+       },
+       "20260722": {
+        "boxes": 5,
+        "max_conf": 0.5517868399620056,
+        "eligible_ge_025": 1
+       },
+       "20260723": {
+        "boxes": 7,
+        "max_conf": 0.4452809989452362,
+        "eligible_ge_025": 1
+       }
+      },
+      "pair_detail": {
+       "chosen": {
+        "seeds": [
+         20260721,
+         20260723
+        ],
+        "first_box": [
+         895.9771728515625,
+         523.2650146484375,
+         928.666259765625,
+         553.417724609375
+        ],
+        "second_box": [
+         893.8317260742188,
+         522.6060791015625,
+         928.3632202148438,
+         554.60302734375
+        ],
+        "conf": [
+         0.4626455307006836,
+         0.4452809989452362
+        ],
+        "iou": 0.8765638446285381
+       },
+       "qualified_pairs": 3,
+       "pair_checks": 3,
+       "max_iou_any_pair": 0.8765638446285381
+      }
+     },
+     {
+      "image_id": "D189",
+      "truth": 1,
+      "small_fire_label": 1,
+      "color_group": "低色度",
+      "dataset": null,
+      "light_attribution": null,
+      "p_original": 0.9985896415033819,
+      "reason": "n3_two_seed_boxes",
+      "per_seed": {
+       "20260721": {
+        "boxes": 4,
+        "max_conf": 0.3823859989643097,
+        "eligible_ge_025": 1
+       },
+       "20260722": {
+        "boxes": 4,
+        "max_conf": 0.376484215259552,
+        "eligible_ge_025": 1
+       },
+       "20260723": {
+        "boxes": 8,
+        "max_conf": 0.47708436846733093,
+        "eligible_ge_025": 1
+       }
+      },
+      "pair_detail": {
+       "chosen": {
+        "seeds": [
+         20260722,
+         20260723
+        ],
+        "first_box": [
+         678.8042602539062,
+         485.39373779296875,
+         711.625,
+         505.045166015625
+        ],
+        "second_box": [
+         677.5130615234375,
+         485.26995849609375,
+         710.6192626953125,
+         505.2535400390625
+        ],
+        "conf": [
+         0.376484215259552,
+         0.47708436846733093
+        ],
+        "iou": 0.9176123146066277
+       },
+       "qualified_pairs": 3,
+       "pair_checks": 3,
+       "max_iou_any_pair": 0.9176123146066277
+      }
+     },
+     {
+      "image_id": "D195",
+      "truth": 1,
+      "small_fire_label": 1,
+      "color_group": "低色度",
+      "dataset": null,
+      "light_attribution": null,
+      "p_original": 0.9986329743543437,
+      "reason": "n3_two_seed_boxes",
+      "per_seed": {
+       "20260721": {
+        "boxes": 9,
+        "max_conf": 0.3467203676700592,
+        "eligible_ge_025": 1
+       },
+       "20260722": {
+        "boxes": 10,
+        "max_conf": 0.5155075192451477,
+        "eligible_ge_025": 1
+       },
+       "20260723": {
+        "boxes": 10,
+        "max_conf": 0.46441882848739624,
+        "eligible_ge_025": 1
+       }
+      },
+      "pair_detail": {
+       "chosen": {
+        "seeds": [
+         20260721,
+         20260722
+        ],
+        "first_box": [
+         427.27850341796875,
+         416.3908996582031,
+         455.5419921875,
+         468.1817321777344
+        ],
+        "second_box": [
+         427.32049560546875,
+         416.79052734375,
+         452.54437255859375,
+         467.140869140625
+        ],
+        "conf": [
+         0.3467203676700592,
+         0.5155075192451477
+        ],
+        "iou": 0.8676320794393001
+       },
+       "qualified_pairs": 3,
+       "pair_checks": 3,
+       "max_iou_any_pair": 0.8676320794393001
+      }
+     },
+     {
+      "image_id": "D319",
+      "truth": 1,
+      "small_fire_label": 1,
+      "color_group": "低色度",
+      "dataset": null,
+      "light_attribution": null,
+      "p_original": 0.9985449370614672,
+      "reason": "n3_two_seed_boxes",
+      "per_seed": {
+       "20260721": {
+        "boxes": 25,
+        "max_conf": 0.3090052902698517,
+        "eligible_ge_025": 1
+       },
+       "20260722": {
+        "boxes": 8,
+        "max_conf": 0.02924424782395363,
+        "eligible_ge_025": 0
+       },
+       "20260723": {
+        "boxes": 24,
+        "max_conf": 0.3482208847999573,
+        "eligible_ge_025": 1
+       }
+      },
+      "pair_detail": {
+       "chosen": {
+        "seeds": [
+         20260721,
+         20260723
+        ],
+        "first_box": [
+         742.1680908203125,
+         604.4364013671875,
+         770.6461181640625,
+         663.7271728515625
+        ],
+        "second_box": [
+         744.9649658203125,
+         605.8238525390625,
+         769.9821166992188,
+         663.7210693359375
+        ],
+        "conf": [
+         0.3090052902698517,
+         0.3482208847999573
+        ],
+        "iou": 0.8578246679218128
+       },
+       "qualified_pairs": 1,
+       "pair_checks": 1,
+       "max_iou_any_pair": 0.8578246679218128
+      }
+     },
+     {
+      "image_id": "D338",
+      "truth": 1,
+      "small_fire_label": 0,
+      "color_group": "明显彩色",
+      "dataset": null,
+      "light_attribution": null,
+      "p_original": 0.998498817743263,
+      "reason": "n3_two_seed_boxes",
+      "per_seed": {
+       "20260721": {
+        "boxes": 12,
+        "max_conf": 0.8254068493843079,
+        "eligible_ge_025": 2
+       },
+       "20260722": {
+        "boxes": 9,
+        "max_conf": 0.898539662361145,
+        "eligible_ge_025": 1
+       },
+       "20260723": {
+        "boxes": 7,
+        "max_conf": 0.8627110719680786,
+        "eligible_ge_025": 1
+       }
+      },
+      "pair_detail": {
+       "chosen": {
+        "seeds": [
+         20260721,
+         20260722
+        ],
+        "first_box": [
+         641.04638671875,
+         560.9300537109375,
+         752.8635864257812,
+         666.142822265625
+        ],
+        "second_box": [
+         639.3956909179688,
+         561.6458129882812,
+         750.8406372070312,
+         668.4483032226562
+        ],
+        "conf": [
+         0.8254068493843079,
+         0.898539662361145
+        ],
+        "iou": 0.9408847063493687
+       },
+       "qualified_pairs": 3,
+       "pair_checks": 5,
+       "max_iou_any_pair": 0.9408847063493687
+      }
+     },
+     {
+      "image_id": "D369",
+      "truth": 0,
+      "small_fire_label": null,
+      "color_group": "明显彩色",
+      "dataset": null,
+      "light_attribution": null,
+      "p_original": 0.9974490875787134,
+      "reason": "n3_two_seed_boxes",
+      "per_seed": {
+       "20260721": {
+        "boxes": 11,
+        "max_conf": 0.5201348662376404,
+        "eligible_ge_025": 1
+       },
+       "20260722": {
+        "boxes": 13,
+        "max_conf": 0.4924923777580261,
+        "eligible_ge_025": 1
+       },
+       "20260723": {
+        "boxes": 10,
+        "max_conf": 0.4142160415649414,
+        "eligible_ge_025": 1
+       }
+      },
+      "pair_detail": {
+       "chosen": {
+        "seeds": [
+         20260721,
+         20260722
+        ],
+        "first_box": [
+         1496.6019287109375,
+         1426.2183837890625,
+         1556.397216796875,
+         1504.6776123046875
+        ],
+        "second_box": [
+         1495.6417236328125,
+         1422.8221435546875,
+         1557.138427734375,
+         1505.6898193359375
+        ],
+        "conf": [
+         0.5201348662376404,
+         0.4924923777580261
+        ],
+        "iou": 0.9206064160172422
+       },
+       "qualified_pairs": 3,
+       "pair_checks": 3,
+       "max_iou_any_pair": 0.9206064160172422
+      }
+     },
+     {
+      "image_id": "D376",
+      "truth": 1,
+      "small_fire_label": 1,
+      "color_group": "低色度",
+      "dataset": null,
+      "light_attribution": null,
+      "p_original": 0.9980732653366725,
+      "reason": "n3_two_seed_boxes",
+      "per_seed": {
+       "20260721": {
+        "boxes": 10,
+        "max_conf": 0.4029102027416229,
+        "eligible_ge_025": 1
+       },
+       "20260722": {
+        "boxes": 6,
+        "max_conf": 0.5752456188201904,
+        "eligible_ge_025": 1
+       },
+       "20260723": {
+        "boxes": 15,
+        "max_conf": 0.5061481595039368,
+        "eligible_ge_025": 1
+       }
+      },
+      "pair_detail": {
+       "chosen": {
+        "seeds": [
+         20260721,
+         20260723
+        ],
+        "first_box": [
+         715.747314453125,
+         583.2240600585938,
+         750.5458984375,
+         618.9559936523438
+        ],
+        "second_box": [
+         716.3383178710938,
+         581.4342041015625,
+         750.0274047851562,
+         618.46728515625
+        ],
+        "conf": [
+         0.4029102027416229,
+         0.5061481595039368
+        ],
+        "iou": 0.9107114306781617
+       },
+       "qualified_pairs": 3,
+       "pair_checks": 3,
+       "max_iou_any_pair": 0.9107114306781617
+      }
+     },
+     {
+      "image_id": "D432",
+      "truth": 1,
+      "small_fire_label": 0,
+      "color_group": "明显彩色",
+      "dataset": null,
+      "light_attribution": null,
+      "p_original": 0.9985449370614672,
+      "reason": "n3_two_seed_boxes",
+      "per_seed": {
+       "20260721": {
+        "boxes": 10,
+        "max_conf": 0.7631160616874695,
+        "eligible_ge_025": 1
+       },
+       "20260722": {
+        "boxes": 18,
+        "max_conf": 0.806469738483429,
+        "eligible_ge_025": 2
+       },
+       "20260723": {
+        "boxes": 11,
+        "max_conf": 0.82306969165802,
+        "eligible_ge_025": 1
+       }
+      },
+      "pair_detail": {
+       "chosen": {
+        "seeds": [
+         20260721,
+         20260722
+        ],
+        "first_box": [
+         695.4664306640625,
+         304.9420166015625,
+         769.447998046875,
+         390.2200012207031
+        ],
+        "second_box": [
+         695.8621215820312,
+         307.8248291015625,
+         768.916259765625,
+         390.4888916015625
+        ],
+        "conf": [
+         0.7631160616874695,
+         0.806469738483429
+        ],
+        "iou": 0.9511215509865513
+       },
+       "qualified_pairs": 3,
+       "pair_checks": 5,
+       "max_iou_any_pair": 0.9511215509865513
+      }
+     },
+     {
+      "image_id": "D474",
+      "truth": 1,
+      "small_fire_label": "uncertain",
+      "color_group": "低色度",
+      "dataset": null,
+      "light_attribution": null,
+      "p_original": 0.998498817743263,
+      "reason": "n3_two_seed_boxes",
+      "per_seed": {
+       "20260721": {
+        "boxes": 14,
+        "max_conf": 0.5668336749076843,
+        "eligible_ge_025": 1
+       },
+       "20260722": {
+        "boxes": 13,
+        "max_conf": 0.49577224254608154,
+        "eligible_ge_025": 1
+       },
+       "20260723": {
+        "boxes": 10,
+        "max_conf": 0.5888527035713196,
+        "eligible_ge_025": 1
+       }
+      },
+      "pair_detail": {
+       "chosen": {
+        "seeds": [
+         20260721,
+         20260722
+        ],
+        "first_box": [
+         746.1365966796875,
+         182.04949951171875,
+         769.8631591796875,
+         207.19198608398438
+        ],
+        "second_box": [
+         745.033203125,
+         183.0099334716797,
+         769.41748046875,
+         206.53321838378906
+        ],
+        "conf": [
+         0.5668336749076843,
+         0.49577224254608154
+        ],
+        "iou": 0.8797472591395785
+       },
+       "qualified_pairs": 3,
+       "pair_checks": 3,
+       "max_iou_any_pair": 0.8797472591395785
+      }
+     },
+     {
+      "image_id": "D491",
+      "truth": 1,
+      "small_fire_label": 0,
+      "color_group": "低色度",
+      "dataset": null,
+      "light_attribution": null,
+      "p_original": 0.9986749775827868,
+      "reason": "n3_two_seed_boxes",
+      "per_seed": {
+       "20260721": {
+        "boxes": 9,
+        "max_conf": 0.9244824051856995,
+        "eligible_ge_025": 1
+       },
+       "20260722": {
+        "boxes": 5,
+        "max_conf": 0.8816952109336853,
+        "eligible_ge_025": 1
+       },
+       "20260723": {
+        "boxes": 7,
+        "max_conf": 0.8929257392883301,
+        "eligible_ge_025": 1
+       }
+      },
+      "pair_detail": {
+       "chosen": {
+        "seeds": [
+         20260722,
+         20260723
+        ],
+        "first_box": [
+         1242.2166748046875,
+         353.42266845703125,
+         1334.4176025390625,
+         511.21966552734375
+        ],
+        "second_box": [
+         1242.233642578125,
+         353.7270812988281,
+         1332.385986328125,
+         506.8197326660156
+        ],
+        "conf": [
+         0.8816952109336853,
+         0.8929257392883301
+        ],
+        "iou": 0.9486310622494561
+       },
+       "qualified_pairs": 3,
+       "pair_checks": 3,
+       "max_iou_any_pair": 0.9486310622494561
+      }
+     },
+     {
+      "image_id": "D514",
+      "truth": 1,
+      "small_fire_label": 1,
+      "color_group": "低色度",
+      "dataset": null,
+      "light_attribution": null,
+      "p_original": 0.8824278664544911,
+      "reason": "n3_two_seed_boxes",
+      "per_seed": {
+       "20260721": {
+        "boxes": 29,
+        "max_conf": 0.5443109273910522,
+        "eligible_ge_025": 1
+       },
+       "20260722": {
+        "boxes": 12,
+        "max_conf": 0.6078355312347412,
+        "eligible_ge_025": 1
+       },
+       "20260723": {
+        "boxes": 35,
+        "max_conf": 0.7639589309692383,
+        "eligible_ge_025": 2
+       }
+      },
+      "pair_detail": {
+       "chosen": {
+        "seeds": [
+         20260722,
+         20260723
+        ],
+        "first_box": [
+         1098.241455078125,
+         755.4362182617188,
+         1119.702880859375,
+         787.0416870117188
+        ],
+        "second_box": [
+         1096.823974609375,
+         758.2724609375,
+         1119.63623046875,
+         785.9317626953125
+        ],
+        "conf": [
+         0.6078355312347412,
+         0.7639589309692383
+        ],
+        "iou": 0.8247532721082056
+       },
+       "qualified_pairs": 5,
+       "pair_checks": 5,
+       "max_iou_any_pair": 0.8247532721082056
+      }
+     },
+     {
+      "image_id": "D568",
+      "truth": 1,
+      "small_fire_label": 0,
+      "color_group": "明显彩色",
+      "dataset": null,
+      "light_attribution": null,
+      "p_original": 0.9979492564600826,
+      "reason": "n3_two_seed_boxes",
+      "per_seed": {
+       "20260721": {
+        "boxes": 8,
+        "max_conf": 0.7270942330360413,
+        "eligible_ge_025": 2
+       },
+       "20260722": {
+        "boxes": 10,
+        "max_conf": 0.7639023065567017,
+        "eligible_ge_025": 2
+       },
+       "20260723": {
+        "boxes": 7,
+        "max_conf": 0.692826509475708,
+        "eligible_ge_025": 2
+       }
+      },
+      "pair_detail": {
+       "chosen": {
+        "seeds": [
+         20260722,
+         20260723
+        ],
+        "first_box": [
+         1258.8115234375,
+         423.52313232421875,
+         1568.543212890625,
+         632.1749267578125
+        ],
+        "second_box": [
+         1254.60791015625,
+         422.58270263671875,
+         1564.450927734375,
+         626.4589233398438
+        ],
+        "conf": [
+         0.7639023065567017,
+         0.5425669550895691
+        ],
+        "iou": 0.9430543111414953
+       },
+       "qualified_pairs": 6,
+       "pair_checks": 12,
+       "max_iou_any_pair": 0.9430543111414953
+      }
+     },
+     {
+      "image_id": "D589",
+      "truth": 1,
+      "small_fire_label": 0,
+      "color_group": "明显彩色",
+      "dataset": null,
+      "light_attribution": null,
+      "p_original": 0.9985449370614672,
+      "reason": "n3_two_seed_boxes",
+      "per_seed": {
+       "20260721": {
+        "boxes": 2,
+        "max_conf": 0.8925721049308777,
+        "eligible_ge_025": 1
+       },
+       "20260722": {
+        "boxes": 3,
+        "max_conf": 0.8469464182853699,
+        "eligible_ge_025": 1
+       },
+       "20260723": {
+        "boxes": 1,
+        "max_conf": 0.854258120059967,
+        "eligible_ge_025": 1
+       }
+      },
+      "pair_detail": {
+       "chosen": {
+        "seeds": [
+         20260721,
+         20260722
+        ],
+        "first_box": [
+         722.8148193359375,
+         429.8558349609375,
+         926.6075439453125,
+         619.3692626953125
+        ],
+        "second_box": [
+         723.2939453125,
+         425.707763671875,
+         926.4647216796875,
+         619.0125732421875
+        ],
+        "conf": [
+         0.8925721049308777,
+         0.8469464182853699
+        ],
+        "iou": 0.973821776819593
+       },
+       "qualified_pairs": 3,
+       "pair_checks": 3,
+       "max_iou_any_pair": 0.973821776819593
+      }
+     },
+     {
+      "image_id": "D605",
+      "truth": 1,
+      "small_fire_label": 0,
+      "color_group": "明显彩色",
+      "dataset": null,
+      "light_attribution": null,
+      "p_original": 0.9986749775827868,
+      "reason": "n3_two_seed_boxes",
+      "per_seed": {
+       "20260721": {
+        "boxes": 8,
+        "max_conf": 0.8142353296279907,
+        "eligible_ge_025": 1
+       },
+       "20260722": {
+        "boxes": 15,
+        "max_conf": 0.6546784043312073,
+        "eligible_ge_025": 1
+       },
+       "20260723": {
+        "boxes": 5,
+        "max_conf": 0.6311420798301697,
+        "eligible_ge_025": 1
+       }
+      },
+      "pair_detail": {
+       "chosen": {
+        "seeds": [
+         20260721,
+         20260722
+        ],
+        "first_box": [
+         649.411865234375,
+         882.1651611328125,
+         786.654541015625,
+         1037.3572998046875
+        ],
+        "second_box": [
+         649.746337890625,
+         885.1591186523438,
+         789.3809814453125,
+         1033.450439453125
+        ],
+        "conf": [
+         0.8142353296279907,
+         0.6546784043312073
+        ],
+        "iou": 0.935447877426028
+       },
+       "qualified_pairs": 3,
+       "pair_checks": 3,
+       "max_iou_any_pair": 0.935447877426028
+      }
+     },
+     {
+      "image_id": "D607",
+      "truth": 1,
+      "small_fire_label": 1,
+      "color_group": "低色度",
+      "dataset": null,
+      "light_attribution": null,
+      "p_original": 0.9985896415033819,
+      "reason": "n3_two_seed_boxes",
+      "per_seed": {
+       "20260721": {
+        "boxes": 15,
+        "max_conf": 0.8557009696960449,
+        "eligible_ge_025": 1
+       },
+       "20260722": {
+        "boxes": 6,
+        "max_conf": 0.8125340342521667,
+        "eligible_ge_025": 1
+       },
+       "20260723": {
+        "boxes": 12,
+        "max_conf": 0.7890453934669495,
+        "eligible_ge_025": 1
+       }
+      },
+      "pair_detail": {
+       "chosen": {
+        "seeds": [
+         20260722,
+         20260723
+        ],
+        "first_box": [
+         692.6798095703125,
+         629.6152954101562,
+         732.26318359375,
+         665.5123901367188
+        ],
+        "second_box": [
+         693.6475830078125,
+         628.986328125,
+         731.4464111328125,
+         664.5780029296875
+        ],
+        "conf": [
+         0.8125340342521667,
+         0.7890453934669495
+        ],
+        "iou": 0.9147554645883219
+       },
+       "qualified_pairs": 3,
+       "pair_checks": 3,
+       "max_iou_any_pair": 0.9147554645883219
+      }
+     },
+     {
+      "image_id": "D724",
+      "truth": 0,
+      "small_fire_label": null,
+      "color_group": "近灰度",
+      "dataset": null,
+      "light_attribution": null,
+      "p_original": 0.9830850867332734,
+      "reason": "n3_two_seed_boxes",
+      "per_seed": {
+       "20260721": {
+        "boxes": 12,
+        "max_conf": 0.8458313941955566,
+        "eligible_ge_025": 1
+       },
+       "20260722": {
+        "boxes": 3,
+        "max_conf": 0.8232875466346741,
+        "eligible_ge_025": 1
+       },
+       "20260723": {
+        "boxes": 11,
+        "max_conf": 0.23095838725566864,
+        "eligible_ge_025": 0
+       }
+      },
+      "pair_detail": {
+       "chosen": {
+        "seeds": [
+         20260721,
+         20260722
+        ],
+        "first_box": [
+         1664.7169189453125,
+         335.97125244140625,
+         1987.854248046875,
+         657.5232543945312
+        ],
+        "second_box": [
+         1657.4503173828125,
+         330.98406982421875,
+         1988.8077392578125,
+         650.0120239257812
+        ],
+        "conf": [
+         0.8458313941955566,
+         0.8232875466346741
+        ],
+        "iou": 0.9384022772453849
+       },
+       "qualified_pairs": 1,
+       "pair_checks": 1,
+       "max_iou_any_pair": 0.9384022772453849
+      }
+     }
+    ]
+   },
+   "n3_not_restored": {
+    "total": 5,
+    "true_fire": 0
+   },
+   "breakdown": {
+    "低色度": {
+     "visual": {
+      "n": 94,
+      "fires": 34,
+      "tp": 32,
+      "fp": 9
+     },
+     "hsv": {
+      "n": 94,
+      "fires": 34,
+      "tp": 32,
+      "fp": 9
+     },
+     "light": {
+      "n": 94,
+      "fires": 34,
+      "tp": 23,
+      "fp": 8
+     },
+     "n3": {
+      "n": 94,
+      "fires": 34,
+      "tp": 32,
+      "fp": 8
+     }
+    },
+    "明显彩色": {
+     "visual": {
+      "n": 70,
+      "fires": 22,
+      "tp": 20,
+      "fp": 12
+     },
+     "hsv": {
+      "n": 70,
+      "fires": 22,
+      "tp": 20,
+      "fp": 12
+     },
+     "light": {
+      "n": 70,
+      "fires": 22,
+      "tp": 15,
+      "fp": 11
+     },
+     "n3": {
+      "n": 70,
+      "fires": 22,
+      "tp": 20,
+      "fp": 12
+     }
+    },
+    "近灰度": {
+     "visual": {
+      "n": 120,
+      "fires": 1,
+      "tp": 0,
+      "fp": 22
+     },
+     "hsv": {
+      "n": 120,
+      "fires": 1,
+      "tp": 0,
+      "fp": 0
+     },
+     "light": {
+      "n": 120,
+      "fires": 1,
+      "tp": 0,
+      "fp": 17
+     },
+     "n3": {
+      "n": 120,
+      "fires": 1,
+      "tp": 0,
+      "fp": 18
+     }
+    }
+   }
+  },
+  "independent_49": {
+   "visual": {
+    "unweighted": {
+     "tp": 24.0,
+     "fp": 8.0,
+     "fn": 0.0,
+     "tn": 17.0,
+     "f1": 0.8571428571428571,
+     "recall": 1.0,
+     "precision": 0.75
+    },
+    "weighted": {
+     "tp": 24.0,
+     "fp": 8.0,
+     "fn": 0.0,
+     "tn": 17.0,
+     "f1": 0.8571428571428571,
+     "recall": 1.0,
+     "precision": 0.75
+    },
+    "small_hits": 6,
+    "small_total": 6
+   },
+   "hsv": {
+    "unweighted": {
+     "tp": 19.0,
+     "fp": 7.0,
+     "fn": 5.0,
+     "tn": 18.0,
+     "f1": 0.76,
+     "recall": 0.7916666666666666,
+     "precision": 0.7307692307692307
+    },
+    "weighted": {
+     "tp": 19.0,
+     "fp": 7.0,
+     "fn": 5.0,
+     "tn": 18.0,
+     "f1": 0.76,
+     "recall": 0.7916666666666666,
+     "precision": 0.7307692307692307
+    },
+    "small_hits": 1,
+    "small_total": 6
+   },
+   "light": {
+    "unweighted": {
+     "tp": 20.0,
+     "fp": 8.0,
+     "fn": 4.0,
+     "tn": 17.0,
+     "f1": 0.7692307692307693,
+     "recall": 0.8333333333333334,
+     "precision": 0.7142857142857143
+    },
+    "weighted": {
+     "tp": 20.0,
+     "fp": 8.0,
+     "fn": 4.0,
+     "tn": 17.0,
+     "f1": 0.7692307692307693,
+     "recall": 0.8333333333333334,
+     "precision": 0.7142857142857143
+    },
+    "small_hits": 2,
+    "small_total": 6
+   },
+   "n3": {
+    "unweighted": {
+     "tp": 24.0,
+     "fp": 8.0,
+     "fn": 0.0,
+     "tn": 17.0,
+     "f1": 0.8571428571428571,
+     "recall": 1.0,
+     "precision": 0.75
+    },
+    "weighted": {
+     "tp": 24.0,
+     "fp": 8.0,
+     "fn": 0.0,
+     "tn": 17.0,
+     "f1": 0.8571428571428571,
+     "recall": 1.0,
+     "precision": 0.75
+    },
+    "small_hits": 6,
+    "small_total": 6
+   },
+   "n3_restored": {
+    "total": 4,
+    "true_fire": 4,
+    "false_positive": 0,
+    "uncertain": 0,
+    "small_fire": 4,
+    "cases": [
+     {
+      "image_id": "C0017",
+      "truth": 1,
+      "small_fire_label": 1,
+      "color_group": null,
+      "dataset": "FLAME-T",
+      "light_attribution": "prescribed_burn",
+      "p_original": 0.9983515170581486,
+      "reason": "n3_two_seed_boxes",
+      "per_seed": {
+       "20260721": {
+        "boxes": 6,
+        "max_conf": 0.6057272553443909,
+        "eligible_ge_025": 1
+       },
+       "20260722": {
+        "boxes": 2,
+        "max_conf": 0.578862190246582,
+        "eligible_ge_025": 1
+       },
+       "20260723": {
+        "boxes": 2,
+        "max_conf": 0.6772657632827759,
+        "eligible_ge_025": 1
+       }
+      },
+      "pair_detail": {
+       "chosen": {
+        "seeds": [
+         20260722,
+         20260723
+        ],
+        "first_box": [
+         136.7979278564453,
+         114.13955688476562,
+         146.7671356201172,
+         127.87870025634766
+        ],
+        "second_box": [
+         136.97853088378906,
+         113.97549438476562,
+         146.80780029296875,
+         128.07974243164062
+        ],
+        "conf": [
+         0.578862190246582,
+         0.6772657632827759
+        ],
+        "iou": 0.953026226767556
+       },
+       "qualified_pairs": 3,
+       "pair_checks": 3,
+       "max_iou_any_pair": 0.953026226767556
+      }
+     },
+     {
+      "image_id": "C0019",
+      "truth": 1,
+      "small_fire_label": 1,
+      "color_group": null,
+      "dataset": "FLAME-T",
+      "light_attribution": "prescribed_burn",
+      "p_original": 0.998451238905712,
+      "reason": "n3_two_seed_boxes",
+      "per_seed": {
+       "20260721": {
+        "boxes": 1,
+        "max_conf": 0.6116200089454651,
+        "eligible_ge_025": 1
+       },
+       "20260722": {
+        "boxes": 1,
+        "max_conf": 0.7648552656173706,
+        "eligible_ge_025": 1
+       },
+       "20260723": {
+        "boxes": 5,
+        "max_conf": 0.7447711229324341,
+        "eligible_ge_025": 1
+       }
+      },
+      "pair_detail": {
+       "chosen": {
+        "seeds": [
+         20260721,
+         20260722
+        ],
+        "first_box": [
+         260.06512451171875,
+         204.63223266601562,
+         273.3373107910156,
+         215.87179565429688
+        ],
+        "second_box": [
+         259.8494567871094,
+         204.72561645507812,
+         273.3843994140625,
+         215.70489501953125
+        ],
+        "conf": [
+         0.6116200089454651,
+         0.7648552656173706
+        ],
+        "iou": 0.9583093307633102
+       },
+       "qualified_pairs": 3,
+       "pair_checks": 3,
+       "max_iou_any_pair": 0.9583093307633102
+      }
+     },
+     {
+      "image_id": "C0021",
+      "truth": 1,
+      "small_fire_label": 1,
+      "color_group": null,
+      "dataset": "FLAME-T",
+      "light_attribution": "prescribed_burn",
+      "p_original": 0.9955316157335089,
+      "reason": "n3_two_seed_boxes",
+      "per_seed": {
+       "20260721": {
+        "boxes": 3,
+        "max_conf": 0.2725127339363098,
+        "eligible_ge_025": 1
+       },
+       "20260722": {
+        "boxes": 8,
+        "max_conf": 0.3734358847141266,
+        "eligible_ge_025": 1
+       },
+       "20260723": {
+        "boxes": 7,
+        "max_conf": 0.4418972432613373,
+        "eligible_ge_025": 1
+       }
+      },
+      "pair_detail": {
+       "chosen": {
+        "seeds": [
+         20260721,
+         20260722
+        ],
+        "first_box": [
+         278.3821105957031,
+         80.37894439697266,
+         283.22174072265625,
+         84.15032958984375
+        ],
+        "second_box": [
+         278.2362976074219,
+         80.20323181152344,
+         283.3443603515625,
+         84.15098571777344
+        ],
+        "conf": [
+         0.2725127339363098,
+         0.3734358847141266
+        ],
+        "iou": 0.9051212643034034
+       },
+       "qualified_pairs": 3,
+       "pair_checks": 3,
+       "max_iou_any_pair": 0.9051212643034034
+      }
+     },
+     {
+      "image_id": "C0034",
+      "truth": 1,
+      "small_fire_label": 1,
+      "color_group": null,
+      "dataset": "FLAME-T",
+      "light_attribution": "prescribed_burn",
+      "p_original": 0.997748152720497,
+      "reason": "n3_two_seed_boxes",
+      "per_seed": {
+       "20260721": {
+        "boxes": 10,
+        "max_conf": 0.29145634174346924,
+        "eligible_ge_025": 1
+       },
+       "20260722": {
+        "boxes": 5,
+        "max_conf": 0.46428656578063965,
+        "eligible_ge_025": 1
+       },
+       "20260723": {
+        "boxes": 7,
+        "max_conf": 0.3629482388496399,
+        "eligible_ge_025": 1
+       }
+      },
+      "pair_detail": {
+       "chosen": {
+        "seeds": [
+         20260721,
+         20260723
+        ],
+        "first_box": [
+         176.7296905517578,
+         79.49552154541016,
+         181.36856079101562,
+         83.4855728149414
+        ],
+        "second_box": [
+         176.7925567626953,
+         79.35846710205078,
+         181.2101287841797,
+         83.68558502197266
+        ],
+        "conf": [
+         0.29145634174346924,
+         0.3629482388496399
+        ],
+        "iou": 0.8813898207211636
+       },
+       "qualified_pairs": 3,
+       "pair_checks": 3,
+       "max_iou_any_pair": 0.8813898207211636
+      }
+     }
+    ]
+   },
+   "n3_not_restored": {
+    "total": 0,
+    "true_fire": 0
+   },
+   "breakdown": {
+    "BlueFlame-RGBT": {
+     "visual": {
+      "n": 14,
+      "fires": 11,
+      "tp": 11,
+      "fp": 3
+     },
+     "hsv": {
+      "n": 14,
+      "fires": 11,
+      "tp": 11,
+      "fp": 3
+     },
+     "light": {
+      "n": 14,
+      "fires": 11,
+      "tp": 11,
+      "fp": 3
+     },
+     "n3": {
+      "n": 14,
+      "fires": 11,
+      "tp": 11,
+      "fp": 3
+     }
+    },
+    "FIRESENSE": {
+     "visual": {
+      "n": 13,
+      "fires": 8,
+      "tp": 8,
+      "fp": 4
+     },
+     "hsv": {
+      "n": 13,
+      "fires": 8,
+      "tp": 8,
+      "fp": 4
+     },
+     "light": {
+      "n": 13,
+      "fires": 8,
+      "tp": 8,
+      "fp": 4
+     },
+     "n3": {
+      "n": 13,
+      "fires": 8,
+      "tp": 8,
+      "fp": 4
+     }
+    },
+    "FLAME-T": {
+     "visual": {
+      "n": 5,
+      "fires": 5,
+      "tp": 5,
+      "fp": 0
+     },
+     "hsv": {
+      "n": 5,
+      "fires": 5,
+      "tp": 0,
+      "fp": 0
+     },
+     "light": {
+      "n": 5,
+      "fires": 5,
+      "tp": 1,
+      "fp": 0
+     },
+     "n3": {
+      "n": 5,
+      "fires": 5,
+      "tp": 5,
+      "fp": 0
+     }
+    },
+    "NIRPed": {
+     "visual": {
+      "n": 17,
+      "fires": 0,
+      "tp": 0,
+      "fp": 1
+     },
+     "hsv": {
+      "n": 17,
+      "fires": 0,
+      "tp": 0,
+      "fp": 0
+     },
+     "light": {
+      "n": 17,
+      "fires": 0,
+      "tp": 0,
+      "fp": 1
+     },
+     "n3": {
+      "n": 17,
+      "fires": 0,
+      "tp": 0,
+      "fp": 1
+     }
+    }
+   }
+  }
+ },
+ "validation": {
+  "historical_D": [
+   {
+    "scheme": "visual",
+    "field": "tp",
+    "expected": 52,
+    "actual": 52.0,
+    "pass": true
+   },
+   {
+    "scheme": "visual",
+    "field": "fp",
+    "expected": 43,
+    "actual": 43.0,
+    "pass": true
+   },
+   {
+    "scheme": "visual",
+    "field": "fn",
+    "expected": 5,
+    "actual": 5.0,
+    "pass": true
+   },
+   {
+    "scheme": "visual",
+    "field": "weighted_f1",
+    "expected": 0.593514915693904,
+    "actual": 0.593514915693904,
+    "pass": true
+   },
+   {
+    "scheme": "hsv",
+    "field": "tp",
+    "expected": 52,
+    "actual": 52.0,
+    "pass": true
+   },
+   {
+    "scheme": "hsv",
+    "field": "fp",
+    "expected": 21,
+    "actual": 21.0,
+    "pass": true
+   },
+   {
+    "scheme": "hsv",
+    "field": "fn",
+    "expected": 5,
+    "actual": 5.0,
+    "pass": true
+   },
+   {
+    "scheme": "hsv",
+    "field": "weighted_f1",
+    "expected": 0.6787303470780184,
+    "actual": 0.6787303470780184,
+    "pass": true
+   },
+   {
+    "scheme": "light",
+    "field": "tp",
+    "expected": 38,
+    "actual": 38.0,
+    "pass": true
+   },
+   {
+    "scheme": "light",
+    "field": "fp",
+    "expected": 36,
+    "actual": 36.0,
+    "pass": true
+   },
+   {
+    "scheme": "light",
+    "field": "fn",
+    "expected": 19,
+    "actual": 19.0,
+    "pass": true
+   },
+   {
+    "scheme": "light",
+    "field": "weighted_f1",
+    "expected": 0.49277925139994105,
+    "actual": 0.49277925139994105,
+    "pass": true
+   }
+  ],
+  "independent_49": [
+   {
+    "scheme": "visual",
+    "field": "fp",
+    "expected": 8,
+    "actual": 8.0,
+    "pass": true
+   },
+   {
+    "scheme": "visual",
+    "field": "fn",
+    "expected": 0,
+    "actual": 0.0,
+    "pass": true
+   },
+   {
+    "scheme": "hsv",
+    "field": "fp",
+    "expected": 7,
+    "actual": 7.0,
+    "pass": true
+   },
+   {
+    "scheme": "hsv",
+    "field": "fn",
+    "expected": 5,
+    "actual": 5.0,
+    "pass": true
+   },
+   {
+    "scheme": "light",
+    "field": "fp",
+    "expected": 8,
+    "actual": 8.0,
+    "pass": true
+   },
+   {
+    "scheme": "light",
+    "field": "fn",
+    "expected": 4,
+    "actual": 4.0,
+    "pass": true
+   }
+  ]
+ },
+ "restored": {},
+ "overlays": [
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_C0017.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_C0019.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_C0021.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_C0034.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_D070.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_D189.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_D195.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_D319.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_D338.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_D369.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_D376.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_D411.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_D424.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_D432.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_D448.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_D474.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_D491.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_D500.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_D514.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_D558.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_D568.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_D589.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_D605.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_D607.png",
+  "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\overlays\\protect_D724.png"
+ ],
+ "validation_pass": true
+}

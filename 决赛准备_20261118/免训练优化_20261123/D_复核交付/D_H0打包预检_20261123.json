@@ -1,0 +1,35 @@
+{
+  "tech": {
+    "pass": true,
+    "checksummed_files": 217,
+    "matching_images": 200,
+    "fire": 49,
+    "safe": 151
+  },
+  "tech_root": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\D_复核交付\\H0_封存技术包",
+  "source_root": "F:\\AI\\决赛准备_20261118\\提交材料_20261118",
+  "unlisted_source_files": [
+    "01-代码/__pycache__/visual_inference_20261118.cpython-311.pyc"
+  ],
+  "tech_manifest_sha256": "cddca470e908805eb6520b7b76a3c59a2605551c8ed63eeff13953f4d1b6e220",
+  "locked_files_match": 6,
+  "locked_threshold": "0.014730332884937525",
+  "sealed_bytes": 880947533,
+  "local_free_bytes": 125728567296,
+  "roster_pdf": "F:\\AI\\决赛准备_20261118\\签字与报名材料_20261118\\CFZ决赛队伍信息核对表_20261118.pdf",
+  "roster_sha256": "959bbe25ab8e6c54a1a3dd3226d95da814bee0cff997527cbbde67a9ce1e6c44",
+  "roster_fields_checked": [
+    "学校名称",
+    "组别",
+    "队伍名称",
+    "队长姓名",
+    "队长手机号",
+    "队员姓名",
+    "指导教师姓名"
+  ],
+  "unsigned_draft_sha256": "f8d7f0cd5cfe559f6eb1bee4fab01599a2f8bdfe8a8106e7c80a0bf1f292fe42",
+  "packer_sha256": "72513e97cf98ea34e77d953aa1b807fcce1783274bf9ba0dd38dfa2088d3ef1b",
+  "final_zip": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\D_复核交付\\算法挑战赛_CFZ_陈乐观_决赛材料.zip",
+  "final_zip_exists": false,
+  "checked_at_bjt": "2026-11-24T00:24:07+08:00"
+}

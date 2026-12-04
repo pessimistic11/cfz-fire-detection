@@ -1,0 +1,77 @@
+# 多候选提交工厂配置（重建版 2026-07-15）
+
+# 反推来源：F:/AI/fire_project/runs/submission_factory_val/summary.json
+# 4 个候选 + 各自投票数，反推 candidates_val.yaml 形态。
+
+images_dir: F:/AI/fire_project/datasets/fire_yolo/images/val
+output_dir: F:/AI/fire_project/runs/submission_factory_val
+device: "0"
+expected_count: 220
+
+# submission_console.py history 写入路径
+outputs:
+  history_path: F:/AI/fire_project/runs/submissions_history.jsonl
+
+candidates:
+  # C1 召回满分保险：4-nano ensemble，Recall=1.0
+  # 反推：summary.json 显示 positive=185/220
+  - name: fusion6nano_conf007
+    mode: ensemble
+    threshold: 0.07
+    tag: main_baseline
+    purpose: high_recall_insurance
+    version: v1
+    data_version: mixed_official_random_splits
+    models:
+      - { name: baseline, path: F:/AI/fire_project/runs/yolo11n_baseline_seed20260626/weights/best.pt, weight: 0.3 }
+      - { name: seed28,   path: F:/AI/fire_project/runs/yolo11n_img640_seed20260628_lr003/weights/best.pt, weight: 0.1 }
+      - { name: seed30,   path: F:/AI/fire_project/runs/yolo11n_img640_seed20260630_lr003/weights/best.pt, weight: 0.4 }
+      - { name: seed31,   path: F:/AI/fire_project/runs/yolo11n_img640_seed20260631_lr003/weights/best.pt, weight: 0.2 }
+
+  # C2 高精度备选：4 种子加权（无切片补偿）
+  # 反推：summary.json 显示 positive=178/220
+  - name: risk_aware_individual_conf014
+    mode: ensemble
+    threshold: 0.14
+    tag: main_backup
+    purpose: high_precision_no_slice
+    version: v1
+    data_version: mixed_official_random_splits
+    models:
+      - { name: seed04, path: F:/AI/fire_project/runs/yolo11n_img640_seed20260704_lr003/weights/best.pt, weight: 0.15 }
+      - { name: seed31, path: F:/AI/fire_project/runs/yolo11n_img640_seed20260631_lr003/weights/best.pt, weight: 0.60 }
+      - { name: seed01, path: F:/AI/fire_project/runs/yolo11n_img640_seed20260701_lr003/weights/best.pt, weight: 0.05 }
+      - { name: seed02, path: F:/AI/fire_project/runs/yolo11n_img640_seed20260702_lr003/weights/best.pt, weight: 0.20 }
+
+  # C3 最强本地：触发式切片补偿（在 C2 基础上）
+  # 反推：summary.json 显示 positive=180/220
+  - name: risk_aware_slicecomp_conf014
+    mode: triggered_slice
+    threshold: 0.14
+    tag: leaky_historical
+    purpose: preserve_for_independent_reevaluation
+    version: v1
+    data_version: mixed_official_random_splits
+    models:
+      - { name: seed04, path: F:/AI/fire_project/runs/yolo11n_img640_seed20260704_lr003/weights/best.pt, weight: 0.15 }
+      - { name: seed31, path: F:/AI/fire_project/runs/yolo11n_img640_seed20260631_lr003/weights/best.pt, weight: 0.60 }
+      - { name: seed01, path: F:/AI/fire_project/runs/yolo11n_img640_seed20260701_lr003/weights/best.pt, weight: 0.05 }
+      - { name: seed02, path: F:/AI/fire_project/runs/yolo11n_img640_seed20260702_lr003/weights/best.pt, weight: 0.20 }
+    trigger_model: F:/AI/fire_project/runs/yolo11n_baseline_seed20260626/weights/best.pt
+    slice_model:   F:/AI/fire_project/runs/yolo11n_baseline_seed20260626/weights/best.pt
+    trigger_low: 0.11
+    trigger_high: 0.15
+    slice_threshold: 0.30
+    tile: 640
+    overlap: 0.25
+
+  # C4 单模型备份（最高单模型 F1）
+  # 反推：summary.json 显示 positive=172/220
+  - name: seed31_solo_conf018
+    mode: single
+    threshold: 0.18
+    tag: single_backup
+    purpose: single_model_backup
+    version: v1
+    data_version: fire_yolo_seed20260631
+    model: F:/AI/fire_project/runs/yolo11n_img640_seed20260631_lr003/weights/best.pt

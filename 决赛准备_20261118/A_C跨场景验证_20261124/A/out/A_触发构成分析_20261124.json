@@ -1,0 +1,82 @@
+{
+  "script": "trigger_composition_analysis",
+  "question": "why does the compression rule only work on the historical set",
+  "table": [
+    {
+      "group": "historical_D",
+      "rows": 284,
+      "triggered": 20,
+      "triggered_fire": 0,
+      "triggered_no_fire": 20,
+      "flips": 4,
+      "flip_truth": "all 0 (confirmed no-fire)",
+      "reading": "the conjunction p>=0.90 AND >=98% low-chroma selected ONLY false positives here"
+    },
+    {
+      "group": "external_49",
+      "rows": 49,
+      "triggered": 5,
+      "triggered_fire": 5,
+      "triggered_no_fire": 0,
+      "flips": 0,
+      "flip_truth": "none",
+      "reading": "the same conjunction selected ONLY true fire here; compression can only risk recall"
+    },
+    {
+      "group": "new_independent_9",
+      "rows": 9,
+      "triggered": 0,
+      "triggered_fire": 0,
+      "triggered_no_fire": 0,
+      "flips": 0,
+      "flip_truth": "none",
+      "reading": "lights scored p~0.003 and were not near-grey enough; nothing to re-judge"
+    },
+    {
+      "group": "cross_scene_35",
+      "rows": 35,
+      "triggered": 23,
+      "triggered_fire": 23,
+      "triggered_no_fire": 0,
+      "flips": 0,
+      "flip_truth": "none",
+      "reading": "the conjunction selected ONLY real grey thermal fire; compression kept all 23 above 0.55"
+    }
+  ],
+  "conclusion": [
+    "The trigger set is perfectly separated by group: false positives in the historical sample, true fire in every new source.",
+    "The historical triggering false positives are near-grey high-score glare/light frames. That population has not appeared in any new source collected so far.",
+    "Light scenes generally carry colour fringing or reflections, so their low-chroma fraction stays well below 98% (new NIRPed nights: 0.37-0.73) even when they are visually near-grey.",
+    "Consequence: the rule can only remove false positives where near-grey high-score glare exists. Without new grayscale glare false positives, the rule is at best neutral and can only cost recall."
+  ],
+  "what_would_decide_it": "a new source containing grayscale (>=98% low-chroma) high-score (p>=0.90) light or glare false positives, from at least two independent light installations, plus a second independent grey thermal fire event for the recall side",
+  "access_limits_found": {
+    "FLAME_2": "IEEE DataPort DOI 10.21227/krde-h753, CC BY 4.0 but requires an IEEE account; no anonymous direct file links",
+    "FLAME_3": "Kaggle (two subsets) or IEEE DataPort; both need an account",
+    "FireMan_UAV_RGBT": "Zenodo 13732947, CC BY 4.0, about 39 GB in six files; too large for the remaining window",
+    "zenodo_thermal_search": "queried thermal/fire/IR/drone terms; hits were SAR thermal video, forest wildlife thermal, or visible-colour wildfire sets, none a second grey thermal fire event"
+  },
+  "historical_population": {
+    "source": "whole 1,200-image frozen study set (D 800 + R 400)",
+    "high_score_p_ge_0_90": {
+      "total": 209,
+      "tuning_D": 138,
+      "holdout_R": 71
+    },
+    "low_chroma_ge_0_98_among_high_score": {
+      "total": 43,
+      "tuning_D": 28,
+      "holdout_R": 15
+    },
+    "trigger_rate_of_all_1200": "43/1200 = 3.6%",
+    "trigger_rate_of_high_score": "43/209 = 20.6%",
+    "composition": {
+      "confirmed_fire": 0,
+      "human_no_fire": 23,
+      "ai_only_no_fire": 19,
+      "uncertain": 1
+    },
+    "reading": "inside the historical population the conjunction selects only non-fire images, in both the tuning group and the untouched holdout group"
+  },
+  "polarity_flip": "Historical 1,200: 43 triggers, 0 confirmed fire. New cross-scene batch: 23 triggers, 23 confirmed fire. The same conjunction behaves as a no-fire detector on the old population and a fire detector on the new one, so a rule that drops triggered positives is unsafe by construction on new thermal scenes."
+}

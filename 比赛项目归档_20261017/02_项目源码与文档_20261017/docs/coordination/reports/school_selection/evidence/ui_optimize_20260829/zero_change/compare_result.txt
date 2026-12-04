@@ -1,0 +1,4 @@
+before: C:\Users\34756\Desktop\人工智能挑战赛\.agent_tmp\ui_optimize_20260829\baseline\prediction_baseline.json
+after:  C:\Users\34756\Desktop\人工智能挑战赛\.agent_tmp\ui_optimize_20260829\after\prediction_baseline.json
+
+RESULT: 预测零变化 PASS — 所有决策相关字段逐值一致

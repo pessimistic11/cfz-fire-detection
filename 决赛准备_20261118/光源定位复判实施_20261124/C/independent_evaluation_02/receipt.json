@@ -1,0 +1,43 @@
+{
+  "inputs": {
+    "independent_controls_01\\receipt.json": "cc38ff3f0abbda6f99db1d1a0be6c23b5da64c0c934b9c275deb5e580618dd1c",
+    "detector_eval_02\\independent\\receipt.json": "bb0beb179777e0e64ccd0f579295245adde40db34bee67788d9df9f2a26ce795",
+    "detector_eval_02\\independent\\detections.jsonl": "46ce2fc480e52481bec2b698ad077eb0e5736bc3b2c8a51eab13560a690f92e1",
+    "detector_eval_02\\detector_lock.json": "aa5c1442ff01f32f86612dece90d3a946d514fb1e7044b0cc70d2f1a44a0c4ed",
+    "independent_controls_01\\controls.jsonl": "bbec4527656aa848fee98725b89cbe9fb32769814d979c1d2f573126fe8d7672",
+    "independent_controls_01\\detector_manifest_blind.jsonl": "02d507c751aed20fa75332b2b3f3e11f43ce8eb75df9197095e3e4792d117df1",
+    "independent_controls_01\\evidence.jsonl": "d5db2785b26b3bc5749bc4499ddb9734b10d202b7eb174d1bede9af4dfe5db58",
+    "independent_01\\manifest_blind.jsonl": "7f0e0e8f50b5db2ccb052084f5338bb00a5ecc4f6d5d7df25b7ddbc888c399a4",
+    "independent_01\\private_labels\\labels.jsonl": "86b02ef7783eb5fba6c777b178c0f3016aaceaac3391ae56ec98ac4a297e6969",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\C_三方案配对与叠图_20261124.py": "b8ecbd3ae448484c87a8ba417199dfc5ee2b4ae2e471fb109259ba57f497a80f",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\C_指标复算_20261124.py": "92f8546244ccbd0c3f09e4837c5f682efdc999f326865cb8f35f010708ccaac4",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\light_recheck.py": "250044ad2f54ab8b899fafc9e217dc431c97e7fe4a3b640606298cac2c4bef91",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\protocol_20261124.json": "1a3648f92e60cb57f8ae2d862400c635c1b46703419ca7f1f95cf4ac44600fde"
+  },
+  "outputs": {
+    "candidate_unlabeled.jsonl": "99fb05f10a9a279ab40a45885e424b5043eaadac0d1e1f0b50b1b4868b7f3a90",
+    "evaluation.json": "08a7491ae899cbc5466715725979d8bd281873477b3ab361d3776684cc77edbe",
+    "flips_and_errors.jsonl": "2dafb13093634449ec904891b69372adcd8b0c91a0a523baf1bbba0b2e46f5db",
+    "overlays/C0004.png": "f7eb7df7a8a6953d49e5851f07e024df89f788778b828bd3b153791a20814e97",
+    "overlays/C0009.png": "e05144d2e296e0faac90c3c9cc149dc4bae71ee56afd8b23d43fed0295bb285a",
+    "overlays/C0011.png": "8493d71d0fde6b653259f2ed30976411a84c4b9721c846dcc897639c45d3950d",
+    "overlays/C0012.png": "63be8ded775724820c74dbb0a8b555dfd94543882559b1b800b97d1103a49984",
+    "overlays/C0015.png": "086671b1de066e955589a93d5c21b56e50209ab43a0c5a35825002acd6c960fe",
+    "overlays/C0016.png": "771c35f1c7e216073f97440dc2070828091a991a2727b63caa117433c03b11a1",
+    "overlays/C0017.png": "b472741a4bb49490f9d158c974ed65b7930225231875cc76efb1a4939724c0e6",
+    "overlays/C0019.png": "d10f1b42825218bc429f964c1fa78b54c8aa51584f38be36aba8eca0d4188da6",
+    "overlays/C0020.png": "597276f8aa8dbbe6e869f6d974555c192597cbca89ac2653ee8fcc2bac5589fe",
+    "overlays/C0021.png": "f7a73dcfd09a4f1aec1b3c5c4d68264e94c456ea40fb71d65780dd3108d94357",
+    "overlays/C0022.png": "774758203f7b7a81ef5838e466a8fbf2342d1f49e4d0ccb7ffc22d81609ab47c",
+    "overlays/C0025.png": "7f3fb19f3f7ab7c0bf6d50ab88b5505e4faf87ffb35ba4ede5cb5f650bdcb801",
+    "overlays/C0026.png": "5aa2b27a9ad4d6f99ad2ff857e4f848540605accb6709f9f2ed7089db5f90c97",
+    "overlays/C0027.png": "5b9c7dab20c650e1614032806999ab38bcd7bdc9b92fcfe2e5514ebc186c7b40",
+    "overlays/C0029.png": "7d608e0a67c49f744f66607d45653b5dac32b8bcbc4854e9f32987ca4bd2c9aa",
+    "overlays/C0034.png": "497e9d233fbc6b5608c4b11b18b7020fbf53a1771f5ee3e9b02dc9afc7e83d63",
+    "overlays/C0042.png": "7a42d40ecdbb89c1518cfe47fa991b90d58358dbcc6f04800fff58de4e2c9f92",
+    "overlays/C0045.png": "b3eb97fdad209c5c671936f5bd8b83d7fa640744a281d6f618ca469c814a825a",
+    "overlays/C0046.png": "ae144c030db0ee54b23acfa6627941abaeb174548f45f58033939ed222ddb324",
+    "paired_predictions.jsonl": "9c49b12e95dac60e1d19e6a4f101121ba86c8d76f49101d3fc4108bc20d52c78"
+  },
+  "seconds": 0.39724109999951907
+}

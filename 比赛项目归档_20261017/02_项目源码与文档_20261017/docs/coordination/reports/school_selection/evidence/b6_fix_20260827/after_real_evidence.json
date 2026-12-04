@@ -1,0 +1,60 @@
+{
+  "prefix": ".agent_tmp/evidence/after_real",
+  "engine": "msedge",
+  "canPlayType": {
+    "h264": "probably",
+    "mpeg4part2": ""
+  },
+  "run1": {
+    "output": {
+      "src": "p/gradio/e76e28bff35336ecae1857e8726c55a09b1a07c78dde4d9a1fa24c38ed89631c/b6_annotated.mp4",
+      "readyState": 4,
+      "duration": 5,
+      "videoWidth": 720,
+      "videoHeight": 1280,
+      "errorCode": null,
+      "errorDetail": null
+    },
+    "status": [
+      "✅ 分析完成：右侧为标注视频，下方为摘要与时间线下载"
+    ],
+    "console_errors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Response"
+    ],
+    "video_responses": [
+      {
+        "url": "p/gradio/e76e28bff35336ecae1857e8726c55a09b1a07c78dde4d9a1fa24c38ed89631c/b6_annotated.mp4",
+        "status": 206,
+        "type": "video/mp4"
+      },
+      {
+        "url": "p/gradio/9832f51a3d6b4a07f2babac62e5355a962a2a99e5b057f26e6238c6cf9454e7f/b6_annotated.mp4",
+        "status": 206,
+        "type": "video/mp4"
+      }
+    ]
+  },
+  "run2": {
+    "output": {
+      "src": "p/gradio/9832f51a3d6b4a07f2babac62e5355a962a2a99e5b057f26e6238c6cf9454e7f/b6_annotated.mp4",
+      "readyState": 4,
+      "duration": 15,
+      "videoWidth": 720,
+      "videoHeight": 1280,
+      "errorCode": null,
+      "errorDetail": null
+    },
+    "status": [
+      "✅ 分析完成：右侧为标注视频，下方为摘要与时间线下载"
+    ],
+    "console_errors": [],
+    "video_responses": [
+      {
+        "url": "p/gradio/9832f51a3d6b4a07f2babac62e5355a962a2a99e5b057f26e6238c6cf9454e7f/b6_annotated.mp4",
+        "status": 206,
+        "type": "video/mp4"
+      }
+    ]
+  }
+}

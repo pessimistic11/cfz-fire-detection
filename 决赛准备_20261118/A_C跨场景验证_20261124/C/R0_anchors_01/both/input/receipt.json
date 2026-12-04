@@ -1,0 +1,33 @@
+{
+  "status": "ok",
+  "stage": "anchor_input",
+  "adapter": {
+    "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\c_cross_scene.py",
+    "sha256": "bfab2da5709ac374a60e3252d19440ac84945f4be0df181e7baecad86e147555"
+  },
+  "inputs": {
+    "freeze": {
+      "path": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\out\\C_N3规则冻结_20261124.json",
+      "sha256": "21bf71e45c304b110356b92301f44200cf75b99c01246dd46828197dd0c46ccd"
+    },
+    "independent_49": {
+      "path": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\R1_b_handoff_01\\A_C49_recheck.jsonl",
+      "sha256": "20cd4b6f56f518479fb7fa566415031411e8c08d2b2e27f9db2f7707ddeacb07"
+    },
+    "historical_D": {
+      "path": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\R1_b_handoff_01\\A_D284_recheck.jsonl",
+      "sha256": "13cc5cc7f142919b5dadbad0a621e484df6fab1542627f708488da836a403d9b"
+    }
+  },
+  "members": 2,
+  "outputs": {
+    "manifest_blind_20261124.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\R0_anchors_01\\both\\input\\manifest_blind_20261124.jsonl",
+      "sha256": "5bb3eca52350be8a3078cc10104ac00ad616c66e2edffdf7464525ef31234bb9"
+    },
+    "visual.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\R0_anchors_01\\both\\input\\visual.jsonl",
+      "sha256": "5ba5446d1f38bb392a29dfcbacd522da3ab2c50810c0955f023ab86faa8852ba"
+    }
+  }
+}

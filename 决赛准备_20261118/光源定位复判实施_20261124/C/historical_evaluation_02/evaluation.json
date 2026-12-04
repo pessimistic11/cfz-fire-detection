@@ -1,0 +1,4040 @@
+{
+  "metrics": {
+    "visual": {
+      "unweighted": {
+        "tp": 52,
+        "fp": 43,
+        "fn": 5,
+        "tn": 184,
+        "precision": 0.5473684210526316,
+        "recall": 0.9122807017543859,
+        "f1": 0.6842105263157895
+      },
+      "weighted": {
+        "tp": 52.0,
+        "fp": 66.22727272727273,
+        "fn": 5.0,
+        "tn": 671.7727272727273,
+        "precision": 0.4398308342945021,
+        "recall": 0.9122807017543859,
+        "f1": 0.593514915693904
+      },
+      "small_hits": 24,
+      "small_total": 27,
+      "uncertain": 0
+    },
+    "hsv": {
+      "unweighted": {
+        "tp": 52,
+        "fp": 21,
+        "fn": 5,
+        "tn": 206,
+        "precision": 0.7123287671232876,
+        "recall": 0.9122807017543859,
+        "f1": 0.8
+      },
+      "weighted": {
+        "tp": 52.0,
+        "fp": 44.22727272727273,
+        "fn": 5.0,
+        "tn": 693.7727272727273,
+        "precision": 0.5403873405762872,
+        "recall": 0.9122807017543859,
+        "f1": 0.6787303470780184
+      },
+      "small_hits": 24,
+      "small_total": 27,
+      "uncertain": 0
+    },
+    "candidate": {
+      "unweighted": {
+        "tp": 50,
+        "fp": 43,
+        "fn": 7,
+        "tn": 184,
+        "precision": 0.5376344086021505,
+        "recall": 0.8771929824561403,
+        "f1": 0.6666666666666666
+      },
+      "weighted": {
+        "tp": 50.0,
+        "fp": 66.22727272727273,
+        "fn": 7.0,
+        "tn": 671.7727272727273,
+        "precision": 0.4301916308173641,
+        "recall": 0.8771929824561403,
+        "f1": 0.5772763054316452
+      },
+      "small_hits": 22,
+      "small_total": 27,
+      "uncertain": 0
+    }
+  },
+  "breakdown": {
+    "attribution_certainty=None": {
+      "visual": {
+        "unweighted": {
+          "tp": 52,
+          "fp": 0,
+          "fn": 5,
+          "tn": 184,
+          "precision": 1.0,
+          "recall": 0.9122807017543859,
+          "f1": 0.9541284403669725
+        },
+        "weighted": {
+          "tp": 52.0,
+          "fp": 0,
+          "fn": 5.0,
+          "tn": 671.7727272727273,
+          "precision": 1.0,
+          "recall": 0.9122807017543859,
+          "f1": 0.9541284403669725
+        },
+        "small_hits": 24,
+        "small_total": 27,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 52,
+          "fp": 0,
+          "fn": 5,
+          "tn": 184,
+          "precision": 1.0,
+          "recall": 0.9122807017543859,
+          "f1": 0.9541284403669725
+        },
+        "weighted": {
+          "tp": 52.0,
+          "fp": 0,
+          "fn": 5.0,
+          "tn": 671.7727272727273,
+          "precision": 1.0,
+          "recall": 0.9122807017543859,
+          "f1": 0.9541284403669725
+        },
+        "small_hits": 24,
+        "small_total": 27,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 50,
+          "fp": 0,
+          "fn": 7,
+          "tn": 184,
+          "precision": 1.0,
+          "recall": 0.8771929824561403,
+          "f1": 0.9345794392523364
+        },
+        "weighted": {
+          "tp": 50.0,
+          "fp": 0,
+          "fn": 7.0,
+          "tn": 671.7727272727273,
+          "precision": 1.0,
+          "recall": 0.8771929824561403,
+          "f1": 0.9345794392523364
+        },
+        "small_hits": 22,
+        "small_total": 27,
+        "uncertain": 0
+      }
+    },
+    "attribution_certainty=不确定": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 30,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 37.74242424242424,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 12,
+          "fn": 0,
+          "tn": 18,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 19.742424242424242,
+          "fn": 0,
+          "tn": 18.0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 30,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 37.74242424242424,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "attribution_certainty=较明确": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 13,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 28.484848484848484,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 9,
+          "fn": 0,
+          "tn": 4,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 24.484848484848484,
+          "fn": 0,
+          "tn": 4.0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 13,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 28.484848484848484,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "color_group=低色度": {
+      "visual": {
+        "unweighted": {
+          "tp": 32,
+          "fp": 9,
+          "fn": 2,
+          "tn": 51,
+          "precision": 0.7804878048780488,
+          "recall": 0.9411764705882353,
+          "f1": 0.8533333333333334
+        },
+        "weighted": {
+          "tp": 32.0,
+          "fp": 32.22727272727273,
+          "fn": 2.0,
+          "tn": 213.5909090909091,
+          "precision": 0.4982307147912243,
+          "recall": 0.9411764705882353,
+          "f1": 0.6515502082369273
+        },
+        "small_hits": 18,
+        "small_total": 19,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 32,
+          "fp": 9,
+          "fn": 2,
+          "tn": 51,
+          "precision": 0.7804878048780488,
+          "recall": 0.9411764705882353,
+          "f1": 0.8533333333333334
+        },
+        "weighted": {
+          "tp": 32.0,
+          "fp": 32.22727272727273,
+          "fn": 2.0,
+          "tn": 213.5909090909091,
+          "precision": 0.4982307147912243,
+          "recall": 0.9411764705882353,
+          "f1": 0.6515502082369273
+        },
+        "small_hits": 18,
+        "small_total": 19,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 30,
+          "fp": 9,
+          "fn": 4,
+          "tn": 51,
+          "precision": 0.7692307692307693,
+          "recall": 0.8823529411764706,
+          "f1": 0.821917808219178
+        },
+        "weighted": {
+          "tp": 30.0,
+          "fp": 32.22727272727273,
+          "fn": 4.0,
+          "tn": 213.5909090909091,
+          "precision": 0.4821037253469686,
+          "recall": 0.8823529411764706,
+          "f1": 0.6235238545111006
+        },
+        "small_hits": 16,
+        "small_total": 19,
+        "uncertain": 0
+      }
+    },
+    "color_group=明显彩色": {
+      "visual": {
+        "unweighted": {
+          "tp": 20,
+          "fp": 12,
+          "fn": 2,
+          "tn": 36,
+          "precision": 0.625,
+          "recall": 0.9090909090909091,
+          "f1": 0.7407407407407407
+        },
+        "weighted": {
+          "tp": 20.0,
+          "fp": 12.0,
+          "fn": 2.0,
+          "tn": 183.1060606060606,
+          "precision": 0.625,
+          "recall": 0.9090909090909091,
+          "f1": 0.7407407407407407
+        },
+        "small_hits": 6,
+        "small_total": 8,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 20,
+          "fp": 12,
+          "fn": 2,
+          "tn": 36,
+          "precision": 0.625,
+          "recall": 0.9090909090909091,
+          "f1": 0.7407407407407407
+        },
+        "weighted": {
+          "tp": 20.0,
+          "fp": 12.0,
+          "fn": 2.0,
+          "tn": 183.1060606060606,
+          "precision": 0.625,
+          "recall": 0.9090909090909091,
+          "f1": 0.7407407407407407
+        },
+        "small_hits": 6,
+        "small_total": 8,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 20,
+          "fp": 12,
+          "fn": 2,
+          "tn": 36,
+          "precision": 0.625,
+          "recall": 0.9090909090909091,
+          "f1": 0.7407407407407407
+        },
+        "weighted": {
+          "tp": 20.0,
+          "fp": 12.0,
+          "fn": 2.0,
+          "tn": 183.1060606060606,
+          "precision": 0.625,
+          "recall": 0.9090909090909091,
+          "f1": 0.7407407407407407
+        },
+        "small_hits": 6,
+        "small_total": 8,
+        "uncertain": 0
+      }
+    },
+    "color_group=近灰度": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 22,
+          "fn": 1,
+          "tn": 97,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 22.0,
+          "fn": 1.0,
+          "tn": 275.07575757575756,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 119,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1.0,
+          "tn": 297.07575757575756,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 22,
+          "fn": 1,
+          "tn": 97,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 22.0,
+          "fn": 1.0,
+          "tn": 275.07575757575756,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "dataset=None": {
+      "visual": {
+        "unweighted": {
+          "tp": 52,
+          "fp": 43,
+          "fn": 5,
+          "tn": 184,
+          "precision": 0.5473684210526316,
+          "recall": 0.9122807017543859,
+          "f1": 0.6842105263157895
+        },
+        "weighted": {
+          "tp": 52.0,
+          "fp": 66.22727272727273,
+          "fn": 5.0,
+          "tn": 671.7727272727273,
+          "precision": 0.4398308342945021,
+          "recall": 0.9122807017543859,
+          "f1": 0.593514915693904
+        },
+        "small_hits": 24,
+        "small_total": 27,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 52,
+          "fp": 21,
+          "fn": 5,
+          "tn": 206,
+          "precision": 0.7123287671232876,
+          "recall": 0.9122807017543859,
+          "f1": 0.8
+        },
+        "weighted": {
+          "tp": 52.0,
+          "fp": 44.22727272727273,
+          "fn": 5.0,
+          "tn": 693.7727272727273,
+          "precision": 0.5403873405762872,
+          "recall": 0.9122807017543859,
+          "f1": 0.6787303470780184
+        },
+        "small_hits": 24,
+        "small_total": 27,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 50,
+          "fp": 43,
+          "fn": 7,
+          "tn": 184,
+          "precision": 0.5376344086021505,
+          "recall": 0.8771929824561403,
+          "f1": 0.6666666666666666
+        },
+        "weighted": {
+          "tp": 50.0,
+          "fp": 66.22727272727273,
+          "fn": 7.0,
+          "tn": 671.7727272727273,
+          "precision": 0.4301916308173641,
+          "recall": 0.8771929824561403,
+          "f1": 0.5772763054316452
+        },
+        "small_hits": 22,
+        "small_total": 27,
+        "uncertain": 0
+      }
+    },
+    "fire_with_heater=None": {
+      "visual": {
+        "unweighted": {
+          "tp": 52,
+          "fp": 43,
+          "fn": 5,
+          "tn": 184,
+          "precision": 0.5473684210526316,
+          "recall": 0.9122807017543859,
+          "f1": 0.6842105263157895
+        },
+        "weighted": {
+          "tp": 52.0,
+          "fp": 66.22727272727273,
+          "fn": 5.0,
+          "tn": 671.7727272727273,
+          "precision": 0.4398308342945021,
+          "recall": 0.9122807017543859,
+          "f1": 0.593514915693904
+        },
+        "small_hits": 24,
+        "small_total": 27,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 52,
+          "fp": 21,
+          "fn": 5,
+          "tn": 206,
+          "precision": 0.7123287671232876,
+          "recall": 0.9122807017543859,
+          "f1": 0.8
+        },
+        "weighted": {
+          "tp": 52.0,
+          "fp": 44.22727272727273,
+          "fn": 5.0,
+          "tn": 693.7727272727273,
+          "precision": 0.5403873405762872,
+          "recall": 0.9122807017543859,
+          "f1": 0.6787303470780184
+        },
+        "small_hits": 24,
+        "small_total": 27,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 50,
+          "fp": 43,
+          "fn": 7,
+          "tn": 184,
+          "precision": 0.5376344086021505,
+          "recall": 0.8771929824561403,
+          "f1": 0.6666666666666666
+        },
+        "weighted": {
+          "tp": 50.0,
+          "fp": 66.22727272727273,
+          "fn": 7.0,
+          "tn": 671.7727272727273,
+          "precision": 0.4301916308173641,
+          "recall": 0.8771929824561403,
+          "f1": 0.5772763054316452
+        },
+        "small_hits": 22,
+        "small_total": 27,
+        "uncertain": 0
+      }
+    },
+    "fire_with_light=None": {
+      "visual": {
+        "unweighted": {
+          "tp": 52,
+          "fp": 43,
+          "fn": 5,
+          "tn": 184,
+          "precision": 0.5473684210526316,
+          "recall": 0.9122807017543859,
+          "f1": 0.6842105263157895
+        },
+        "weighted": {
+          "tp": 52.0,
+          "fp": 66.22727272727273,
+          "fn": 5.0,
+          "tn": 671.7727272727273,
+          "precision": 0.4398308342945021,
+          "recall": 0.9122807017543859,
+          "f1": 0.593514915693904
+        },
+        "small_hits": 24,
+        "small_total": 27,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 52,
+          "fp": 21,
+          "fn": 5,
+          "tn": 206,
+          "precision": 0.7123287671232876,
+          "recall": 0.9122807017543859,
+          "f1": 0.8
+        },
+        "weighted": {
+          "tp": 52.0,
+          "fp": 44.22727272727273,
+          "fn": 5.0,
+          "tn": 693.7727272727273,
+          "precision": 0.5403873405762872,
+          "recall": 0.9122807017543859,
+          "f1": 0.6787303470780184
+        },
+        "small_hits": 24,
+        "small_total": 27,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 50,
+          "fp": 43,
+          "fn": 7,
+          "tn": 184,
+          "precision": 0.5376344086021505,
+          "recall": 0.8771929824561403,
+          "f1": 0.6666666666666666
+        },
+        "weighted": {
+          "tp": 50.0,
+          "fp": 66.22727272727273,
+          "fn": 7.0,
+          "tn": 671.7727272727273,
+          "precision": 0.4301916308173641,
+          "recall": 0.8771929824561403,
+          "f1": 0.5772763054316452
+        },
+        "small_hits": 22,
+        "small_total": 27,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=None": {
+      "visual": {
+        "unweighted": {
+          "tp": 52,
+          "fp": 0,
+          "fn": 5,
+          "tn": 184,
+          "precision": 1.0,
+          "recall": 0.9122807017543859,
+          "f1": 0.9541284403669725
+        },
+        "weighted": {
+          "tp": 52.0,
+          "fp": 0,
+          "fn": 5.0,
+          "tn": 671.7727272727273,
+          "precision": 1.0,
+          "recall": 0.9122807017543859,
+          "f1": 0.9541284403669725
+        },
+        "small_hits": 24,
+        "small_total": 27,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 52,
+          "fp": 0,
+          "fn": 5,
+          "tn": 184,
+          "precision": 1.0,
+          "recall": 0.9122807017543859,
+          "f1": 0.9541284403669725
+        },
+        "weighted": {
+          "tp": 52.0,
+          "fp": 0,
+          "fn": 5.0,
+          "tn": 671.7727272727273,
+          "precision": 1.0,
+          "recall": 0.9122807017543859,
+          "f1": 0.9541284403669725
+        },
+        "small_hits": 24,
+        "small_total": 27,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 50,
+          "fp": 0,
+          "fn": 7,
+          "tn": 184,
+          "precision": 1.0,
+          "recall": 0.8771929824561403,
+          "f1": 0.9345794392523364
+        },
+        "weighted": {
+          "tp": 50.0,
+          "fp": 0,
+          "fn": 7.0,
+          "tn": 671.7727272727273,
+          "precision": 1.0,
+          "recall": 0.8771929824561403,
+          "f1": 0.9345794392523364
+        },
+        "small_hits": 22,
+        "small_total": 27,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=作业喷炬或高温工件": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=图像大片品红污染": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=地面火焰状亮点": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=多处高位亮点": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=夜间大型彩色亮团": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=大窗光与背光地面": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 8.742424242424242,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 8.742424242424242,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 8.742424242424242,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=室内多点照明": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=室内小亮点": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=室内局部反光": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=室外路灯和地面亮点": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=局部工位橙亮点": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=工业照明和红色杂物": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=工位局部亮斑": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=工位表面反光": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=店面窗光": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=彩色装饰": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=手持发光与烟状区": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=手旁火焰状亮点": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=手边橙白高亮": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 8.742424242424242,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 8.742424242424242,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 8.742424242424242,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=护栏邻近亮点": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=树丛小亮点": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=楼体照明及橙亮点": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=橙色树丛发光": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=正对镜头眩光": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=灯与长亮带": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=窗光与局部高温样亮点": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=窗光和工业物体": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 8.742424242424242,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 8.742424242424242,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 8.742424242424242,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=窗边火焰状亮点": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=设备灯或作业光": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=车库照明及反射": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=车间工位高亮": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=近处细长白光": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=近镜过曝亮团": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 2.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 2.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=近镜饱和亮形": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 2.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 2.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 2.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=道路公园照明": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=门口入射光与地面反光": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=门边眩光与手边橙亮点": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=随身亮点": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=顶部亮斑": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=高位灯状亮点": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "light_attribution=高位眩光": {
+      "visual": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1.0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "weighted": {
+          "tp": 0,
+          "fp": 1.0,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "small_hits": 0,
+        "small_total": 0,
+        "uncertain": 0
+      }
+    },
+    "natural_bw_or_ir=None": {
+      "visual": {
+        "unweighted": {
+          "tp": 52,
+          "fp": 43,
+          "fn": 5,
+          "tn": 184,
+          "precision": 0.5473684210526316,
+          "recall": 0.9122807017543859,
+          "f1": 0.6842105263157895
+        },
+        "weighted": {
+          "tp": 52.0,
+          "fp": 66.22727272727273,
+          "fn": 5.0,
+          "tn": 671.7727272727273,
+          "precision": 0.4398308342945021,
+          "recall": 0.9122807017543859,
+          "f1": 0.593514915693904
+        },
+        "small_hits": 24,
+        "small_total": 27,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 52,
+          "fp": 21,
+          "fn": 5,
+          "tn": 206,
+          "precision": 0.7123287671232876,
+          "recall": 0.9122807017543859,
+          "f1": 0.8
+        },
+        "weighted": {
+          "tp": 52.0,
+          "fp": 44.22727272727273,
+          "fn": 5.0,
+          "tn": 693.7727272727273,
+          "precision": 0.5403873405762872,
+          "recall": 0.9122807017543859,
+          "f1": 0.6787303470780184
+        },
+        "small_hits": 24,
+        "small_total": 27,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 50,
+          "fp": 43,
+          "fn": 7,
+          "tn": 184,
+          "precision": 0.5376344086021505,
+          "recall": 0.8771929824561403,
+          "f1": 0.6666666666666666
+        },
+        "weighted": {
+          "tp": 50.0,
+          "fp": 66.22727272727273,
+          "fn": 7.0,
+          "tn": 671.7727272727273,
+          "precision": 0.4301916308173641,
+          "recall": 0.8771929824561403,
+          "f1": 0.5772763054316452
+        },
+        "small_hits": 22,
+        "small_total": 27,
+        "uncertain": 0
+      }
+    },
+    "overexposed_flame_visual=None": {
+      "visual": {
+        "unweighted": {
+          "tp": 52,
+          "fp": 43,
+          "fn": 5,
+          "tn": 184,
+          "precision": 0.5473684210526316,
+          "recall": 0.9122807017543859,
+          "f1": 0.6842105263157895
+        },
+        "weighted": {
+          "tp": 52.0,
+          "fp": 66.22727272727273,
+          "fn": 5.0,
+          "tn": 671.7727272727273,
+          "precision": 0.4398308342945021,
+          "recall": 0.9122807017543859,
+          "f1": 0.593514915693904
+        },
+        "small_hits": 24,
+        "small_total": 27,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 52,
+          "fp": 21,
+          "fn": 5,
+          "tn": 206,
+          "precision": 0.7123287671232876,
+          "recall": 0.9122807017543859,
+          "f1": 0.8
+        },
+        "weighted": {
+          "tp": 52.0,
+          "fp": 44.22727272727273,
+          "fn": 5.0,
+          "tn": 693.7727272727273,
+          "precision": 0.5403873405762872,
+          "recall": 0.9122807017543859,
+          "f1": 0.6787303470780184
+        },
+        "small_hits": 24,
+        "small_total": 27,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 50,
+          "fp": 43,
+          "fn": 7,
+          "tn": 184,
+          "precision": 0.5376344086021505,
+          "recall": 0.8771929824561403,
+          "f1": 0.6666666666666666
+        },
+        "weighted": {
+          "tp": 50.0,
+          "fp": 66.22727272727273,
+          "fn": 7.0,
+          "tn": 671.7727272727273,
+          "precision": 0.4301916308173641,
+          "recall": 0.8771929824561403,
+          "f1": 0.5772763054316452
+        },
+        "small_hits": 22,
+        "small_total": 27,
+        "uncertain": 0
+      }
+    },
+    "source_group=historical_D_camera_unknown": {
+      "visual": {
+        "unweighted": {
+          "tp": 52,
+          "fp": 43,
+          "fn": 5,
+          "tn": 184,
+          "precision": 0.5473684210526316,
+          "recall": 0.9122807017543859,
+          "f1": 0.6842105263157895
+        },
+        "weighted": {
+          "tp": 52.0,
+          "fp": 66.22727272727273,
+          "fn": 5.0,
+          "tn": 671.7727272727273,
+          "precision": 0.4398308342945021,
+          "recall": 0.9122807017543859,
+          "f1": 0.593514915693904
+        },
+        "small_hits": 24,
+        "small_total": 27,
+        "uncertain": 0
+      },
+      "hsv": {
+        "unweighted": {
+          "tp": 52,
+          "fp": 21,
+          "fn": 5,
+          "tn": 206,
+          "precision": 0.7123287671232876,
+          "recall": 0.9122807017543859,
+          "f1": 0.8
+        },
+        "weighted": {
+          "tp": 52.0,
+          "fp": 44.22727272727273,
+          "fn": 5.0,
+          "tn": 693.7727272727273,
+          "precision": 0.5403873405762872,
+          "recall": 0.9122807017543859,
+          "f1": 0.6787303470780184
+        },
+        "small_hits": 24,
+        "small_total": 27,
+        "uncertain": 0
+      },
+      "candidate": {
+        "unweighted": {
+          "tp": 50,
+          "fp": 43,
+          "fn": 7,
+          "tn": 184,
+          "precision": 0.5376344086021505,
+          "recall": 0.8771929824561403,
+          "f1": 0.6666666666666666
+        },
+        "weighted": {
+          "tp": 50.0,
+          "fp": 66.22727272727273,
+          "fn": 7.0,
+          "tn": 671.7727272727273,
+          "precision": 0.4301916308173641,
+          "recall": 0.8771929824561403,
+          "f1": 0.5772763054316452
+        },
+        "small_hits": 22,
+        "small_total": 27,
+        "uncertain": 0
+      }
+    }
+  },
+  "old_blocked_fp_total": 22,
+  "old_blocked_fp_still_suppressed": [],
+  "old_blocked_fp_p_ge_0_99": [
+    {
+      "image_id": "D053",
+      "candidate": 1,
+      "reasons": [
+        "detector_flame",
+        "unmatched_bright_component",
+        "high_score_view_separate_from_matched_light"
+      ]
+    },
+    {
+      "image_id": "D059",
+      "candidate": 1,
+      "reasons": [
+        "unmatched_bright_component",
+        "high_score_view_separate_from_matched_light"
+      ]
+    },
+    {
+      "image_id": "D414",
+      "candidate": 1,
+      "reasons": [
+        "too_many_significant_components"
+      ]
+    },
+    {
+      "image_id": "D424",
+      "candidate": 1,
+      "reasons": [
+        "detector_flame",
+        "unmatched_bright_component",
+        "high_score_view_separate_from_matched_light"
+      ]
+    },
+    {
+      "image_id": "D454",
+      "candidate": 1,
+      "reasons": [
+        "unmatched_bright_component",
+        "high_score_view_separate_from_matched_light"
+      ]
+    },
+    {
+      "image_id": "D489",
+      "candidate": 1,
+      "reasons": [
+        "unmatched_bright_component",
+        "high_score_view_separate_from_matched_light"
+      ]
+    },
+    {
+      "image_id": "D540",
+      "candidate": 1,
+      "reasons": [
+        "detector_flame",
+        "unmatched_bright_component",
+        "high_score_view_separate_from_matched_light"
+      ]
+    },
+    {
+      "image_id": "D576",
+      "candidate": 1,
+      "reasons": [
+        "detector_flame"
+      ]
+    },
+    {
+      "image_id": "D621",
+      "candidate": 1,
+      "reasons": [
+        "detector_flame",
+        "unmatched_bright_component",
+        "high_score_view_separate_from_matched_light"
+      ]
+    },
+    {
+      "image_id": "D641",
+      "candidate": 1,
+      "reasons": [
+        "too_many_significant_components"
+      ]
+    },
+    {
+      "image_id": "D675",
+      "candidate": 1,
+      "reasons": [
+        "detector_flame",
+        "unmatched_bright_component",
+        "high_score_view_separate_from_matched_light"
+      ]
+    },
+    {
+      "image_id": "D701",
+      "candidate": 1,
+      "reasons": [
+        "too_many_significant_components"
+      ]
+    }
+  ],
+  "old_remaining_fp_total": 21,
+  "old_remaining_fp_now_suppressed": [],
+  "additional_true_fire_missed_vs_hsv": [
+    "D319",
+    "D514"
+  ],
+  "additional_small_fire_missed_vs_hsv": [
+    "D319",
+    "D514"
+  ],
+  "additional_true_fire_missed_vs_visual": [
+    "D319",
+    "D514"
+  ],
+  "frozen_detection_fp_eligible_ignoring_flame_only": [
+    "D411",
+    "D448",
+    "D558",
+    "D576",
+    "D724"
+  ],
+  "below_visual_threshold_fire": [
+    "D021",
+    "D028",
+    "D032",
+    "D462",
+    "D768"
+  ],
+  "overlays": 50,
+  "control_example_overlays": []
+}

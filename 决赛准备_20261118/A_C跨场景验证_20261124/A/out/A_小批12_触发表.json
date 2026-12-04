@@ -1,0 +1,247 @@
+{
+  "script": "a38_final_trigger_table_20261124.py",
+  "model_forwards": 1,
+  "note": "rebuilt from the single forward cache in A_小批12_基础缓存.jsonl; no second forward, no compression",
+  "rule": {
+    "trigger_p_min": 0.9,
+    "low_chroma_fraction_min": 0.98
+  },
+  "cache_sha256": "bb23758ee72803b935b846d643e287fc505e60512b10babf5db1c98be6fd3805",
+  "labels_sha256": "f4ea4dc5e9196e59c266a3b89318cac81298ea3b5f44368b563400143be895c2",
+  "summary": {
+    "batch_images": 10,
+    "triggered_total": 5,
+    "triggered_light_false_positive": 0,
+    "triggered_grey_true_fire": 5,
+    "triggered_small_fire": 5,
+    "triggered_fire_with_lit_light": 0,
+    "triggered_independent_cameras": [
+      "Point A/Tau",
+      "Point B/Tau",
+      "Point C/Tau",
+      "Point D/Tau",
+      "Point F/Tau"
+    ],
+    "triggered_independent_camera_count": 5,
+    "triggered_independent_events": [
+      "FLAME-T-prescribed-burn"
+    ],
+    "triggered_independent_event_count": 1,
+    "trigger_reasons": {
+      "p_below_0.90": 4,
+      "triggered": 5,
+      "low_chroma_below_0.98": 1
+    },
+    "non_triggered_by_category": {
+      "light_no_fire": {
+        "members": 4,
+        "triggered": 0,
+        "detail": [
+          {
+            "image_id": "M01",
+            "p": 0.003273,
+            "low_chroma_fraction": 0.896243,
+            "reason": "p_below_0.90"
+          },
+          {
+            "image_id": "M02",
+            "p": 0.003273,
+            "low_chroma_fraction": 0.786526,
+            "reason": "p_below_0.90"
+          },
+          {
+            "image_id": "M03",
+            "p": 0.003273,
+            "low_chroma_fraction": 0.730526,
+            "reason": "p_below_0.90"
+          },
+          {
+            "image_id": "M04",
+            "p": 0.003273,
+            "low_chroma_fraction": 0.753594,
+            "reason": "p_below_0.90"
+          }
+        ]
+      },
+      "grey_true_fire": {
+        "members": 5,
+        "triggered": 5,
+        "detail": []
+      },
+      "fire_with_lit_light": {
+        "members": 1,
+        "triggered": 0,
+        "detail": [
+          {
+            "image_id": "M10",
+            "p": 0.99859,
+            "low_chroma_fraction": 0.347411,
+            "reason": "low_chroma_below_0.98"
+          }
+        ]
+      }
+    }
+  },
+  "rows": [
+    {
+      "image_id": "M01",
+      "member_role": "new_light_source",
+      "dataset": "NIRPed",
+      "event": "NIRPed-20200401",
+      "camera": "NIRPed vehicle camera, 20200401 night",
+      "imaging": "real_near_infrared",
+      "fire_label": 0,
+      "small_fire_label": 0,
+      "fire_with_lit_light": false,
+      "p_original": 0.0032730649706716308,
+      "low_chroma_fraction": 0.896243,
+      "baseline_prediction_at_0.55": 0,
+      "triggered": 0,
+      "trigger_reason": "p_below_0.90"
+    },
+    {
+      "image_id": "M02",
+      "member_role": "new_light_source",
+      "dataset": "NIRPed",
+      "event": "NIRPed-20200401",
+      "camera": "NIRPed vehicle camera, 20200401 night",
+      "imaging": "real_near_infrared",
+      "fire_label": 0,
+      "small_fire_label": 0,
+      "fire_with_lit_light": false,
+      "p_original": 0.0032730649706716308,
+      "low_chroma_fraction": 0.786526,
+      "baseline_prediction_at_0.55": 0,
+      "triggered": 0,
+      "trigger_reason": "p_below_0.90"
+    },
+    {
+      "image_id": "M03",
+      "member_role": "reference_reused_light_source",
+      "dataset": "NIRPed",
+      "event": "NIRPed-20200624",
+      "camera": "NIRPed vehicle camera, 20200624 night",
+      "imaging": "real_near_infrared",
+      "fire_label": 0,
+      "small_fire_label": 0,
+      "fire_with_lit_light": false,
+      "p_original": 0.0032730649706716308,
+      "low_chroma_fraction": 0.730526,
+      "baseline_prediction_at_0.55": 0,
+      "triggered": 0,
+      "trigger_reason": "p_below_0.90"
+    },
+    {
+      "image_id": "M04",
+      "member_role": "reference_reused_light_source",
+      "dataset": "NIRPed",
+      "event": "NIRPed-20210310",
+      "camera": "NIRPed vehicle camera, 20210310 night",
+      "imaging": "real_near_infrared",
+      "fire_label": 0,
+      "small_fire_label": 0,
+      "fire_with_lit_light": false,
+      "p_original": 0.0032730649706716308,
+      "low_chroma_fraction": 0.753594,
+      "baseline_prediction_at_0.55": 0,
+      "triggered": 0,
+      "trigger_reason": "p_below_0.90"
+    },
+    {
+      "image_id": "M05",
+      "member_role": "c_confirmed_reference",
+      "dataset": "FLAME-T",
+      "event": "FLAME-T-prescribed-burn",
+      "camera": "Point F/Tau",
+      "imaging": "real_grey_thermal",
+      "fire_label": 1,
+      "small_fire_label": 1,
+      "fire_with_lit_light": false,
+      "p_original": 0.9294404038127071,
+      "low_chroma_fraction": 1.0,
+      "baseline_prediction_at_0.55": 1,
+      "triggered": 1,
+      "trigger_reason": "triggered"
+    },
+    {
+      "image_id": "M06",
+      "member_role": "c_confirmed_reference",
+      "dataset": "FLAME-T",
+      "event": "FLAME-T-prescribed-burn",
+      "camera": "Point A/Tau",
+      "imaging": "real_grey_thermal",
+      "fire_label": 1,
+      "small_fire_label": 1,
+      "fire_with_lit_light": false,
+      "p_original": 0.9983515170581486,
+      "low_chroma_fraction": 1.0,
+      "baseline_prediction_at_0.55": 1,
+      "triggered": 1,
+      "trigger_reason": "triggered"
+    },
+    {
+      "image_id": "M07",
+      "member_role": "c_confirmed_reference",
+      "dataset": "FLAME-T",
+      "event": "FLAME-T-prescribed-burn",
+      "camera": "Point D/Tau",
+      "imaging": "real_grey_thermal",
+      "fire_label": 1,
+      "small_fire_label": 1,
+      "fire_with_lit_light": false,
+      "p_original": 0.998451238905712,
+      "low_chroma_fraction": 1.0,
+      "baseline_prediction_at_0.55": 1,
+      "triggered": 1,
+      "trigger_reason": "triggered"
+    },
+    {
+      "image_id": "M08",
+      "member_role": "c_confirmed_reference",
+      "dataset": "FLAME-T",
+      "event": "FLAME-T-prescribed-burn",
+      "camera": "Point B/Tau",
+      "imaging": "real_grey_thermal",
+      "fire_label": 1,
+      "small_fire_label": 1,
+      "fire_with_lit_light": false,
+      "p_original": 0.9955316157335089,
+      "low_chroma_fraction": 1.0,
+      "baseline_prediction_at_0.55": 1,
+      "triggered": 1,
+      "trigger_reason": "triggered"
+    },
+    {
+      "image_id": "M09",
+      "member_role": "c_confirmed_reference",
+      "dataset": "FLAME-T",
+      "event": "FLAME-T-prescribed-burn",
+      "camera": "Point C/Tau",
+      "imaging": "real_grey_thermal",
+      "fire_label": 1,
+      "small_fire_label": 1,
+      "fire_with_lit_light": false,
+      "p_original": 0.997748152720497,
+      "low_chroma_fraction": 1.0,
+      "baseline_prediction_at_0.55": 1,
+      "triggered": 1,
+      "trigger_reason": "triggered"
+    },
+    {
+      "image_id": "M10",
+      "member_role": "c_confirmed_reference",
+      "dataset": "FIRESENSE",
+      "event": "FIRESENSE-posVideo2.871",
+      "camera": "posVideo2.871",
+      "imaging": "visible_colour",
+      "fire_label": 1,
+      "small_fire_label": 0,
+      "fire_with_lit_light": true,
+      "p_original": 0.9985896415033819,
+      "low_chroma_fraction": 0.347411,
+      "baseline_prediction_at_0.55": 1,
+      "triggered": 0,
+      "trigger_reason": "low_chroma_below_0.98"
+    }
+  ]
+}

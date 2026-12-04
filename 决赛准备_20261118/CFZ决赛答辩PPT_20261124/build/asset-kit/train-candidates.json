@@ -1,0 +1,340 @@
+[
+  {
+    "height": 720,
+    "width": 1280,
+    "id": 2,
+    "file_name": "20250526_firesmoke_01294.jpg",
+    "boxes": [
+      [
+        699.603515625,
+        355.7843322753906,
+        42.6678466796875,
+        40.8463134765625
+      ]
+    ],
+    "label": 1,
+    "area_ratio": 0.001891085330781708,
+    "category": "small"
+  },
+  {
+    "height": 1080,
+    "width": 1920,
+    "id": 4,
+    "file_name": "20260116_fs_sjt_00356.jpg",
+    "boxes": [
+      [
+        793,
+        337,
+        95,
+        71
+      ]
+    ],
+    "label": 1,
+    "area_ratio": 0.0032527970679012345,
+    "category": "small"
+  },
+  {
+    "height": 1080,
+    "width": 1920,
+    "id": 5,
+    "file_name": "20260320_sjt_fs_1950.jpg",
+    "boxes": [
+      [
+        1044.042553191489,
+        128.7234042553191,
+        55.851063829787336,
+        117.0212765957447
+      ]
+    ],
+    "label": 1,
+    "area_ratio": 0.0031518917769059298,
+    "category": "small"
+  },
+  {
+    "height": 1080,
+    "width": 1920,
+    "id": 8,
+    "file_name": "20260320_sjt_fs_1398.jpg",
+    "boxes": [
+      [
+        705.3138427734375,
+        302.98895263671875,
+        116.8172607421875,
+        141.07791137695312
+      ]
+    ],
+    "label": 1,
+    "area_ratio": 0.007947692495314792,
+    "category": "small"
+  },
+  {
+    "height": 1080,
+    "width": 1920,
+    "id": 23,
+    "file_name": "20260116_fs_sjt_00089.jpg",
+    "boxes": [
+      [
+        1304,
+        607,
+        68,
+        53
+      ]
+    ],
+    "label": 1,
+    "area_ratio": 0.00173804012345679,
+    "category": "small"
+  },
+  {
+    "height": 1080,
+    "width": 1920,
+    "id": 49,
+    "file_name": "raw_fire_relabel_dp_20669.jpg",
+    "boxes": [
+      [
+        578.0,
+        496.0,
+        70.0,
+        70.0
+      ]
+    ],
+    "label": 1,
+    "area_ratio": 0.00236304012345679,
+    "category": "small"
+  },
+  {
+    "height": 1536,
+    "width": 2048,
+    "id": 54,
+    "file_name": "raw_fire_relabel_dp_20594.jpg",
+    "boxes": [
+      [
+        1002.0014080000001,
+        699.000576,
+        61.99910399999999,
+        95.00006399999995
+      ]
+    ],
+    "label": 1,
+    "area_ratio": 0.0018723547769999987,
+    "category": "small"
+  },
+  {
+    "height": 720,
+    "width": 1280,
+    "id": 89,
+    "file_name": "20250526_firesmoke_01089.jpg",
+    "boxes": [
+      [
+        665.7565307617188,
+        513.4115600585938,
+        35.3486328125,
+        41.1646728515625
+      ]
+    ],
+    "label": 1,
+    "area_ratio": 0.0015789007220882922,
+    "category": "small"
+  },
+  {
+    "height": 1080,
+    "width": 1920,
+    "id": 10,
+    "file_name": "20260116_fs_sjt_00687.jpg",
+    "boxes": [
+      [
+        456,
+        33,
+        310,
+        383
+      ]
+    ],
+    "label": 1,
+    "area_ratio": 0.05725790895061728,
+    "category": "clear"
+  },
+  {
+    "height": 1080,
+    "width": 1920,
+    "id": 34,
+    "file_name": "raw_fire_relabel_dp_20330.jpg",
+    "boxes": [
+      [
+        592.0,
+        167.00000000000006,
+        432.0,
+        588.0
+      ]
+    ],
+    "label": 1,
+    "area_ratio": 0.1225,
+    "category": "clear"
+  },
+  {
+    "height": 1080,
+    "width": 1920,
+    "id": 59,
+    "file_name": "20260116_fs_sjt_00230.jpg",
+    "boxes": [
+      [
+        770,
+        276,
+        366,
+        263
+      ]
+    ],
+    "label": 1,
+    "area_ratio": 0.04642071759259259,
+    "category": "clear"
+  },
+  {
+    "height": 480,
+    "width": 852,
+    "id": 66,
+    "file_name": "raw_fire_relabel_dp_20515.jpg",
+    "boxes": [
+      [
+        220.41340782122901,
+        416.81564245810057,
+        326.0276949608939,
+        63.18435754189943
+      ]
+    ],
+    "label": 1,
+    "area_ratio": 0.0503713088002994,
+    "category": "clear"
+  },
+  {
+    "height": 720,
+    "width": 1280,
+    "id": 184,
+    "file_name": "20250526_firesmoke_01306.jpg",
+    "boxes": [
+      [
+        948.345703125,
+        175.75808715820312,
+        135.3760986328125,
+        294.8291015625
+      ]
+    ],
+    "label": 1,
+    "area_ratio": 0.043308174406411125,
+    "category": "clear"
+  },
+  {
+    "height": 720,
+    "width": 1280,
+    "id": 206,
+    "file_name": "20250526_firesmoke_00409.jpg",
+    "boxes": [
+      [
+        476.8995361328125,
+        131.60987854003906,
+        331.1419677734375,
+        426.6501922607422
+      ]
+    ],
+    "label": 1,
+    "area_ratio": 0.15330054710952432,
+    "category": "clear"
+  },
+  {
+    "height": 720,
+    "width": 1280,
+    "id": 1,
+    "file_name": "20250526_firesmoke_00038.jpg",
+    "boxes": [],
+    "label": 0,
+    "area_ratio": 0.0,
+    "category": "negative"
+  },
+  {
+    "height": 1440,
+    "width": 2560,
+    "id": 6,
+    "file_name": "raw_fire_relabel_dp_20474.jpg",
+    "boxes": [],
+    "label": 0,
+    "area_ratio": 0.0,
+    "category": "negative"
+  },
+  {
+    "height": 1080,
+    "width": 1920,
+    "id": 12,
+    "file_name": "raw_fire_relabel_dp_20391.jpg",
+    "boxes": [],
+    "label": 0,
+    "area_ratio": 0.0,
+    "category": "negative"
+  },
+  {
+    "height": 1080,
+    "width": 1920,
+    "id": 13,
+    "file_name": "20260116_fs_sjt_00561.jpg",
+    "boxes": [],
+    "label": 0,
+    "area_ratio": 0.0,
+    "category": "negative"
+  },
+  {
+    "height": 1080,
+    "width": 1920,
+    "id": 14,
+    "file_name": "20260320_sjt_fs_1555.jpg",
+    "boxes": [],
+    "label": 0,
+    "area_ratio": 0.0,
+    "category": "negative"
+  },
+  {
+    "height": 1080,
+    "width": 1920,
+    "id": 15,
+    "file_name": "20260116_fs_sjt_00385.jpg",
+    "boxes": [],
+    "label": 0,
+    "area_ratio": 0.0,
+    "category": "negative"
+  },
+  {
+    "height": 1080,
+    "width": 1920,
+    "id": 56,
+    "file_name": "20260320_sjt_fs_1982.jpg",
+    "boxes": [],
+    "label": 0,
+    "area_ratio": 0.0,
+    "category": "negative"
+  },
+  {
+    "height": 1080,
+    "width": 1920,
+    "id": 99,
+    "file_name": "20250526_firesmoke_00062.jpg",
+    "boxes": [],
+    "label": 0,
+    "area_ratio": 0.0,
+    "category": "negative"
+  },
+  {
+    "height": 544,
+    "width": 960,
+    "id": 187,
+    "file_name": "0ceaac62c19eb77b75d3d34475d3615e_07695.jpg",
+    "boxes": [],
+    "label": 0,
+    "area_ratio": 0.0,
+    "category": "negative"
+  },
+  {
+    "height": 544,
+    "width": 960,
+    "id": 405,
+    "file_name": "0ceaac62c19eb77b75d3d34475d3615e_07500.jpg",
+    "boxes": [],
+    "label": 0,
+    "area_ratio": 0.0,
+    "category": "negative"
+  }
+]

@@ -1,0 +1,139 @@
+{
+  "stage": "prepare",
+  "started_beijing": "2026-11-24T10:39:04+08:00",
+  "protocol_sha256": "1a3648f92e60cb57f8ae2d862400c635c1b46703419ca7f1f95cf4ac44600fde",
+  "a_code_sha256": {
+    "light_recheck.py": "a02c139ffbf23f5c5578086b4da8df956b27b50695037206b777eb33c6dd60fe",
+    "run_a.py": "759738dd2c0e1acc5842e434e97b8ca792fc5e745a66cadd72eb2071f076903d",
+    "historical_d_inputs_20261124.json": "c4123afc392a18b45706b05d889d092c7d0a70254ac8da10cd4f29fb7cee3172"
+  },
+  "environment": {
+    "python": "3.11.0",
+    "opencv": "4.13.0",
+    "numpy": "2.4.4",
+    "pillow": "12.2.0"
+  },
+  "scope": "human binary historical D controls and label-free geometric preparation",
+  "inputs": {
+    "planning": {
+      "path": "F:\\AI\\决赛准备_20261118\\光源定位复判并行任务书_20261124.md",
+      "sha256": "6dcceb9fc48a22aa5f7abe4e1338280c2bc56aea91ecfbb39b32f5b5213bfe4f"
+    },
+    "visual_acceptance": {
+      "path": "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\03-运行说明\\SHA256SUMS_20261118.txt",
+      "sha256": "6bc7a63cfa0e87bc524a98a0bcbbe7c7e70d4dfc852d0b4e25d55749e572ae7f"
+    },
+    "prior_cache": {
+      "path": "F:\\AI\\决赛准备_20261118\\多尺度视图复核_20261124\\A_视图分数\\out\\A_21视图分数_20261124.jsonl",
+      "sha256": "3a7a6492acd3fae982cdefe74f1c51b797f3e76b6fa7db1ff45c444092111cec"
+    },
+    "prior_cache_receipt": {
+      "path": "F:\\AI\\决赛准备_20261118\\多尺度视图复核_20261124\\A_视图分数\\out\\A_21视图分数回执_20261124.json",
+      "sha256": "0ab812f5f8c9b880e45645109bc1124c5dc8cdba43e139875592f0a0c59cace7"
+    },
+    "prior_cache_code": {
+      "path": "F:\\AI\\决赛准备_20261118\\多尺度视图复核_20261124\\A_视图分数\\scripts\\a11_score_views_20261124.py",
+      "sha256": "0aa727a103779ad6f5ec3d58028849e6e0bf0e3ebc8d5119045c6bcb02b37128"
+    },
+    "historical_labels": {
+      "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_共享输入_D组标签_20261123.json",
+      "sha256": "837a6be7e7816b8bfaac825b1a7f20af306ffce8d1f81200ebf8a36e022025b8"
+    },
+    "historical_manifest": {
+      "path": "F:\\AI\\离线火情规则研究_1200张_20261123\\标注样本清单_1200张_20261123.json",
+      "sha256": "e0bc919cf69d9acaceeb63b36da3bda940582dcf4a32f3b00f912ba74e653109"
+    },
+    "01-代码/visual_inference_20261118.py": {
+      "path": "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\01-代码\\visual_inference_20261118.py",
+      "sha256": "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283"
+    },
+    "01-代码/decision_rule_20261124.py": {
+      "path": "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\01-代码\\decision_rule_20261124.py",
+      "sha256": "66bba3ca917c46f9ba80f5a96f0b664fcdb1db9f0d840525f21c47f54c889317"
+    },
+    "04-自测数据与结果/自测图片清单_20261118.json": {
+      "path": "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\04-自测数据与结果\\自测图片清单_20261118.json",
+      "sha256": "95be5db4653167e5e69abf081a7acc6c0130395a0072e8566ae07ef22371a706"
+    },
+    "02-权重/models/FINAL_VISUAL/last.pt": {
+      "path": "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\02-权重\\models\\FINAL_VISUAL\\last.pt",
+      "sha256": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54"
+    },
+    "02-权重/vision_weights/model.safetensors": {
+      "path": "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\02-权重\\vision_weights\\model.safetensors",
+      "sha256": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215"
+    },
+    "02-权重/pack_config.json": {
+      "path": "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\02-权重\\pack_config.json",
+      "sha256": "394f43d016c0e55bd80366bc4451ff7fb80a5bc929373766c256e785f81b9c9e"
+    },
+    "02-权重/vision_weights/config.json": {
+      "path": "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118\\02-权重\\vision_weights\\config.json",
+      "sha256": "b1b2481aa448d0cd29001bcf5244e72fa8f916dd8348bd18abf9e5533105b96c"
+    }
+  },
+  "image_root": "F:\\AI\\离线火情规则研究_1200张_20261123",
+  "members": 284,
+  "detector_members": 95,
+  "full_only_detector_members": 11,
+  "expected_successful_detector_views": 179,
+  "controls": {
+    "visual": {
+      "counts": {
+        "tp": 52,
+        "fp": 43,
+        "fn": 5,
+        "tn": 184
+      },
+      "precision": 0.5473684210526316,
+      "recall": 0.9122807017543859,
+      "f1": 0.6842105263157895,
+      "weighted": {
+        "precision": 0.4398308342945021,
+        "recall": 0.9122807017543859,
+        "f1": 0.593514915693904
+      },
+      "weighted_counts_exact": {
+        "tp": "52",
+        "fp": "1457/22",
+        "fn": "5",
+        "tn": "14779/22"
+      },
+      "confirmed_small_fire_recalled": 24,
+      "confirmed_small_fire_total": 27
+    },
+    "visual_hsv": {
+      "counts": {
+        "tp": 52,
+        "fp": 21,
+        "fn": 5,
+        "tn": 206
+      },
+      "precision": 0.7123287671232876,
+      "recall": 0.9122807017543859,
+      "f1": 0.8,
+      "weighted": {
+        "precision": 0.5403873405762872,
+        "recall": 0.9122807017543859,
+        "f1": 0.6787303470780184
+      },
+      "weighted_counts_exact": {
+        "tp": "52",
+        "fp": "973/22",
+        "fn": "5",
+        "tn": "15263/22"
+      },
+      "confirmed_small_fire_recalled": 24,
+      "confirmed_small_fire_total": 27
+    }
+  },
+  "pixel_preparation_counts": {
+    "too_many_significant_components": 24,
+    "eligible_for_spatial_pairing": 71
+  },
+  "artifacts": {
+    "A_D284_evidence.jsonl": "f7f80e4652eb400e0da5b7fc8dcbba4b738b11c41c4bb8feeee2df0ba579bcba",
+    "A_D95_detector_manifest.jsonl": "e1be45e05302dc38915ecb0f9bc0b4bb4764a86147249444c07bce1328c93ce4"
+  },
+  "seconds": 8.655
+}

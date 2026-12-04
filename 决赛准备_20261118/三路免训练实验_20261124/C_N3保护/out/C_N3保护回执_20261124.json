@@ -1,0 +1,52 @@
+{
+ "rule": {
+  "conf_min_inclusive": 0.25,
+  "iou_min_inclusive": 0.3,
+  "seeds_required": 2,
+  "seed_order": [
+   20260721,
+   20260722,
+   20260723
+  ],
+  "centre_test": "centre inside highest_view_box, half-open, inclusive lower bound",
+  "class": 0,
+  "boxes_may_overlap_bright_areas": true
+ },
+ "members": 25,
+ "restored_candidate_positive": 20,
+ "restored_ids": [
+  "D070",
+  "D189",
+  "D195",
+  "D319",
+  "D338",
+  "D369",
+  "D376",
+  "D432",
+  "D474",
+  "D491",
+  "D514",
+  "D568",
+  "D589",
+  "D605",
+  "D607",
+  "D724",
+  "C0017",
+  "C0019",
+  "C0021",
+  "C0034"
+ ],
+ "reason_counts": {
+  "n3_centres_outside_view": 1,
+  "n3_no_eligible_box": 4,
+  "n3_two_seed_boxes": 20
+ },
+ "inputs": {
+  "manifest_sha256": "41c357d4cd64737ea73406018c58746fd59be26950a8a02144a7d716010b509b",
+  "boxes_sha256": "3c533fbec98ce4805c7daf9b2b4157b6acbd17cb042afaf6c3c630df430dbd85"
+ },
+ "deliverable": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\out\\C_N3保护配对_20261124.jsonl",
+ "deliverable_sha256": "4048696a425c4f2dc7cfae2b8c1a7f313bd28d3e1d44d4019bb62aad9818b78c",
+ "predict_protect_code_sha256": "7cb34d737413a317940dd55fceb5ee239cc2dc74c10c6ce0006921d211e82df6",
+ "labels_read": false
+}

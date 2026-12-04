@@ -1,0 +1,77 @@
+{
+  "image_id": "P201",
+  "image_sha256": "e4585367f0f98ecf7579960627a2ff7a8d6260b96615de5248633eab18e926ba",
+  "event_id": "TF1770-0628-burn",
+  "p_original": 0.9732407168145568,
+  "highest_view_box_xyxy": [
+    149,
+    224,
+    341,
+    368
+  ],
+  "pure_055": 1,
+  "light_only": 0,
+  "protected_C": 0,
+  "rescued": false,
+  "reason": "n3_no_eligible_box",
+  "thresholds": {
+    "conf": 0.25,
+    "iou": 0.3
+  },
+  "seeds": [
+    {
+      "seed": 20260721,
+      "raw_count": 6,
+      "eligible_count": 0,
+      "top_box": {
+        "xyxy": [
+          285.77618408203125,
+          282.504638671875,
+          330.25469970703125,
+          324.881591796875
+        ],
+        "conf": 0.11052819341421127,
+        "cls": 0
+      }
+    },
+    {
+      "seed": 20260722,
+      "raw_count": 3,
+      "eligible_count": 0,
+      "top_box": {
+        "xyxy": [
+          0.9868011474609375,
+          119.011474609375,
+          95.37899780273438,
+          467.9478759765625
+        ],
+        "conf": 0.008711305446922779,
+        "cls": 0
+      }
+    },
+    {
+      "seed": 20260723,
+      "raw_count": 10,
+      "eligible_count": 0,
+      "top_box": {
+        "xyxy": [
+          0.0,
+          164.33807373046875,
+          21.75511932373047,
+          384.195068359375
+        ],
+        "conf": 0.006734904833137989,
+        "cls": 0
+      }
+    }
+  ],
+  "pair_detail": {
+    "qualified_pairs": 0,
+    "pair_checks": 0,
+    "max_iou_any_pair": null
+  },
+  "n3_forward_image_ids_observed": [
+    "P201"
+  ],
+  "n3_forward_count": 3
+}

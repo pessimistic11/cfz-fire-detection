@@ -1,0 +1,56 @@
+{
+  "script": "a13_reconcile_1200_20261124.py",
+  "threshold": 0.014730332884937525,
+  "logit_t0": -4.203006548091389,
+  "rows": 1200,
+  "duplicate_ids": [],
+  "structure_failures": [],
+  "reconciliation": {
+    "max_logit_bit_equal": 1200,
+    "score_bit_equal": 1200,
+    "prediction_equal": 1200,
+    "mismatches": []
+  },
+  "pairing": {
+    "small_views_checked": 19200,
+    "match_count_histogram": {
+      "1": 19200
+    },
+    "failures": [],
+    "failure_count": 0
+  },
+  "argmax_index_histogram": {
+    "0": 143,
+    "1": 71,
+    "2": 44,
+    "3": 56,
+    "4": 65,
+    "5": 107,
+    "6": 56,
+    "7": 41,
+    "8": 51,
+    "9": 54,
+    "10": 64,
+    "11": 47,
+    "12": 49,
+    "13": 51,
+    "14": 42,
+    "15": 39,
+    "16": 56,
+    "17": 45,
+    "18": 40,
+    "19": 39,
+    "20": 40
+  },
+  "critical_definitions": {
+    "abs_logit_minus_logit_t0_le_1": 94
+  },
+  "positives_at_t0": 322,
+  "positive_bands": {
+    "positive_logit_0_to_3": 44,
+    "positive_p_ge_0.99": 170,
+    "positive_logit_below_0": 82,
+    "positive_logit_3_to_0.99p": 26
+  },
+  "total_forward_seconds": 818.686
+}

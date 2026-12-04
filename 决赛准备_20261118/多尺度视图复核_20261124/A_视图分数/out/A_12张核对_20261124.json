@@ -1,0 +1,863 @@
+{
+  "script": "a12_check_12_20261124.py",
+  "threshold": 0.014730332884937525,
+  "checked": 12,
+  "failures": [],
+  "max_logit_bit_equal": 12,
+  "score_bit_equal": 12,
+  "prediction_equal": 12,
+  "pairing_ok": 12,
+  "argmax_index_histogram": {
+    "2": 1,
+    "3": 1,
+    "4": 2,
+    "5": 1,
+    "10": 1,
+    "11": 1,
+    "15": 2,
+    "17": 2,
+    "18": 1
+  },
+  "checks": [
+    {
+      "id": "D028",
+      "sha256_matches": true,
+      "max_logit_equal": true,
+      "score_equal": true,
+      "prediction_equal": true,
+      "old_max_logit": -3.59375,
+      "new_max_logit": -3.59375,
+      "argmax_index": 18,
+      "geometry": {
+        "view_count": 21,
+        "full_view_is_index_0": true,
+        "full_view_area_ok": true,
+        "sixty_percent_areas_ok": true,
+        "thirty_percent_areas_ok": true,
+        "boxes_inside_image": true,
+        "distinct_boxes": true
+      },
+      "pairing_one_match_per_small": true,
+      "pairing_detail": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
+    },
+    {
+      "id": "D070",
+      "sha256_matches": true,
+      "max_logit_equal": true,
+      "score_equal": true,
+      "prediction_equal": true,
+      "old_max_logit": 6.4375,
+      "new_max_logit": 6.4375,
+      "argmax_index": 10,
+      "geometry": {
+        "view_count": 21,
+        "full_view_is_index_0": true,
+        "full_view_area_ok": true,
+        "sixty_percent_areas_ok": true,
+        "thirty_percent_areas_ok": true,
+        "boxes_inside_image": true,
+        "distinct_boxes": true
+      },
+      "pairing_one_match_per_small": true,
+      "pairing_detail": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
+    },
+    {
+      "id": "D072",
+      "sha256_matches": true,
+      "max_logit_equal": true,
+      "score_equal": true,
+      "prediction_equal": true,
+      "old_max_logit": -4.25,
+      "new_max_logit": -4.25,
+      "argmax_index": 2,
+      "geometry": {
+        "view_count": 21,
+        "full_view_is_index_0": true,
+        "full_view_area_ok": true,
+        "sixty_percent_areas_ok": true,
+        "thirty_percent_areas_ok": true,
+        "boxes_inside_image": true,
+        "distinct_boxes": true
+      },
+      "pairing_one_match_per_small": true,
+      "pairing_detail": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
+    },
+    {
+      "id": "D076",
+      "sha256_matches": true,
+      "max_logit_equal": true,
+      "score_equal": true,
+      "prediction_equal": true,
+      "old_max_logit": 6.625,
+      "new_max_logit": 6.625,
+      "argmax_index": 4,
+      "geometry": {
+        "view_count": 21,
+        "full_view_is_index_0": true,
+        "full_view_area_ok": true,
+        "sixty_percent_areas_ok": true,
+        "thirty_percent_areas_ok": true,
+        "boxes_inside_image": true,
+        "distinct_boxes": true
+      },
+      "pairing_one_match_per_small": true,
+      "pairing_detail": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
+    },
+    {
+      "id": "D088",
+      "sha256_matches": true,
+      "max_logit_equal": true,
+      "score_equal": true,
+      "prediction_equal": true,
+      "old_max_logit": -3.296875,
+      "new_max_logit": -3.296875,
+      "argmax_index": 3,
+      "geometry": {
+        "view_count": 21,
+        "full_view_is_index_0": true,
+        "full_view_area_ok": true,
+        "sixty_percent_areas_ok": true,
+        "thirty_percent_areas_ok": true,
+        "boxes_inside_image": true,
+        "distinct_boxes": true
+      },
+      "pairing_one_match_per_small": true,
+      "pairing_detail": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
+    },
+    {
+      "id": "D166",
+      "sha256_matches": true,
+      "max_logit_equal": true,
+      "score_equal": true,
+      "prediction_equal": true,
+      "old_max_logit": -4.125,
+      "new_max_logit": -4.125,
+      "argmax_index": 15,
+      "geometry": {
+        "view_count": 21,
+        "full_view_is_index_0": true,
+        "full_view_area_ok": true,
+        "sixty_percent_areas_ok": true,
+        "thirty_percent_areas_ok": true,
+        "boxes_inside_image": true,
+        "distinct_boxes": true
+      },
+      "pairing_one_match_per_small": true,
+      "pairing_detail": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
+    },
+    {
+      "id": "D280",
+      "sha256_matches": true,
+      "max_logit_equal": true,
+      "score_equal": true,
+      "prediction_equal": true,
+      "old_max_logit": -4.15625,
+      "new_max_logit": -4.15625,
+      "argmax_index": 15,
+      "geometry": {
+        "view_count": 21,
+        "full_view_is_index_0": true,
+        "full_view_area_ok": true,
+        "sixty_percent_areas_ok": true,
+        "thirty_percent_areas_ok": true,
+        "boxes_inside_image": true,
+        "distinct_boxes": true
+      },
+      "pairing_one_match_per_small": true,
+      "pairing_detail": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
+    },
+    {
+      "id": "D530",
+      "sha256_matches": true,
+      "max_logit_equal": true,
+      "score_equal": true,
+      "prediction_equal": true,
+      "old_max_logit": -4.15625,
+      "new_max_logit": -4.15625,
+      "argmax_index": 17,
+      "geometry": {
+        "view_count": 21,
+        "full_view_is_index_0": true,
+        "full_view_area_ok": true,
+        "sixty_percent_areas_ok": true,
+        "thirty_percent_areas_ok": true,
+        "boxes_inside_image": true,
+        "distinct_boxes": true
+      },
+      "pairing_one_match_per_small": true,
+      "pairing_detail": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
+    },
+    {
+      "id": "D600",
+      "sha256_matches": true,
+      "max_logit_equal": true,
+      "score_equal": true,
+      "prediction_equal": true,
+      "old_max_logit": 6.625,
+      "new_max_logit": 6.625,
+      "argmax_index": 17,
+      "geometry": {
+        "view_count": 21,
+        "full_view_is_index_0": true,
+        "full_view_area_ok": true,
+        "sixty_percent_areas_ok": true,
+        "thirty_percent_areas_ok": true,
+        "boxes_inside_image": true,
+        "distinct_boxes": true
+      },
+      "pairing_one_match_per_small": true,
+      "pairing_detail": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
+    },
+    {
+      "id": "D620",
+      "sha256_matches": true,
+      "max_logit_equal": true,
+      "score_equal": true,
+      "prediction_equal": true,
+      "old_max_logit": -4.25,
+      "new_max_logit": -4.25,
+      "argmax_index": 11,
+      "geometry": {
+        "view_count": 21,
+        "full_view_is_index_0": true,
+        "full_view_area_ok": true,
+        "sixty_percent_areas_ok": true,
+        "thirty_percent_areas_ok": true,
+        "boxes_inside_image": true,
+        "distinct_boxes": true
+      },
+      "pairing_one_match_per_small": true,
+      "pairing_detail": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
+    },
+    {
+      "id": "D641",
+      "sha256_matches": true,
+      "max_logit_equal": true,
+      "score_equal": true,
+      "prediction_equal": true,
+      "old_max_logit": 6.03125,
+      "new_max_logit": 6.03125,
+      "argmax_index": 5,
+      "geometry": {
+        "view_count": 21,
+        "full_view_is_index_0": true,
+        "full_view_area_ok": true,
+        "sixty_percent_areas_ok": true,
+        "thirty_percent_areas_ok": true,
+        "boxes_inside_image": true,
+        "distinct_boxes": true
+      },
+      "pairing_one_match_per_small": true,
+      "pairing_detail": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
+    },
+    {
+      "id": "D708",
+      "sha256_matches": true,
+      "max_logit_equal": true,
+      "score_equal": true,
+      "prediction_equal": true,
+      "old_max_logit": 3.8125,
+      "new_max_logit": 3.8125,
+      "argmax_index": 4,
+      "geometry": {
+        "view_count": 21,
+        "full_view_is_index_0": true,
+        "full_view_area_ok": true,
+        "sixty_percent_areas_ok": true,
+        "thirty_percent_areas_ok": true,
+        "boxes_inside_image": true,
+        "distinct_boxes": true
+      },
+      "pairing_one_match_per_small": true,
+      "pairing_detail": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ]
+    }
+  ]
+}

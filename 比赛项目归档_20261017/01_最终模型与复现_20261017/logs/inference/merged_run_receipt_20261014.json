@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "scope": "competition_execution_20261014_merged",
+  "pass": true,
+  "created_at_utc": "2026-10-14T11:29:06Z",
+  "candidate": "C1",
+  "threshold_repr": "0.013605316169559956",
+  "formula": "c1_score = (float(p_old) + float(p_ext)) / 2.0",
+  "mode": "formal",
+  "images": 5313,
+  "labels_positive": 1831,
+  "plan_sha256": "939eb562e6e808b423df7991659e19579666c4bc231e0fc582ab7080856f75ee",
+  "names_sha256": "a088c3eaf9d0fe161a8aeb5da9c374eb521bd26cd1e24bf373be345ce228180d",
+  "run_root": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11_resume1",
+  "run_manifest_sha256": "86d723a34f038672b09cb8d660377cd9c003776c1775b729f09aea5e9396c0bc",
+  "bindings": {
+    "plan_sha256": "939eb562e6e808b423df7991659e19579666c4bc231e0fc582ab7080856f75ee",
+    "package_logical_sha256": "efd77395c583bd6a7c1182ae4c5a404186405768960adb16d54a429ff7aa2eb9",
+    "combined_manifest_sha256": "fc069fa73162cfc9bb85d63a2dbed92f05c51136f1b20acd4a48ddff8d1d9ddf",
+    "source_sha256": "74d0b7cf214742f8d3819d07b0f2372010a86ea88e977c569038fd4c55adb229",
+    "environment_sha256": "a6404c79117f2e8534ada47ae3579d3cc8a805592f74f300a5df70edb07b9096",
+    "acceptance_receipt_sha256": "94fdd7315eb82b3f38401b7a02c20a24b5b0ba3e3b0eeda955db6a2e2fa3b70b",
+    "entry_module": "scripts.c1_combined_delivery_20261011.run_c1",
+    "python": "F:/AI/fire_yolo/Scripts/python.exe"
+  },
+  "shards": [
+    {
+      "shard": "shard_00",
+      "count": 512,
+      "receipt_sha256": "e7e67756e3deaefcbbe74f90c0441cb077269b7a1e501c67f0cd4eb22f983522",
+      "shard_predictions_sha256": "9a36d7f5da7b5ecbfeafa3e067f77169b7fefca864bacbfe369ae649be4e5351",
+      "state_sha256": "5060f4d00ff7145ef9640d31efb8d36dac21fb69ee0913211db74cf13750f516",
+      "reused_from": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_00"
+    },
+    {
+      "shard": "shard_01",
+      "count": 512,
+      "receipt_sha256": "64a18110d08d5330061c490e20959d7ba0177450e1a40e6ec9b2e802e2c8b4cb",
+      "shard_predictions_sha256": "e1c733e2a416afa1f38c1dd3f447b9d958c0baab12b306fc27319e940053571b",
+      "state_sha256": "bad1404a88aa4eed71c35bc129445031b3ee1ed44ca7c6f4fa8bcf8c524d3d28",
+      "reused_from": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_01"
+    },
+    {
+      "shard": "shard_02",
+      "count": 512,
+      "receipt_sha256": "77d9277f109c7fd3fae5b78bb2f3b6438725e1dfd642717f1d423974442632b6",
+      "shard_predictions_sha256": "0ab6c829d08936c5373e090ad518e4246f7d9c8698f86409663b3ee27aa8b4cc",
+      "state_sha256": "e8be064a73429abf1872d6d2bf29f79dde6253d4771f74c14beff64d57959fb9",
+      "reused_from": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_02"
+    },
+    {
+      "shard": "shard_03",
+      "count": 512,
+      "receipt_sha256": "92c766e7056aaaa02a42346d0975076703893e4cd840c7996518c5da805d108a",
+      "shard_predictions_sha256": "e1cd64d6f9b64e241ed4d0a16d73baedda1a4ca4a024b4daf6a9244c17ae2265",
+      "state_sha256": "45ea580333b21a3588bd037601a06f5d0dc4d759715b941d1c8296af950ee6f1",
+      "reused_from": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_03"
+    },
+    {
+      "shard": "shard_04",
+      "count": 512,
+      "receipt_sha256": "7a190e375d317d83d1193ae6ec45711b4e91a5c5d09acd05a86f7e6b4d621cb4",
+      "shard_predictions_sha256": "aca9865a12cadd8e6af7d2617dc1e74a5bb9484f4604f1cdc95a5e3e58c99883",
+      "state_sha256": "30fb3c7f8cd952eb710418a25170fa6109efdd13e53735e141b54c7fd48d7bc5",
+      "reused_from": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_04"
+    },
+    {
+      "shard": "shard_05",
+      "count": 512,
+      "receipt_sha256": "18705d2d74d843ec1da8af9ccb9a47e3ee7e6449afc80db214abc13973cadc6e",
+      "shard_predictions_sha256": "a73e674452d2ddb907c5e6df307be6dae527723b08742edf8cf9b19e39942fb4",
+      "state_sha256": "9125cde5e3af3cffc8f085e9b1f5d20c075f6ba1790f41cbee379b0e140ad78c",
+      "reused_from": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_05"
+    },
+    {
+      "shard": "shard_06",
+      "count": 512,
+      "receipt_sha256": "7d3049c970ddcb90aee4974b96942049b8567d0694b0c59804c2ff898d9befa8",
+      "shard_predictions_sha256": "6831f9bbb4f797e3231d4ddbecb2a715b5f6cc872f267193cbd8bff1f90557a2",
+      "state_sha256": "7aaf65a70c2aff741c48842aaa08f76b58b826ed24920992f642219a6bd401f0",
+      "reused_from": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_06"
+    },
+    {
+      "shard": "shard_07",
+      "count": 512,
+      "receipt_sha256": "df3f1e9d8e6c8f177f2796841834c3e85b0da793ee03e2885dad59bb81b107da",
+      "shard_predictions_sha256": "6131f66f2df130846ef2184b53e6add53cc23c1f183f6f279ea8bf96d9364a11",
+      "state_sha256": "52b8a5a68cd3cb054ab221566c331b25be3b2355d380fd582855f8a6e936bd2b",
+      "reused_from": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_07"
+    },
+    {
+      "shard": "shard_08",
+      "count": 512,
+      "receipt_sha256": "cdf5cf9cf2e2dc009438273f99caaba723025f65c7c847b42c47a2900c3333a6",
+      "shard_predictions_sha256": "d02938eb927072ad7c583b3823a173fcb23dab7d603297d433aa2b33e23385dd",
+      "state_sha256": "57051d9eee3878a95a4849163a1d1a0196767d1de4e9ffce2b29ceb6867a7c97",
+      "reused_from": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_08"
+    },
+    {
+      "shard": "shard_09",
+      "count": 512,
+      "receipt_sha256": "46f2e87779c997b153142d3dd586dd45abe4f2f44d493fc48fb8cce50f3f9476",
+      "shard_predictions_sha256": "77adbd60d2b5d215d4fcfec68735f6e4a891dd298741d5337c0d036dbe87a9f6",
+      "state_sha256": "c8579a0a417f38f54ef53550664138e87ebf23eab87ddf83bb2d3e4feff095b5",
+      "reused_from": "F:\\AI\\fire_project\\runs\\competition_day_20261014\\B_inference\\formal_attempt1_20261014\\run11\\chunks\\shard_09"
+    },
+    {
+      "shard": "shard_10",
+      "count": 193,
+      "receipt_sha256": "cfedcd9a334b0aa68a934af8fafc765cd2fe86005fa5b307a2c5a2d67bb2df33",
+      "shard_predictions_sha256": "f1265e877a01cc155ff0c5509a0cb04b91d70a5b120edbef1e1d93520e5a4838",
+      "state_sha256": "19d6419dd9a24110a39dd04a2cd9b9f23075809930d4569d39d1a53284c52c14"
+    }
+  ],
+  "artifacts": {
+    "predictions_20261014.csv": "f2506df15b016a51393cb181d09dac58e041ba6ea3f699c19789800faa4012d9",
+    "submission_20261014.json": "18a4d7108705c4e18d4c7543c9d0e586c159a7ee8325127b676e54be826202ac"
+  },
+  "note": "assembled from 11 independent serial shard runs of the frozen C1 entry; this is a new competition-day artifact and is NOT the original single-process full-batch C1 receipt",
+  "formal_test_inference_started": true
+}

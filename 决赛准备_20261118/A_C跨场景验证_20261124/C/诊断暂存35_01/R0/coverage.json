@@ -1,0 +1,772 @@
+{
+  "all": {
+    "all": {
+      "images": 35,
+      "capture_components": [
+        "FLAME-T-PointA-A35",
+        "FLAME-T-PointA-Lepton",
+        "FLAME-T-PointB-A35",
+        "FLAME-T-PointB-Lepton",
+        "FLAME-T-PointC-A35",
+        "FLAME-T-PointC-Lepton",
+        "FLAME-T-PointD-A35",
+        "FLAME-T-PointD-Lepton",
+        "FLAME-T-PointE-A35",
+        "FLAME-T-PointE-Lepton",
+        "FLAME-T-PointE-Tau",
+        "FLAME-T-PointF-A35",
+        "FLAME-T-PointF-Lepton",
+        "FS-neg5",
+        "FS-pos9",
+        "NIRPed-20200630",
+        "NIRPed-20210120",
+        "NIRPed-20210315"
+      ],
+      "capture_component_count": 18,
+      "fire_event_ids": [
+        "FLAME-T-prescribed-burn",
+        "FS-neg5",
+        "FS-pos9",
+        "NIRPed-night-20200630",
+        "NIRPed-night-20210120",
+        "NIRPed-night-20210315"
+      ],
+      "fire_event_count": 6,
+      "source_cameras": [
+        [
+          "FLAME-T-PointA-A35",
+          "Point A/A35"
+        ],
+        [
+          "FLAME-T-PointA-Lepton",
+          "Point A/Lepton"
+        ],
+        [
+          "FLAME-T-PointB-A35",
+          "Point B/A35"
+        ],
+        [
+          "FLAME-T-PointB-Lepton",
+          "Point B/Lepton"
+        ],
+        [
+          "FLAME-T-PointC-A35",
+          "Point C/A35"
+        ],
+        [
+          "FLAME-T-PointC-Lepton",
+          "Point C/Lepton"
+        ],
+        [
+          "FLAME-T-PointD-A35",
+          "Point D/A35"
+        ],
+        [
+          "FLAME-T-PointD-Lepton",
+          "Point D/Lepton"
+        ],
+        [
+          "FLAME-T-PointE-A35",
+          "Point E/A35"
+        ],
+        [
+          "FLAME-T-PointE-Lepton",
+          "Point E/Lepton"
+        ],
+        [
+          "FLAME-T-PointE-Tau",
+          "Point E/Tau"
+        ],
+        [
+          "FLAME-T-PointF-A35",
+          "Point F/A35"
+        ],
+        [
+          "FLAME-T-PointF-Lepton",
+          "Point F/Lepton"
+        ],
+        [
+          "FS-neg5",
+          "static surveillance"
+        ],
+        [
+          "FS-pos9",
+          "static surveillance"
+        ],
+        [
+          "NIRPed-20200630",
+          "moving vehicle NIR camera"
+        ],
+        [
+          "NIRPed-20210120",
+          "moving vehicle NIR camera"
+        ],
+        [
+          "NIRPed-20210315",
+          "moving vehicle NIR camera"
+        ]
+      ],
+      "source_camera_count": 18,
+      "by_imaging_type": {
+        "real_grey_thermal": 26,
+        "real_near_infrared": 6,
+        "visible_colour": 3
+      }
+    },
+    "fire": {
+      "images": 28,
+      "capture_components": [
+        "FLAME-T-PointA-A35",
+        "FLAME-T-PointA-Lepton",
+        "FLAME-T-PointB-A35",
+        "FLAME-T-PointB-Lepton",
+        "FLAME-T-PointC-A35",
+        "FLAME-T-PointC-Lepton",
+        "FLAME-T-PointD-A35",
+        "FLAME-T-PointD-Lepton",
+        "FLAME-T-PointE-A35",
+        "FLAME-T-PointE-Lepton",
+        "FLAME-T-PointE-Tau",
+        "FLAME-T-PointF-A35",
+        "FLAME-T-PointF-Lepton",
+        "FS-pos9"
+      ],
+      "capture_component_count": 14,
+      "fire_event_ids": [
+        "FLAME-T-prescribed-burn",
+        "FS-pos9"
+      ],
+      "fire_event_count": 2,
+      "source_cameras": [
+        [
+          "FLAME-T-PointA-A35",
+          "Point A/A35"
+        ],
+        [
+          "FLAME-T-PointA-Lepton",
+          "Point A/Lepton"
+        ],
+        [
+          "FLAME-T-PointB-A35",
+          "Point B/A35"
+        ],
+        [
+          "FLAME-T-PointB-Lepton",
+          "Point B/Lepton"
+        ],
+        [
+          "FLAME-T-PointC-A35",
+          "Point C/A35"
+        ],
+        [
+          "FLAME-T-PointC-Lepton",
+          "Point C/Lepton"
+        ],
+        [
+          "FLAME-T-PointD-A35",
+          "Point D/A35"
+        ],
+        [
+          "FLAME-T-PointD-Lepton",
+          "Point D/Lepton"
+        ],
+        [
+          "FLAME-T-PointE-A35",
+          "Point E/A35"
+        ],
+        [
+          "FLAME-T-PointE-Lepton",
+          "Point E/Lepton"
+        ],
+        [
+          "FLAME-T-PointE-Tau",
+          "Point E/Tau"
+        ],
+        [
+          "FLAME-T-PointF-A35",
+          "Point F/A35"
+        ],
+        [
+          "FLAME-T-PointF-Lepton",
+          "Point F/Lepton"
+        ],
+        [
+          "FS-pos9",
+          "static surveillance"
+        ]
+      ],
+      "source_camera_count": 14,
+      "by_imaging_type": {
+        "real_grey_thermal": 26,
+        "visible_colour": 2
+      }
+    },
+    "small_fire": {
+      "images": 26,
+      "capture_components": [
+        "FLAME-T-PointA-A35",
+        "FLAME-T-PointA-Lepton",
+        "FLAME-T-PointB-A35",
+        "FLAME-T-PointB-Lepton",
+        "FLAME-T-PointC-A35",
+        "FLAME-T-PointC-Lepton",
+        "FLAME-T-PointD-A35",
+        "FLAME-T-PointD-Lepton",
+        "FLAME-T-PointE-A35",
+        "FLAME-T-PointE-Lepton",
+        "FLAME-T-PointE-Tau",
+        "FLAME-T-PointF-A35",
+        "FLAME-T-PointF-Lepton"
+      ],
+      "capture_component_count": 13,
+      "fire_event_ids": [
+        "FLAME-T-prescribed-burn"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "FLAME-T-PointA-A35",
+          "Point A/A35"
+        ],
+        [
+          "FLAME-T-PointA-Lepton",
+          "Point A/Lepton"
+        ],
+        [
+          "FLAME-T-PointB-A35",
+          "Point B/A35"
+        ],
+        [
+          "FLAME-T-PointB-Lepton",
+          "Point B/Lepton"
+        ],
+        [
+          "FLAME-T-PointC-A35",
+          "Point C/A35"
+        ],
+        [
+          "FLAME-T-PointC-Lepton",
+          "Point C/Lepton"
+        ],
+        [
+          "FLAME-T-PointD-A35",
+          "Point D/A35"
+        ],
+        [
+          "FLAME-T-PointD-Lepton",
+          "Point D/Lepton"
+        ],
+        [
+          "FLAME-T-PointE-A35",
+          "Point E/A35"
+        ],
+        [
+          "FLAME-T-PointE-Lepton",
+          "Point E/Lepton"
+        ],
+        [
+          "FLAME-T-PointE-Tau",
+          "Point E/Tau"
+        ],
+        [
+          "FLAME-T-PointF-A35",
+          "Point F/A35"
+        ],
+        [
+          "FLAME-T-PointF-Lepton",
+          "Point F/Lepton"
+        ]
+      ],
+      "source_camera_count": 13,
+      "by_imaging_type": {
+        "real_grey_thermal": 26
+      }
+    },
+    "fire_with_light": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    },
+    "no_fire": {
+      "images": 7,
+      "capture_components": [
+        "FS-neg5",
+        "NIRPed-20200630",
+        "NIRPed-20210120",
+        "NIRPed-20210315"
+      ],
+      "capture_component_count": 4,
+      "fire_event_ids": [
+        "FS-neg5",
+        "NIRPed-night-20200630",
+        "NIRPed-night-20210120",
+        "NIRPed-night-20210315"
+      ],
+      "fire_event_count": 4,
+      "source_cameras": [
+        [
+          "FS-neg5",
+          "static surveillance"
+        ],
+        [
+          "NIRPed-20200630",
+          "moving vehicle NIR camera"
+        ],
+        [
+          "NIRPed-20210120",
+          "moving vehicle NIR camera"
+        ],
+        [
+          "NIRPed-20210315",
+          "moving vehicle NIR camera"
+        ]
+      ],
+      "source_camera_count": 4,
+      "by_imaging_type": {
+        "real_near_infrared": 6,
+        "visible_colour": 1
+      }
+    },
+    "light_false_alarm": {
+      "images": 6,
+      "capture_components": [
+        "NIRPed-20200630",
+        "NIRPed-20210120",
+        "NIRPed-20210315"
+      ],
+      "capture_component_count": 3,
+      "fire_event_ids": [
+        "NIRPed-night-20200630",
+        "NIRPed-night-20210120",
+        "NIRPed-night-20210315"
+      ],
+      "fire_event_count": 3,
+      "source_cameras": [
+        [
+          "NIRPed-20200630",
+          "moving vehicle NIR camera"
+        ],
+        [
+          "NIRPed-20210120",
+          "moving vehicle NIR camera"
+        ],
+        [
+          "NIRPed-20210315",
+          "moving vehicle NIR camera"
+        ]
+      ],
+      "source_camera_count": 3,
+      "by_imaging_type": {
+        "real_near_infrared": 6
+      }
+    },
+    "uncertain": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    }
+  },
+  "C_withdrawn": {
+    "all": {
+      "images": 3,
+      "capture_components": [
+        "FLAME-T-PointA-Lepton",
+        "FLAME-T-PointD-A35"
+      ],
+      "capture_component_count": 2,
+      "fire_event_ids": [
+        "FLAME-T-prescribed-burn"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "FLAME-T-PointA-Lepton",
+          "Point A/Lepton"
+        ],
+        [
+          "FLAME-T-PointD-A35",
+          "Point D/A35"
+        ]
+      ],
+      "source_camera_count": 2,
+      "by_imaging_type": {
+        "real_grey_thermal": 3
+      }
+    },
+    "fire": {
+      "images": 3,
+      "capture_components": [
+        "FLAME-T-PointA-Lepton",
+        "FLAME-T-PointD-A35"
+      ],
+      "capture_component_count": 2,
+      "fire_event_ids": [
+        "FLAME-T-prescribed-burn"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "FLAME-T-PointA-Lepton",
+          "Point A/Lepton"
+        ],
+        [
+          "FLAME-T-PointD-A35",
+          "Point D/A35"
+        ]
+      ],
+      "source_camera_count": 2,
+      "by_imaging_type": {
+        "real_grey_thermal": 3
+      }
+    },
+    "small_fire": {
+      "images": 3,
+      "capture_components": [
+        "FLAME-T-PointA-Lepton",
+        "FLAME-T-PointD-A35"
+      ],
+      "capture_component_count": 2,
+      "fire_event_ids": [
+        "FLAME-T-prescribed-burn"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "FLAME-T-PointA-Lepton",
+          "Point A/Lepton"
+        ],
+        [
+          "FLAME-T-PointD-A35",
+          "Point D/A35"
+        ]
+      ],
+      "source_camera_count": 2,
+      "by_imaging_type": {
+        "real_grey_thermal": 3
+      }
+    },
+    "fire_with_light": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    },
+    "no_fire": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    },
+    "light_false_alarm": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    },
+    "uncertain": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    }
+  },
+  "A_eligible": {
+    "all": {
+      "images": 23,
+      "capture_components": [
+        "FLAME-T-PointA-A35",
+        "FLAME-T-PointA-Lepton",
+        "FLAME-T-PointB-A35",
+        "FLAME-T-PointB-Lepton",
+        "FLAME-T-PointC-Lepton",
+        "FLAME-T-PointD-A35",
+        "FLAME-T-PointD-Lepton",
+        "FLAME-T-PointE-A35",
+        "FLAME-T-PointE-Lepton",
+        "FLAME-T-PointE-Tau",
+        "FLAME-T-PointF-A35",
+        "FLAME-T-PointF-Lepton"
+      ],
+      "capture_component_count": 12,
+      "fire_event_ids": [
+        "FLAME-T-prescribed-burn"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "FLAME-T-PointA-A35",
+          "Point A/A35"
+        ],
+        [
+          "FLAME-T-PointA-Lepton",
+          "Point A/Lepton"
+        ],
+        [
+          "FLAME-T-PointB-A35",
+          "Point B/A35"
+        ],
+        [
+          "FLAME-T-PointB-Lepton",
+          "Point B/Lepton"
+        ],
+        [
+          "FLAME-T-PointC-Lepton",
+          "Point C/Lepton"
+        ],
+        [
+          "FLAME-T-PointD-A35",
+          "Point D/A35"
+        ],
+        [
+          "FLAME-T-PointD-Lepton",
+          "Point D/Lepton"
+        ],
+        [
+          "FLAME-T-PointE-A35",
+          "Point E/A35"
+        ],
+        [
+          "FLAME-T-PointE-Lepton",
+          "Point E/Lepton"
+        ],
+        [
+          "FLAME-T-PointE-Tau",
+          "Point E/Tau"
+        ],
+        [
+          "FLAME-T-PointF-A35",
+          "Point F/A35"
+        ],
+        [
+          "FLAME-T-PointF-Lepton",
+          "Point F/Lepton"
+        ]
+      ],
+      "source_camera_count": 12,
+      "by_imaging_type": {
+        "real_grey_thermal": 23
+      }
+    },
+    "fire": {
+      "images": 23,
+      "capture_components": [
+        "FLAME-T-PointA-A35",
+        "FLAME-T-PointA-Lepton",
+        "FLAME-T-PointB-A35",
+        "FLAME-T-PointB-Lepton",
+        "FLAME-T-PointC-Lepton",
+        "FLAME-T-PointD-A35",
+        "FLAME-T-PointD-Lepton",
+        "FLAME-T-PointE-A35",
+        "FLAME-T-PointE-Lepton",
+        "FLAME-T-PointE-Tau",
+        "FLAME-T-PointF-A35",
+        "FLAME-T-PointF-Lepton"
+      ],
+      "capture_component_count": 12,
+      "fire_event_ids": [
+        "FLAME-T-prescribed-burn"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "FLAME-T-PointA-A35",
+          "Point A/A35"
+        ],
+        [
+          "FLAME-T-PointA-Lepton",
+          "Point A/Lepton"
+        ],
+        [
+          "FLAME-T-PointB-A35",
+          "Point B/A35"
+        ],
+        [
+          "FLAME-T-PointB-Lepton",
+          "Point B/Lepton"
+        ],
+        [
+          "FLAME-T-PointC-Lepton",
+          "Point C/Lepton"
+        ],
+        [
+          "FLAME-T-PointD-A35",
+          "Point D/A35"
+        ],
+        [
+          "FLAME-T-PointD-Lepton",
+          "Point D/Lepton"
+        ],
+        [
+          "FLAME-T-PointE-A35",
+          "Point E/A35"
+        ],
+        [
+          "FLAME-T-PointE-Lepton",
+          "Point E/Lepton"
+        ],
+        [
+          "FLAME-T-PointE-Tau",
+          "Point E/Tau"
+        ],
+        [
+          "FLAME-T-PointF-A35",
+          "Point F/A35"
+        ],
+        [
+          "FLAME-T-PointF-Lepton",
+          "Point F/Lepton"
+        ]
+      ],
+      "source_camera_count": 12,
+      "by_imaging_type": {
+        "real_grey_thermal": 23
+      }
+    },
+    "small_fire": {
+      "images": 23,
+      "capture_components": [
+        "FLAME-T-PointA-A35",
+        "FLAME-T-PointA-Lepton",
+        "FLAME-T-PointB-A35",
+        "FLAME-T-PointB-Lepton",
+        "FLAME-T-PointC-Lepton",
+        "FLAME-T-PointD-A35",
+        "FLAME-T-PointD-Lepton",
+        "FLAME-T-PointE-A35",
+        "FLAME-T-PointE-Lepton",
+        "FLAME-T-PointE-Tau",
+        "FLAME-T-PointF-A35",
+        "FLAME-T-PointF-Lepton"
+      ],
+      "capture_component_count": 12,
+      "fire_event_ids": [
+        "FLAME-T-prescribed-burn"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "FLAME-T-PointA-A35",
+          "Point A/A35"
+        ],
+        [
+          "FLAME-T-PointA-Lepton",
+          "Point A/Lepton"
+        ],
+        [
+          "FLAME-T-PointB-A35",
+          "Point B/A35"
+        ],
+        [
+          "FLAME-T-PointB-Lepton",
+          "Point B/Lepton"
+        ],
+        [
+          "FLAME-T-PointC-Lepton",
+          "Point C/Lepton"
+        ],
+        [
+          "FLAME-T-PointD-A35",
+          "Point D/A35"
+        ],
+        [
+          "FLAME-T-PointD-Lepton",
+          "Point D/Lepton"
+        ],
+        [
+          "FLAME-T-PointE-A35",
+          "Point E/A35"
+        ],
+        [
+          "FLAME-T-PointE-Lepton",
+          "Point E/Lepton"
+        ],
+        [
+          "FLAME-T-PointE-Tau",
+          "Point E/Tau"
+        ],
+        [
+          "FLAME-T-PointF-A35",
+          "Point F/A35"
+        ],
+        [
+          "FLAME-T-PointF-Lepton",
+          "Point F/Lepton"
+        ]
+      ],
+      "source_camera_count": 12,
+      "by_imaging_type": {
+        "real_grey_thermal": 23
+      }
+    },
+    "fire_with_light": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    },
+    "no_fire": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    },
+    "light_false_alarm": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    },
+    "uncertain": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    }
+  },
+  "C_fire_events_ge_2": false,
+  "C_light_sources_or_cameras_ge_2": false,
+  "C_fire_with_light_covered": false
+}

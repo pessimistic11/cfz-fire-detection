@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "name": "n3_submission_baseline",
+  "frozen_date": "2026-08-30",
+  "frozen_by": "主会话agent（用户指令：完成冻结+交付材料）",
+  "role": {
+    "ranking": "官方测试集提交的唯一排名模型（图像级 0/1）",
+    "deployment": "B6 演示与统一推理入口的运行模型"
+  },
+  "architecture": {
+    "detector": "yolo11n",
+    "seeds": [20260721, 20260722, 20260723],
+    "inference_imgsz": 640,
+    "minimum_saved_confidence": 0.001,
+    "per_image_score": "该图所有 fire 类框的最大置信度；无框为 0",
+    "ensemble_score": "三个固定 seed 分数的算术平均",
+    "frozen_threshold": 0.03267567345,
+    "pred_rule": "label = 1 当且仅当 ensemble_score >= frozen_threshold"
+  },
+  "weights": [
+    {
+      "seed": 20260721,
+      "repo_path": "models/n3_final/seed20260721.pt",
+      "sha256": "b055b0b008f2331f376061adc10f8c65594787d085ab93bf6a3ebc2372c3745b",
+      "bytes": 5449050,
+      "canonical_source": "F:/AI/fire_project/c_drive_archive_20260830/runs/n3_20260820/recovered/extracted/n3_runs_20260820/final/yolo11n_official1100_seed20260721/weights/last.pt",
+      "canonical_sha_match_verified": "2026-08-30"
+    },
+    {
+      "seed": 20260722,
+      "repo_path": "models/n3_final/seed20260722.pt",
+      "sha256": "842b084d6a443e437df45c304eed903327a59001af84426c426de6a104ef8b59",
+      "bytes": 5449050,
+      "canonical_source": "F:/AI/fire_project/c_drive_archive_20260830/runs/n3_20260820/recovered/extracted/n3_runs_20260820/final/yolo11n_official1100_seed20260722/weights/last.pt",
+      "canonical_sha_match_verified": "2026-08-30"
+    },
+    {
+      "seed": 20260723,
+      "repo_path": "models/n3_final/seed20260723.pt",
+      "sha256": "957b9c5a4c4584029ee6f0b0ba0f9b50f12490e0c802a63ae494743b4aff14d9",
+      "bytes": 5449050,
+      "canonical_source": "F:/AI/fire_project/c_drive_archive_20260830/runs/n3_20260820/recovered/extracted/n3_runs_20260820/final/yolo11n_official1100_seed20260723/weights/last.pt",
+      "canonical_sha_match_verified": "2026-08-30"
+    }
+  ],
+  "configs": [
+    {
+      "path": "configs/n3_yolo_final_20260820.json",
+      "sha256": "3e65bca5a1c3e30ff36625f0f7ddcf0704854bff271ad4fa12b15bde1143354c"
+    },
+    {
+      "path": "configs/school_selection_20260826/deployment_b0.json",
+      "sha256": "357924028877d050014bcb5e4c5a252286039060455720b471adf0f2add9b599"
+    },
+    {
+      "path": "data/n3_20260820/official1100_grouped_folds.csv",
+      "sha256": "30b9510b4b0f81cf6a1bcdbf41cdc71374090a78d6965c4cbc24c0c7e6b3a55d"
+    }
+  ],
+  "authoritative_oof": {
+    "path": "F:/AI/fire_project/c_drive_archive_20260830/runs/n3_20260820/recovered/extracted/n3_runs_20260820/calibration/pooled_oof_predictions.csv",
+    "sha256": "dcecd4abb0adf8ea61d521d63317dc43d5824665a6a1baa65d5d0c2943bf88d0",
+    "protocol": "官方1100 source-family 隔离 5 折 OOF；折模型逐图打分后 3 seed 等权平均；池化 max-F1 校准（tie-break 链见 configs/n3_yolo_final_20260820.json）",
+    "metrics_at_frozen_threshold": {
+      "f1": 0.88913,
+      "precision": 0.838115,
+      "recall": 0.946759,
+      "tp": 818,
+      "fp": 158,
+      "fn": 46,
+      "tn": 78
+    },
+    "labels": { "positive": 864, "negative": 236 },
+    "all_positive_baseline_f1": 0.879837,
+    "independent_rescan_2026_08_30": {
+      "argmax_threshold": 0.032697277133,
+      "note": "与冻结阈值 0.03267567345 同平台、混淆矩阵完全一致；重扫结果与 N6F/N7D verdict 中 n3_three_seed_reference 一致；pred 列与冻结阈值重算零偏差；3 seed 均值抽查最大偏差 2.8e-17"
+    }
+  },
+  "promotion_gate_context": {
+    "f1_gate": 0.89413,
+    "recall_gate": 0.94,
+    "note": "0.894130 是预注册晋级门槛（N5/N6.B/N6.F/N7.D/B5 通用），不是 N3 的 OOF 冠军值；二者曾在会话记录中被混淆，以本文件与冻结书为准"
+  },
+  "submission_pipeline": {
+    "entry": "scripts/school_selection/unified_infer.py 与 official_json.py",
+    "guide": "docs/coordination/guides/校赛统一推理与官方JSON使用教程.md",
+    "submission_format": "JSON，键=测试图片文件名，值=整数 0/1"
+  },
+  "change_control": {
+    "frozen_after": "本文件写入后，权重、阈值、评分公式、configs 均不得修改；官方测试集发布后不得看图调参",
+    "allowed_next": [
+      "N8 二阶段否决器（预注册协议：docs/coordination/N8二阶段否决器任务书.md）仅在通过门槛并经用户批准后才可提名新基线",
+      "部署侧 B6 的阈值调整不改变本冻结（B6 不参与官方静态图片排名）"
+    ],
+    "freeze_doc": "docs/coordination/N3提交基线冻结书_20260830.md"
+  }
+}

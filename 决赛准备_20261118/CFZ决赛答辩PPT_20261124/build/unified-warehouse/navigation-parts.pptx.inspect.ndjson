@@ -1,0 +1,198 @@
+{"kind":"deck","id":"pr/112gxs","name":"Deck"}
+{"kind":"layout","id":"ly/zapsvm5k","editable":false,"name":"Master","type":"master"}
+{"kind":"layout","id":"ly/dgba58f6","editable":false,"name":"Title Slide","type":"title","placeholders":[{"name":"title","type":"title"},{"name":"subtitle","type":"subtitle"}]}
+{"kind":"layout","id":"ly/25szmdgb","editable":false,"name":"Section Header","type":"sectionHeader","placeholders":[{"name":"title","type":"title"}]}
+{"kind":"layout","id":"ly/gnixsb6h","editable":false,"name":"Title and Body","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/m943ut4j","editable":false,"name":"Title and Two Column","type":"twoColTx","placeholders":[{"name":"title","type":"title"},{"name":"Left column","type":"body"},{"name":"Right column","type":"body"}]}
+{"kind":"layout","id":"ly/elsb210j","editable":false,"name":"Title and One Column","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"}]}
+{"kind":"layout","id":"ly/nehkfqhk","editable":false,"name":"Blank","type":"blank"}
+{"kind":"slide","id":"sl/a8ctgk","slideIndex":0,"layout":{"id":"ly/nehkfqhk","name":"Blank"},"title":"方案总览","textShapes":7,"backgroundColor":"rgba(255,255,255,1)"}
+{"kind":"shape","id":"sh/tgbe947q","slideIndex":0,"position":{"left":0,"top":0,"width":1280,"height":64},"name":"栏目条浅色底","geometry":"rect","fillColor":"#E4F1F5","lineWidth":0}
+{"kind":"shape","id":"sh/sf2dgz65","slideIndex":0,"position":{"left":0,"top":63,"width":1280,"height":1},"name":"栏目条下边线","geometry":"rect","fillColor":"#A2BEC8","lineWidth":0}
+{"kind":"shape","id":"sh/fitwbepw","slideIndex":0,"position":{"left":0,"top":0,"width":415,"height":63},"name":"当前小节深青斜切底","geometry":"custom","lineWidth":0}
+{"kind":"shape","id":"sh/ehkvi9ob","slideIndex":0,"position":{"left":38,"top":20,"width":3,"height":24},"name":"当前小节浅金标记","geometry":"rect","fillColor":"#E9C989","lineWidth":0}
+{"kind":"textbox","id":"sh/1kbedo7m","slideIndex":0,"position":{"left":53,"top":10,"width":320,"height":43},"name":"当前小节","text":"方案总览","geometry":"rect","lineWidth":0,"style":{"fontSize":30,"typeface":"Microsoft YaHei","color":"#F3FAFC","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/gj2dkj6h","slideIndex":0,"position":{"left":426,"top":13,"width":123,"height":34},"name":"当前章节 总览","text":"总览","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#0F4F60","bold":true,"alignment":"center"}}
+{"kind":"shape","id":"sh/3mdwfyps","slideIndex":0,"position":{"left":458.5,"top":51,"width":58,"height":3},"name":"当前章节浅金指示","geometry":"rect","fillColor":"#BD9250","lineWidth":0}
+{"kind":"shape","id":"sh/2l4vmto7","slideIndex":0,"position":{"left":554,"top":20,"width":1,"height":23},"name":"章节分隔 1","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/wz21kzy1","slideIndex":0,"position":{"left":559,"top":13,"width":123,"height":34},"name":"章节栏目 训练与验证","text":"训练与验证","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/x0b2tkz6","slideIndex":0,"position":{"left":687,"top":20,"width":1,"height":23},"name":"章节分隔 2","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/ad0jip0v","slideIndex":0,"position":{"left":692,"top":13,"width":123,"height":34},"name":"章节栏目 多视图","text":"多视图","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/byt0ruhg","slideIndex":0,"position":{"left":820,"top":20,"width":1,"height":23},"name":"章节分隔 3","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/k321ozyx","slideIndex":0,"position":{"left":825,"top":13,"width":123,"height":34},"name":"章节栏目 告警复核","text":"告警复核","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/l4b2x4zi","slideIndex":0,"position":{"left":953,"top":20,"width":1,"height":23},"name":"章节分隔 4","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/y1kjmpgr","slideIndex":0,"position":{"left":958,"top":13,"width":123,"height":34},"name":"章节栏目 回放结果","text":"回放结果","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/j2tkvuhc","slideIndex":0,"position":{"left":1086,"top":20,"width":1,"height":23},"name":"章节分隔 5","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/87m1sjyt","slideIndex":0,"position":{"left":1091,"top":13,"width":123,"height":34},"name":"章节栏目 备答","text":"备答","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"image","id":"im/zu10jm9c","slideIndex":0,"position":{"left":0,"top":0,"width":1280,"height":720},"fit":"cover","name":"","alt":"青蓝仓库俯视"}
+{"kind":"notes","id":"nt/a8ctgk","slideIndex":0,"text":""}
+{"kind":"slide","id":"sl/l5f7s2","slideIndex":1,"layout":{"id":"ly/nehkfqhk","name":"Blank"},"title":"模型训练","textShapes":7,"backgroundColor":"rgba(255,255,255,1)"}
+{"kind":"shape","id":"sh/2h4z21kn","slideIndex":1,"position":{"left":0,"top":0,"width":1280,"height":720},"name":"场景上方青蓝柔化层","geometry":"rect","fillColor":"rgba(241,247,249,0.24)","lineWidth":0}
+{"kind":"shape","id":"sh/nidgv61s","slideIndex":1,"position":{"left":0,"top":0,"width":1280,"height":64},"name":"栏目条浅色底","geometry":"rect","fillColor":"#E4F1F5","lineWidth":0}
+{"kind":"shape","id":"sh/0fmh0b2h","slideIndex":1,"position":{"left":0,"top":63,"width":1280,"height":1},"name":"栏目条下边线","geometry":"rect","fillColor":"#A2BEC8","lineWidth":0}
+{"kind":"shape","id":"sh/1gvytgj2","slideIndex":1,"position":{"left":0,"top":0,"width":415,"height":63},"name":"当前小节深青斜切底","geometry":"custom","lineWidth":0}
+{"kind":"shape","id":"sh/ed4zy1kb","slideIndex":1,"position":{"left":38,"top":20,"width":3,"height":24},"name":"当前小节浅金标记","geometry":"rect","fillColor":"#E9C989","lineWidth":0}
+{"kind":"textbox","id":"sh/fedgr61w","slideIndex":1,"position":{"left":53,"top":10,"width":320,"height":43},"name":"当前小节","text":"模型训练","geometry":"rect","lineWidth":0,"style":{"fontSize":30,"typeface":"Microsoft YaHei","color":"#F3FAFC","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/sr2hwr25","slideIndex":1,"position":{"left":426,"top":13,"width":123,"height":34},"name":"章节栏目 总览","text":"总览","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/dsvypwjq","slideIndex":1,"position":{"left":554,"top":20,"width":1,"height":23},"name":"章节分隔 1","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/1s72dg3a","slideIndex":1,"position":{"left":559,"top":13,"width":123,"height":34},"name":"当前章节 训练与验证","text":"训练与验证","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#0F4F60","bold":true,"alignment":"center"}}
+{"kind":"shape","id":"sh/0rylkvmp","slideIndex":1,"position":{"left":591.5,"top":51,"width":58,"height":3},"name":"当前章节浅金指示","geometry":"rect","fillColor":"#BD9250","lineWidth":0}
+{"kind":"shape","id":"sh/zqpkbql4","slideIndex":1,"position":{"left":687,"top":20,"width":1,"height":23},"name":"章节分隔 2","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/epg3il4j","slideIndex":1,"position":{"left":692,"top":13,"width":123,"height":34},"name":"章节栏目 多视图","text":"多视图","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/do729g3y","slideIndex":1,"position":{"left":820,"top":20,"width":1,"height":23},"name":"章节分隔 3","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/cny1gbmt","slideIndex":1,"position":{"left":825,"top":13,"width":123,"height":34},"name":"章节栏目 告警复核","text":"告警复核","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/rmpk76l8","slideIndex":1,"position":{"left":953,"top":20,"width":1,"height":23},"name":"章节分隔 4","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/qlgje14n","slideIndex":1,"position":{"left":958,"top":13,"width":123,"height":34},"name":"章节栏目 回放结果","text":"回放结果","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/50n25w32","slideIndex":1,"position":{"left":1086,"top":20,"width":1,"height":23},"name":"章节分隔 5","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/4ze1crmh","slideIndex":1,"position":{"left":1091,"top":13,"width":123,"height":34},"name":"章节栏目 备答","text":"备答","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"image","id":"im/gbah8fyp","slideIndex":1,"position":{"left":0,"top":0,"width":1280,"height":720},"fit":"cover","name":"","alt":"青蓝左侧货架与托盘"}
+{"kind":"notes","id":"nt/l5f7s2","slideIndex":1,"text":""}
+{"kind":"slide","id":"sl/kwbauj","slideIndex":2,"layout":{"id":"ly/nehkfqhk","name":"Blank"},"title":"视觉模型验证","textShapes":7,"backgroundColor":"rgba(255,255,255,1)"}
+{"kind":"shape","id":"sh/pwrmhkva","slideIndex":2,"position":{"left":0,"top":0,"width":1280,"height":720},"name":"场景上方青蓝柔化层","geometry":"rect","fillColor":"rgba(241,247,249,0.1)","lineWidth":0}
+{"kind":"shape","id":"sh/4vyl8fep","slideIndex":2,"position":{"left":0,"top":0,"width":1280,"height":64},"name":"栏目条浅色底","geometry":"rect","fillColor":"#E4F1F5","lineWidth":0}
+{"kind":"shape","id":"sh/ry94judg","slideIndex":2,"position":{"left":0,"top":63,"width":1280,"height":1},"name":"栏目条下边线","geometry":"rect","fillColor":"#A2BEC8","lineWidth":0}
+{"kind":"shape","id":"sh/qx0napwv","slideIndex":2,"position":{"left":0,"top":0,"width":415,"height":63},"name":"当前小节深青斜切底","geometry":"custom","lineWidth":0}
+{"kind":"shape","id":"sh/d0rmlkv6","slideIndex":2,"position":{"left":38,"top":20,"width":3,"height":24},"name":"当前小节浅金标记","geometry":"rect","fillColor":"#E9C989","lineWidth":0}
+{"kind":"textbox","id":"sh/czi5cfel","slideIndex":2,"position":{"left":53,"top":10,"width":320,"height":43},"name":"当前小节","text":"视觉模型验证","geometry":"rect","lineWidth":0,"style":{"fontSize":30,"typeface":"Microsoft YaHei","color":"#F3FAFC","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/z294nudc","slideIndex":2,"position":{"left":426,"top":13,"width":123,"height":34},"name":"章节栏目 总览","text":"总览","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/e10nepwr","slideIndex":2,"position":{"left":554,"top":20,"width":1,"height":23},"name":"章节分隔 1","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/8nuxs3y9","slideIndex":2,"position":{"left":559,"top":13,"width":123,"height":34},"name":"当前章节 训练与验证","text":"训练与验证","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#0F4F60","bold":true,"alignment":"center"}}
+{"kind":"shape","id":"sh/9onyl8fe","slideIndex":2,"position":{"left":591.5,"top":51,"width":58,"height":3},"name":"当前章节浅金指示","geometry":"rect","fillColor":"#BD9250","lineWidth":0}
+{"kind":"shape","id":"sh/mlcfqtg3","slideIndex":2,"position":{"left":687,"top":20,"width":1,"height":23},"name":"章节分隔 2","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/7mlgjyxo","slideIndex":2,"position":{"left":692,"top":13,"width":123,"height":34},"name":"章节栏目 多视图","text":"多视图","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/wbexw3e5","slideIndex":2,"position":{"left":820,"top":20,"width":1,"height":23},"name":"章节分隔 3","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/hcnyp8fq","slideIndex":2,"position":{"left":825,"top":13,"width":123,"height":34},"name":"章节栏目 告警复核","text":"告警复核","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/u9wfudwz","slideIndex":2,"position":{"left":953,"top":20,"width":1,"height":23},"name":"章节分隔 4","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/va5gnixk","slideIndex":2,"position":{"left":958,"top":13,"width":123,"height":34},"name":"章节栏目 回放结果","text":"回放结果","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/4fyx0ne1","slideIndex":2,"position":{"left":1086,"top":20,"width":1,"height":23},"name":"章节分隔 5","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/5g7ytsfm","slideIndex":2,"position":{"left":1091,"top":13,"width":123,"height":34},"name":"章节栏目 备答","text":"备答","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"image","id":"im/fyl4vu5k","slideIndex":2,"position":{"left":0,"top":0,"width":1280,"height":720},"fit":"cover","name":"","alt":"青蓝梁架与摄像头"}
+{"kind":"notes","id":"nt/kwbauj","slideIndex":2,"text":""}
+{"kind":"slide","id":"sl/78nsf3","slideIndex":3,"layout":{"id":"ly/nehkfqhk","name":"Blank"},"title":"多视图实测","textShapes":7,"backgroundColor":"rgba(255,255,255,1)"}
+{"kind":"shape","id":"sh/szytgnil","slideIndex":3,"position":{"left":0,"top":0,"width":1280,"height":720},"name":"场景上方青蓝柔化层","geometry":"rect","fillColor":"rgba(241,247,249,0.31)","lineWidth":0}
+{"kind":"shape","id":"sh/dk7apsz6","slideIndex":3,"position":{"left":0,"top":64,"width":1278,"height":159},"name":"场景局部过渡·标题","geometry":"rect","lineWidth":0}
+{"kind":"shape","id":"sh/itwbat0j","slideIndex":3,"position":{"left":0,"top":0,"width":1280,"height":64},"name":"栏目条浅色底","geometry":"rect","fillColor":"#E4F1F5","lineWidth":0}
+{"kind":"shape","id":"sh/3upsjy14","slideIndex":3,"position":{"left":0,"top":63,"width":1280,"height":1},"name":"栏目条下边线","geometry":"rect","fillColor":"#A2BEC8","lineWidth":0}
+{"kind":"shape","id":"sh/4vytc3ip","slideIndex":3,"position":{"left":0,"top":0,"width":415,"height":63},"name":"当前小节深青斜切底","geometry":"custom","lineWidth":0}
+{"kind":"shape","id":"sh/5w7al8za","slideIndex":3,"position":{"left":38,"top":20,"width":3,"height":24},"name":"当前小节浅金标记","geometry":"rect","fillColor":"#E9C989","lineWidth":0}
+{"kind":"textbox","id":"sh/upwb6t0n","slideIndex":3,"position":{"left":53,"top":10,"width":320,"height":43},"name":"当前小节","text":"多视图实测","geometry":"rect","lineWidth":0,"style":{"fontSize":30,"typeface":"Microsoft YaHei","color":"#F3FAFC","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/vq5sfy18","slideIndex":3,"position":{"left":426,"top":13,"width":123,"height":34},"name":"章节栏目 总览","text":"总览","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/vmx076ds","slideIndex":3,"position":{"left":554,"top":20,"width":1,"height":23},"name":"章节分隔 1","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/uloze1c7","slideIndex":3,"position":{"left":559,"top":13,"width":123,"height":34},"name":"章节栏目 训练与验证","text":"训练与验证","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/hofi9gvy","slideIndex":3,"position":{"left":687,"top":20,"width":1,"height":23},"name":"章节分隔 2","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/wn6hgbud","slideIndex":3,"position":{"left":692,"top":13,"width":123,"height":34},"name":"当前章节 多视图","text":"多视图","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#0F4F60","bold":true,"alignment":"center"}}
+{"kind":"shape","id":"sh/jah0bqd4","slideIndex":3,"position":{"left":724.5,"top":51,"width":58,"height":3},"name":"当前章节浅金指示","geometry":"rect","fillColor":"#BD9250","lineWidth":0}
+{"kind":"shape","id":"sh/i9ozilcj","slideIndex":3,"position":{"left":820,"top":20,"width":1,"height":23},"name":"章节分隔 3","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/5czid0vu","slideIndex":3,"position":{"left":825,"top":13,"width":123,"height":34},"name":"章节栏目 告警复核","text":"告警复核","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/4bqhkvu9","slideIndex":3,"position":{"left":953,"top":20,"width":1,"height":23},"name":"章节分隔 4","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/zedgzmdk","slideIndex":3,"position":{"left":958,"top":13,"width":123,"height":34},"name":"章节栏目 回放结果","text":"回放结果","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/yt4z6hcz","slideIndex":3,"position":{"left":1086,"top":20,"width":1,"height":23},"name":"章节分隔 5","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/mlcbut0z","slideIndex":3,"position":{"left":1091,"top":13,"width":123,"height":34},"name":"章节栏目 备答","text":"备答","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"image","id":"im/yhorex8f","slideIndex":3,"position":{"left":0,"top":0,"width":1280,"height":720},"fit":"cover","name":"","alt":"青蓝左侧居民区入口"}
+{"kind":"notes","id":"nt/78nsf3","slideIndex":3,"text":""}
+{"kind":"slide","id":"sl/um8s7f","slideIndex":4,"layout":{"id":"ly/nehkfqhk","name":"Blank"},"title":"多视图消融","textShapes":7,"backgroundColor":"rgba(255,255,255,1)"}
+{"kind":"shape","id":"sh/n2dsrq9o","slideIndex":4,"position":{"left":0,"top":0,"width":1280,"height":720},"name":"场景上方青蓝柔化层","geometry":"rect","fillColor":"rgba(241,247,249,0.16)","lineWidth":0}
+{"kind":"shape","id":"sh/214ril83","slideIndex":4,"position":{"left":0,"top":0,"width":1280,"height":64},"name":"栏目条浅色底","geometry":"rect","fillColor":"#E4F1F5","lineWidth":0}
+{"kind":"shape","id":"sh/xsfax07q","slideIndex":4,"position":{"left":0,"top":63,"width":1280,"height":1},"name":"栏目条下边线","geometry":"rect","fillColor":"#A2BEC8","lineWidth":0}
+{"kind":"shape","id":"sh/cr6tovq5","slideIndex":4,"position":{"left":0,"top":0,"width":415,"height":63},"name":"当前小节深青斜切底","geometry":"custom","lineWidth":0}
+{"kind":"shape","id":"sh/bqxsva9k","slideIndex":4,"position":{"left":38,"top":20,"width":3,"height":24},"name":"当前小节浅金标记","geometry":"rect","fillColor":"#E9C989","lineWidth":0}
+{"kind":"textbox","id":"sh/aporm58f","slideIndex":4,"position":{"left":53,"top":10,"width":320,"height":43},"name":"当前小节","text":"多视图消融","geometry":"rect","lineWidth":0,"style":{"fontSize":30,"typeface":"Microsoft YaHei","color":"#F3FAFC","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/dwbalgrm","slideIndex":4,"position":{"left":426,"top":13,"width":123,"height":34},"name":"章节栏目 总览","text":"总览","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/sv29cbq1","slideIndex":4,"position":{"left":554,"top":20,"width":1,"height":23},"name":"章节分隔 1","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/ax4329gb","slideIndex":4,"position":{"left":559,"top":13,"width":123,"height":34},"name":"章节栏目 训练与验证","text":"训练与验证","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/byd4behw","slideIndex":4,"position":{"left":687,"top":20,"width":1,"height":23},"name":"章节分隔 2","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/wzml4zyh","slideIndex":4,"position":{"left":692,"top":13,"width":123,"height":34},"name":"当前章节 多视图","text":"多视图","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#0F4F60","bold":true,"alignment":"center"}}
+{"kind":"shape","id":"sh/x0vmd4z2","slideIndex":4,"position":{"left":724.5,"top":51,"width":58,"height":3},"name":"当前章节浅金指示","geometry":"rect","fillColor":"#BD9250","lineWidth":0}
+{"kind":"shape","id":"sh/y14369gn","slideIndex":4,"position":{"left":820,"top":20,"width":1,"height":23},"name":"章节分隔 3","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/j2d4fehs","slideIndex":4,"position":{"left":825,"top":13,"width":123,"height":34},"name":"章节栏目 告警复核","text":"告警复核","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/k3m58jyd","slideIndex":4,"position":{"left":953,"top":20,"width":1,"height":23},"name":"章节分隔 4","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/l4fmhozy","slideIndex":4,"position":{"left":958,"top":13,"width":123,"height":34},"name":"章节栏目 回放结果","text":"回放结果","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/65onatgj","slideIndex":4,"position":{"left":1086,"top":20,"width":1,"height":23},"name":"章节分隔 5","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/7qx4jyh4","slideIndex":4,"position":{"left":1091,"top":13,"width":123,"height":34},"name":"章节栏目 备答","text":"备答","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"image","id":"im/9obipcvy","slideIndex":4,"position":{"left":0,"top":0,"width":1280,"height":720},"fit":"cover","name":"","alt":"青蓝卷帘门和地面反光"}
+{"kind":"notes","id":"nt/um8s7f","slideIndex":4,"text":""}
+{"kind":"slide","id":"sl/sggmkd","slideIndex":5,"layout":{"id":"ly/nehkfqhk","name":"Blank"},"title":"高光复判（A1）","textShapes":7,"backgroundColor":"rgba(255,255,255,1)"}
+{"kind":"shape","id":"sh/a50z6t83","slideIndex":5,"position":{"left":0,"top":0,"width":1280,"height":720},"name":"场景上方青蓝柔化层","geometry":"rect","fillColor":"rgba(241,247,249,0.08)","lineWidth":0}
+{"kind":"shape","id":"sh/b69gfy9o","slideIndex":5,"position":{"left":0,"top":0,"width":1280,"height":64},"name":"栏目条浅色底","geometry":"rect","fillColor":"#E4F1F5","lineWidth":0}
+{"kind":"shape","id":"sh/ojih4jax","slideIndex":5,"position":{"left":0,"top":63,"width":1280,"height":1},"name":"栏目条下边线","geometry":"rect","fillColor":"#A2BEC8","lineWidth":0}
+{"kind":"shape","id":"sh/94rydori","slideIndex":5,"position":{"left":0,"top":0,"width":415,"height":63},"name":"当前小节深青斜切底","geometry":"custom","lineWidth":0}
+{"kind":"shape","id":"sh/mh0z2tsr","slideIndex":5,"position":{"left":38,"top":20,"width":3,"height":24},"name":"当前小节浅金标记","geometry":"rect","fillColor":"#E9C989","lineWidth":0}
+{"kind":"textbox","id":"sh/ni9gbe9c","slideIndex":5,"position":{"left":53,"top":10,"width":320,"height":43},"name":"当前小节","text":"高光复判（A1）","geometry":"rect","lineWidth":0,"style":{"fontSize":30,"typeface":"Microsoft YaHei","color":"#F3FAFC","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/8fmhgnq1","slideIndex":5,"position":{"left":426,"top":13,"width":123,"height":34},"name":"章节栏目 总览","text":"总览","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/t0vipsrm","slideIndex":5,"position":{"left":554,"top":20,"width":1,"height":23},"name":"章节分隔 1","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/t872h8rq","slideIndex":5,"position":{"left":559,"top":13,"width":123,"height":34},"name":"章节栏目 训练与验证","text":"训练与验证","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/s7yl8nq5","slideIndex":5,"position":{"left":687,"top":20,"width":1,"height":23},"name":"章节分隔 2","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/r6pkfi9k","slideIndex":5,"position":{"left":692,"top":13,"width":123,"height":34},"name":"章节栏目 多视图","text":"多视图","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/65gj6dsz","slideIndex":5,"position":{"left":820,"top":20,"width":1,"height":23},"name":"章节分隔 3","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/54n2d8ru","slideIndex":5,"position":{"left":825,"top":13,"width":123,"height":34},"name":"当前章节 告警复核","text":"告警复核","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#0F4F60","bold":true,"alignment":"center"}}
+{"kind":"shape","id":"sh/43e143a9","slideIndex":5,"position":{"left":857.5,"top":51,"width":58,"height":3},"name":"当前章节浅金指示","geometry":"rect","fillColor":"#BD9250","lineWidth":0}
+{"kind":"shape","id":"sh/j25kby9o","slideIndex":5,"position":{"left":953,"top":20,"width":1,"height":23},"name":"章节分隔 4","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/i1wj2ts3","slideIndex":5,"position":{"left":958,"top":13,"width":123,"height":34},"name":"章节栏目 回放结果","text":"回放结果","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/p0r2psry","slideIndex":5,"position":{"left":1086,"top":20,"width":1,"height":23},"name":"章节分隔 5","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/ozilg7qd","slideIndex":5,"position":{"left":1091,"top":13,"width":123,"height":34},"name":"章节栏目 备答","text":"备答","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"image","id":"im/snyt43yp","slideIndex":5,"position":{"left":0,"top":0,"width":1280,"height":720},"fit":"cover","name":"","alt":"青蓝地下车库"}
+{"kind":"notes","id":"nt/sggmkd","slideIndex":5,"text":""}
+{"kind":"slide","id":"sl/f9pxwk","slideIndex":6,"layout":{"id":"ly/nehkfqhk","name":"Blank"},"title":"光源复判与火焰空间保护","textShapes":7,"backgroundColor":"rgba(255,255,255,1)"}
+{"kind":"shape","id":"sh/0zed4ny5","slideIndex":6,"position":{"left":0,"top":0,"width":1280,"height":720},"name":"场景上方青蓝柔化层","geometry":"rect","fillColor":"rgba(241,247,249,0.38)","lineWidth":0}
+{"kind":"shape","id":"sh/10ned8fa","slideIndex":6,"position":{"left":0,"top":483,"width":1280,"height":237},"name":"场景局部过渡·文字","geometry":"rect","lineWidth":0}
+{"kind":"shape","id":"sh/q9cvytgn","slideIndex":6,"position":{"left":0,"top":0,"width":1280,"height":64},"name":"栏目条浅色底","geometry":"rect","fillColor":"#E4F1F5","lineWidth":0}
+{"kind":"shape","id":"sh/rulc7yx8","slideIndex":6,"position":{"left":0,"top":63,"width":1280,"height":1},"name":"栏目条下边线","geometry":"rect","fillColor":"#A2BEC8","lineWidth":0}
+{"kind":"shape","id":"sh/cvud03yt","slideIndex":6,"position":{"left":0,"top":0,"width":415,"height":63},"name":"当前小节深青斜切底","geometry":"custom","lineWidth":0}
+{"kind":"shape","id":"sh/dw3u98fe","slideIndex":6,"position":{"left":38,"top":20,"width":3,"height":24},"name":"当前小节浅金标记","geometry":"rect","fillColor":"#E9C989","lineWidth":0}
+{"kind":"textbox","id":"sh/a5gvaxg7","slideIndex":6,"position":{"left":53,"top":10,"width":320,"height":43},"name":"当前小节","text":"光源复判与火焰空间保护","geometry":"rect","lineWidth":0,"style":{"fontSize":25,"typeface":"Microsoft YaHei","color":"#F3FAFC","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/bqpwj2xs","slideIndex":6,"position":{"left":426,"top":13,"width":123,"height":34},"name":"章节栏目 总览","text":"总览","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/7214b654","slideIndex":6,"position":{"left":554,"top":20,"width":1,"height":23},"name":"章节分隔 1","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/m1s3i14j","slideIndex":6,"position":{"left":559,"top":13,"width":123,"height":34},"name":"章节栏目 训练与验证","text":"训练与验证","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/94jmdgna","slideIndex":6,"position":{"left":687,"top":20,"width":1,"height":23},"name":"章节分隔 2","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/83alkbmp","slideIndex":6,"position":{"left":692,"top":13,"width":123,"height":34},"name":"章节栏目 多视图","text":"多视图","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/v614fq5g","slideIndex":6,"position":{"left":820,"top":20,"width":1,"height":23},"name":"章节分隔 3","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/u5s3ml4v","slideIndex":6,"position":{"left":825,"top":13,"width":123,"height":34},"name":"当前章节 告警复核","text":"告警复核","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#0F4F60","bold":true,"alignment":"center"}}
+{"kind":"shape","id":"sh/h8jmhgn6","slideIndex":6,"position":{"left":857.5,"top":51,"width":58,"height":3},"name":"当前章节浅金指示","geometry":"rect","fillColor":"#BD9250","lineWidth":0}
+{"kind":"shape","id":"sh/w7a5obm1","slideIndex":6,"position":{"left":953,"top":20,"width":1,"height":23},"name":"章节分隔 4","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/3al4jq5c","slideIndex":6,"position":{"left":958,"top":13,"width":123,"height":34},"name":"章节栏目 回放结果","text":"回放结果","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/i9cnql4r","slideIndex":6,"position":{"left":1086,"top":20,"width":1,"height":23},"name":"章节分隔 5","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/epw7ipoz","slideIndex":6,"position":{"left":1091,"top":13,"width":123,"height":34},"name":"章节栏目 备答","text":"备答","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"image","id":"im/q5wf2lwn","slideIndex":6,"position":{"left":0,"top":0,"width":1280,"height":720},"fit":"cover","name":"","alt":"青蓝左侧沿街商铺"}
+{"kind":"notes","id":"nt/f9pxwk","slideIndex":6,"text":""}
+{"kind":"slide","id":"sl/stayxh","slideIndex":7,"layout":{"id":"ly/nehkfqhk","name":"Blank"},"title":"组合回放","textShapes":7,"backgroundColor":"rgba(255,255,255,1)"}
+{"kind":"shape","id":"sh/y5kj69sn","slideIndex":7,"position":{"left":0,"top":0,"width":1280,"height":720},"name":"场景上方青蓝柔化层","geometry":"rect","fillColor":"rgba(241,247,249,0.25)","lineWidth":0}
+{"kind":"shape","id":"sh/z6tkzet8","slideIndex":7,"position":{"left":0,"top":0,"width":1280,"height":64},"name":"栏目条浅色底","geometry":"rect","fillColor":"#E4F1F5","lineWidth":0}
+{"kind":"shape","id":"sh/c3214zuh","slideIndex":7,"position":{"left":0,"top":63,"width":1280,"height":1},"name":"栏目条下边线","geometry":"rect","fillColor":"#A2BEC8","lineWidth":0}
+{"kind":"shape","id":"sh/d4bix4b2","slideIndex":7,"position":{"left":0,"top":0,"width":415,"height":63},"name":"当前小节深青斜切底","geometry":"custom","lineWidth":0}
+{"kind":"shape","id":"sh/q10j2pcr","slideIndex":7,"position":{"left":38,"top":20,"width":3,"height":24},"name":"当前小节浅金标记","geometry":"rect","fillColor":"#E9C989","lineWidth":0}
+{"kind":"textbox","id":"sh/b290vutc","slideIndex":7,"position":{"left":53,"top":10,"width":320,"height":43},"name":"当前小节","text":"组合回放","geometry":"rect","lineWidth":0,"style":{"fontSize":30,"typeface":"Microsoft YaHei","color":"#F3FAFC","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/wzm1g3a1","slideIndex":7,"position":{"left":426,"top":13,"width":123,"height":34},"name":"章节栏目 总览","text":"总览","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/h0v29obm","slideIndex":7,"position":{"left":554,"top":20,"width":1,"height":23},"name":"章节分隔 1","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/9ofi10na","slideIndex":7,"position":{"left":559,"top":13,"width":123,"height":34},"name":"章节栏目 训练与验证","text":"训练与验证","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/8n6hsv6p","slideIndex":7,"position":{"left":687,"top":20,"width":1,"height":23},"name":"章节分隔 2","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/7mx0zq54","slideIndex":7,"position":{"left":692,"top":13,"width":123,"height":34},"name":"章节栏目 多视图","text":"多视图","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/mlozqloj","slideIndex":7,"position":{"left":820,"top":20,"width":1,"height":23},"name":"章节分隔 3","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/l0fyxgne","slideIndex":7,"position":{"left":825,"top":13,"width":123,"height":34},"name":"章节栏目 告警复核","text":"告警复核","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/kz6hob6t","slideIndex":7,"position":{"left":953,"top":20,"width":1,"height":23},"name":"章节分隔 4","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/zydgvq58","slideIndex":7,"position":{"left":958,"top":13,"width":123,"height":34},"name":"当前章节 回放结果","text":"回放结果","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#0F4F60","bold":true,"alignment":"center"}}
+{"kind":"shape","id":"sh/yx4zmlon","slideIndex":7,"position":{"left":990.5,"top":51,"width":58,"height":3},"name":"当前章节浅金指示","geometry":"rect","fillColor":"#BD9250","lineWidth":0}
+{"kind":"shape","id":"sh/5wzi9kni","slideIndex":7,"position":{"left":1086,"top":20,"width":1,"height":23},"name":"章节分隔 5","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/4vqh0f6x","slideIndex":7,"position":{"left":1091,"top":13,"width":123,"height":34},"name":"章节栏目 备答","text":"备答","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"image","id":"im/8nedsja1","slideIndex":7,"position":{"left":0,"top":0,"width":1280,"height":720},"fit":"cover","name":"","alt":"青蓝卷帘门和地面反光"}
+{"kind":"notes","id":"nt/stayxh","slideIndex":7,"text":""}
+{"kind":"slide","id":"sl/lb9pl4","slideIndex":8,"layout":{"id":"ly/nehkfqhk","name":"Blank"},"title":"备答 · 新增漏报","textShapes":7,"backgroundColor":"rgba(255,255,255,1)"}
+{"kind":"shape","id":"sh/8j6l0jyt","slideIndex":8,"position":{"left":0,"top":0,"width":1280,"height":720},"name":"场景上方青蓝柔化层","geometry":"rect","fillColor":"rgba(241,247,249,0.06)","lineWidth":0}
+{"kind":"shape","id":"sh/9kfm9oze","slideIndex":8,"position":{"left":0,"top":0,"width":1280,"height":64},"name":"栏目条浅色底","geometry":"rect","fillColor":"#E4F1F5","lineWidth":0}
+{"kind":"shape","id":"sh/yd43u90r","slideIndex":8,"position":{"left":0,"top":63,"width":1280,"height":1},"name":"栏目条下边线","geometry":"rect","fillColor":"#A2BEC8","lineWidth":0}
+{"kind":"shape","id":"sh/zed43ehc","slideIndex":8,"position":{"left":0,"top":0,"width":415,"height":63},"name":"当前小节深青斜切底","geometry":"custom","lineWidth":0}
+{"kind":"shape","id":"sh/kfmlwjyx","slideIndex":8,"position":{"left":38,"top":20,"width":3,"height":24},"name":"当前小节浅金标记","geometry":"rect","fillColor":"#E9C989","lineWidth":0}
+{"kind":"textbox","id":"sh/lgvm5oz2","slideIndex":8,"position":{"left":53,"top":10,"width":320,"height":43},"name":"当前小节","text":"备答 · 新增漏报","geometry":"rect","lineWidth":0,"style":{"fontSize":30,"typeface":"Microsoft YaHei","color":"#F3FAFC","bold":true,"alignment":"left"}}
+{"kind":"textbox","id":"sh/apk3q90f","slideIndex":8,"position":{"left":426,"top":13,"width":123,"height":34},"name":"章节栏目 总览","text":"总览","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/bqtkzeh0","slideIndex":8,"position":{"left":554,"top":20,"width":1,"height":23},"name":"章节分隔 1","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/n2pw7i9k","slideIndex":8,"position":{"left":559,"top":13,"width":123,"height":34},"name":"章节栏目 训练与验证","text":"训练与验证","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/m1gfedsz","slideIndex":8,"position":{"left":687,"top":20,"width":1,"height":23},"name":"章节分隔 2","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/947e9srq","slideIndex":8,"position":{"left":692,"top":13,"width":123,"height":34},"name":"章节栏目 多视图","text":"多视图","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/o3yxgnq5","slideIndex":8,"position":{"left":820,"top":20,"width":1,"height":23},"name":"章节分隔 3","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/bqpwb29w","slideIndex":8,"position":{"left":825,"top":13,"width":123,"height":34},"name":"章节栏目 告警复核","text":"告警复核","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/apgfix8b","slideIndex":8,"position":{"left":953,"top":20,"width":1,"height":23},"name":"章节分隔 4","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/xsredcrm","slideIndex":8,"position":{"left":958,"top":13,"width":123,"height":34},"name":"章节栏目 回放结果","text":"回放结果","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#3B5B66","alignment":"center"}}
+{"kind":"shape","id":"sh/wrixk7q1","slideIndex":8,"position":{"left":1086,"top":20,"width":1,"height":23},"name":"章节分隔 5","geometry":"rect","fillColor":"#ACC7D0","lineWidth":0}
+{"kind":"textbox","id":"sh/ru5wzy9c","slideIndex":8,"position":{"left":1091,"top":13,"width":123,"height":34},"name":"当前章节 备答","text":"备答","geometry":"rect","lineWidth":0,"style":{"fontSize":20,"typeface":"Microsoft YaHei","color":"#0F4F60","bold":true,"alignment":"center"}}
+{"kind":"shape","id":"sh/qtwv6tsr","slideIndex":8,"position":{"left":1123.5,"top":51,"width":58,"height":3},"name":"当前章节浅金指示","geometry":"rect","fillColor":"#BD9250","lineWidth":0}
+{"kind":"image","id":"im/etcbi1g3","slideIndex":8,"position":{"left":0,"top":0,"width":1280,"height":720},"fit":"cover","name":"","alt":"青蓝装卸区和局部火情"}
+{"kind":"notes","id":"nt/lb9pl4","slideIndex":8,"text":""}

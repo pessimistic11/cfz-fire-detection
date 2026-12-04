@@ -1,0 +1,57 @@
+{
+  "script": "a05_export_shared_inputs_20261123.py",
+  "threshold": 0.014730332884937525,
+  "score_source": {
+    "path": "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_H0基础分数_1200张_20261123.json",
+    "sha256": "1cf3cb91a29f1cc45cd9dc5f5d8f8ec08381026c28faa7f215d550540f4e9b4f"
+  },
+  "label_source": {
+    "path": "F:\\AI\\离线火情规则研究_1200张_20261123\\打榜策略对照_20261123\\打榜研究合并标签_1200张_20261123.json",
+    "sha256": "9a130a020dbf7c8a6b0dcf0720f3f971852833f7fd9e0c2a6b8cbf6bcd5433dd"
+  },
+  "h0_on_tuning_group_D": {
+    "human_weighted": {
+      "tp": 54.0,
+      "fp": 100.71212121212122,
+      "fn": 3.0,
+      "tn": 637.2878787878792,
+      "precision": 0.34903535402996766,
+      "recall": 0.9473684210526315,
+      "f1": 0.5101266728691047
+    },
+    "human_weighted_records": 284,
+    "mixed_equal_weight": {
+      "tp": 54.0,
+      "fp": 159.0,
+      "fn": 3.0,
+      "tn": 579.0,
+      "precision": 0.2535211267605634,
+      "recall": 0.9473684210526315,
+      "f1": 0.4
+    },
+    "mixed_records": 795,
+    "small_fire_hits": "25/27",
+    "ai_only_predicted_fire": 97,
+    "ai_only_total": 511,
+    "human_strata": [
+      {
+        "fire_label": "0",
+        "weight_ratio": "1/1",
+        "count": 161,
+        "predicted_fire": 57
+      },
+      {
+        "fire_label": "0",
+        "weight_ratio": "577/66",
+        "count": 66,
+        "predicted_fire": 5
+      },
+      {
+        "fire_label": "1",
+        "weight_ratio": "1/1",
+        "count": 57,
+        "predicted_fire": 54
+      }
+    ]
+  }
+}

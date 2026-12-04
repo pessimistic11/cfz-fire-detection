@@ -1,0 +1,2 @@
+ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54  V_official-last.pt
+fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215  V_official-model.safetensors

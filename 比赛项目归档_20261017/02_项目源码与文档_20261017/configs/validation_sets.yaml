@@ -1,0 +1,47 @@
+# 用于盲测评估的验证数据池配置。
+#
+# 盲测评估器使用 yaml.safe_load() 读取本文件。这里只能保留纯 YAML，
+# 不要添加 Python 文档字符串或 import 语句。
+
+blind_val_v1:
+  images: F:/AI/fire_project/datasets/blind_val_v1/images
+  labels: F:/AI/fire_project/datasets/blind_val_v1/labels_image.json
+  manifest: F:/AI/fire_project/datasets/blind_val_v1/manifest.csv
+  description: D-Fire val/test 盲测池，共 200 张图像，划分为 dev 与 lockbox。
+  dev_split: dev
+  lockbox_split: lockbox
+  status: active
+
+blind_val_v2:
+  images: F:/AI/fire_project/datasets/blind_val_v2/images
+  labels: F:/AI/fire_project/datasets/blind_val_v2/metadata/labels_image_dev.json
+  manifest: F:/AI/fire_project/datasets/blind_val_v2/metadata/manifest_dev.csv
+  # build_blind_val_v2.py 按 custodian_dir 校验实际输出根；这里保留正式部署路径。
+  # dev 根必须在保管目录外，lockbox 根必须在保管目录内，且两者不得嵌套。
+  images_by_split:
+    dev: F:/AI/fire_project/datasets/blind_val_v2/images
+    lockbox: F:/AI/fire_project/private/blind_val_v2_lockbox/images
+  labels_by_split:
+    dev: F:/AI/fire_project/datasets/blind_val_v2/metadata/labels_image_dev.json
+    lockbox: F:/AI/fire_project/private/blind_val_v2_lockbox/labels_image_lockbox_private.json
+  manifests_by_split:
+    dev: F:/AI/fire_project/datasets/blind_val_v2/metadata/manifest_dev.csv
+    lockbox: F:/AI/fire_project/private/blind_val_v2_lockbox/manifest_lockbox_private.csv
+  description: 多来源独立验证集；开发标签与锁箱标签物理分离，当前处于来源采集阶段。
+  dev_split: dev
+  lockbox_split: lockbox
+  status: sourcing
+
+stress_blind_v1:
+  images: F:/AI/fire_project/datasets/stress_blind_v1/images
+  labels: F:/AI/fire_project/datasets/stress_blind_v1/labels_image.json
+  manifest: F:/AI/fire_project/datasets/stress_blind_v1/manifest.csv
+  description: 压力场景，包括眩光、夕阳、灯光、烟雾、反射以及小火或远处火焰。
+  status: empty_scaffold
+
+fire_yolo_val:
+  images: F:/AI/fire_project/datasets/fire_yolo/images/val
+  labels: data/derived/fire_yolo_val/labels_image.json
+  manifest: data/derived/fire_yolo_val/manifest.csv
+  description: 历史 fire_yolo 验证集划分，不属于盲测池。
+  status: historical

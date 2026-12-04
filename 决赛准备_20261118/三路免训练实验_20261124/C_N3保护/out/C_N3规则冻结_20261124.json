@@ -1,0 +1,70 @@
+{
+ "candidate": "N3_two_of_three_seed_box_protection",
+ "rule": {
+  "conf_min_inclusive": 0.25,
+  "iou_min_inclusive": 0.3,
+  "distinct_seeds_required": 2,
+  "seed_order": [
+   20260721,
+   20260722,
+   20260723
+  ],
+  "centre_test": "centre inside the highest-scoring view box, original half-open coordinates, inclusive lower boundary",
+  "fire_class": 0,
+  "boxes_may_overlap_bright_areas": true,
+  "only_direction": "0->1 restoration of a pure-0.55 alarm withdrawn by the light branch",
+  "predict": {
+   "imgsz": 640,
+   "rect": false,
+   "half": false,
+   "conf": 0.001,
+   "iou": 0.7,
+   "max_det": 300,
+   "augment": false,
+   "agnostic_nms": false,
+   "classes": [
+    0
+   ],
+   "tf32_matmul": false,
+   "tf32_cudnn": false
+  }
+ },
+ "paths": {
+  "prepare_code": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\scripts\\c_n3_prepare.py",
+  "extract_code": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\scripts\\c_n3_extract.py",
+  "protect_code": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\scripts\\c_n3_protect.py",
+  "smoke_code": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\scripts\\c_n3_smoke.py",
+  "manifest": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\out\\C_N3输入清单_20261124.jsonl",
+  "boxes": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\out\\C_N3三种子火焰框_20261124.jsonl",
+  "predictions": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\out\\C_N3保护配对_20261124.jsonl",
+  "light_result": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\D\\只查光源实测_20261124_尝试2\\只查光源结果_20261124.json",
+  "a_cache_historical": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\R1_b_handoff_01\\A_D284_recheck.jsonl",
+  "a_cache_independent": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\R1_b_handoff_01\\A_C49_recheck.jsonl",
+  "n3_protocol": "F:\\AI\\比赛项目归档_20261017\\02_项目源码与文档_20261017\\configs\\n3_threshold_portfolio_rev2_20261016\\protocol_rev2_20261016.json",
+  "environment_lock": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\logs\\C_N3环境锁_20261124.txt",
+  "weight_seed20260721": "F:\\AI\\比赛项目归档_20261017\\02_项目源码与文档_20261017\\models\\n3_final\\seed20260721.pt",
+  "weight_seed20260722": "F:\\AI\\比赛项目归档_20261017\\02_项目源码与文档_20261017\\models\\n3_final\\seed20260722.pt",
+  "weight_seed20260723": "F:\\AI\\比赛项目归档_20261017\\02_项目源码与文档_20261017\\models\\n3_final\\seed20260723.pt"
+ },
+ "hashes": {
+  "prepare_code": "611b3ed500cd40adbbf80284b92486c6fe2e7652aaad1359d3b7b01244804240",
+  "extract_code": "1a9fd3ebd8fbbbdf265f522125baa3f040ed3a2bd8904c08cbbdbdc644d9b9ce",
+  "protect_code": "7cb34d737413a317940dd55fceb5ee239cc2dc74c10c6ce0006921d211e82df6",
+  "smoke_code": "e23e23f55f5245ca50446e451a366091c02d79bc9a4c9b28b72287cc9a021502",
+  "manifest": "41c357d4cd64737ea73406018c58746fd59be26950a8a02144a7d716010b509b",
+  "boxes": "3c533fbec98ce4805c7daf9b2b4157b6acbd17cb042afaf6c3c630df430dbd85",
+  "predictions": "4048696a425c4f2dc7cfae2b8c1a7f313bd28d3e1d44d4019bb62aad9818b78c",
+  "light_result": "89479e5dc56b15a045084019c58682a2cae90b3bdb469cd3ea2c9e1f89e3933b",
+  "a_cache_historical": "13cc5cc7f142919b5dadbad0a621e484df6fab1542627f708488da836a403d9b",
+  "a_cache_independent": "20cd4b6f56f518479fb7fa566415031411e8c08d2b2e27f9db2f7707ddeacb07",
+  "n3_protocol": "444c0d82ab7e424405342e9ddb841c9e439b74321dca2dd5ca2c3cad0eef3da1",
+  "environment_lock": "04590d6f09acff6249f3d62f1b220c84c65657a8c310c09f76ee59854b0f50d5",
+  "weight_seed20260721": "b055b0b008f2331f376061adc10f8c65594787d085ab93bf6a3ebc2372c3745b",
+  "weight_seed20260722": "842b084d6a443e437df45c304eed903327a59001af84426c426de6a104ef8b59",
+  "weight_seed20260723": "957b9c5a4c4584029ee6f0b0ba0f9b50f12490e0c802a63ae494743b4aff14d9"
+ },
+ "frozen_from": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\out\\C_N3保护回执_20261124.json",
+ "frozen_from_sha256": "7a5008f67ab791547987b3a9e554df97db3377195348942f51932af52ae3a5d6",
+ "labels_read_before_freeze": false,
+ "scope": "localisation diagnostic on the protectable subset; no additional training or fine-tuning"
+}

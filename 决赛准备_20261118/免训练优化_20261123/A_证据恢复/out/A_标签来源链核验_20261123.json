@@ -1,0 +1,39 @@
+{
+  "script": "a08_provenance_chain_20261123.py",
+  "merged_manifest": {
+    "path": "F:\\AI\\离线火情规则研究_1200张_20261123\\打榜策略对照_20261123\\打榜研究合并标签_1200张_20261123.json",
+    "sha256": "9a130a020dbf7c8a6b0dcf0720f3f971852833f7fd9e0c2a6b8cbf6bcd5433dd"
+  },
+  "checks": [
+    {
+      "field": "manifest_sha256",
+      "meaning": "the 1,200-image frozen sample list",
+      "declared": "e0bc919cf69d9acaceeb63b36da3bda940582dcf4a32f3b00f912ba74e653109",
+      "path": "F:\\AI\\离线火情规则研究_1200张_20261123\\标注样本清单_1200张_20261123.json",
+      "exists": true,
+      "actual": "e0bc919cf69d9acaceeb63b36da3bda940582dcf4a32f3b00f912ba74e653109",
+      "match": true
+    },
+    {
+      "field": "human_review_sha256",
+      "meaning": "the 400 human-reviewed labels",
+      "declared": "b2c69f9325d04c5f9b42a4e9e73737dc72fad60442e5dabf4412ad61d79b6632",
+      "path": "F:\\AI\\离线火情规则研究_1200张_20261123\\人工复核_20261123\\人工复核标签_400张_20261123.json",
+      "exists": true,
+      "actual": "b2c69f9325d04c5f9b42a4e9e73737dc72fad60442e5dabf4412ad61d79b6632",
+      "match": true
+    },
+    {
+      "field": "ai_initial_csv_sha256",
+      "meaning": "the AI initial label summary",
+      "declared": "9c6456fe21ec97b4755d6f8b06eb2a8d23cce48043c42c79b824ec1f29ca36ec",
+      "path": "F:\\AI\\离线火情规则研究_1200张_20261123\\双Agent视觉初标_20261123\\结果_20261123\\汇总_20261123T071010885488Z\\AI初标汇总_20261123.csv",
+      "exists": true,
+      "actual": "9c6456fe21ec97b4755d6f8b06eb2a8d23cce48043c42c79b824ec1f29ca36ec",
+      "match": true
+    }
+  ],
+  "all_match": true,
+  "label_policy": "人工覆盖同图AI初标；无人工记录时保留AI初标；人工不确定保持不确定",
+  "analysis_weight_policy": "分层抽样权重只用于人工二元火情指标，与全量混合标签指标分别计算"
+}

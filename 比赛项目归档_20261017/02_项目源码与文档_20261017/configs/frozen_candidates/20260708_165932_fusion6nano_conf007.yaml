@@ -1,0 +1,17 @@
+name: fusion6nano_conf007
+mode: ensemble
+threshold: 0.07
+tag: main_baseline
+purpose: high_recall_insurance
+version: v1
+data_version: fire_yolo_seed20260626
+models:
+  - {name: baseline, path: 'F:/AI/fire_project/runs/yolo11n_baseline_seed20260626/weights/best.pt', weight: 0.3}
+  - {name: seed28, path: 'F:/AI/fire_project/runs/yolo11n_img640_seed20260628_lr003/weights/best.pt', weight: 0.1}
+  - {name: seed30, path: 'F:/AI/fire_project/runs/yolo11n_img640_seed20260630_lr003/weights/best.pt', weight: 0.4}
+  - {name: seed31, path: 'F:/AI/fire_project/runs/yolo11n_img640_seed20260631_lr003/weights/best.pt', weight: 0.2}
+frozen_at: '2026-07-08T16:59:32'
+intended_use: reconstructed_clean_blind_eval
+eval_pool: blind_val_v1_dev
+reconstructed: true
+reconstruction_evidence: F:/AI/fire_project/runs/blind_eval/fusion6nano_conf007_20260708_165932/report.json

@@ -1,0 +1,422 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/nl22ny",
+    "id": "nl22ny",
+    "slide": 1,
+    "layoutId": "59be56eb-4db7-4da3-b488-76368d1d69cf",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "8c965925-0367-4b8c-9b12-60b4f5605494",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#111820",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Microsoft YaHei"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "59be56eb-4db7-4da3-b488-76368d1d69cf",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "8c965925-0367-4b8c-9b12-60b4f5605494",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "8c965925-0367-4b8c-9b12-60b4f5605494",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/i9c7qhcv",
+      "id": "1",
+      "bbox": [
+        660,
+        0,
+        620,
+        720
+      ],
+      "geometry": "rect",
+      "alt": "真实单图检测界面",
+      "contentType": "image/png",
+      "imageFit": "cover",
+      "imageMask": {
+        "geometry": "rect"
+      },
+      "asset": {
+        "assetId": "c9d57c5b-491f-4cc2-a894-b3a955702021",
+        "contentType": "image/png",
+        "byteLength": 513029
+      }
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cja18bit",
+      "id": "2",
+      "name": "shape",
+      "bbox": [
+        626,
+        0,
+        84,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#111820",
+      "lineColor": "#000000",
+      "lineWidth": 1
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dk32hgzy",
+      "id": "3",
+      "name": "shape",
+      "bbox": [
+        72,
+        92,
+        82,
+        6
+      ],
+      "geometry": "rect",
+      "fillColor": "#F36C2D",
+      "lineColor": "#000000",
+      "lineWidth": 1
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2dsj2h0b",
+      "id": "4",
+      "name": "cover-title",
+      "bbox": [
+        72,
+        142,
+        540,
+        150
+      ],
+      "geometry": "rect",
+      "text": "火灾视觉预警系统",
+      "textPreview": "火灾视觉预警系统",
+      "resolvedFontSize": 64,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 64,
+        "typeface": "Microsoft YaHei",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "火灾视觉预警系统"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "火灾视觉预警系统",
+          "resolvedTextStyle": {
+            "fontSize": 64,
+            "typeface": "Microsoft YaHei",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "火灾视觉预警系统",
+              "fontSize": 64,
+              "typeface": "Microsoft YaHei",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3e10bmhw",
+      "id": "5",
+      "name": "cover-subtitle",
+      "bbox": [
+        72,
+        316,
+        520,
+        106
+      ],
+      "geometry": "rect",
+      "text": "把图像级明火识别，做成\n可验证、可部署的预警闭环",
+      "textPreview": "把图像级明火识别，做成 | 可验证、可部署的预警闭环",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 30,
+        "typeface": "Microsoft YaHei",
+        "color": "#D8E0E7",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "把图像级明火识别，做成"
+          },
+          {
+            "index": 2,
+            "text": "可验证、可部署的预警闭环"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "把图像级明火识别，做成",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "typeface": "Microsoft YaHei",
+            "color": "#D8E0E7",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "把图像级明火识别，做成",
+              "fontSize": 30,
+              "typeface": "Microsoft YaHei",
+              "color": "#D8E0E7",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "可验证、可部署的预警闭环",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "typeface": "Microsoft YaHei",
+            "color": "#D8E0E7",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "可验证、可部署的预警闭环",
+              "fontSize": 30,
+              "typeface": "Microsoft YaHei",
+              "color": "#D8E0E7",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ofa14rih",
+      "id": "6",
+      "name": "cover-kicker",
+      "bbox": [
+        72,
+        492,
+        530,
+        48
+      ],
+      "geometry": "rect",
+      "text": "三 seed YOLO · 来源隔离 OOF · 错误图谱 · 视频状态机",
+      "textPreview": "三 seed YOLO · 来源隔离 OOF · 错误图谱 · 视频状态机",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 20,
+        "typeface": "Microsoft YaHei",
+        "color": "#A9B4BF",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "三 seed YOLO · 来源隔离 OOF · 错误图谱 · 视频状态机"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "三 seed YOLO · 来源隔离 OOF · 错误图谱 · 视频状态机",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "typeface": "Microsoft YaHei",
+            "color": "#A9B4BF",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "三 seed YOLO · 来源隔离 OOF · 错误图谱 · 视频状态机",
+              "fontSize": 20,
+              "typeface": "Microsoft YaHei",
+              "color": "#A9B4BF",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/pgjidwz2",
+      "id": "7",
+      "name": "cover-task",
+      "bbox": [
+        72,
+        616,
+        500,
+        32
+      ],
+      "geometry": "rect",
+      "text": "监控场景火情识别算法设计和实现",
+      "textPreview": "监控场景火情识别算法设计和实现",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17,
+        "typeface": "Microsoft YaHei",
+        "color": "#7F8C98",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "autoFit": "shrinkText",
+        "autoFitScale": 1,
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "监控场景火情识别算法设计和实现"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "监控场景火情识别算法设计和实现",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "typeface": "Microsoft YaHei",
+            "color": "#7F8C98",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "监控场景火情识别算法设计和实现",
+              "fontSize": 17,
+              "typeface": "Microsoft YaHei",
+              "color": "#7F8C98",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "model_id": "Qwen/Qwen2-VL-2B-Instruct",
+  "modelscope_id": "Qwen/Qwen2-VL-2B-Instruct",
+  "adapter": null,
+  "official1100_finetuned": false,
+  "temperature": 0.0,
+  "do_sample": false,
+  "max_new_tokens": 160,
+  "max_pixels": 200704,
+  "input_order": ["full_image", "highest_confidence_candidate_crop"],
+  "crop_context_scale": 1.5,
+  "confidence_semantics": "probability_that_the_visible_flame_decision_is_correct",
+  "prompt_revision": "v2_after_label_blind_pilot_clarified_confidence_only",
+  "prompt": "你是严格的监控图像火情复核器。判断图像中是否存在真实、可见、持续的明火或火苗。纯烟雾或蒸汽、灯光或车灯、屏幕发光、反射、夕阳或强光、红色物体、只有焊接火花但没有持续可见明火，均判为无火。第一张图是完整场景；若有第二张图，它只是检测器候选区域的上下文裁剪，不能因为检测器选中了它就假定有火。confidence 表示你认为 visible_flame 这个0或1判断正确的把握程度：无论判0还是判1，高把握都应接近1，不能把它写成有火概率。判0时 evidence_type 应选择最主要的排除证据；只有确实没有可分类视觉线索时才用 none。只输出一个JSON对象，不要Markdown：{\"visible_flame\":0或1,\"confidence\":0到1,\"evidence_type\":\"visible_flame|smoke_or_steam|artificial_light|reflection|sunset_or_sunlight|red_object|welding_spark|uncertain|none\",\"reason\":\"简短中文证据\"}",
+  "fusion": {
+    "negative_confidence_min": 0.9,
+    "positive_confidence_min": 0.9,
+    "veto_score_max": 0.2,
+    "veto_positive_votes_max": 2,
+    "parse_failure": "keep_yolo"
+  }
+}

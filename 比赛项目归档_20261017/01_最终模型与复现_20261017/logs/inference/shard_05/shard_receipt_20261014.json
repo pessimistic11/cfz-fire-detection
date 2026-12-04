@@ -1,0 +1,75 @@
+{
+  "scope": "competition_execution_20261014_shard",
+  "state": "VERIFIED",
+  "shard": "shard_05",
+  "index": 5,
+  "count": 512,
+  "names_sha256": "99d3c3baedb9ba1eac4d03e988696e4f7c48fc219119565b142ae89ed6a4df1e",
+  "candidate": "C1",
+  "threshold_repr": "0.013605316169559956",
+  "artifacts": {
+    "c1/predictions_20261011.csv": "a73e674452d2ddb907c5e6df307be6dae527723b08742edf8cf9b19e39942fb4",
+    "c1/submission_20261011.json": "b16f0c913b70b2b59942e4f198c1c7dbf75283c347a54590fbf5c58e98b00984",
+    "c1/run_receipt_20261011.json": "066d5ac3bff26d52cb2bdff440d1b2884c909b24bea0ebc88d623e5830bdcfd5",
+    "c1/branch_V_official/detailed_scores.csv": "e352c2a530fc403f2dc2a58275557e795e962f097e51da0fe6936f5a35c9104d",
+    "c1/branch_V_official/run_receipt.json": "7ce8c37f774a88b3b6f0ee92fce4e27f9772965787a31d25f497977ad8693b99",
+    "c1/branch_V_external/predictions_20261009.csv": "3af58d7fe097bc850605da1d2163b0d52e3a217bd6f9ddd8960690fdb51afc4f",
+    "c1/branch_V_external/predict_receipt_20261009.json": "9b541d3a08d5a4cdfcc84f6f6aaca50fe8e29787ef1d9214cd258c87dc6cdc3f",
+    "c1_run.log": "0f60c65e164517958b5caf769bc2bcb482fa0372177748c5dd767f70b3193ce1",
+    "chunk_images_20261014.json": "418bc23da0efc468a2e692933cf1de47c007789ce76acbc48a8d33f714034b91"
+  },
+  "inputs": {
+    "images_list_sha256": "418bc23da0efc468a2e692933cf1de47c007789ce76acbc48a8d33f714034b91",
+    "count": 512
+  },
+  "branch_runtime_lock": {
+    "V_official": null,
+    "V_external": {
+      "python": "3.11.0",
+      "torch": "2.11.0+cu128",
+      "transformers": "4.57.6",
+      "cuda": "12.8",
+      "bf16_supported": true,
+      "matmul_tf32": false,
+      "cudnn_tf32": false,
+      "attention": "eager",
+      "eval_mode": true
+    }
+  },
+  "c1_result": {
+    "labels_positive": 158,
+    "timings": {
+      "branches_seconds": {
+        "V_external": 337.47540350000054,
+        "V_official": 391.02938670000003
+      },
+      "fusion_seconds": 0.08347499999945285,
+      "total_seconds": 728.6588669000012
+    },
+    "peak_vram_mib": {
+      "V_external": 3053,
+      "V_official": 3044
+    }
+  },
+  "verified_at_utc": "2026-10-14T10:34:31Z",
+  "plan_sha256": "939eb562e6e808b423df7991659e19579666c4bc231e0fc582ab7080856f75ee",
+  "package_logical_sha256": "efd77395c583bd6a7c1182ae4c5a404186405768960adb16d54a429ff7aa2eb9",
+  "combined_manifest_sha256": "fc069fa73162cfc9bb85d63a2dbed92f05c51136f1b20acd4a48ddff8d1d9ddf",
+  "source_sha256": "74d0b7cf214742f8d3819d07b0f2372010a86ea88e977c569038fd4c55adb229",
+  "environment_sha256": "a6404c79117f2e8534ada47ae3579d3cc8a805592f74f300a5df70edb07b9096",
+  "acceptance_receipt_sha256": "94fdd7315eb82b3f38401b7a02c20a24b5b0ba3e3b0eeda955db6a2e2fa3b70b",
+  "entry_module": "scripts.c1_combined_delivery_20261011.run_c1",
+  "python": "F:/AI/fire_yolo/Scripts/python.exe",
+  "seconds": 730.0001216000019,
+  "entry": {
+    "module": "scripts.c1_combined_delivery_20261011.run_c1",
+    "command_head": [
+      "F:/AI/fire_yolo/Scripts/python.exe",
+      "-m"
+    ],
+    "package": "F:/AI/fire_project/dist/c1_combined_delivery_20261011/package_attempt3/c1_combined_20261011",
+    "python": "F:/AI/fire_yolo/Scripts/python.exe",
+    "extra_pythonpath": null
+  },
+  "started_at_utc": "2026-10-14T10:22:21Z"
+}

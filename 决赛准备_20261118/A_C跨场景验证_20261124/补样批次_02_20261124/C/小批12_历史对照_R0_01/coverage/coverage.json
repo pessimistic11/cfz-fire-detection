@@ -1,0 +1,559 @@
+{
+  "all": {
+    "all": {
+      "images": 10,
+      "capture_components": [
+        "FIRESENSE-posVideo2",
+        "FLAME-T-prescribed-burn/Point A/Tau",
+        "FLAME-T-prescribed-burn/Point B/Tau",
+        "FLAME-T-prescribed-burn/Point C/Tau",
+        "FLAME-T-prescribed-burn/Point D/Tau",
+        "FLAME-T-prescribed-burn/Point F/Tau",
+        "NIRPed-20200401",
+        "NIRPed-20200624",
+        "NIRPed-20210310"
+      ],
+      "capture_component_count": 9,
+      "fire_event_ids": [
+        "FIRESENSE-posVideo2",
+        "FLAME-T-prescribed-burn"
+      ],
+      "fire_event_count": 2,
+      "source_cameras": [
+        [
+          "FIRESENSE",
+          "FIRESENSE-posVideo2-fixed"
+        ],
+        [
+          "FLAME-T",
+          "Point A/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point B/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point C/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point D/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point F/Tau"
+        ],
+        [
+          "NIRPed-20200401",
+          "NIRPed-vehicle"
+        ],
+        [
+          "NIRPed-20200624",
+          "NIRPed-vehicle"
+        ],
+        [
+          "NIRPed-20210310",
+          "NIRPed-vehicle"
+        ]
+      ],
+      "source_camera_count": 9,
+      "by_imaging_type": {
+        "real_grey_thermal": 5,
+        "real_near_infrared": 4,
+        "visible_colour": 1
+      }
+    },
+    "fire": {
+      "images": 6,
+      "capture_components": [
+        "FIRESENSE-posVideo2",
+        "FLAME-T-prescribed-burn/Point A/Tau",
+        "FLAME-T-prescribed-burn/Point B/Tau",
+        "FLAME-T-prescribed-burn/Point C/Tau",
+        "FLAME-T-prescribed-burn/Point D/Tau",
+        "FLAME-T-prescribed-burn/Point F/Tau"
+      ],
+      "capture_component_count": 6,
+      "fire_event_ids": [
+        "FIRESENSE-posVideo2",
+        "FLAME-T-prescribed-burn"
+      ],
+      "fire_event_count": 2,
+      "source_cameras": [
+        [
+          "FIRESENSE",
+          "FIRESENSE-posVideo2-fixed"
+        ],
+        [
+          "FLAME-T",
+          "Point A/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point B/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point C/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point D/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point F/Tau"
+        ]
+      ],
+      "source_camera_count": 6,
+      "by_imaging_type": {
+        "real_grey_thermal": 5,
+        "visible_colour": 1
+      }
+    },
+    "small_fire": {
+      "images": 5,
+      "capture_components": [
+        "FLAME-T-prescribed-burn/Point A/Tau",
+        "FLAME-T-prescribed-burn/Point B/Tau",
+        "FLAME-T-prescribed-burn/Point C/Tau",
+        "FLAME-T-prescribed-burn/Point D/Tau",
+        "FLAME-T-prescribed-burn/Point F/Tau"
+      ],
+      "capture_component_count": 5,
+      "fire_event_ids": [
+        "FLAME-T-prescribed-burn"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "FLAME-T",
+          "Point A/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point B/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point C/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point D/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point F/Tau"
+        ]
+      ],
+      "source_camera_count": 5,
+      "by_imaging_type": {
+        "real_grey_thermal": 5
+      }
+    },
+    "fire_with_light": {
+      "images": 1,
+      "capture_components": [
+        "FIRESENSE-posVideo2"
+      ],
+      "capture_component_count": 1,
+      "fire_event_ids": [
+        "FIRESENSE-posVideo2"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "FIRESENSE",
+          "FIRESENSE-posVideo2-fixed"
+        ]
+      ],
+      "source_camera_count": 1,
+      "by_imaging_type": {
+        "visible_colour": 1
+      }
+    },
+    "no_fire": {
+      "images": 4,
+      "capture_components": [
+        "NIRPed-20200401",
+        "NIRPed-20200624",
+        "NIRPed-20210310"
+      ],
+      "capture_component_count": 3,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [
+        [
+          "NIRPed-20200401",
+          "NIRPed-vehicle"
+        ],
+        [
+          "NIRPed-20200624",
+          "NIRPed-vehicle"
+        ],
+        [
+          "NIRPed-20210310",
+          "NIRPed-vehicle"
+        ]
+      ],
+      "source_camera_count": 3,
+      "by_imaging_type": {
+        "real_near_infrared": 4
+      }
+    },
+    "light_false_alarm": {
+      "images": 2,
+      "capture_components": [
+        "NIRPed-20200624",
+        "NIRPed-20210310"
+      ],
+      "capture_component_count": 2,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [
+        [
+          "NIRPed-20200624",
+          "NIRPed-vehicle"
+        ],
+        [
+          "NIRPed-20210310",
+          "NIRPed-vehicle"
+        ]
+      ],
+      "source_camera_count": 2,
+      "by_imaging_type": {
+        "real_near_infrared": 2
+      }
+    },
+    "uncertain": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    }
+  },
+  "C_withdrawn": {
+    "all": {
+      "images": 4,
+      "capture_components": [
+        "FLAME-T-prescribed-burn/Point A/Tau",
+        "FLAME-T-prescribed-burn/Point B/Tau",
+        "FLAME-T-prescribed-burn/Point C/Tau",
+        "FLAME-T-prescribed-burn/Point D/Tau"
+      ],
+      "capture_component_count": 4,
+      "fire_event_ids": [
+        "FLAME-T-prescribed-burn"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "FLAME-T",
+          "Point A/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point B/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point C/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point D/Tau"
+        ]
+      ],
+      "source_camera_count": 4,
+      "by_imaging_type": {
+        "real_grey_thermal": 4
+      }
+    },
+    "fire": {
+      "images": 4,
+      "capture_components": [
+        "FLAME-T-prescribed-burn/Point A/Tau",
+        "FLAME-T-prescribed-burn/Point B/Tau",
+        "FLAME-T-prescribed-burn/Point C/Tau",
+        "FLAME-T-prescribed-burn/Point D/Tau"
+      ],
+      "capture_component_count": 4,
+      "fire_event_ids": [
+        "FLAME-T-prescribed-burn"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "FLAME-T",
+          "Point A/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point B/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point C/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point D/Tau"
+        ]
+      ],
+      "source_camera_count": 4,
+      "by_imaging_type": {
+        "real_grey_thermal": 4
+      }
+    },
+    "small_fire": {
+      "images": 4,
+      "capture_components": [
+        "FLAME-T-prescribed-burn/Point A/Tau",
+        "FLAME-T-prescribed-burn/Point B/Tau",
+        "FLAME-T-prescribed-burn/Point C/Tau",
+        "FLAME-T-prescribed-burn/Point D/Tau"
+      ],
+      "capture_component_count": 4,
+      "fire_event_ids": [
+        "FLAME-T-prescribed-burn"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "FLAME-T",
+          "Point A/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point B/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point C/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point D/Tau"
+        ]
+      ],
+      "source_camera_count": 4,
+      "by_imaging_type": {
+        "real_grey_thermal": 4
+      }
+    },
+    "fire_with_light": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    },
+    "no_fire": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    },
+    "light_false_alarm": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    },
+    "uncertain": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    }
+  },
+  "A_eligible": {
+    "all": {
+      "images": 5,
+      "capture_components": [
+        "FLAME-T-prescribed-burn/Point A/Tau",
+        "FLAME-T-prescribed-burn/Point B/Tau",
+        "FLAME-T-prescribed-burn/Point C/Tau",
+        "FLAME-T-prescribed-burn/Point D/Tau",
+        "FLAME-T-prescribed-burn/Point F/Tau"
+      ],
+      "capture_component_count": 5,
+      "fire_event_ids": [
+        "FLAME-T-prescribed-burn"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "FLAME-T",
+          "Point A/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point B/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point C/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point D/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point F/Tau"
+        ]
+      ],
+      "source_camera_count": 5,
+      "by_imaging_type": {
+        "real_grey_thermal": 5
+      }
+    },
+    "fire": {
+      "images": 5,
+      "capture_components": [
+        "FLAME-T-prescribed-burn/Point A/Tau",
+        "FLAME-T-prescribed-burn/Point B/Tau",
+        "FLAME-T-prescribed-burn/Point C/Tau",
+        "FLAME-T-prescribed-burn/Point D/Tau",
+        "FLAME-T-prescribed-burn/Point F/Tau"
+      ],
+      "capture_component_count": 5,
+      "fire_event_ids": [
+        "FLAME-T-prescribed-burn"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "FLAME-T",
+          "Point A/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point B/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point C/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point D/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point F/Tau"
+        ]
+      ],
+      "source_camera_count": 5,
+      "by_imaging_type": {
+        "real_grey_thermal": 5
+      }
+    },
+    "small_fire": {
+      "images": 5,
+      "capture_components": [
+        "FLAME-T-prescribed-burn/Point A/Tau",
+        "FLAME-T-prescribed-burn/Point B/Tau",
+        "FLAME-T-prescribed-burn/Point C/Tau",
+        "FLAME-T-prescribed-burn/Point D/Tau",
+        "FLAME-T-prescribed-burn/Point F/Tau"
+      ],
+      "capture_component_count": 5,
+      "fire_event_ids": [
+        "FLAME-T-prescribed-burn"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "FLAME-T",
+          "Point A/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point B/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point C/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point D/Tau"
+        ],
+        [
+          "FLAME-T",
+          "Point F/Tau"
+        ]
+      ],
+      "source_camera_count": 5,
+      "by_imaging_type": {
+        "real_grey_thermal": 5
+      }
+    },
+    "fire_with_light": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    },
+    "no_fire": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    },
+    "light_false_alarm": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    },
+    "uncertain": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    }
+  },
+  "C_fire_events_ge_2": false,
+  "C_light_sources_or_cameras_ge_2": false,
+  "C_fire_with_light_covered": false
+}

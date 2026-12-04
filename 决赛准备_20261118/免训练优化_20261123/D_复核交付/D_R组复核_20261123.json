@@ -1,0 +1,293 @@
+{
+  "evaluated_at_bjt": "2026-11-24T00:22:12+08:00",
+  "candidate_freeze_sha256": "ec92f8164e9c6eba73babff071dc5c623ac36ed918fa3b8c21675e5989cb6d17",
+  "merged_labels_sha256": "9a130a020dbf7c8a6b0dcf0720f3f971852833f7fd9e0c2a6b8cbf6bcd5433dd",
+  "R_distribution": {
+    "ai_only:0": 289,
+    "human:uncertain": 5,
+    "human:0": 77,
+    "human:1": 29
+  },
+  "metrics": {
+    "H0": {
+      "human_weighted": {
+        "n": 106,
+        "exact": {
+          "tp": "69/2",
+          "fp": "157/2",
+          "fn": "23/2",
+          "tn": "541/2"
+        },
+        "tp": 34.5,
+        "fp": 78.5,
+        "fn": 11.5,
+        "tn": 270.5,
+        "f1": 0.4339622641509434,
+        "precision": 0.3053097345132743,
+        "recall": 0.75
+      },
+      "human_unweighted": {
+        "n": 106,
+        "exact": {
+          "tp": "26",
+          "fp": "19",
+          "fn": "3",
+          "tn": "58"
+        },
+        "tp": 26.0,
+        "fp": 19.0,
+        "fn": 3.0,
+        "tn": 58.0,
+        "f1": 0.7027027027027027,
+        "precision": 0.5777777777777777,
+        "recall": 0.896551724137931
+      },
+      "mixed": {
+        "n": 395,
+        "exact": {
+          "tp": "26",
+          "fp": "75",
+          "fn": "3",
+          "tn": "291"
+        },
+        "tp": 26.0,
+        "fp": 75.0,
+        "fn": 3.0,
+        "tn": 291.0,
+        "f1": 0.4,
+        "precision": 0.25742574257425743,
+        "recall": 0.896551724137931
+      },
+      "small_fire": {
+        "hits": 10,
+        "total": 13
+      },
+      "ai_only": {
+        "predicted_fire": 56,
+        "total": 289
+      },
+      "human_size_uncertain": [
+        {
+          "id": "R029",
+          "size_label": "uncertain",
+          "prediction": 1
+        }
+      ],
+      "human_fire_uncertain": [
+        {
+          "id": "R096",
+          "prediction": 1
+        },
+        {
+          "id": "R256",
+          "prediction": 1
+        },
+        {
+          "id": "R271",
+          "prediction": 0
+        },
+        {
+          "id": "R318",
+          "prediction": 1
+        },
+        {
+          "id": "R345",
+          "prediction": 1
+        }
+      ]
+    },
+    "H1": {
+      "human_weighted": {
+        "n": 106,
+        "exact": {
+          "tp": "69/2",
+          "fp": "157/2",
+          "fn": "23/2",
+          "tn": "541/2"
+        },
+        "tp": 34.5,
+        "fp": 78.5,
+        "fn": 11.5,
+        "tn": 270.5,
+        "f1": 0.4339622641509434,
+        "precision": 0.3053097345132743,
+        "recall": 0.75
+      },
+      "human_unweighted": {
+        "n": 106,
+        "exact": {
+          "tp": "26",
+          "fp": "19",
+          "fn": "3",
+          "tn": "58"
+        },
+        "tp": 26.0,
+        "fp": 19.0,
+        "fn": 3.0,
+        "tn": 58.0,
+        "f1": 0.7027027027027027,
+        "precision": 0.5777777777777777,
+        "recall": 0.896551724137931
+      },
+      "mixed": {
+        "n": 395,
+        "exact": {
+          "tp": "26",
+          "fp": "73",
+          "fn": "3",
+          "tn": "293"
+        },
+        "tp": 26.0,
+        "fp": 73.0,
+        "fn": 3.0,
+        "tn": 293.0,
+        "f1": 0.40625,
+        "precision": 0.26262626262626265,
+        "recall": 0.896551724137931
+      },
+      "small_fire": {
+        "hits": 10,
+        "total": 13
+      },
+      "ai_only": {
+        "predicted_fire": 54,
+        "total": 289
+      },
+      "human_size_uncertain": [
+        {
+          "id": "R029",
+          "size_label": "uncertain",
+          "prediction": 1
+        }
+      ],
+      "human_fire_uncertain": [
+        {
+          "id": "R096",
+          "prediction": 1
+        },
+        {
+          "id": "R256",
+          "prediction": 1
+        },
+        {
+          "id": "R271",
+          "prediction": 0
+        },
+        {
+          "id": "R318",
+          "prediction": 1
+        },
+        {
+          "id": "R345",
+          "prediction": 1
+        }
+      ]
+    },
+    "BU": {
+      "human_weighted": {
+        "n": 106,
+        "exact": {
+          "tp": "69/2",
+          "fp": "157/2",
+          "fn": "23/2",
+          "tn": "541/2"
+        },
+        "tp": 34.5,
+        "fp": 78.5,
+        "fn": 11.5,
+        "tn": 270.5,
+        "f1": 0.4339622641509434,
+        "precision": 0.3053097345132743,
+        "recall": 0.75
+      },
+      "human_unweighted": {
+        "n": 106,
+        "exact": {
+          "tp": "26",
+          "fp": "19",
+          "fn": "3",
+          "tn": "58"
+        },
+        "tp": 26.0,
+        "fp": 19.0,
+        "fn": 3.0,
+        "tn": 58.0,
+        "f1": 0.7027027027027027,
+        "precision": 0.5777777777777777,
+        "recall": 0.896551724137931
+      },
+      "mixed": {
+        "n": 395,
+        "exact": {
+          "tp": "26",
+          "fp": "70",
+          "fn": "3",
+          "tn": "296"
+        },
+        "tp": 26.0,
+        "fp": 70.0,
+        "fn": 3.0,
+        "tn": 296.0,
+        "f1": 0.416,
+        "precision": 0.2708333333333333,
+        "recall": 0.896551724137931
+      },
+      "small_fire": {
+        "hits": 10,
+        "total": 13
+      },
+      "ai_only": {
+        "predicted_fire": 51,
+        "total": 289
+      },
+      "human_size_uncertain": [
+        {
+          "id": "R029",
+          "size_label": "uncertain",
+          "prediction": 1
+        }
+      ],
+      "human_fire_uncertain": [
+        {
+          "id": "R096",
+          "prediction": 1
+        },
+        {
+          "id": "R256",
+          "prediction": 1
+        },
+        {
+          "id": "R271",
+          "prediction": 0
+        },
+        {
+          "id": "R318",
+          "prediction": 1
+        },
+        {
+          "id": "R345",
+          "prediction": 1
+        }
+      ]
+    }
+  },
+  "h1_minus_h0_human_weighted_f1": 0.0,
+  "h1_minus_h0_human_unweighted_f1": 0.0,
+  "h0_minus_h1_human_unweighted_recall": 0.0,
+  "numeric_gates": {
+    "weighted_f1": false,
+    "unweighted_f1_same_direction": false,
+    "unweighted_recall": true,
+    "h1_vs_bu": false
+  },
+  "flip_by_scheme_source_truth": {
+    "H1:ai_only:0": 2,
+    "BU:ai_only:0": 5
+  },
+  "h1_human_false_alarm_removal_pair_distances": [],
+  "per_image_scores_sha256": "a0657a6b306a2bce9989f9a54c9f37e65fe6959f8c929cd6b847ce7584b00251",
+  "flips_sha256": "57312526423ed292f61fe75f44c03d28ebd5ac3485fd2f8353b45ac8c658bbef",
+  "h0_forward_seconds_R": 222.59499999999986,
+  "extra_forward_passes_H1": 0,
+  "seconds": 0.453
+}

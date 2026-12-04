@@ -1,0 +1,58 @@
+{
+  "scope": "post_leaderboard_visual_fixed_threshold_candidates_20261016",
+  "date_cst": "2026-10-16",
+  "strategy_change": {
+    "user_confirmed": true,
+    "user_reply": "改为有限全局阈值试验",
+    "supersedes_for_this_new_scope_only": "No new thresholds after leaderboard feedback",
+    "does_not_modify_prior_seals_or_results": true,
+    "classification": "Leaderboard-feedback-driven exploration; not a new independent validation",
+    "official_rule_boundary": "Provided official material does not explicitly prohibit threshold adjustment; absence of a prohibition is not official approval. No manual test annotation, per-image edits, fabricated results, or assessment-system manipulation."
+  },
+  "base_candidate": "V_official",
+  "source_csv": {
+    "path": "F:/AI/fire_project/runs/competition_day_20261014/B_inference/formal_attempt1_20261014/final/predictions_20261014.csv",
+    "sha256": "f2506df15b016a51393cb181d09dac58e041ba6ea3f699c19789800faa4012d9",
+    "score_column": "old_visual_score"
+  },
+  "members": {
+    "path": "F:/AI/fire_project/runs/official_test_release_20261014/attempt1_20261014/test_manifest_20261014.json",
+    "sha256": "733ca129ac78a682fb3d32b1a284a96859e4990e03f449709c71e5ca1f5198b7",
+    "count": 5313
+  },
+  "base_model_pack": {
+    "path": "F:/AI/fire_project/dist/f1_candidate_delivery_20261007/cloud_results_20261008/recovered/runs/f1_candidate_delivery_20261007/accept/packs/V_official",
+    "logical_sha256": "8d635cd4400ade37c3637e660cf74d1e9f29391e0413c93b2ce56c78bd8f354a",
+    "model_sha256": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54",
+    "backbone_sha256": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215",
+    "original_pack_unchanged": true
+  },
+  "baseline": {
+    "candidate": "F_official",
+    "official_F1_displayed": "0.6345",
+    "json_path": "F:/AI/fire_project/runs/competition_six_slots_20261016/F_official/attempt3_Rfix_20261016/delivery/submission_ready_20261016/F_official_20261016.json",
+    "json_sha256": "4240f35aa0f2824dea1d0ac8c727d75afc8cd78f397b1624eb96c5fb1eef40c1",
+    "not_replaced_automatically": true
+  },
+  "candidates": [
+    {"id": "V_official_T040", "threshold_decimal": "0.40", "output": "V_official_T040_20261016.json", "priority": 1},
+    {"id": "V_official_T055", "threshold_decimal": "0.55", "output": "V_official_T055_20261016.json", "priority": 2},
+    {"id": "V_official_T070", "threshold_decimal": "0.70", "output": "V_official_T070_20261016.json", "priority": 3}
+  ],
+  "numeric_contract": "int(float(old_visual_score) >= float(threshold_decimal)); no rounding, fusion, calibration, or per-image overrides",
+  "freeze_before_test_counts_for_new_points": true,
+  "selection_basis": "Three coarse stricter points above the current F labels' effective visual cutoff; old training inner thresholds extend to 0.633410. Training diagnostic does not demonstrate a new optimum. No target number of positive predictions.",
+  "limits": {
+    "new_threshold_points": 3,
+    "new_training": false,
+    "new_GPU_forward_for_5313": false,
+    "cloud_or_paid": false,
+    "agent_platform_upload": false,
+    "human_test_labeling": false,
+    "change_points_after_counts_or_next_feedback": false,
+    "target_positive_count": null,
+    "new_model_or_weight_search": false
+  },
+  "submission_schedule": "2026-10-17, up to the actual remaining daily allowance, fixed order T040 then T055 then T070. Preserve F0.6345. Skip a candidate only for technical failure or exact duplicate labels; do not invent replacement thresholds.",
+  "delivery_gate": "Independent CPU recompute, strict JSON, source/member/base-pack SHA closure, and explicit new-candidate model/threshold mapping before upload. Old F G1 does not authorize these candidates."
+}

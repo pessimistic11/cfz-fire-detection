@@ -1,0 +1,5 @@
+path: C:/Users/34756/Desktop/人工智能挑战赛/dist/dfs_h25_4090_20260829/dfs_h25_4090_bundle
+train: C:/Users/34756/Desktop/人工智能挑战赛/runtime_splits/N5_H/fold2_train.txt
+val: C:/Users/34756/Desktop/人工智能挑战赛/runtime_splits/N5_H/fold2_val.txt
+names:
+  0: fire

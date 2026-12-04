@@ -1,0 +1,45 @@
+{
+  "amendment": 1,
+  "frozen_protocol": "b_protocol_local_20261124.json",
+  "frozen_protocol_sha256": "17255769bedee88f0bbbf8795f70772379b12ddb8a225b374653990d855b2ee6",
+  "changed_file": "01_脚本/b_local_run_20261124.py",
+  "sha256_before": "24862ffbf69ece5b06bbcbfd62de2126e43ae28d379a68604a3b198071fad4a0",
+  "sha256_after": "11848e72b4dae4fba51a94a8b32897273592212e49d00a5c82302871464a24a1",
+  "change": "仅在运行回执中新增 peak_reserved_mib 一项，取值 model.peak_reserved_mib()",
+  "reason": "R0 交付要求峰值显存，原回执缺失该字段",
+  "effect_scope": "仅回执字段；裁剪几何、评分与决策代码未改动",
+  "unchanged_files": {
+    "01_脚本/b_local_rules_20261124.py": "9dbc32f5e4b0a6ab6685398d39d6b08fe1e07f868afc1b267722a90baf74a0b3",
+    "01_脚本/b_local_geometry_tests_20261124.py": "b705df3ed984de442bb693428ce552922e9d6791568d65dfe9ac38c7c00a3e01"
+  },
+  "verification": {
+    "rerun_batches": [
+      "03_R0 (8 张)",
+      "04_结果/D (21 张)",
+      "04_结果/独立49 (4 张)"
+    ],
+    "members": [
+      8,
+      21,
+      4
+    ],
+    "stage_counts_after": {
+      "03_R0": {
+        "rescued_by_local": 7,
+        "kept_retracted": 1,
+        "local_insufficient": 0
+      },
+      "D": {
+        "rescued_by_local": 18,
+        "kept_retracted": 3,
+        "local_insufficient": 0
+      },
+      "独立49": {
+        "rescued_by_local": 1,
+        "kept_retracted": 3,
+        "local_insufficient": 0
+      }
+    },
+    "note": "三批重跑后的成员数与阶段计数与修订前 R0 记录一致；评估指标未变"
+  }
+}

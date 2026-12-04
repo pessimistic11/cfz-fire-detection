@@ -1,0 +1,12 @@
+{
+ "stage": "crops",
+ "module_sha256": "e47289e4b02ab50e3140e0652ca717ea115822c9848bb08ae4a418aa26cc5d99",
+ "visual_inference_sha256": "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283",
+ "weights_last_pt_sha256": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54",
+ "targets": 545,
+ "scored": 545,
+ "views": 1079,
+ "gate": "H0 label == 0 and candidate_count > 0",
+ "seconds_total": 61.0,
+ "gpu_peak_reserved_mib": 524.0
+}

@@ -1,0 +1,13 @@
+{
+  "reason": "A updated evaluation receipt and CLI binding after original preparation",
+  "equal_artifacts": {
+    "A_D284_evidence.jsonl": {
+      "before": "f7f80e4652eb400e0da5b7fc8dcbba4b738b11c41c4bb8feeee2df0ba579bcba",
+      "after": "f7f80e4652eb400e0da5b7fc8dcbba4b738b11c41c4bb8feeee2df0ba579bcba"
+    },
+    "A_D95_detector_manifest.jsonl": {
+      "before": "e1be45e05302dc38915ecb0f9bc0b4bb4764a86147249444c07bce1328c93ce4",
+      "after": "e1be45e05302dc38915ecb0f9bc0b4bb4764a86147249444c07bce1328c93ce4"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# Fresh isolated Python 3.11 environment. Install torch/torchvision from official cu118 index first.
+torch==2.7.1
+torchvision==0.22.1
+transformers==4.53.3
+huggingface-hub==0.34.4
+safetensors==0.5.3
+numpy==1.26.4
+scipy==1.13.1
+scikit-learn==1.5.2
+Pillow==11.3.0
+pytest==8.4.2

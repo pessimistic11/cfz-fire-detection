@@ -1,0 +1,144 @@
+{
+  "status": "ok",
+  "stage": "light",
+  "adapter": {
+    "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\c_cross_scene.py",
+    "sha256": "9b67b7bb44b3db7258608689bc0fe83cfa3ae47d02ee27b770bb23d5b6a41325"
+  },
+  "anchor": true,
+  "inputs": {
+    "manifest": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\R0_anchors_02\\C0017\\input\\manifest_blind_20261124.jsonl",
+      "sha256": "4a4a62cb40301b7d675c1d55abafb22ccc7740f9d859bbd8dd3b0e90a7b2290a"
+    },
+    "visual": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\R0_anchors_02\\C0017\\input\\visual.jsonl",
+      "sha256": "ad9333d58676941b0b708a83cae1f8ee62ac53fac5c2b801c523ad632fc6967d"
+    },
+    "frozen_n3_reference": {
+      "path": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\out\\C_N3规则冻结_20261124.json",
+      "sha256": "21bf71e45c304b110356b92301f44200cf75b99c01246dd46828197dd0c46ccd"
+    },
+    "light_reference": {
+      "path": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\D\\只查光源实测_20261124_尝试2\\只查光源结果_20261124.json",
+      "sha256": "89479e5dc56b15a045084019c58682a2cae90b3bdb469cd3ea2c9e1f89e3933b"
+    },
+    "detector_code": {
+      "path": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\B\\01_脚本\\b_detector_20261124.py",
+      "sha256": "7fec8d5e39e20004407762b2d1ac35e338b32275d22596260119855ae273b7b4"
+    },
+    "pixel_code": {
+      "path": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\light_recheck.py",
+      "sha256": "250044ad2f54ab8b899fafc9e217dc431c97e7fe4a3b640606298cac2c4bef91"
+    },
+    "light_protocol": {
+      "path": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\protocol_20261124.json",
+      "sha256": "1a3648f92e60cb57f8ae2d862400c635c1b46703419ca7f1f95cf4ac44600fde"
+    },
+    "detector_model_reference": {
+      "path": "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\B\\日志\\模型与环境清单_20261124.json",
+      "sha256": "7cabac08782ddb40708190d9461f727c8ad2ed2a1a10e3f4ca80279c8aaff4f5"
+    }
+  },
+  "members": 1,
+  "prompt": "lamp. light bulb. vehicle headlight. window. doorway.",
+  "model": {
+    "model": "IDEA-Research/grounding-dino-tiny",
+    "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "license": "Apache-2.0",
+    "source": "https://huggingface.co/IDEA-Research/grounding-dino-tiny/tree/a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "download_endpoint": "https://hf-mirror.com (官方仓库镜像，内容以 SHA-256 校验)",
+    "local_files_only": true,
+    "trust_remote_code": false,
+    "use_safetensors": true,
+    "files": {
+      "config.json": {
+        "bytes": 1644,
+        "sha256": "eec82c5ab66e16df12a9a212e68ac011779927c2536cf9078658e35d85f0c67a"
+      },
+      "preprocessor_config.json": {
+        "bytes": 457,
+        "sha256": "8454179ba95e2ad22947835aad7b45862a601fc0055ab88bf1ee70892d3aea60"
+      },
+      "added_tokens.json": {
+        "bytes": 82,
+        "sha256": "909e96cb32d92ce728a01bc99850cbba26196d74115c17ebeb019275412588f2"
+      },
+      "special_tokens_map.json": {
+        "bytes": 125,
+        "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3"
+      },
+      "tokenizer.json": {
+        "bytes": 711396,
+        "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+      },
+      "tokenizer_config.json": {
+        "bytes": 1237,
+        "sha256": "d40ab645b68211910b9170d22433d43186a6ec8ee6fd10ba170524b25bf4fb56"
+      },
+      "vocab.txt": {
+        "bytes": 231508,
+        "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      },
+      "model.safetensors": {
+        "bytes": 689359096,
+        "sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3"
+      },
+      "README.md": {
+        "bytes": 2580,
+        "sha256": "cf46f74c7b6850f1d5cbe406028324d8798148726016d46a69a365b4a2d3e89f"
+      }
+    },
+    "weight_check": {
+      "file": "model.safetensors",
+      "expected_bytes": 689359096,
+      "expected_sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3",
+      "actual_bytes": 689359096,
+      "actual_sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3",
+      "match": true
+    },
+    "runtime_overrides": {
+      "processor_size": {
+        "reason": "仓库 preprocessor_config.json 为 800/1333，协议锁定 640/1024",
+        "value": {
+          "shortest_edge": 640,
+          "longest_edge": 1024
+        }
+      },
+      "disable_custom_kernels": true,
+      "precision": "float32",
+      "batch": 1,
+      "tf32_matmul": false,
+      "tf32_cudnn": false,
+      "tf32_scope": "detector_only"
+    },
+    "prompt": "lamp. light bulb. vehicle headlight. window. doorway. flame."
+  },
+  "environment": {
+    "python": "3.11.0",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "transformers": "4.57.6",
+    "cv2": "4.13.0",
+    "numpy": "2.4.4",
+    "pillow": "12.2.0",
+    "safetensors": "0.8.0",
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "detector_images": 1,
+  "detector_views": 2,
+  "detector_seconds": 1.431,
+  "peak_cuda_reserved_mib": 1452.0,
+  "protectable": 1,
+  "labels_read": false,
+  "outputs": {
+    "light.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\R0_anchors_02\\C0017\\light\\light.jsonl",
+      "sha256": "f76eec2d6e8b6ed256251b97d4b7c93c98dc9ddb2a1259f7a3d134d31f8df117"
+    },
+    "light_boxes.jsonl": {
+      "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\C\\R0_anchors_02\\C0017\\light\\light_boxes.jsonl",
+      "sha256": "1588bfd8b9acfdafa31fa5d9745a25bd1ebf20e3af35ae3dabb22c788ce51182"
+    }
+  }
+}

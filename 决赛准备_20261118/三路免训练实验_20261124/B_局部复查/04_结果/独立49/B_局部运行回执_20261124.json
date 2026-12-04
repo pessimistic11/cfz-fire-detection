@@ -1,0 +1,69 @@
+{
+  "script": "b_local_run_20261124.py",
+  "group": "independent_49",
+  "protocol": {
+    "protocol_id": "CFZ_local_recheck_20261124",
+    "revision": 1,
+    "start_set": "纯0.55=1 且 只查光源=0",
+    "matched_component_rect": "已匹配显著亮斑包围框的合并外接矩形",
+    "workspace": "最高分视图 1.5 倍上下文；只跑整图时取整图",
+    "crops": {
+      "order": [
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ],
+      "left": "[L,T,l,B]",
+      "right": "[r,T,R,B]",
+      "top": "[L,T,R,t]",
+      "bottom": "[L,b,R,B]",
+      "side_min_pixels_inclusive": 48,
+      "area_min_workspace_ratio": [
+        1,
+        20
+      ],
+      "dedupe": "按左、右、上、下顺序对裁剪几何去重",
+      "max_crops": 4,
+      "resample": "原图 RGB，保留原色"
+    },
+    "local_scoring": {
+      "model": "V_official 冻结权重",
+      "views": 21,
+      "preprocess": "384 letterbox pad=128，BF16 autocast，8+8+5",
+      "fire_p_min_inclusive": 0.55
+    },
+    "decision": {
+      "any_local_ge": "恢复原主模型告警",
+      "otherwise": "维持上轮撤回",
+      "no_valid_crop": "保留原主模型告警，单列 local_insufficient，不计入定位找回真火"
+    }
+  },
+  "inputs": {
+    "baseline": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\B_局部复查\\02_基准重现\\B_基准重现_independent_49_20261124.jsonl",
+    "baseline_sha256": "cf7c4f5bced235db40c2e30899e9bf6893451dd1984eba02a37601125719b648",
+    "package": "F:\\AI\\决赛准备_20261118\\打榜最高版候选_20261124\\提交材料_20261118",
+    "visual_inference_sha256": "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283",
+    "vision_weights_sha256": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215",
+    "head_weights_sha256": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54"
+  },
+  "code": {
+    "b_local_rules_20261124.py": "9dbc32f5e4b0a6ab6685398d39d6b08fe1e07f868afc1b267722a90baf74a0b3",
+    "b_local_run_20261124.py": "11848e72b4dae4fba51a94a8b32897273592212e49d00a5c82302871464a24a1"
+  },
+  "members": 4,
+  "init_seconds": 4.681,
+  "peak_reserved_mib": 888.0,
+  "seconds_total": 4.586,
+  "seconds_per_image": 1.1464,
+  "counts_by_stage": {
+    "rescued_by_local": 1,
+    "kept_retracted": 3,
+    "local_insufficient": 0
+  },
+  "crops_total": 12,
+  "crops_dropped_total": 4,
+  "journal": "04_结果\\独立49\\B_局部配对结果_20261124.jsonl",
+  "journal_sha256": "a7393738a5403d16d202d6ae2512d389149e187104543a0caeb044ffe170c936",
+  "labels_read": false
+}

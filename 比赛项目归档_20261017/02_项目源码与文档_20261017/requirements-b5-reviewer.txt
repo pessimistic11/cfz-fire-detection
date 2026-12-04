@@ -1,0 +1,4 @@
+# Install PyTorch/torchvision from the CUDA image or official CUDA index first.
+numpy>=1.26,<3
+Pillow>=11,<13
+onnx>=1.17,<2

@@ -1,0 +1,1387 @@
+{
+  "frozen_at_bjt": "2026-11-24T00:21:42+08:00",
+  "scope": "internal historical-leaderboard research",
+  "r_label_rows_read_before_freeze": 0,
+  "r_labels_sha256_expected": "9a130a020dbf7c8a6b0dcf0720f3f971852833f7fd9e0c2a6b8cbf6bcd5433dd",
+  "route": "H1",
+  "route_selection": "only H1 improved on D; BU comparator; H2 eliminated on D",
+  "policy": {
+    "H1": {
+      "delta": 1.0,
+      "raised_threshold": 0.03905273770190321
+    },
+    "BU": {
+      "delta": 0.5,
+      "raised_threshold": 0.024056333707321062
+    }
+  },
+  "t0": 0.014730332884937525,
+  "chroma": {
+    "long_side_stride_divisor": 160,
+    "min_channel_range": 24,
+    "color_fraction_numerator": 1,
+    "color_fraction_denominator": 10
+  },
+  "r_gates": {
+    "min_weighted_f1_gain": 0.005,
+    "unweighted_f1_gain_positive": true,
+    "max_unweighted_recall_drop": 0.01,
+    "h1_vs_bu_required": true
+  },
+  "input_hashes": {
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_H0基础分数_1200张_20261123.json": "1cf3cb91a29f1cc45cd9dc5f5d8f8ec08381026c28faa7f215d550540f4e9b4f",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_共享输入_全量基础分数_20261123.csv": "b9f6cd7343cdb4b5457ca8b9a6dc80680b6fb393429a07cc6943f41ce89664c8",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_共享输入_D组标签_20261123.json": "837a6be7e7816b8bfaac825b1a7f20af306ffce8d1f81200ebf8a36e022025b8",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_H0基线_D组指标_20261123.json": "48b35c518e7ac0d1978ed8a88709249de9b967d107eeb96f6460043cf805c8a2",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_一致性回执_20261123.json": "1d6db7c078165727731f509280a5ec2f73b9c7210f07d0eea955809f64aea148",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_输入核验_20261123.json": "a46879077b7ad16faa1d9a60ccc353583b32f2084ba83b16ff5acbbe903a0c69",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_标签来源链核验_20261123.json": "55f3daa450395f3e66104eb3e71d23aa059c905b2eecc1b31531961f694bf534",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_官方1100输入核验_20261123.json": "6a5323a3451c238d1ccaa42765a9a79b8e4bf61d5c385416fa664fc777b6ac8b",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_训练折资产恢复清单_20261123.json": "a4d4d717d5524bf4f2572c05431c8b940d05716322af1d27cc4e350f2aa963ea",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_证据清单_20261123.json": "f91636da48a4f95cf64ef60d29fd18ffbabe64746e47abcf90720259b08656d6",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\out\\A_已核验角色分数_20261123.json": "b990c782025712d511de7c91facd4fa657ea265334d936a8d7db72e46f1b7bd6",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\scripts\\a02_score_h0_20261123.py": "a97b044a0c0a27fef3fbd891b6f96bfca6daff107ad42b260df6bfa62ace374d",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\A_证据恢复\\scripts\\a05_export_shared_inputs_20261123.py": "7552de2a75acb5954a02888a2245122d8bf4caee4cbe5df64a922df03c7aad80",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\B_动态阈值\\B_打榜D组对照_20261123.json": "6a6de35b6715779a7d310d0004aa4611559245b4095aec7c30b5e3f9256c6904",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\B_动态阈值\\B_打榜D组逐图_20261123.jsonl": "8fec5870500074511407c6c36742ec0dbe1e27e5f7c63d96617f828c8bfbf590",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\B_动态阈值\\B_打榜D组翻转_20261123.jsonl": "d69407200c81c3ac909291f9c1c465c30852c3702fc7f19523b8e98497629111",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\B_动态阈值\\B_打榜原图色度_20261123.jsonl": "5e0506db0f0eede5036c433e6eacc9e48c8f18ac14bd8c55b0968a6f552716ec",
+    "F:\\AI\\决赛准备_20261118\\提交材料_20261118\\02-权重\\models\\FINAL_VISUAL\\last.pt": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54",
+    "F:\\AI\\决赛准备_20261118\\提交材料_20261118\\02-权重\\vision_weights\\model.safetensors": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215",
+    "F:\\AI\\决赛准备_20261118\\提交材料_20261118\\01-代码\\visual_inference_20261118.py": "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283",
+    "F:\\AI\\决赛准备_20261118\\提交材料_20261118\\01-代码\\predict_20261118.py": "77a54d0ed4905c434075dfb97e055150bee50af98d85a21ac8eea10e03eec764",
+    "F:\\AI\\决赛准备_20261118\\提交材料_20261118\\02-权重\\pack_config.json": "394f43d016c0e55bd80366bc4451ff7fb80a5bc929373766c256e785f81b9c9e",
+    "F:\\AI\\决赛准备_20261118\\提交材料_20261118\\02-权重\\vision_weights\\config.json": "b1b2481aa448d0cd29001bcf5244e72fa8f916dd8348bd18abf9e5533105b96c",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\B_动态阈值\\b_threshold.py": "d03cdc356463219f8bca0fab2fdb8567339ca4af6c3122a827f60186f8c36064",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\B_动态阈值\\b_features.py": "b8ecdcbceb067a20604bfe6439fe0f0099a768adce165a35a6b6e7631b6839c8",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\B_动态阈值\\b_analyze.py": "6264351f7dec8570ab480a1832f58324262590a4c3ce8868017d2ceb5bba7543",
+    "F:\\AI\\离线火情规则研究_1200张_20261123\\标注样本清单_1200张_20261123.json": "e0bc919cf69d9acaceeb63b36da3bda940582dcf4a32f3b00f912ba74e653109",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\B_动态阈值\\B_打榜参数冻结_20261123.json": "e5612daa4c414661a39d2673dd6dee64b3e3ff7eb9bae13f6b016020f2717d14",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\C_颜色裁剪\\C_H2_冻结配置_20261123.json": "f469f31ba7d6f315adeaca8b020251e77172e58e8f1d9665fa9b237204182104",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\D_复核交付\\D_未揭盲逐图判定_20261123.jsonl": "b4340c5b534829f972a7c27f8030118e1352ed71acbe0c909fd782d16136efef",
+    "F:\\AI\\决赛准备_20261118\\免训练优化_20261123\\D_复核交付\\D_独立配对复核_20261123.py": "f8f6c4d0344c0c585b49a3969217656ddc6d90c176c3bb2af3a56ed688659f04"
+  },
+  "h0_forward_seconds": 693.365,
+  "D_distribution": {
+    "ai_only:0": 511,
+    "human:uncertain": 5,
+    "human:0": 227,
+    "human:1": 57
+  },
+  "D_H0": {
+    "human_weighted": {
+      "n": 284,
+      "exact": {
+        "tp": "54",
+        "fp": "6647/66",
+        "fn": "3",
+        "tn": "42061/66"
+      },
+      "tp": 54.0,
+      "fp": 100.71212121212122,
+      "fn": 3.0,
+      "tn": 637.2878787878788,
+      "f1": 0.5101266728691047,
+      "precision": 0.34903535402996766,
+      "recall": 0.9473684210526315
+    },
+    "human_unweighted": {
+      "n": 284,
+      "exact": {
+        "tp": "54",
+        "fp": "62",
+        "fn": "3",
+        "tn": "165"
+      },
+      "tp": 54.0,
+      "fp": 62.0,
+      "fn": 3.0,
+      "tn": 165.0,
+      "f1": 0.6242774566473989,
+      "precision": 0.46551724137931033,
+      "recall": 0.9473684210526315
+    },
+    "mixed": {
+      "n": 795,
+      "exact": {
+        "tp": "54",
+        "fp": "159",
+        "fn": "3",
+        "tn": "579"
+      },
+      "tp": 54.0,
+      "fp": 159.0,
+      "fn": 3.0,
+      "tn": 579.0,
+      "f1": 0.4,
+      "precision": 0.2535211267605634,
+      "recall": 0.9473684210526315
+    },
+    "small_fire": {
+      "hits": 25,
+      "total": 27
+    },
+    "ai_only": {
+      "predicted_fire": 97,
+      "total": 511
+    },
+    "human_size_uncertain": [
+      {
+        "id": "D474",
+        "size_label": "uncertain",
+        "prediction": 1
+      }
+    ],
+    "human_fire_uncertain": [
+      {
+        "id": "D186",
+        "prediction": 0
+      },
+      {
+        "id": "D295",
+        "prediction": 1
+      },
+      {
+        "id": "D520",
+        "prediction": 1
+      },
+      {
+        "id": "D690",
+        "prediction": 1
+      },
+      {
+        "id": "D774",
+        "prediction": 1
+      }
+    ]
+  },
+  "D_H1_BU_grid": {
+    "H1": {
+      "0": {
+        "human_weighted": {
+          "n": 284,
+          "exact": {
+            "tp": "54",
+            "fp": "6647/66",
+            "fn": "3",
+            "tn": "42061/66"
+          },
+          "tp": 54.0,
+          "fp": 100.71212121212122,
+          "fn": 3.0,
+          "tn": 637.2878787878788,
+          "f1": 0.5101266728691047,
+          "precision": 0.34903535402996766,
+          "recall": 0.9473684210526315
+        },
+        "human_unweighted": {
+          "n": 284,
+          "exact": {
+            "tp": "54",
+            "fp": "62",
+            "fn": "3",
+            "tn": "165"
+          },
+          "tp": 54.0,
+          "fp": 62.0,
+          "fn": 3.0,
+          "tn": 165.0,
+          "f1": 0.6242774566473989,
+          "precision": 0.46551724137931033,
+          "recall": 0.9473684210526315
+        },
+        "mixed": {
+          "n": 795,
+          "exact": {
+            "tp": "54",
+            "fp": "159",
+            "fn": "3",
+            "tn": "579"
+          },
+          "tp": 54.0,
+          "fp": 159.0,
+          "fn": 3.0,
+          "tn": 579.0,
+          "f1": 0.4,
+          "precision": 0.2535211267605634,
+          "recall": 0.9473684210526315
+        },
+        "small_fire": {
+          "hits": 25,
+          "total": 27
+        },
+        "ai_only": {
+          "predicted_fire": 97,
+          "total": 511
+        },
+        "human_size_uncertain": [
+          {
+            "id": "D474",
+            "size_label": "uncertain",
+            "prediction": 1
+          }
+        ],
+        "human_fire_uncertain": [
+          {
+            "id": "D186",
+            "prediction": 0
+          },
+          {
+            "id": "D295",
+            "prediction": 1
+          },
+          {
+            "id": "D520",
+            "prediction": 1
+          },
+          {
+            "id": "D690",
+            "prediction": 1
+          },
+          {
+            "id": "D774",
+            "prediction": 1
+          }
+        ]
+      },
+      "0.25": {
+        "human_weighted": {
+          "n": 284,
+          "exact": {
+            "tp": "54",
+            "fp": "2969/33",
+            "fn": "3",
+            "tn": "21385/33"
+          },
+          "tp": 54.0,
+          "fp": 89.96969696969697,
+          "fn": 3.0,
+          "tn": 648.030303030303,
+          "f1": 0.537394451145959,
+          "precision": 0.37507893075142074,
+          "recall": 0.9473684210526315
+        },
+        "human_unweighted": {
+          "n": 284,
+          "exact": {
+            "tp": "54",
+            "fp": "59",
+            "fn": "3",
+            "tn": "168"
+          },
+          "tp": 54.0,
+          "fp": 59.0,
+          "fn": 3.0,
+          "tn": 168.0,
+          "f1": 0.6352941176470588,
+          "precision": 0.4778761061946903,
+          "recall": 0.9473684210526315
+        },
+        "mixed": {
+          "n": 795,
+          "exact": {
+            "tp": "54",
+            "fp": "155",
+            "fn": "3",
+            "tn": "583"
+          },
+          "tp": 54.0,
+          "fp": 155.0,
+          "fn": 3.0,
+          "tn": 583.0,
+          "f1": 0.40601503759398494,
+          "precision": 0.2583732057416268,
+          "recall": 0.9473684210526315
+        },
+        "small_fire": {
+          "hits": 25,
+          "total": 27
+        },
+        "ai_only": {
+          "predicted_fire": 96,
+          "total": 511
+        },
+        "human_size_uncertain": [
+          {
+            "id": "D474",
+            "size_label": "uncertain",
+            "prediction": 1
+          }
+        ],
+        "human_fire_uncertain": [
+          {
+            "id": "D186",
+            "prediction": 0
+          },
+          {
+            "id": "D295",
+            "prediction": 1
+          },
+          {
+            "id": "D520",
+            "prediction": 1
+          },
+          {
+            "id": "D690",
+            "prediction": 1
+          },
+          {
+            "id": "D774",
+            "prediction": 1
+          }
+        ]
+      },
+      "0.5": {
+        "human_weighted": {
+          "n": 284,
+          "exact": {
+            "tp": "54",
+            "fp": "2969/33",
+            "fn": "3",
+            "tn": "21385/33"
+          },
+          "tp": 54.0,
+          "fp": 89.96969696969697,
+          "fn": 3.0,
+          "tn": 648.030303030303,
+          "f1": 0.537394451145959,
+          "precision": 0.37507893075142074,
+          "recall": 0.9473684210526315
+        },
+        "human_unweighted": {
+          "n": 284,
+          "exact": {
+            "tp": "54",
+            "fp": "59",
+            "fn": "3",
+            "tn": "168"
+          },
+          "tp": 54.0,
+          "fp": 59.0,
+          "fn": 3.0,
+          "tn": 168.0,
+          "f1": 0.6352941176470588,
+          "precision": 0.4778761061946903,
+          "recall": 0.9473684210526315
+        },
+        "mixed": {
+          "n": 795,
+          "exact": {
+            "tp": "54",
+            "fp": "152",
+            "fn": "3",
+            "tn": "586"
+          },
+          "tp": 54.0,
+          "fp": 152.0,
+          "fn": 3.0,
+          "tn": 586.0,
+          "f1": 0.41064638783269963,
+          "precision": 0.2621359223300971,
+          "recall": 0.9473684210526315
+        },
+        "small_fire": {
+          "hits": 25,
+          "total": 27
+        },
+        "ai_only": {
+          "predicted_fire": 93,
+          "total": 511
+        },
+        "human_size_uncertain": [
+          {
+            "id": "D474",
+            "size_label": "uncertain",
+            "prediction": 1
+          }
+        ],
+        "human_fire_uncertain": [
+          {
+            "id": "D186",
+            "prediction": 0
+          },
+          {
+            "id": "D295",
+            "prediction": 1
+          },
+          {
+            "id": "D520",
+            "prediction": 1
+          },
+          {
+            "id": "D690",
+            "prediction": 1
+          },
+          {
+            "id": "D774",
+            "prediction": 1
+          }
+        ]
+      },
+      "0.75": {
+        "human_weighted": {
+          "n": 284,
+          "exact": {
+            "tp": "54",
+            "fp": "2969/33",
+            "fn": "3",
+            "tn": "21385/33"
+          },
+          "tp": 54.0,
+          "fp": 89.96969696969697,
+          "fn": 3.0,
+          "tn": 648.030303030303,
+          "f1": 0.537394451145959,
+          "precision": 0.37507893075142074,
+          "recall": 0.9473684210526315
+        },
+        "human_unweighted": {
+          "n": 284,
+          "exact": {
+            "tp": "54",
+            "fp": "59",
+            "fn": "3",
+            "tn": "168"
+          },
+          "tp": 54.0,
+          "fp": 59.0,
+          "fn": 3.0,
+          "tn": 168.0,
+          "f1": 0.6352941176470588,
+          "precision": 0.4778761061946903,
+          "recall": 0.9473684210526315
+        },
+        "mixed": {
+          "n": 795,
+          "exact": {
+            "tp": "54",
+            "fp": "151",
+            "fn": "3",
+            "tn": "587"
+          },
+          "tp": 54.0,
+          "fp": 151.0,
+          "fn": 3.0,
+          "tn": 587.0,
+          "f1": 0.4122137404580153,
+          "precision": 0.2634146341463415,
+          "recall": 0.9473684210526315
+        },
+        "small_fire": {
+          "hits": 25,
+          "total": 27
+        },
+        "ai_only": {
+          "predicted_fire": 92,
+          "total": 511
+        },
+        "human_size_uncertain": [
+          {
+            "id": "D474",
+            "size_label": "uncertain",
+            "prediction": 1
+          }
+        ],
+        "human_fire_uncertain": [
+          {
+            "id": "D186",
+            "prediction": 0
+          },
+          {
+            "id": "D295",
+            "prediction": 1
+          },
+          {
+            "id": "D520",
+            "prediction": 1
+          },
+          {
+            "id": "D690",
+            "prediction": 1
+          },
+          {
+            "id": "D774",
+            "prediction": 1
+          }
+        ]
+      },
+      "1": {
+        "human_weighted": {
+          "n": 284,
+          "exact": {
+            "tp": "54",
+            "fp": "2969/33",
+            "fn": "3",
+            "tn": "21385/33"
+          },
+          "tp": 54.0,
+          "fp": 89.96969696969697,
+          "fn": 3.0,
+          "tn": 648.030303030303,
+          "f1": 0.537394451145959,
+          "precision": 0.37507893075142074,
+          "recall": 0.9473684210526315
+        },
+        "human_unweighted": {
+          "n": 284,
+          "exact": {
+            "tp": "54",
+            "fp": "59",
+            "fn": "3",
+            "tn": "168"
+          },
+          "tp": 54.0,
+          "fp": 59.0,
+          "fn": 3.0,
+          "tn": 168.0,
+          "f1": 0.6352941176470588,
+          "precision": 0.4778761061946903,
+          "recall": 0.9473684210526315
+        },
+        "mixed": {
+          "n": 795,
+          "exact": {
+            "tp": "54",
+            "fp": "150",
+            "fn": "3",
+            "tn": "588"
+          },
+          "tp": 54.0,
+          "fp": 150.0,
+          "fn": 3.0,
+          "tn": 588.0,
+          "f1": 0.41379310344827586,
+          "precision": 0.2647058823529412,
+          "recall": 0.9473684210526315
+        },
+        "small_fire": {
+          "hits": 25,
+          "total": 27
+        },
+        "ai_only": {
+          "predicted_fire": 91,
+          "total": 511
+        },
+        "human_size_uncertain": [
+          {
+            "id": "D474",
+            "size_label": "uncertain",
+            "prediction": 1
+          }
+        ],
+        "human_fire_uncertain": [
+          {
+            "id": "D186",
+            "prediction": 0
+          },
+          {
+            "id": "D295",
+            "prediction": 1
+          },
+          {
+            "id": "D520",
+            "prediction": 1
+          },
+          {
+            "id": "D690",
+            "prediction": 1
+          },
+          {
+            "id": "D774",
+            "prediction": 1
+          }
+        ]
+      }
+    },
+    "BU": {
+      "0": {
+        "human_weighted": {
+          "n": 284,
+          "exact": {
+            "tp": "54",
+            "fp": "6647/66",
+            "fn": "3",
+            "tn": "42061/66"
+          },
+          "tp": 54.0,
+          "fp": 100.71212121212122,
+          "fn": 3.0,
+          "tn": 637.2878787878788,
+          "f1": 0.5101266728691047,
+          "precision": 0.34903535402996766,
+          "recall": 0.9473684210526315
+        },
+        "human_unweighted": {
+          "n": 284,
+          "exact": {
+            "tp": "54",
+            "fp": "62",
+            "fn": "3",
+            "tn": "165"
+          },
+          "tp": 54.0,
+          "fp": 62.0,
+          "fn": 3.0,
+          "tn": 165.0,
+          "f1": 0.6242774566473989,
+          "precision": 0.46551724137931033,
+          "recall": 0.9473684210526315
+        },
+        "mixed": {
+          "n": 795,
+          "exact": {
+            "tp": "54",
+            "fp": "159",
+            "fn": "3",
+            "tn": "579"
+          },
+          "tp": 54.0,
+          "fp": 159.0,
+          "fn": 3.0,
+          "tn": 579.0,
+          "f1": 0.4,
+          "precision": 0.2535211267605634,
+          "recall": 0.9473684210526315
+        },
+        "small_fire": {
+          "hits": 25,
+          "total": 27
+        },
+        "ai_only": {
+          "predicted_fire": 97,
+          "total": 511
+        },
+        "human_size_uncertain": [
+          {
+            "id": "D474",
+            "size_label": "uncertain",
+            "prediction": 1
+          }
+        ],
+        "human_fire_uncertain": [
+          {
+            "id": "D186",
+            "prediction": 0
+          },
+          {
+            "id": "D295",
+            "prediction": 1
+          },
+          {
+            "id": "D520",
+            "prediction": 1
+          },
+          {
+            "id": "D690",
+            "prediction": 1
+          },
+          {
+            "id": "D774",
+            "prediction": 1
+          }
+        ]
+      },
+      "0.25": {
+        "human_weighted": {
+          "n": 284,
+          "exact": {
+            "tp": "54",
+            "fp": "2870/33",
+            "fn": "3",
+            "tn": "21484/33"
+          },
+          "tp": 54.0,
+          "fp": 86.96969696969697,
+          "fn": 3.0,
+          "tn": 651.030303030303,
+          "f1": 0.5455380376549824,
+          "precision": 0.383061049011178,
+          "recall": 0.9473684210526315
+        },
+        "human_unweighted": {
+          "n": 284,
+          "exact": {
+            "tp": "54",
+            "fp": "56",
+            "fn": "3",
+            "tn": "171"
+          },
+          "tp": 54.0,
+          "fp": 56.0,
+          "fn": 3.0,
+          "tn": 171.0,
+          "f1": 0.6467065868263473,
+          "precision": 0.4909090909090909,
+          "recall": 0.9473684210526315
+        },
+        "mixed": {
+          "n": 795,
+          "exact": {
+            "tp": "54",
+            "fp": "148",
+            "fn": "3",
+            "tn": "590"
+          },
+          "tp": 54.0,
+          "fp": 148.0,
+          "fn": 3.0,
+          "tn": 590.0,
+          "f1": 0.416988416988417,
+          "precision": 0.26732673267326734,
+          "recall": 0.9473684210526315
+        },
+        "small_fire": {
+          "hits": 25,
+          "total": 27
+        },
+        "ai_only": {
+          "predicted_fire": 92,
+          "total": 511
+        },
+        "human_size_uncertain": [
+          {
+            "id": "D474",
+            "size_label": "uncertain",
+            "prediction": 1
+          }
+        ],
+        "human_fire_uncertain": [
+          {
+            "id": "D186",
+            "prediction": 0
+          },
+          {
+            "id": "D295",
+            "prediction": 1
+          },
+          {
+            "id": "D520",
+            "prediction": 1
+          },
+          {
+            "id": "D690",
+            "prediction": 1
+          },
+          {
+            "id": "D774",
+            "prediction": 1
+          }
+        ]
+      },
+      "0.5": {
+        "human_weighted": {
+          "n": 284,
+          "exact": {
+            "tp": "54",
+            "fp": "2837/33",
+            "fn": "3",
+            "tn": "21517/33"
+          },
+          "tp": 54.0,
+          "fp": 85.96969696969697,
+          "fn": 3.0,
+          "tn": 652.030303030303,
+          "f1": 0.5483076923076923,
+          "precision": 0.38579779172981166,
+          "recall": 0.9473684210526315
+        },
+        "human_unweighted": {
+          "n": 284,
+          "exact": {
+            "tp": "54",
+            "fp": "55",
+            "fn": "3",
+            "tn": "172"
+          },
+          "tp": 54.0,
+          "fp": 55.0,
+          "fn": 3.0,
+          "tn": 172.0,
+          "f1": 0.6506024096385542,
+          "precision": 0.4954128440366973,
+          "recall": 0.9473684210526315
+        },
+        "mixed": {
+          "n": 795,
+          "exact": {
+            "tp": "54",
+            "fp": "141",
+            "fn": "3",
+            "tn": "597"
+          },
+          "tp": 54.0,
+          "fp": 141.0,
+          "fn": 3.0,
+          "tn": 597.0,
+          "f1": 0.42857142857142855,
+          "precision": 0.27692307692307694,
+          "recall": 0.9473684210526315
+        },
+        "small_fire": {
+          "hits": 25,
+          "total": 27
+        },
+        "ai_only": {
+          "predicted_fire": 86,
+          "total": 511
+        },
+        "human_size_uncertain": [
+          {
+            "id": "D474",
+            "size_label": "uncertain",
+            "prediction": 1
+          }
+        ],
+        "human_fire_uncertain": [
+          {
+            "id": "D186",
+            "prediction": 0
+          },
+          {
+            "id": "D295",
+            "prediction": 1
+          },
+          {
+            "id": "D520",
+            "prediction": 1
+          },
+          {
+            "id": "D690",
+            "prediction": 1
+          },
+          {
+            "id": "D774",
+            "prediction": 1
+          }
+        ]
+      },
+      "0.75": {
+        "human_weighted": {
+          "n": 284,
+          "exact": {
+            "tp": "53",
+            "fp": "2837/33",
+            "fn": "4",
+            "tn": "21517/33"
+          },
+          "tp": 53.0,
+          "fp": 85.96969696969697,
+          "fn": 4.0,
+          "tn": 652.030303030303,
+          "f1": 0.5408999536106386,
+          "precision": 0.38137810728303534,
+          "recall": 0.9298245614035088
+        },
+        "human_unweighted": {
+          "n": 284,
+          "exact": {
+            "tp": "53",
+            "fp": "55",
+            "fn": "4",
+            "tn": "172"
+          },
+          "tp": 53.0,
+          "fp": 55.0,
+          "fn": 4.0,
+          "tn": 172.0,
+          "f1": 0.6424242424242425,
+          "precision": 0.49074074074074076,
+          "recall": 0.9298245614035088
+        },
+        "mixed": {
+          "n": 795,
+          "exact": {
+            "tp": "53",
+            "fp": "137",
+            "fn": "4",
+            "tn": "601"
+          },
+          "tp": 53.0,
+          "fp": 137.0,
+          "fn": 4.0,
+          "tn": 601.0,
+          "f1": 0.4291497975708502,
+          "precision": 0.2789473684210526,
+          "recall": 0.9298245614035088
+        },
+        "small_fire": {
+          "hits": 24,
+          "total": 27
+        },
+        "ai_only": {
+          "predicted_fire": 82,
+          "total": 511
+        },
+        "human_size_uncertain": [
+          {
+            "id": "D474",
+            "size_label": "uncertain",
+            "prediction": 1
+          }
+        ],
+        "human_fire_uncertain": [
+          {
+            "id": "D186",
+            "prediction": 0
+          },
+          {
+            "id": "D295",
+            "prediction": 1
+          },
+          {
+            "id": "D520",
+            "prediction": 1
+          },
+          {
+            "id": "D690",
+            "prediction": 1
+          },
+          {
+            "id": "D774",
+            "prediction": 1
+          }
+        ]
+      },
+      "1": {
+        "human_weighted": {
+          "n": 284,
+          "exact": {
+            "tp": "53",
+            "fp": "2771/33",
+            "fn": "4",
+            "tn": "21583/33"
+          },
+          "tp": 53.0,
+          "fp": 83.96969696969697,
+          "fn": 4.0,
+          "tn": 654.030303030303,
+          "f1": 0.5464771129511014,
+          "precision": 0.38694690265486725,
+          "recall": 0.9298245614035088
+        },
+        "human_unweighted": {
+          "n": 284,
+          "exact": {
+            "tp": "53",
+            "fp": "53",
+            "fn": "4",
+            "tn": "174"
+          },
+          "tp": 53.0,
+          "fp": 53.0,
+          "fn": 4.0,
+          "tn": 174.0,
+          "f1": 0.6503067484662577,
+          "precision": 0.5,
+          "recall": 0.9298245614035088
+        },
+        "mixed": {
+          "n": 795,
+          "exact": {
+            "tp": "53",
+            "fp": "129",
+            "fn": "4",
+            "tn": "609"
+          },
+          "tp": 53.0,
+          "fp": 129.0,
+          "fn": 4.0,
+          "tn": 609.0,
+          "f1": 0.4435146443514644,
+          "precision": 0.29120879120879123,
+          "recall": 0.9298245614035088
+        },
+        "small_fire": {
+          "hits": 24,
+          "total": 27
+        },
+        "ai_only": {
+          "predicted_fire": 76,
+          "total": 511
+        },
+        "human_size_uncertain": [
+          {
+            "id": "D474",
+            "size_label": "uncertain",
+            "prediction": 1
+          }
+        ],
+        "human_fire_uncertain": [
+          {
+            "id": "D186",
+            "prediction": 0
+          },
+          {
+            "id": "D295",
+            "prediction": 1
+          },
+          {
+            "id": "D520",
+            "prediction": 1
+          },
+          {
+            "id": "D690",
+            "prediction": 1
+          },
+          {
+            "id": "D774",
+            "prediction": 1
+          }
+        ]
+      }
+    }
+  },
+  "D_H2_grid": {
+    "1": {
+      "human_weighted": {
+        "n": 284,
+        "exact": {
+          "tp": "54",
+          "fp": "8377/33",
+          "fn": "3",
+          "tn": "15977/33"
+        },
+        "tp": 54.0,
+        "fp": 253.84848484848484,
+        "fn": 3.0,
+        "tn": 484.1515151515151,
+        "f1": 0.29601328903654484,
+        "precision": 0.17541096564622502,
+        "recall": 0.9473684210526315
+      },
+      "human_unweighted": {
+        "n": 284,
+        "exact": {
+          "tp": "54",
+          "fp": "99",
+          "fn": "3",
+          "tn": "128"
+        },
+        "tp": 54.0,
+        "fp": 99.0,
+        "fn": 3.0,
+        "tn": 128.0,
+        "f1": 0.5142857142857142,
+        "precision": 0.35294117647058826,
+        "recall": 0.9473684210526315
+      },
+      "mixed": {
+        "n": 795,
+        "exact": {
+          "tp": "54",
+          "fp": "309",
+          "fn": "3",
+          "tn": "429"
+        },
+        "tp": 54.0,
+        "fp": 309.0,
+        "fn": 3.0,
+        "tn": 429.0,
+        "f1": 0.2571428571428571,
+        "precision": 0.1487603305785124,
+        "recall": 0.9473684210526315
+      },
+      "small_fire": {
+        "hits": 25,
+        "total": 27
+      },
+      "ai_only": {
+        "predicted_fire": 210,
+        "total": 511
+      },
+      "human_size_uncertain": [
+        {
+          "id": "D474",
+          "size_label": "uncertain",
+          "prediction": 1
+        }
+      ],
+      "human_fire_uncertain": [
+        {
+          "id": "D186",
+          "prediction": 0
+        },
+        {
+          "id": "D295",
+          "prediction": 1
+        },
+        {
+          "id": "D520",
+          "prediction": 1
+        },
+        {
+          "id": "D690",
+          "prediction": 1
+        },
+        {
+          "id": "D774",
+          "prediction": 1
+        }
+      ]
+    },
+    "2": {
+      "human_weighted": {
+        "n": 284,
+        "exact": {
+          "tp": "54",
+          "fp": "14693/66",
+          "fn": "3",
+          "tn": "34015/66"
+        },
+        "tp": 54.0,
+        "fp": 222.62121212121212,
+        "fn": 3.0,
+        "tn": 515.3787878787879,
+        "f1": 0.3237204232708116,
+        "precision": 0.19521279509229336,
+        "recall": 0.9473684210526315
+      },
+      "human_unweighted": {
+        "n": 284,
+        "exact": {
+          "tp": "54",
+          "fp": "91",
+          "fn": "3",
+          "tn": "136"
+        },
+        "tp": 54.0,
+        "fp": 91.0,
+        "fn": 3.0,
+        "tn": 136.0,
+        "f1": 0.5346534653465347,
+        "precision": 0.3724137931034483,
+        "recall": 0.9473684210526315
+      },
+      "mixed": {
+        "n": 795,
+        "exact": {
+          "tp": "54",
+          "fp": "276",
+          "fn": "3",
+          "tn": "462"
+        },
+        "tp": 54.0,
+        "fp": 276.0,
+        "fn": 3.0,
+        "tn": 462.0,
+        "f1": 0.27906976744186046,
+        "precision": 0.16363636363636364,
+        "recall": 0.9473684210526315
+      },
+      "small_fire": {
+        "hits": 25,
+        "total": 27
+      },
+      "ai_only": {
+        "predicted_fire": 185,
+        "total": 511
+      },
+      "human_size_uncertain": [
+        {
+          "id": "D474",
+          "size_label": "uncertain",
+          "prediction": 1
+        }
+      ],
+      "human_fire_uncertain": [
+        {
+          "id": "D186",
+          "prediction": 0
+        },
+        {
+          "id": "D295",
+          "prediction": 1
+        },
+        {
+          "id": "D520",
+          "prediction": 1
+        },
+        {
+          "id": "D690",
+          "prediction": 1
+        },
+        {
+          "id": "D774",
+          "prediction": 1
+        }
+      ]
+    },
+    "3": {
+      "human_weighted": {
+        "n": 284,
+        "exact": {
+          "tp": "54",
+          "fp": "14627/66",
+          "fn": "3",
+          "tn": "34081/66"
+        },
+        "tp": 54.0,
+        "fp": 221.62121212121212,
+        "fn": 3.0,
+        "tn": 516.3787878787879,
+        "f1": 0.3246936637361636,
+        "precision": 0.1959210598647683,
+        "recall": 0.9473684210526315
+      },
+      "human_unweighted": {
+        "n": 284,
+        "exact": {
+          "tp": "54",
+          "fp": "90",
+          "fn": "3",
+          "tn": "137"
+        },
+        "tp": 54.0,
+        "fp": 90.0,
+        "fn": 3.0,
+        "tn": 137.0,
+        "f1": 0.5373134328358209,
+        "precision": 0.375,
+        "recall": 0.9473684210526315
+      },
+      "mixed": {
+        "n": 795,
+        "exact": {
+          "tp": "54",
+          "fp": "270",
+          "fn": "3",
+          "tn": "468"
+        },
+        "tp": 54.0,
+        "fp": 270.0,
+        "fn": 3.0,
+        "tn": 468.0,
+        "f1": 0.28346456692913385,
+        "precision": 0.16666666666666666,
+        "recall": 0.9473684210526315
+      },
+      "small_fire": {
+        "hits": 25,
+        "total": 27
+      },
+      "ai_only": {
+        "predicted_fire": 180,
+        "total": 511
+      },
+      "human_size_uncertain": [
+        {
+          "id": "D474",
+          "size_label": "uncertain",
+          "prediction": 1
+        }
+      ],
+      "human_fire_uncertain": [
+        {
+          "id": "D186",
+          "prediction": 0
+        },
+        {
+          "id": "D295",
+          "prediction": 1
+        },
+        {
+          "id": "D520",
+          "prediction": 1
+        },
+        {
+          "id": "D690",
+          "prediction": 1
+        },
+        {
+          "id": "D774",
+          "prediction": 1
+        }
+      ]
+    },
+    "4": {
+      "human_weighted": {
+        "n": 284,
+        "exact": {
+          "tp": "54",
+          "fp": "14495/66",
+          "fn": "3",
+          "tn": "34213/66"
+        },
+        "tp": 54.0,
+        "fp": 219.62121212121212,
+        "fn": 3.0,
+        "tn": 518.3787878787879,
+        "f1": 0.3266578066999679,
+        "precision": 0.19735312032781438,
+        "recall": 0.9473684210526315
+      },
+      "human_unweighted": {
+        "n": 284,
+        "exact": {
+          "tp": "54",
+          "fp": "88",
+          "fn": "3",
+          "tn": "139"
+        },
+        "tp": 54.0,
+        "fp": 88.0,
+        "fn": 3.0,
+        "tn": 139.0,
+        "f1": 0.542713567839196,
+        "precision": 0.38028169014084506,
+        "recall": 0.9473684210526315
+      },
+      "mixed": {
+        "n": 795,
+        "exact": {
+          "tp": "54",
+          "fp": "259",
+          "fn": "3",
+          "tn": "479"
+        },
+        "tp": 54.0,
+        "fp": 259.0,
+        "fn": 3.0,
+        "tn": 479.0,
+        "f1": 0.2918918918918919,
+        "precision": 0.17252396166134185,
+        "recall": 0.9473684210526315
+      },
+      "small_fire": {
+        "hits": 25,
+        "total": 27
+      },
+      "ai_only": {
+        "predicted_fire": 171,
+        "total": 511
+      },
+      "human_size_uncertain": [
+        {
+          "id": "D474",
+          "size_label": "uncertain",
+          "prediction": 1
+        }
+      ],
+      "human_fire_uncertain": [
+        {
+          "id": "D186",
+          "prediction": 0
+        },
+        {
+          "id": "D295",
+          "prediction": 1
+        },
+        {
+          "id": "D520",
+          "prediction": 1
+        },
+        {
+          "id": "D690",
+          "prediction": 1
+        },
+        {
+          "id": "D774",
+          "prediction": 1
+        }
+      ]
+    }
+  },
+  "original_source_zip": "F:/AI/火灾/数据集/算法1  测试集及结果提交说明/火情测试集图像.zip",
+  "image_hashes_and_independent_chroma_checked": 1200,
+  "seconds": 23.9
+}

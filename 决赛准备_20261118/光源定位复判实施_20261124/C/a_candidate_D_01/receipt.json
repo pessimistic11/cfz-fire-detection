@@ -1,0 +1,37 @@
+{
+  "stage": "evaluate",
+  "started_beijing": "2026-11-24T11:03:28+08:00",
+  "protocol_sha256": "1a3648f92e60cb57f8ae2d862400c635c1b46703419ca7f1f95cf4ac44600fde",
+  "a_code_sha256": {
+    "light_recheck.py": "250044ad2f54ab8b899fafc9e217dc431c97e7fe4a3b640606298cac2c4bef91",
+    "run_a.py": "92082f0b1f521cd4045282e9587898171b502e4d29a7454d0af76d743a6eea5c",
+    "historical_d_inputs_20261124.json": "c4123afc392a18b45706b05d889d092c7d0a70254ac8da10cd4f29fb7cee3172"
+  },
+  "environment": {
+    "python": "3.11.0",
+    "opencv": "4.13.0",
+    "numpy": "2.4.4",
+    "pillow": "12.2.0"
+  },
+  "scope": "human binary historical D decisions, with no labels joined",
+  "members": 284,
+  "detector_rows": 179,
+  "detector_source_sha256": "7a0920e9b0a97005cd69e900c38d9e98145760d8fedd951ec5c00d17da06c12d",
+  "detector_receipt_sha256": "c08850cecc68ee2031daa8199e330afc82141330ba78ef659f6bfe73ed6c82c8",
+  "detector_lock_sha256": "aa5c1442ff01f32f86612dece90d3a946d514fb1e7044b0cc70d2f1a44a0c4ed",
+  "manifest_sha256": "908197f2a5db8916465df49b3739798d1ec8e392494f0b1d7ced5c20643213e6",
+  "candidate_sha256": "ea791748cf530660312abfef813956fd8154d042fc1836f0aa2f5261731a5649",
+  "prepare_receipt_sha256": "43d24016c51cba8425b374599096be4864c7d997234ccdfcdf2410f8696b1c9d",
+  "decision_reasons": {
+    "visual_below_threshold": 189,
+    "too_many_significant_components": 24,
+    "detector_flame": 59,
+    "unmatched_bright_component": 53,
+    "high_score_view_separate_from_matched_light": 49,
+    "all_bright_components_match_light": 2
+  },
+  "artifacts": {
+    "A_D284_recheck.jsonl": "ea791748cf530660312abfef813956fd8154d042fc1836f0aa2f5261731a5649"
+  },
+  "seconds": 0.089
+}

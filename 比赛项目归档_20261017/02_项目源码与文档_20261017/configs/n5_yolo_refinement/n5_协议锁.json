@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "protocol": "n5_yolo_refinement_protocol_lock_20260827",
+  "inputs": {
+    "fold_manifest": {
+      "path": "data\\n3_20260820\\official1100_grouped_folds.csv",
+      "sha256": "30b9510b4b0f81cf6a1bcdbf41cdc71374090a78d6965c4cbc24c0c7e6b3a55d"
+    },
+    "semantic_review": {
+      "path": "data\\review\\N4错误图谱_20260820\\错误图谱_语义终审_20260827.csv",
+      "sha256": "2006e4837d6459c3ddea83a73661945e17def3f7221c144ae0807420cbbd128d"
+    },
+    "base_config": {
+      "path": "configs\\n3_yolo_final_20260820.json",
+      "sha256": "3e65bca5a1c3e30ff36625f0f7ddcf0704854bff271ad4fa12b15bde1143354c"
+    }
+  },
+  "artifacts": {
+    "replay_config_sha256": "ed8c086812d13abb494b83b5f187d3012358c533b60d4c269a61fd74378e362d",
+    "hard_negative_config_sha256": "3a2f1c3b0aa7de289a41a6a098ea7d857dbd0526f92fbf8319f0b68cc7d95863",
+    "high_resolution_config_sha256": "a309156a9606189f2fc355f1dd49d98906cd2a83751f8461c6b0882a23467ea8",
+    "all_members_sha256": "1f1852855051bc9b8a048eaaf8b1856293b5cf5d65be52da4982aefa036c51cf",
+    "audit_sha256": "dcaec18601ed21342f0de0180a593cacb5f52a0683b2ff71cd95a41aa3321fd8"
+  },
+  "candidate_order": [
+    "N5.0",
+    "N5.H",
+    "N5.R"
+  ],
+  "expand_only_after_single_seed_gate": true,
+  "combine_only_if_h_and_r_both_pass_three_seed_gate": true
+}

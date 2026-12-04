@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "scope": "f1_candidate_delivery_20261007_predict",
+  "pass": true,
+  "candidate": "V_official",
+  "threshold": "0.014730332884937525",
+  "pack_sha256": "8d635cd4400ade37c3637e660cf74d1e9f29391e0413c93b2ce56c78bd8f354a",
+  "pack_manifest_sha256": "b218d3b39a4981edc917ae60f783c85a9ec2121967b034cecd17a2732761d61d",
+  "n_images": 3,
+  "batch": 16,
+  "device": "cuda",
+  "seconds": 17.80481150000014,
+  "positive_predictions": 2,
+  "offline": true,
+  "finished_at_utc": "2026-10-17T08:32:18Z"
+}

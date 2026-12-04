@@ -1,0 +1,17 @@
+{
+ "scope": "label-free protectable set: pure-0.55 alarm and light-only withdrawal",
+ "inputs": {
+  "A_cache_historical": "13cc5cc7f142919b5dadbad0a621e484df6fab1542627f708488da836a403d9b",
+  "A_cache_independent": "20cd4b6f56f518479fb7fa566415031411e8c08d2b2e27f9db2f7707ddeacb07",
+  "light_result": "89479e5dc56b15a045084019c58682a2cae90b3bdb469cd3ea2c9e1f89e3933b"
+ },
+ "members": 25,
+ "by_group": {
+  "historical_D": 21,
+  "independent_49": 4
+ },
+ "manifest": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\C_N3保护\\out\\C_N3输入清单_20261124.jsonl",
+ "manifest_sha256": "41c357d4cd64737ea73406018c58746fd59be26950a8a02144a7d716010b509b",
+ "threshold_p_inclusive": 0.55,
+ "labels_read": false
+}

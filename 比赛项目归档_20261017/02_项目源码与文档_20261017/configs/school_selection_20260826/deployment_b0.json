@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "protocol": "school_selection_n3_b0_deployment",
+  "decision_authority": "B0_N3_three_seed",
+  "model_paths": [
+    "models/n3_final/seed20260721.pt",
+    "models/n3_final/seed20260722.pt",
+    "models/n3_final/seed20260723.pt"
+  ],
+  "seeds": [
+    20260721,
+    20260722,
+    20260723
+  ],
+  "ensemble_weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "image_threshold": 0.03267567345,
+  "imgsz": 640,
+  "minimum_saved_confidence": 0.001,
+  "routing": {
+    "threshold_margin": 0.025,
+    "seed_spread_min": 0.12,
+    "small_box_area_ratio_max": 0.01
+  },
+  "research_modules": {
+    "conditional_tiling": "advisory_only",
+    "qwen_verifier": "advisory_only_not_executed"
+  },
+  "model_paths_note": "2026-08-30 C盘清理后权重迁移到 models/n3_final/（SHA与归档原件一致）"
+}

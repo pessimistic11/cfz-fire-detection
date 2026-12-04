@@ -1,0 +1,24 @@
+name: risk_aware_slicecomp_conf014
+mode: triggered_slice
+threshold: 0.14
+tag: current_main
+purpose: highest_local_f1
+version: v1
+data_version: fire_yolo_seed20260626
+models:
+  - {name: seed04, path: 'F:/AI/fire_project/runs/yolo11n_img640_seed20260704_lr003/weights/best.pt', weight: 0.15}
+  - {name: seed31, path: 'F:/AI/fire_project/runs/yolo11n_img640_seed20260631_lr003/weights/best.pt', weight: 0.60}
+  - {name: seed01, path: 'F:/AI/fire_project/runs/yolo11n_img640_seed20260701_lr003/weights/best.pt', weight: 0.05}
+  - {name: seed02, path: 'F:/AI/fire_project/runs/yolo11n_img640_seed20260702_lr003/weights/best.pt', weight: 0.20}
+trigger_model: F:/AI/fire_project/runs/yolo11n_baseline_seed20260626/weights/best.pt
+slice_model: F:/AI/fire_project/runs/yolo11n_baseline_seed20260626/weights/best.pt
+trigger_low: 0.11
+trigger_high: 0.15
+slice_threshold: 0.30
+tile: 640
+overlap: 0.25
+frozen_at: '2026-07-09T14:12:21'
+intended_use: reconstructed_lockbox_eval
+eval_pool: blind_val_v1_lockbox
+reconstructed: true
+reconstruction_evidence: F:/AI/fire_project/runs/blind_eval/risk_aware_slicecomp_conf014_lockbox_20260709/report.json

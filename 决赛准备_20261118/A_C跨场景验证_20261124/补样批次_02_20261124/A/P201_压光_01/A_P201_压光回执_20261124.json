@@ -1,0 +1,39 @@
+{
+  "script": "a40_compress_p201_20261124.py",
+  "scope": "P201 only; no other image compressed, no batch re-run",
+  "rule_constant_source": {
+    "module": "F:\\AI\\决赛准备_20261118\\三路免训练实验_20261124\\A_高光压缩\\scripts\\a20_highlight_rule_20261124.py",
+    "sha256": "ac245bff9bef5a8652afe16f0bafc9c444b7f72093da11b916eea84ed542b095",
+    "imported": [
+      "tonemap",
+      "low_chroma_fraction",
+      "gray_u8"
+    ]
+  },
+  "inputs": {
+    "image": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\数据\\探查01\\images\\P201.jpg",
+    "image_sha256": "e4585367f0f98ecf7579960627a2ff7a8d6260b96615de5248633eab18e926ba",
+    "cache": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\A\\探查01\\A_基础缓存_20261124.jsonl",
+    "sha256": "00751f91283ce61956bffa9b2815f8348fddf0ead71ec5188c316c738f1513ef"
+  },
+  "outputs": {
+    "record": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\A\\P201_压光_01\\A_P201_压光_json_20261124.json",
+    "sha256": "5bdee18c35c8063d22af8efc54c6ad1cb1ed1d802c784ec2402ab96bc375d055",
+    "compressed": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\补样批次_02_20261124\\A\\P201_压光_01\\P201_compressed.png",
+    "compressed_sha256": "651ff6dd0b1648bc9ca6cf47cf3d295c6e2e033291b8cd9d92f77d18b6c58a74"
+  },
+  "code_sha256": "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283",
+  "weights": {
+    "last.pt": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54",
+    "model.safetensors": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215"
+  },
+  "environment": {
+    "python": "3.11.0",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "forwards": 2,
+  "seconds": 2.637,
+  "peak_cuda_reserved_mib": 888.0
+}

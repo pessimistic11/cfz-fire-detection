@@ -1,0 +1,43 @@
+{
+  "role": "A highlight compression + public base scores",
+  "frozen_at": "2026-11-24",
+  "rule": {
+    "trigger_p_min": 0.9,
+    "low_chroma_spread_max": 8,
+    "low_chroma_fraction_min": 0.98,
+    "tone_map": "Y>200: Y_prime=200+0.4*(Y-200); RGB scaled by Y_prime/Y; np.rint to uint8",
+    "output_threshold": 0.55,
+    "gray_conversion": "OpenCV 15-bit integer RGB2GRAY (R2Y=9798,G2Y=19235,B2Y=3735,shift=15), validated 333/333",
+    "scope": "applies only to triggered images; all others keep the pure 0.55 decision"
+  },
+  "code": {
+    "visual_inference_20261118.py": "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283",
+    "a20_highlight_rule_20261124.py": "ac245bff9bef5a8652afe16f0bafc9c444b7f72093da11b916eea84ed542b095",
+    "a33_base_and_rule_20261124.py": "431c971f7b4065e550cbd7596074f75f9afcb39edbbd75290464e41424ba66bf",
+    "a34_r0_r1_20261124.py": "c2f2a6382da99b8802f804a1d8623d3f6915af2de7e40993803bb2b05675394b"
+  },
+  "weights": {
+    "models/FINAL_VISUAL/last.pt": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54",
+    "vision_weights/model.safetensors": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215",
+    "pack_config.json": "394f43d016c0e55bd80366bc4451ff7fb80a5bc929373766c256e785f81b9c9e"
+  },
+  "inputs": {
+    "manifest_blind": "015ba1387f6a6ed57c3f4121366bd0e9dfea8db87b79cbd9a905c6aea69ca64e",
+    "private_labels_frozen": "8b41eb5d2a6f9dc38fcba9b280310a4757cb2f7f5d5497e044b92afb4218cb43",
+    "selection_receipt": "3fd79ae2dca9cd66e75504028b7cdc44b0fa319d21fbeb2fa6166d2f21acc80a"
+  },
+  "outputs": {
+    "base_cache": "1b00ef82ac412071fddda944c4081f60964e35b852657073ab9da5f58d83132c",
+    "rule_output": "68837d638d3371bd9b551cd3fa6c5adced61b38f0746b9e4b59cba030ef851e2",
+    "c_entry_list": "dfb18725c6f8351a618d62e3c016739f8f39d3ba310199a33be4d910966ff13a"
+  },
+  "environment": {
+    "python": "3.11.0",
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "cuda": "12.8",
+    "gpu": "RTX 4060 Laptop 8GB",
+    "opencv": "absent; integer formula used"
+  },
+  "note": "rule constants were not changed after any label was read; labels were frozen before scoring"
+}

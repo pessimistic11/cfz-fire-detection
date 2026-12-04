@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "protocol": "school_selection_20260826_b0_b4",
+  "frozen_at_utc": "2026-08-25T18:55:08.107595+00:00",
+  "configs": [
+    {
+      "name": "experiment_matrix.json",
+      "sha256": "e1d979347271436620dee79229be9b7b9919112c06ed6e4ee97189ab26a1a5a8",
+      "schema_version": 1
+    },
+    {
+      "name": "routing_and_tiling.json",
+      "sha256": "b9dfcc9f4aeaa34fc2d717e4e16cc207386d0fe18b1e7d18e858dea14acd4375",
+      "schema_version": 1
+    },
+    {
+      "name": "qwen_verifier.json",
+      "sha256": "7c53d0328a5d638524c60c126f3a8ee445d106db2ae7a690fbc98659b634dca1",
+      "schema_version": 1
+    },
+    {
+      "name": "output_schema.json",
+      "sha256": "0dd0bc11e41eef4bd832a6ef82c04db505698659c72fd7d1873de92caa9a72a9",
+      "schema_version": 1
+    }
+  ],
+  "inputs": {
+    "fold_manifest": {
+      "path": "data\\n3_20260820\\official1100_grouped_folds.csv",
+      "sha256": "30b9510b4b0f81cf6a1bcdbf41cdc71374090a78d6965c4cbc24c0c7e6b3a55d"
+    },
+    "baseline_predictions": {
+      "path": "runs\\n3_20260820\\recovered\\extracted\\n3_runs_20260820\\calibration\\pooled_oof_predictions.csv",
+      "sha256": "dcecd4abb0adf8ea61d521d63317dc43d5824665a6a1baa65d5d0c2943bf88d0"
+    }
+  },
+  "anti_leakage": "routing and pilot membership are computed without true_label; labels merge only in evaluation"
+}

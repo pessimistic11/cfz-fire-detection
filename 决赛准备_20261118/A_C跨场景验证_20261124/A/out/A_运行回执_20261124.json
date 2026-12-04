@@ -1,0 +1,44 @@
+{
+  "script": "a33_base_and_rule_20261124.py",
+  "labels_sha_at_freeze": "8b41eb5d2a6f9dc38fcba9b280310a4757cb2f7f5d5497e044b92afb4218cb43",
+  "labels_sha_after_run": "8b41eb5d2a6f9dc38fcba9b280310a4757cb2f7f5d5497e044b92afb4218cb43",
+  "labels_unchanged": true,
+  "manifest_sha": "015ba1387f6a6ed57c3f4121366bd0e9dfea8db87b79cbd9a905c6aea69ca64e",
+  "rows": 35,
+  "base_cache": {
+    "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\A\\out\\A_基础缓存_20261124.jsonl",
+    "sha256": "1b00ef82ac412071fddda944c4081f60964e35b852657073ab9da5f58d83132c"
+  },
+  "rule_output": {
+    "path": "F:\\AI\\决赛准备_20261118\\A_C跨场景验证_20261124\\A\\out\\A_压光逐图_20261124.jsonl",
+    "sha256": "68837d638d3371bd9b551cd3fa6c5adced61b38f0746b9e4b59cba030ef851e2"
+  },
+  "rule": {
+    "trigger_p_min": 0.9,
+    "low_chroma_max_spread": 8,
+    "low_chroma_min_fraction": 0.98,
+    "output_threshold": 0.55
+  },
+  "code_sha256": "0dc3fc8b4b3d71ffbee38dbe4ebfe0a99a68fc69874dc6736aba6ad46fd34283",
+  "weights": {
+    "last.pt": "ccfb5614a3b3629065370706f868bbc0632fdaa62f851c1a63e7561e7bb97b54",
+    "model.safetensors": "fcd690bc85ff3e26308b41467de7871b8a22dc5e28ca64f67cde13bee8dea215"
+  },
+  "environment": {
+    "python": "3.11.0",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "triggered": 23,
+  "trigger_by_category": {
+    "real_grey_thermal|1": 23
+  },
+  "flips": [],
+  "fire_events": [
+    "FLAME-T-prescribed-burn",
+    "FS-pos9"
+  ],
+  "seconds": 27.788,
+  "peak_cuda_reserved_mib": 888.0
+}

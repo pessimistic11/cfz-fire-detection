@@ -1,0 +1,24 @@
+{
+  "script": "manual_visual_review",
+  "reviewed_at": "2026-11-24",
+  "purpose": "confirm that each selected frame actually contains fire before any result is interpreted",
+  "method": "frames opened at native resolution and inspected; the comparison frame Tau_741 was the one already accepted in the 49-image set",
+  "finding": "in FLAME-T the fire appears as a small bright hot spot, not a large flame. The already-accepted Tau_741 frame looks the same way: a dark scene with one small bright spot. The new frames are therefore at the same evidence level as the accepted ones, and a label of fire=1 is justified by the burn sequence, but nobody can claim a clearly visible flame at these resolutions.",
+  "frames": [
+    {"image_id": "T001", "source": "Point A / A35", "observation": "very small bright dot, grey thermal", "verdict": "fire_consistent_hot_spot"},
+    {"image_id": "T003", "source": "Point A / Lepton", "observation": "bright hot region on a saturated slope", "verdict": "fire_consistent_hot_region"},
+    {"image_id": "T009", "source": "Point C / A35", "observation": "single bright dot in a dark frame", "verdict": "fire_consistent_hot_spot"},
+    {"image_id": "T011", "source": "Point C / Lepton", "observation": "largest hot region of the batch", "verdict": "fire_consistent_hot_region"},
+    {"image_id": "T017", "source": "Point E / A35", "observation": "hot spot plus bright ground; p=0.827, below the trigger", "verdict": "fire_consistent_hot_spot"},
+    {"image_id": "T019", "source": "Point E / Lepton", "observation": "hot region on a largely saturated slope", "verdict": "fire_consistent_hot_region"},
+    {"image_id": "T020", "source": "Point E / Lepton", "observation": "same scene as T019; p drops 0.907 -> 0.616 after compression", "verdict": "fire_consistent_hot_region"},
+    {"image_id": "T021", "source": "Point E / Tau", "observation": "dark scene with a small bright spot, same appearance as the accepted Tau_741", "verdict": "fire_consistent_hot_spot"},
+    {"image_id": "T033", "source": "FIRESENSE posVideo9", "observation": "clear visible flame in colour, outdoor brazier", "verdict": "clear_flame"},
+    {"image_id": "T035", "source": "FIRESENSE negsVideo5", "observation": "playground, people, no fire", "verdict": "no_fire_confirmed"}
+  ],
+  "limits": [
+    "FLAME-T is one prescribed burn; every fire frame in this batch shares that single event",
+    "Lepton frames are 160x120, so a hot region cannot be separated from hot ground by eye",
+    "no frame in this batch shows fire together with a lit lamp"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "planning": {
+    "path": "光源定位复判并行任务书_20261124.md",
+    "sha256": "6dcceb9fc48a22aa5f7abe4e1338280c2bc56aea91ecfbb39b32f5b5213bfe4f"
+  },
+  "visual_acceptance": {
+    "path": "打榜最高版候选_20261124/提交材料_20261118/03-运行说明/SHA256SUMS_20261118.txt",
+    "sha256": "6bc7a63cfa0e87bc524a98a0bcbbe7c7e70d4dfc852d0b4e25d55749e572ae7f"
+  },
+  "prior_cache": {
+    "path": "多尺度视图复核_20261124/A_视图分数/out/A_21视图分数_20261124.jsonl",
+    "sha256": "3a7a6492acd3fae982cdefe74f1c51b797f3e76b6fa7db1ff45c444092111cec"
+  },
+  "prior_cache_receipt": {
+    "path": "多尺度视图复核_20261124/A_视图分数/out/A_21视图分数回执_20261124.json",
+    "sha256": "0ab812f5f8c9b880e45645109bc1124c5dc8cdba43e139875592f0a0c59cace7"
+  },
+  "prior_cache_code": {
+    "path": "多尺度视图复核_20261124/A_视图分数/scripts/a11_score_views_20261124.py",
+    "sha256": "0aa727a103779ad6f5ec3d58028849e6e0bf0e3ebc8d5119045c6bcb02b37128"
+  },
+  "historical_labels": {
+    "path": "免训练优化_20261123/A_证据恢复/out/A_共享输入_D组标签_20261123.json",
+    "sha256": "837a6be7e7816b8bfaac825b1a7f20af306ffce8d1f81200ebf8a36e022025b8"
+  },
+  "historical_manifest": {
+    "path": "../离线火情规则研究_1200张_20261123/标注样本清单_1200张_20261123.json",
+    "sha256": "e0bc919cf69d9acaceeb63b36da3bda940582dcf4a32f3b00f912ba74e653109"
+  }
+}

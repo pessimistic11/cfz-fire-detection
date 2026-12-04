@@ -1,0 +1,34 @@
+{
+  "inputs": {
+    "independent_controls_01\\receipt.json": "cc38ff3f0abbda6f99db1d1a0be6c23b5da64c0c934b9c275deb5e580618dd1c",
+    "detector_eval_02\\independent\\receipt.json": "bb0beb179777e0e64ccd0f579295245adde40db34bee67788d9df9f2a26ce795",
+    "detector_eval_02\\independent\\detections.jsonl": "46ce2fc480e52481bec2b698ad077eb0e5736bc3b2c8a51eab13560a690f92e1",
+    "independent_controls_01\\controls.jsonl": "bbec4527656aa848fee98725b89cbe9fb32769814d979c1d2f573126fe8d7672",
+    "independent_controls_01\\detector_manifest_blind.jsonl": "02d507c751aed20fa75332b2b3f3e11f43ce8eb75df9197095e3e4792d117df1",
+    "independent_controls_01\\evidence.jsonl": "d5db2785b26b3bc5749bc4499ddb9734b10d202b7eb174d1bede9af4dfe5db58",
+    "independent_01\\manifest_blind.jsonl": "7f0e0e8f50b5db2ccb052084f5338bb00a5ecc4f6d5d7df25b7ddbc888c399a4",
+    "independent_01\\private_labels\\labels.jsonl": "86b02ef7783eb5fba6c777b178c0f3016aaceaac3391ae56ec98ac4a297e6969",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\C_三方案配对与叠图_20261124.py": "84b9f9f26aab7771f2815f3265f699731a2e8ec2865c1b5cce2098e5b7a15adb",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\C\\C_指标复算_20261124.py": "92f8546244ccbd0c3f09e4837c5f682efdc999f326865cb8f35f010708ccaac4",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\light_recheck.py": "250044ad2f54ab8b899fafc9e217dc431c97e7fe4a3b640606298cac2c4bef91",
+    "F:\\AI\\决赛准备_20261118\\光源定位复判实施_20261124\\A\\protocol_20261124.json": "1a3648f92e60cb57f8ae2d862400c635c1b46703419ca7f1f95cf4ac44600fde"
+  },
+  "outputs": {
+    "evaluation.json": "c4b8db02e8d0186d71d2690397d4212fb067bb240a4cb7eb552381e49a25fd10",
+    "flips_and_errors.jsonl": "2dafb13093634449ec904891b69372adcd8b0c91a0a523baf1bbba0b2e46f5db",
+    "overlays/C0004.png": "c7903369e80f4239b81427cdcbb585fb57926c325c925d2cf1c8119387eb2702",
+    "overlays/C0009.png": "e05144d2e296e0faac90c3c9cc149dc4bae71ee56afd8b23d43fed0295bb285a",
+    "overlays/C0011.png": "0d1ecf720c09e58051da7fd169a680ea923ef69fa73e8d6f61d28a0d4faa0b88",
+    "overlays/C0016.png": "771c35f1c7e216073f97440dc2070828091a991a2727b63caa117433c03b11a1",
+    "overlays/C0017.png": "85b793f09422e47a72830ad0cac9155d34478df9fa18158215b661356d086870",
+    "overlays/C0019.png": "87767a98ede659a743c28dfbb6b1a1ac168f832795c665dcd5666e8d9780a682",
+    "overlays/C0021.png": "f7a73dcfd09a4f1aec1b3c5c4d68264e94c456ea40fb71d65780dd3108d94357",
+    "overlays/C0026.png": "5aa2b27a9ad4d6f99ad2ff857e4f848540605accb6709f9f2ed7089db5f90c97",
+    "overlays/C0027.png": "83bdaba25124e0978663352eb89ad3135c22e84d9c7ab3fd18c017fd44cc0203",
+    "overlays/C0034.png": "67e3d8e4712f940e20d33b215a917dd6d25b27ccc4265f50142e0324ab74f961",
+    "overlays/C0042.png": "7a42d40ecdbb89c1518cfe47fa991b90d58358dbcc6f04800fff58de4e2c9f92",
+    "overlays/C0045.png": "b3eb97fdad209c5c671936f5bd8b83d7fa640744a281d6f618ca469c814a825a",
+    "overlays/C0046.png": "491aecae716e4bf59945ee4a78e0de223126be3f715dd3801efccae43e7aedca"
+  },
+  "seconds": 0.3311066000023857
+}

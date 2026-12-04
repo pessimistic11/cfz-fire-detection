@@ -1,0 +1,14 @@
+{
+  "pass": true,
+  "checksummed_files": 247,
+  "matching_images": 200,
+  "fire": 29,
+  "safe": 171,
+  "package": "提交材料_20261118",
+  "sha256sums": "ab7ab11af899d87a41ec8b57676fcbdf818b82bd0d0f9bc911f131d11165d3b7",
+  "single_runs": 200,
+  "directory_runs": 1,
+  "seconds": 1403.7,
+  "peak_cuda_reserved_mib": 888.0,
+  "fresh_offline_directory_matching": 200
+}

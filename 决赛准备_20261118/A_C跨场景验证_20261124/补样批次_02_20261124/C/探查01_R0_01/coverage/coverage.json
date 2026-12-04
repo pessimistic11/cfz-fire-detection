@@ -1,0 +1,451 @@
+{
+  "all": {
+    "all": {
+      "images": 9,
+      "capture_components": [
+        "Commons-Fairfax-Famartin/Famartin-iPhoneX/CoatesLane-20200410-040902",
+        "Commons-JohnSamuel/Canon-EOS-1100D/Street_lamp_at_night.jpg",
+        "Commons-Maje203/Maje203-village-photo/Street_Light_in_a_Night.jpg",
+        "Commons-PixelLa/PixelLa-night-street/Street_at_night,_black_and_white.jpg",
+        "Commons-RaiseTheSail/Raise-the-Sail-lamp-photo/Streetlamp_(night).jpg",
+        "IGNITE/IGNITE-UAV-0001/0001",
+        "IGNITE/IGNITE-UAV-0003/0003",
+        "TF1770/TF1770-DJI-whitehot/DJI_0628_W"
+      ],
+      "capture_component_count": 8,
+      "fire_event_ids": [
+        "Fairfax-CoatesLane-20200410",
+        "IGNITE-prescribed-burn-20260226",
+        "TF1770-0628-burn"
+      ],
+      "fire_event_count": 3,
+      "source_cameras": [
+        [
+          "Commons-Fairfax-Famartin",
+          "Famartin-iPhoneX"
+        ],
+        [
+          "Commons-JohnSamuel",
+          "Canon-EOS-1100D"
+        ],
+        [
+          "Commons-Maje203",
+          "Maje203-village-photo"
+        ],
+        [
+          "Commons-PixelLa",
+          "PixelLa-night-street"
+        ],
+        [
+          "Commons-RaiseTheSail",
+          "Raise-the-Sail-lamp-photo"
+        ],
+        [
+          "IGNITE",
+          "IGNITE-UAV-0001"
+        ],
+        [
+          "IGNITE",
+          "IGNITE-UAV-0003"
+        ],
+        [
+          "TF1770",
+          "TF1770-DJI-whitehot"
+        ]
+      ],
+      "source_camera_count": 8,
+      "by_imaging_type": {
+        "monochrome_visible_photo": 1,
+        "native_white_hot_thermal": 1,
+        "real_pseudocolor_thermal_uav": 3,
+        "visible_colour_photo": 4
+      }
+    },
+    "fire": {
+      "images": 3,
+      "capture_components": [
+        "Commons-Fairfax-Famartin/Famartin-iPhoneX/CoatesLane-20200410-040902",
+        "IGNITE/IGNITE-UAV-0003/0003",
+        "TF1770/TF1770-DJI-whitehot/DJI_0628_W"
+      ],
+      "capture_component_count": 3,
+      "fire_event_ids": [
+        "Fairfax-CoatesLane-20200410",
+        "IGNITE-prescribed-burn-20260226",
+        "TF1770-0628-burn"
+      ],
+      "fire_event_count": 3,
+      "source_cameras": [
+        [
+          "Commons-Fairfax-Famartin",
+          "Famartin-iPhoneX"
+        ],
+        [
+          "IGNITE",
+          "IGNITE-UAV-0003"
+        ],
+        [
+          "TF1770",
+          "TF1770-DJI-whitehot"
+        ]
+      ],
+      "source_camera_count": 3,
+      "by_imaging_type": {
+        "native_white_hot_thermal": 1,
+        "real_pseudocolor_thermal_uav": 1,
+        "visible_colour_photo": 1
+      }
+    },
+    "small_fire": {
+      "images": 1,
+      "capture_components": [
+        "TF1770/TF1770-DJI-whitehot/DJI_0628_W"
+      ],
+      "capture_component_count": 1,
+      "fire_event_ids": [
+        "TF1770-0628-burn"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "TF1770",
+          "TF1770-DJI-whitehot"
+        ]
+      ],
+      "source_camera_count": 1,
+      "by_imaging_type": {
+        "native_white_hot_thermal": 1
+      }
+    },
+    "fire_with_light": {
+      "images": 1,
+      "capture_components": [
+        "Commons-Fairfax-Famartin/Famartin-iPhoneX/CoatesLane-20200410-040902"
+      ],
+      "capture_component_count": 1,
+      "fire_event_ids": [
+        "Fairfax-CoatesLane-20200410"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "Commons-Fairfax-Famartin",
+          "Famartin-iPhoneX"
+        ]
+      ],
+      "source_camera_count": 1,
+      "by_imaging_type": {
+        "visible_colour_photo": 1
+      }
+    },
+    "no_fire": {
+      "images": 4,
+      "capture_components": [
+        "Commons-JohnSamuel/Canon-EOS-1100D/Street_lamp_at_night.jpg",
+        "Commons-Maje203/Maje203-village-photo/Street_Light_in_a_Night.jpg",
+        "Commons-PixelLa/PixelLa-night-street/Street_at_night,_black_and_white.jpg",
+        "Commons-RaiseTheSail/Raise-the-Sail-lamp-photo/Streetlamp_(night).jpg"
+      ],
+      "capture_component_count": 4,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [
+        [
+          "Commons-JohnSamuel",
+          "Canon-EOS-1100D"
+        ],
+        [
+          "Commons-Maje203",
+          "Maje203-village-photo"
+        ],
+        [
+          "Commons-PixelLa",
+          "PixelLa-night-street"
+        ],
+        [
+          "Commons-RaiseTheSail",
+          "Raise-the-Sail-lamp-photo"
+        ]
+      ],
+      "source_camera_count": 4,
+      "by_imaging_type": {
+        "monochrome_visible_photo": 1,
+        "visible_colour_photo": 3
+      }
+    },
+    "light_false_alarm": {
+      "images": 4,
+      "capture_components": [
+        "Commons-JohnSamuel/Canon-EOS-1100D/Street_lamp_at_night.jpg",
+        "Commons-Maje203/Maje203-village-photo/Street_Light_in_a_Night.jpg",
+        "Commons-PixelLa/PixelLa-night-street/Street_at_night,_black_and_white.jpg",
+        "Commons-RaiseTheSail/Raise-the-Sail-lamp-photo/Streetlamp_(night).jpg"
+      ],
+      "capture_component_count": 4,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [
+        [
+          "Commons-JohnSamuel",
+          "Canon-EOS-1100D"
+        ],
+        [
+          "Commons-Maje203",
+          "Maje203-village-photo"
+        ],
+        [
+          "Commons-PixelLa",
+          "PixelLa-night-street"
+        ],
+        [
+          "Commons-RaiseTheSail",
+          "Raise-the-Sail-lamp-photo"
+        ]
+      ],
+      "source_camera_count": 4,
+      "by_imaging_type": {
+        "monochrome_visible_photo": 1,
+        "visible_colour_photo": 3
+      }
+    },
+    "uncertain": {
+      "images": 2,
+      "capture_components": [
+        "IGNITE/IGNITE-UAV-0001/0001",
+        "IGNITE/IGNITE-UAV-0003/0003"
+      ],
+      "capture_component_count": 2,
+      "fire_event_ids": [
+        "IGNITE-prescribed-burn-20260226"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "IGNITE",
+          "IGNITE-UAV-0001"
+        ],
+        [
+          "IGNITE",
+          "IGNITE-UAV-0003"
+        ]
+      ],
+      "source_camera_count": 2,
+      "by_imaging_type": {
+        "real_pseudocolor_thermal_uav": 2
+      }
+    }
+  },
+  "C_withdrawn": {
+    "all": {
+      "images": 1,
+      "capture_components": [
+        "TF1770/TF1770-DJI-whitehot/DJI_0628_W"
+      ],
+      "capture_component_count": 1,
+      "fire_event_ids": [
+        "TF1770-0628-burn"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "TF1770",
+          "TF1770-DJI-whitehot"
+        ]
+      ],
+      "source_camera_count": 1,
+      "by_imaging_type": {
+        "native_white_hot_thermal": 1
+      }
+    },
+    "fire": {
+      "images": 1,
+      "capture_components": [
+        "TF1770/TF1770-DJI-whitehot/DJI_0628_W"
+      ],
+      "capture_component_count": 1,
+      "fire_event_ids": [
+        "TF1770-0628-burn"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "TF1770",
+          "TF1770-DJI-whitehot"
+        ]
+      ],
+      "source_camera_count": 1,
+      "by_imaging_type": {
+        "native_white_hot_thermal": 1
+      }
+    },
+    "small_fire": {
+      "images": 1,
+      "capture_components": [
+        "TF1770/TF1770-DJI-whitehot/DJI_0628_W"
+      ],
+      "capture_component_count": 1,
+      "fire_event_ids": [
+        "TF1770-0628-burn"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "TF1770",
+          "TF1770-DJI-whitehot"
+        ]
+      ],
+      "source_camera_count": 1,
+      "by_imaging_type": {
+        "native_white_hot_thermal": 1
+      }
+    },
+    "fire_with_light": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    },
+    "no_fire": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    },
+    "light_false_alarm": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    },
+    "uncertain": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    }
+  },
+  "A_eligible": {
+    "all": {
+      "images": 1,
+      "capture_components": [
+        "TF1770/TF1770-DJI-whitehot/DJI_0628_W"
+      ],
+      "capture_component_count": 1,
+      "fire_event_ids": [
+        "TF1770-0628-burn"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "TF1770",
+          "TF1770-DJI-whitehot"
+        ]
+      ],
+      "source_camera_count": 1,
+      "by_imaging_type": {
+        "native_white_hot_thermal": 1
+      }
+    },
+    "fire": {
+      "images": 1,
+      "capture_components": [
+        "TF1770/TF1770-DJI-whitehot/DJI_0628_W"
+      ],
+      "capture_component_count": 1,
+      "fire_event_ids": [
+        "TF1770-0628-burn"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "TF1770",
+          "TF1770-DJI-whitehot"
+        ]
+      ],
+      "source_camera_count": 1,
+      "by_imaging_type": {
+        "native_white_hot_thermal": 1
+      }
+    },
+    "small_fire": {
+      "images": 1,
+      "capture_components": [
+        "TF1770/TF1770-DJI-whitehot/DJI_0628_W"
+      ],
+      "capture_component_count": 1,
+      "fire_event_ids": [
+        "TF1770-0628-burn"
+      ],
+      "fire_event_count": 1,
+      "source_cameras": [
+        [
+          "TF1770",
+          "TF1770-DJI-whitehot"
+        ]
+      ],
+      "source_camera_count": 1,
+      "by_imaging_type": {
+        "native_white_hot_thermal": 1
+      }
+    },
+    "fire_with_light": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    },
+    "no_fire": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    },
+    "light_false_alarm": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    },
+    "uncertain": {
+      "images": 0,
+      "capture_components": [],
+      "capture_component_count": 0,
+      "fire_event_ids": [],
+      "fire_event_count": 0,
+      "source_cameras": [],
+      "source_camera_count": 0,
+      "by_imaging_type": {}
+    }
+  },
+  "C_fire_events_ge_2": false,
+  "C_light_sources_or_cameras_ge_2": false,
+  "C_fire_with_light_covered": false
+}

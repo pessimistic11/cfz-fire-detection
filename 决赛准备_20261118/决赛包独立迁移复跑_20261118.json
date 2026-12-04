@@ -1,0 +1,24 @@
+{
+  "pass": true,
+  "full_package_verification": {
+    "pass": true,
+    "checksummed_files": 217,
+    "matching_images": 200,
+    "fire": 49,
+    "safe": 151
+  },
+  "moved_to_new_directory": true,
+  "external_working_directory": true,
+  "python_socket_and_dns_guard": true,
+  "replay_images": 3,
+  "single_nested_relative_path_match": true,
+  "fresh_directory_runtime": {
+    "images": 3,
+    "fire": 2,
+    "safe": 1,
+    "seconds": 4.96,
+    "peak_cuda_reserved_mib": 888.0
+  },
+  "system": "verified on the same Windows RTX 4060 platform",
+  "completed_utc": "2026-11-18T14:29:16.263090+00:00"
+}
